@@ -21,7 +21,6 @@ from . import ev_calculator as ev
 
 AU_BOOKS = {"bet365_au", "betfair_ex_au", "betr_au", "betright", "dabble_au", "ladbrokes_au", "neds",
             "picklebet_au", "playup", "pointsbetau", "sportsbet", "tab", "tabtouch", "unibet"}
-FOCUS = ("tab", "bet365_au", "ladbrokes_au", "neds")
 BANDS = (("short (<1.5)", 1.5), ("mid (1.5-2.5)", 2.5), ("long (2.5+)", 1e9))
 MIN_MARKETS_SHOWN = 20
 
@@ -105,25 +104,28 @@ def _name(key: str, b: dict) -> str:
 def report(sport_filter: str | None = None) -> str:
     store = _load()
     f = (sport_filter or "").strip().lower()
-    rows = []
+    rows, thin = [], []
     for key, b in store.get("books", {}).items():
         t = _agg(b, f)
         if t["mkts"] >= MIN_MARKETS_SHOWN:
             rows.append((t["ev"] / t["outs"], key, b, t))
+        elif t["mkts"]:
+            thin.append(f"{_name(key, b)} ({t['mkts']})")
     if not rows:
         return ("Not enough data yet" + (f" for '{sport_filter}'" if f else "") +
                 f" (a book needs {MIN_MARKETS_SHOWN}+ scored markets) - it builds up each scan.")
     ref = sum(n for sp, n in store.get("ref_markets", {}).items() if not f or f in sp.lower())
     rows.sort(reverse=True)
-    out = [f"AU book prices vs Pinnacle fair line{' - ' + sport_filter if f else ''}",
+    out = [f"AU bookmakers ranked by price vs Pinnacle fair line{' - ' + sport_filter if f else ''}",
            f"({store.get('runs', 0)} scans, {ref} Pinnacle-priced h2h markets)", "",
-           "book           margin   edge   >=fair  best   covers"]
-    for _, key, b, t in rows:
-        star = "*" if key in FOCUS else " "
-        out.append(f"{star}{_name(key, b)[:13]:13} {100 * t['margin'] / t['mkts']:5.1f}% {100 * t['ev'] / t['outs']:+5.1f}% "
+           "#  book           margin   edge   >=fair  best   covers"]
+    for i, (_, key, b, t) in enumerate(rows, 1):
+        out.append(f"{i:<2} {_name(key, b)[:13]:13} {100 * t['margin'] / t['mkts']:5.1f}% {100 * t['ev'] / t['outs']:+5.1f}% "
                    f"{100 * t['pos'] / t['outs']:5.0f}% {100 * t['best'] / t['outs']:5.0f}% {100 * t['mkts'] / ref if ref else 0:5.0f}%")
-    out += ["", "* = bookmakers you're considering. margin = overround (lower is tighter); edge = average EV of backing",
-            "every outcome vs Pinnacle's fair odds; >=fair = outcomes priced at/above fair; best = highest price of",
-            "all AU books; covers = share of games the book priced. Prices only - not limits or service.",
+    if thin:
+        out += ["", f"Too few markets yet to rank: {', '.join(thin)}"]
+    out += ["", "Ranked by edge = average EV of backing every outcome vs Pinnacle's fair odds. margin = overround",
+            "(lower is tighter); >=fair = outcomes priced at/above fair; best = highest price of all AU books;",
+            "covers = share of games the book priced. Prices only - not limits or service.",
             "Filter: /bookquality nba"]
     return "\n".join(out)
