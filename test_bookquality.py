@@ -56,9 +56,10 @@ def test_report_and_command():
                                                   bm("sportsbet", 2.00, 1.95), bm("playup", 1.95, 1.95))]})
         r = bq.report()
         assert "25 scans, 25 Pinnacle-priced h2h markets" in r
-        lines = [l for l in r.splitlines() if l[1:].startswith(("TAB", "tab", "neds", "Neds", "sportsbet", "SportsBet", "NextBet"))]
         assert r.index("sportsbet") < r.index("tab")                               # sorted best edge first
-        assert any(l.startswith("*") and "tab" in l for l in r.splitlines())       # focus books starred
+        assert [l.split()[0] for l in r.splitlines() if l[:2] in ("1 ", "2 ", "3 ", "4 ")] == ["1", "2", "3", "4"]   # numbered ranks
+        bq.record_run({"basketball_nba": [ev(bm("pinnacle", 1.95, 1.95), bm("neds", 2.0, 1.9), bm("dabble_au", 2.1, 1.8))]})
+        assert "Too few markets yet to rank: dabble_au (1)" in bq.report()         # thin books listed, not hidden
         assert "NextBet" in r and "Not enough data yet for 'soccer'" in bq.report("soccer") and "- nba" in bq.report("nba")
     assert tc.parse_bookquality_command("/bookquality") == "" and tc.parse_bookquality_command("/margins nba") == "nba"
     assert tc.parse_bookquality_command("/books") is None
