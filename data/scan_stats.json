@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-26T12:30:43.438985+00:00",
-  "markets": 1,
-  "markets_sharp": 0,
-  "outcomes": 6,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.356,
-   "ev_pct": 1.56,
-   "threshold_pct": 2.92,
-   "price": 1.96,
-   "outcome": "England",
-   "book": "Betfair",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-11-26T13:00:52.235404+00:00",
   "markets": 18,
   "markets_sharp": 15,
@@ -1259,6 +1240,25 @@
   "markets_sharp": 17,
   "outcomes": 132,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 7.919,
+   "ev_pct": 9.42,
+   "threshold_pct": 1.5,
+   "price": 1.43,
+   "outcome": "Granit Shala",
+   "book": "SportsBet",
+   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-28T13:00:46.810541+00:00",
+  "markets": 124,
+  "markets_sharp": 85,
+  "outcomes": 410,
+  "capped": 5,
   "flagged": 0,
   "best": {
    "gap": 7.919,
