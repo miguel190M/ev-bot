@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-26T20:00:59.146437+00:00",
-  "markets": 27,
-  "markets_sharp": 22,
-  "outcomes": 115,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.223,
-   "ev_pct": 1.46,
-   "threshold_pct": 1.68,
-   "price": 1.34,
-   "outcome": "Emanuel Odiase",
-   "book": "SportsBet",
-   "matchup": "Mike Perez @ Emanuel Odiase",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-11-26T20:30:37.990508+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 3,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -4.422,
-   "ev_pct": -1.84,
-   "threshold_pct": 2.58,
-   "price": 2.58,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-26T21:00:47.452940+00:00",
   "markets": 5,
   "markets_sharp": 2,
@@ -1268,6 +1230,25 @@
    "outcome": "Seiya Tsutsumi",
    "book": "Betfair",
    "matchup": "Seiya Tsutsumi @ Riku Masuda",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-28T20:30:40.356177+00:00",
+  "markets": 21,
+  "markets_sharp": 11,
+  "outcomes": 103,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 5.689,
+   "ev_pct": 7.94,
+   "threshold_pct": 2.25,
+   "price": 2.25,
+   "outcome": "David Jimenez",
+   "book": "SportsBet",
+   "matchup": "Seigo Yuri Akui @ David Jimenez",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
