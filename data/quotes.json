@@ -2,42 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Michigan State Spartans",
-    "books": {
-     "pinnacle": {
-      "Michigan State Spartans": 1.77,
-      "Rutgers Scarlet Knights": 2.18
-     },
-     "playup": {
-      "Michigan State Spartans": 1.73,
-      "Rutgers Scarlet Knights": 2.1
-     },
-     "sportsbet": {
-      "Michigan State Spartans": 1.68,
-      "Rutgers Scarlet Knights": 2.1
-     }
-    },
-    "home": "Rutgers Scarlet Knights",
-    "lines": {},
-    "start": "2026-11-28T21:15:00Z"
-   },
-   {
-    "away": "Oklahoma Sooners",
-    "books": {
-     "playup": {
-      "Missouri Tigers": 1.86,
-      "Oklahoma Sooners": 1.94
-     },
-     "sportsbet": {
-      "Missouri Tigers": 1.83,
-      "Oklahoma Sooners": 1.9
-     }
-    },
-    "home": "Missouri Tigers",
-    "lines": {},
-    "start": "2026-11-28T21:15:00Z"
-   },
-   {
     "away": "Boise State Broncos",
     "books": {
      "pinnacle": {
@@ -326,20 +290,20 @@
     "away": "Orlando Magic",
     "books": {
      "betfair_ex_au": {
-      "Orlando Magic": 1.58,
-      "Washington Wizards": 2.7
+      "Orlando Magic": 1.5,
+      "Washington Wizards": 2.96
      },
      "pinnacle": {
-      "Orlando Magic": 1.54,
-      "Washington Wizards": 2.61
+      "Orlando Magic": 1.48,
+      "Washington Wizards": 2.89
      },
      "playup": {
-      "Orlando Magic": 1.5,
-      "Washington Wizards": 2.6
+      "Orlando Magic": 1.42,
+      "Washington Wizards": 2.85
      },
      "sportsbet": {
-      "Orlando Magic": 1.51,
-      "Washington Wizards": 2.63
+      "Orlando Magic": 1.43,
+      "Washington Wizards": 2.94
      }
     },
     "home": "Washington Wizards",
@@ -348,12 +312,12 @@
       "spreads": [
        [
         "Orlando Magic",
-        -5.0,
-        1.95
+        -6.0,
+        1.97
        ],
        [
         "Washington Wizards",
-        5.0,
+        6.0,
         1.93
        ]
       ],
@@ -361,7 +325,7 @@
        [
         "Over",
         217.0,
-        1.93
+        1.96
        ],
        [
         "Under",
@@ -374,25 +338,25 @@
       "spreads": [
        [
         "Orlando Magic",
-        -5.5,
-        1.95
+        -6.5,
+        1.98
        ],
        [
         "Washington Wizards",
-        5.5,
+        6.5,
         1.87
        ]
       ],
       "totals": [
        [
         "Over",
-        217.5,
-        1.9
+        218.5,
+        1.87
        ],
        [
         "Under",
-        217.5,
-        1.9
+        218.5,
+        1.95
        ]
       ]
      },
@@ -400,24 +364,24 @@
       "spreads": [
        [
         "Orlando Magic",
-        -5.5,
-        1.97
+        -6.5,
+        1.92
        ],
        [
         "Washington Wizards",
-        5.5,
-        1.83
+        6.5,
+        1.88
        ]
       ],
       "totals": [
        [
         "Over",
-        217.5,
+        218.5,
         1.9
        ],
        [
         "Under",
-        217.5,
+        218.5,
         1.9
        ]
       ]
@@ -433,8 +397,8 @@
       "Charlotte Hornets": 1.41
      },
      "pinnacle": {
-      "Brooklyn Nets": 3.25,
-      "Charlotte Hornets": 1.39
+      "Brooklyn Nets": 3.24,
+      "Charlotte Hornets": 1.4
      },
      "playup": {
       "Brooklyn Nets": 3.1,
@@ -452,12 +416,12 @@
        [
         "Brooklyn Nets",
         7.0,
-        1.93
+        1.91
        ],
        [
         "Charlotte Hornets",
         -7.0,
-        1.98
+        2.0
        ]
       ],
       "totals": [
@@ -533,15 +497,15 @@
     "books": {
      "betfair_ex_au": {
       "Chicago Bulls": 2.12,
-      "Indiana Pacers": 1.86
+      "Indiana Pacers": 1.87
      },
      "pinnacle": {
-      "Chicago Bulls": 2.06,
-      "Indiana Pacers": 1.83
+      "Chicago Bulls": 2.05,
+      "Indiana Pacers": 1.85
      },
      "playup": {
       "Chicago Bulls": 1.95,
-      "Indiana Pacers": 1.86
+      "Indiana Pacers": 1.82
      },
      "sportsbet": {
       "Chicago Bulls": 2.0,
@@ -555,12 +519,12 @@
        [
         "Chicago Bulls",
         1.5,
-        1.95
+        1.94
        ],
        [
         "Indiana Pacers",
         -1.5,
-        1.93
+        1.94
        ]
       ],
       "totals": [
@@ -647,8 +611,8 @@
       "Oklahoma City Thunder": 1.15
      },
      "sportsbet": {
-      "Milwaukee Bucks": 5.85,
-      "Oklahoma City Thunder": 1.15
+      "Milwaukee Bucks": 6.15,
+      "Oklahoma City Thunder": 1.14
      }
     },
     "home": "Milwaukee Bucks",
@@ -721,13 +685,13 @@
       "totals": [
        [
         "Over",
-        223.5,
-        1.93
+        222.5,
+        1.84
        ],
        [
         "Under",
-        223.5,
-        1.87
+        222.5,
+        1.97
        ]
       ]
      }
@@ -838,26 +802,10 @@
     "start": "2026-11-29T01:40:00Z"
    }
   ],
-  "ts": "2026-11-28T21:00:48.763253+00:00"
+  "ts": "2026-11-28T21:30:40.903004+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Maine Black Bears",
-    "books": {
-     "pinnacle": {
-      "Lafayette Leopards": 1.35,
-      "Maine Black Bears": 3.35
-     },
-     "sportsbet": {
-      "Lafayette Leopards": 1.34,
-      "Maine Black Bears": 3.09
-     }
-    },
-    "home": "Lafayette Leopards",
-    "lines": {},
-    "start": "2026-11-28T21:30:00Z"
-   },
    {
     "away": "Northern Arizona Lumberjacks",
     "books": {
@@ -1156,30 +1104,12 @@
  "boxing_boxing": {
   "events": [
    {
-    "away": "Artur Mann",
-    "books": {
-     "betfair_ex_au": {
-      "Aloys Youmbi": 1.06,
-      "Artur Mann": 12.0,
-      "Draw": 14.0
-     },
-     "sportsbet": {
-      "Aloys Youmbi": 1.07,
-      "Artur Mann": 11.0,
-      "Draw": 29.0
-     }
-    },
-    "home": "Aloys Youmbi",
-    "lines": {},
-    "start": "2026-11-28T21:05:00Z"
-   },
-   {
     "away": "Nelson Hysa",
     "books": {
      "betfair_ex_au": {
-      "Agit Kabayel": 1.12,
-      "Draw": 34.0,
-      "Nelson Hysa": 8.8
+      "Agit Kabayel": 1.14,
+      "Draw": 29.0,
+      "Nelson Hysa": 8.6
      },
      "pinnacle": {
       "Agit Kabayel": 1.09,
@@ -1201,7 +1131,7 @@
      "betfair_ex_au": {
       "David Jimenez": 2.0,
       "Draw": 20.0,
-      "Seigo Yuri Akui": 1.74
+      "Seigo Yuri Akui": 1.76
      },
      "pinnacle": {
       "David Jimenez": 2.0,
@@ -1223,7 +1153,7 @@
      "betfair_ex_au": {
       "Draw": 24.0,
       "Jassiel Amador": 1.03,
-      "Kenshiro Teraji": 1.12
+      "Kenshiro Teraji": 1.13
      },
      "pinnacle": {
       "Jassiel Amador": 6.77,
@@ -1262,7 +1192,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-28T21:00:48.763253+00:00"
+  "ts": "2026-11-28T21:30:40.903004+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1299,9 +1229,9 @@
     "away": "India",
     "books": {
      "betfair_ex_au": {
-      "Draw": 2.42,
-      "India": 16.5,
-      "New Zealand": 1.88
+      "Draw": 2.5,
+      "India": 16.0,
+      "New Zealand": 1.86
      }
     },
     "home": "New Zealand",
@@ -1309,34 +1239,10 @@
     "start": "2026-11-28T22:00:00Z"
    }
   ],
-  "ts": "2026-11-28T21:00:48.763253+00:00"
+  "ts": "2026-11-28T21:30:40.903004+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Montr\u00e9al Canadiens",
-    "books": {
-     "betfair_ex_au": {
-      "Montr\u00e9al Canadiens": 1.99,
-      "Vegas Golden Knights": 1.99
-     },
-     "pinnacle": {
-      "Montr\u00e9al Canadiens": 2.0,
-      "Vegas Golden Knights": 1.9
-     },
-     "playup": {
-      "Montr\u00e9al Canadiens": 1.92,
-      "Vegas Golden Knights": 1.88
-     },
-     "sportsbet": {
-      "Montr\u00e9al Canadiens": 1.89,
-      "Vegas Golden Knights": 1.91
-     }
-    },
-    "home": "Vegas Golden Knights",
-    "lines": {},
-    "start": "2026-11-28T21:10:00Z"
-   },
    {
     "away": "Tampa Bay Lightning",
     "books": {
@@ -1630,34 +1536,6 @@
  },
  "soccer_usa_mls": {
   "events": [
-   {
-    "away": "New England Revolution",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.7,
-      "New England Revolution": 5.7,
-      "Philadelphia Union": 1.62
-     },
-     "pinnacle": {
-      "Draw": 4.56,
-      "New England Revolution": 5.45,
-      "Philadelphia Union": 1.58
-     },
-     "playup": {
-      "Draw": 4.3,
-      "New England Revolution": 5.25,
-      "Philadelphia Union": 1.52
-     },
-     "sportsbet": {
-      "Draw": 4.5,
-      "New England Revolution": 5.3,
-      "Philadelphia Union": 1.55
-     }
-    },
-    "home": "Philadelphia Union",
-    "lines": {},
-    "start": "2026-11-28T21:30:00Z"
-   },
    {
     "away": "Nashville SC",
     "books": {
