@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-26T22:30:39.784554+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 14,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.96,
-   "ev_pct": -1.0,
-   "threshold_pct": 2.96,
-   "price": 1.98,
-   "outcome": "Under 45.5",
-   "book": "SportsBet",
-   "matchup": "Kansas City Chiefs @ Buffalo Bills",
-   "sport_key": "americanfootball_nfl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-11-26T23:00:48.046249+00:00",
   "markets": 3,
   "markets_sharp": 0,
@@ -1269,6 +1250,25 @@
    "book": "SportsBet",
    "matchup": "Seigo Yuri Akui @ David Jimenez",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-28T23:00:47.714382+00:00",
+  "markets": 13,
+  "markets_sharp": 8,
+  "outcomes": 62,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.466,
+   "ev_pct": 7.18,
+   "threshold_pct": 5.71,
+   "price": 6.8,
+   "outcome": "Milwaukee Bucks",
+   "book": "SportsBet",
+   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
