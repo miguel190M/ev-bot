@@ -1,0 +1,562 @@
+{
+ "books": {
+  "betfair_ex_au": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.35734543176033295,
+     "outs": 7
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.10916134975229341,
+     "outs": 3
+    },
+    "short (<1.5)": {
+     "ev": -0.04031633686422287,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 2,
+     "ev": -0.19218691091735152,
+     "margin": 0.02069398513364029,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 1
+    },
+    "soccer_italy_serie_a": {
+     "best": 1,
+     "ev": -0.14101244465250296,
+     "margin": 0.007262674121945256,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 1,
+     "ev": -0.17362376280699476,
+     "margin": 0.01712614870509599,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Betfair"
+  },
+  "betr_au": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.6088711414883851,
+     "outs": 8
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.3178122845421161,
+     "outs": 6
+    },
+    "short (<1.5)": {
+     "ev": -0.1861548652328422,
+     "outs": 4
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.2925652242368898,
+     "margin": 0.12852763580789417,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "boxing_boxing": {
+     "best": 1,
+     "ev": -0.4744588031225708,
+     "margin": 0.20701633744931525,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.1809166553895899,
+     "margin": 0.06284038542103065,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 1,
+     "ev": -0.1648976085142928,
+     "margin": 0.057307307307307154,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Betr"
+  },
+  "betright": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.762818048834147,
+     "outs": 7
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.32403740024858607,
+     "outs": 6
+    },
+    "short (<1.5)": {
+     "ev": -0.10367406871430496,
+     "outs": 3
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.4104671033670665,
+     "margin": 0.124137931034483,
+     "mkts": 2,
+     "outs": 4,
+     "pos": 0
+    },
+    "boxing_boxing": {
+     "best": 5,
+     "ev": -0.36278786227182114,
+     "margin": 0.1542304203245719,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.20936116565869034,
+     "margin": 0.07226937946823897,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.20791338649946,
+     "margin": 0.0718029350104823,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Bet Right"
+  },
+  "dabble_au": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.30577972318658697,
+     "outs": 2
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.09115498232842734,
+     "outs": 2
+    },
+    "short (<1.5)": {
+     "ev": -0.03846957365492398,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 1,
+     "ev": -0.4354042791699383,
+     "margin": 0.1402537199147369,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    }
+   },
+   "title": "Dabble AU"
+  },
+  "ladbrokes_au": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.2813040032810423,
+     "outs": 4
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.14271343416884696,
+     "outs": 3
+    },
+    "short (<1.5)": {
+     "ev": -0.0801986539395505,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.3199514953449498,
+     "margin": 0.14389233954451353,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 1,
+     "ev": -0.18426459604448997,
+     "margin": 0.06565656565656575,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Ladbrokes"
+  },
+  "neds": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.4136147098455438,
+     "outs": 6
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.20058715377216751,
+     "outs": 4
+    },
+    "short (<1.5)": {
+     "ev": -0.0801986539395505,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.3199514953449498,
+     "margin": 0.14389233954451353,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 1,
+     "ev": -0.18426459604448997,
+     "margin": 0.06565656565656575,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.19018442616782205,
+     "margin": 0.06481481481481488,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Neds"
+  },
+  "picklebet_au": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.870250063884773,
+     "outs": 8
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.36317830599504164,
+     "outs": 6
+    },
+    "short (<1.5)": {
+     "ev": -0.2197554914456019,
+     "outs": 4
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.4583562745342925,
+     "margin": 0.17931626521234167,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "boxing_boxing": {
+     "best": 0,
+     "ev": -0.615163514368061,
+     "margin": 0.26514957703002295,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 1,
+     "ev": -0.18947964625524094,
+     "margin": 0.06349206349206327,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.19018442616782205,
+     "margin": 0.06481481481481488,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Picklebet (AU)"
+  },
+  "playup": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.4894062604144491,
+     "outs": 6
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.23113792646110354,
+     "outs": 4
+    },
+    "short (<1.5)": {
+     "ev": -0.08853988472747343,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.3310939695074132,
+     "margin": 0.15671458341528877,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.2378056759277909,
+     "margin": 0.08199643493761144,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.24018442616782198,
+     "margin": 0.08458054630472533,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "PlayUp"
+  },
+  "pointsbetau": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.46105648203876426,
+     "outs": 6
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.2031247388330949,
+     "outs": 4
+    },
+    "short (<1.5)": {
+     "ev": -0.06350472919119865,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 1,
+     "ev": -0.3388559081740079,
+     "margin": 0.13535416578012915,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 1
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.1809166553895899,
+     "margin": 0.06284038542103065,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.20791338649946,
+     "margin": 0.0718029350104823,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "PointsBet (AU)"
+  },
+  "sportsbet": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.1898455241777205,
+     "outs": 6
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.19420244100115958,
+     "outs": 4
+    },
+    "short (<1.5)": {
+     "ev": -0.10525673582083661,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 2,
+     "ev": -0.09947890940475435,
+     "margin": 0.12386200565199035,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 1
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.16418344476386448,
+     "margin": 0.05690052700922266,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.22564234683109785,
+     "margin": 0.07905982905982922,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "SportsBet"
+  },
+  "tab": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.2687235781313779,
+     "outs": 4
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.13179029232150818,
+     "outs": 3
+    },
+    "short (<1.5)": {
+     "ev": -0.0801986539395505,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.24290684846464572,
+     "margin": 0.12512024859241078,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.2378056759277909,
+     "margin": 0.08199643493761144,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "TAB"
+  },
+  "tabtouch": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.4440433487584581,
+     "outs": 6
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.28263691362174237,
+     "outs": 4
+    },
+    "short (<1.5)": {
+     "ev": -0.10523380947582528,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.2961785341987768,
+     "margin": 0.160673373448041,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.23522775333576984,
+     "margin": 0.08501364454895266,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 0,
+     "ev": -0.30050778432147907,
+     "margin": 0.10747432428500758,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "TABtouch"
+  },
+  "unibet": {
+   "bands": {
+    "long (2.5+)": {
+     "ev": -0.401027570773291,
+     "outs": 6
+    },
+    "mid (1.5-2.5)": {
+     "ev": -0.24847085370381394,
+     "outs": 4
+    },
+    "short (<1.5)": {
+     "ev": -0.08853988472747343,
+     "outs": 2
+    }
+   },
+   "sports": {
+    "basketball_nba": {
+     "best": 0,
+     "ev": -0.26494618037409423,
+     "margin": 0.13745733080144862,
+     "mkts": 3,
+     "outs": 6,
+     "pos": 0
+    },
+    "soccer_italy_serie_a": {
+     "best": 0,
+     "ev": -0.23522775333576984,
+     "margin": 0.08501364454895266,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    },
+    "soccer_netherlands_eredivisie": {
+     "best": 1,
+     "ev": -0.2378643754947143,
+     "margin": 0.08267598545635502,
+     "mkts": 1,
+     "outs": 3,
+     "pos": 0
+    }
+   },
+   "title": "Unibet"
+  }
+ },
+ "ref_markets": {
+  "basketball_nba": 3,
+  "boxing_boxing": 3,
+  "soccer_italy_serie_a": 1,
+  "soccer_netherlands_eredivisie": 1
+ },
+ "runs": 1
+}

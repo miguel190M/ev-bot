@@ -2,50 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Kansas Jayhawks",
-    "books": {
-     "pinnacle": {
-      "Kansas Jayhawks": 2.89,
-      "Oklahoma State Cowboys": 1.47
-     },
-     "playup": {
-      "Kansas Jayhawks": 2.85,
-      "Oklahoma State Cowboys": 1.42
-     },
-     "sportsbet": {
-      "Kansas Jayhawks": 2.78,
-      "Oklahoma State Cowboys": 1.41
-     }
-    },
-    "home": "Oklahoma State Cowboys",
-    "lines": {},
-    "start": "2026-11-28T23:15:00Z"
-   },
-   {
-    "away": "San Diego State Aztecs",
-    "books": {
-     "betfair_ex_au": {
-      "San Diego State Aztecs": 2.52,
-      "Washington State Cougars": 1.63
-     },
-     "pinnacle": {
-      "San Diego State Aztecs": 2.45,
-      "Washington State Cougars": 1.62
-     },
-     "playup": {
-      "San Diego State Aztecs": 2.3,
-      "Washington State Cougars": 1.6
-     },
-     "sportsbet": {
-      "San Diego State Aztecs": 2.27,
-      "Washington State Cougars": 1.59
-     }
-    },
-    "home": "Washington State Cougars",
-    "lines": {},
-    "start": "2026-11-28T23:30:00Z"
-   },
-   {
     "away": "Purdue Boilermakers",
     "books": {
      "pinnacle": {
@@ -279,126 +235,23 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "Brooklyn Nets",
-    "books": {
-     "betfair_ex_au": {
-      "Brooklyn Nets": 3.35,
-      "Charlotte Hornets": 1.42
-     },
-     "pinnacle": {
-      "Brooklyn Nets": 3.27,
-      "Charlotte Hornets": 1.39
-     },
-     "playup": {
-      "Brooklyn Nets": 3.1,
-      "Charlotte Hornets": 1.36
-     },
-     "sportsbet": {
-      "Brooklyn Nets": 3.12,
-      "Charlotte Hornets": 1.39
-     }
-    },
-    "home": "Charlotte Hornets",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        7.0,
-        1.93
-       ],
-       [
-        "Charlotte Hornets",
-        -7.0,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        213.0,
-        1.93
-       ],
-       [
-        "Under",
-        213.0,
-        1.95
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        6.5,
-        1.93
-       ],
-       [
-        "Charlotte Hornets",
-        -6.5,
-        1.91
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        212.5,
-        1.88
-       ],
-       [
-        "Under",
-        212.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        6.5,
-        1.9
-       ],
-       [
-        "Charlotte Hornets",
-        -6.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        212.5,
-        1.9
-       ],
-       [
-        "Under",
-        212.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-28T23:10:00Z"
-   },
-   {
     "away": "Indiana Pacers",
     "books": {
      "betfair_ex_au": {
-      "Chicago Bulls": 2.14,
-      "Indiana Pacers": 1.87
+      "Chicago Bulls": 2.2,
+      "Indiana Pacers": 1.82
      },
      "pinnacle": {
-      "Chicago Bulls": 2.05,
-      "Indiana Pacers": 1.85
-     },
-     "playup": {
-      "Chicago Bulls": 2.0,
+      "Chicago Bulls": 2.13,
       "Indiana Pacers": 1.78
      },
+     "playup": {
+      "Chicago Bulls": 2.1,
+      "Indiana Pacers": 1.73
+     },
      "sportsbet": {
-      "Chicago Bulls": 2.05,
-      "Indiana Pacers": 1.8
+      "Chicago Bulls": 2.09,
+      "Indiana Pacers": 1.77
      }
     },
     "home": "Chicago Bulls",
@@ -408,24 +261,24 @@
        [
         "Chicago Bulls",
         1.5,
-        1.94
+        2.0
        ],
        [
         "Indiana Pacers",
         -1.5,
-        1.94
+        1.89
        ]
       ],
       "totals": [
        [
         "Over",
-        232.0,
-        1.97
+        230.5,
+        1.93
        ],
        [
         "Under",
-        232.0,
-        1.9
+        230.5,
+        1.93
        ]
       ]
      },
@@ -434,24 +287,24 @@
        [
         "Chicago Bulls",
         1.5,
-        1.87
+        1.95
        ],
        [
         "Indiana Pacers",
         -1.5,
-        1.95
+        1.87
        ]
       ],
       "totals": [
        [
         "Over",
-        231.5,
+        230.5,
         1.9
        ],
        [
         "Under",
-        231.5,
-        1.91
+        230.5,
+        1.92
        ]
       ]
      },
@@ -460,24 +313,24 @@
        [
         "Chicago Bulls",
         1.5,
-        1.9
+        1.94
        ],
        [
         "Indiana Pacers",
         -1.5,
-        1.9
+        1.86
        ]
       ],
       "totals": [
        [
         "Over",
-        231.5,
-        1.9
+        230.5,
+        1.85
        ],
        [
         "Under",
-        231.5,
-        1.9
+        230.5,
+        1.96
        ]
       ]
      }
@@ -488,12 +341,12 @@
     "away": "Oklahoma City Thunder",
     "books": {
      "betfair_ex_au": {
-      "Milwaukee Bucks": 6.2,
+      "Milwaukee Bucks": 6.4,
       "Oklahoma City Thunder": 1.17
      },
      "pinnacle": {
-      "Milwaukee Bucks": 5.64,
-      "Oklahoma City Thunder": 1.16
+      "Milwaukee Bucks": 5.43,
+      "Oklahoma City Thunder": 1.17
      },
      "playup": {
       "Milwaukee Bucks": 5.75,
@@ -511,24 +364,24 @@
        [
         "Milwaukee Bucks",
         13.0,
-        1.96
+        1.91
        ],
        [
         "Oklahoma City Thunder",
         -13.0,
-        1.93
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
         223.0,
-        1.93
+        1.96
        ],
        [
         "Under",
         223.0,
-        1.93
+        1.91
        ]
       ]
      },
@@ -591,12 +444,12 @@
     "away": "Philadelphia 76ers",
     "books": {
      "betfair_ex_au": {
-      "Houston Rockets": 1.19,
+      "Houston Rockets": 1.2,
       "Philadelphia 76ers": 5.8
      },
      "pinnacle": {
       "Houston Rockets": 1.18,
-      "Philadelphia 76ers": 5.54
+      "Philadelphia 76ers": 5.58
      },
      "playup": {
       "Houston Rockets": 1.14,
@@ -614,24 +467,24 @@
        [
         "Houston Rockets",
         -13.5,
-        1.94
+        1.93
        ],
        [
         "Philadelphia 76ers",
         13.5,
-        1.96
+        1.97
        ]
       ],
       "totals": [
        [
         "Over",
         220.5,
-        1.93
+        1.92
        ],
        [
         "Under",
         220.5,
-        1.96
+        1.97
        ]
       ]
      },
@@ -691,7 +544,7 @@
     "start": "2026-11-29T01:40:00Z"
    }
   ],
-  "ts": "2026-11-28T23:00:47.712920+00:00"
+  "ts": "2026-11-28T23:30:43.349500+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -881,8 +734,8 @@
       "Seigo Yuri Akui": 1.76
      },
      "pinnacle": {
-      "David Jimenez": 2.01,
-      "Seigo Yuri Akui": 1.83
+      "David Jimenez": 2.15,
+      "Seigo Yuri Akui": 1.73
      },
      "sportsbet": {
       "David Jimenez": 2.25,
@@ -939,7 +792,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-28T22:30:38.178625+00:00"
+  "ts": "2026-11-28T23:30:43.349500+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -972,30 +825,6 @@
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Tampa Bay Lightning",
-    "books": {
-     "betfair_ex_au": {
-      "Florida Panthers": 1.95,
-      "Tampa Bay Lightning": 2.04
-     },
-     "pinnacle": {
-      "Florida Panthers": 1.92,
-      "Tampa Bay Lightning": 1.99
-     },
-     "playup": {
-      "Florida Panthers": 1.88,
-      "Tampa Bay Lightning": 1.93
-     },
-     "sportsbet": {
-      "Florida Panthers": 1.85,
-      "Tampa Bay Lightning": 1.96
-     }
-    },
-    "home": "Florida Panthers",
-    "lines": {},
-    "start": "2026-11-28T23:10:00Z"
-   },
    {
     "away": "Calgary Flames",
     "books": {
@@ -1263,36 +1092,74 @@
   ],
   "ts": "2026-11-28T22:00:48.694706+00:00"
  },
- "soccer_usa_mls": {
+ "soccer_italy_serie_a": {
   "events": [
    {
-    "away": "Nashville SC",
+    "away": "Fiorentina",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.0,
-      "FC Cincinnati": 3.55,
-      "Nashville SC": 2.1
+      "Draw": 3.65,
+      "Fiorentina": 2.3,
+      "Udinese": 3.35
      },
      "pinnacle": {
-      "Draw": 3.79,
-      "FC Cincinnati": 3.52,
-      "Nashville SC": 2.07
+      "Draw": 3.6,
+      "Fiorentina": 2.26,
+      "Udinese": 3.21
      },
      "playup": {
-      "Draw": 3.6,
-      "FC Cincinnati": 3.3,
-      "Nashville SC": 2.0
+      "Draw": 3.4,
+      "Fiorentina": 2.2,
+      "Udinese": 3.0
      },
      "sportsbet": {
-      "Draw": 3.8,
-      "FC Cincinnati": 3.4,
-      "Nashville SC": 2.03
+      "Draw": 3.45,
+      "Fiorentina": 2.2,
+      "Udinese": 3.2
      }
     },
-    "home": "FC Cincinnati",
+    "home": "Udinese",
     "lines": {},
-    "start": "2026-11-28T23:30:00Z"
-   },
+    "start": "2026-11-29T11:30:00Z"
+   }
+  ],
+  "ts": "2026-11-28T23:30:43.349500+00:00"
+ },
+ "soccer_netherlands_eredivisie": {
+  "events": [
+   {
+    "away": "FC Utrecht",
+    "books": {
+     "betfair_ex_au": {
+      "ADO Den Haag": 2.8,
+      "Draw": 3.8,
+      "FC Utrecht": 2.52
+     },
+     "pinnacle": {
+      "ADO Den Haag": 2.74,
+      "Draw": 3.81,
+      "FC Utrecht": 2.48
+     },
+     "playup": {
+      "ADO Den Haag": 2.65,
+      "Draw": 3.55,
+      "FC Utrecht": 2.35
+     },
+     "sportsbet": {
+      "ADO Den Haag": 2.6,
+      "Draw": 3.6,
+      "FC Utrecht": 2.4
+     }
+    },
+    "home": "ADO Den Haag",
+    "lines": {},
+    "start": "2026-11-29T11:15:00Z"
+   }
+  ],
+  "ts": "2026-11-28T23:30:43.349500+00:00"
+ },
+ "soccer_usa_mls": {
+  "events": [
    {
     "away": "St. Louis City SC",
     "books": {
