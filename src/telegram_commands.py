@@ -141,6 +141,14 @@ def parse_books_command(text: str):
     return rest.strip()
 
 
+def parse_bookquality_command(text: str):
+    """'/bookquality' -> "" ; '/bookquality nba' -> "nba" ; anything else -> None."""
+    head, _, rest = text.strip().partition(" ")
+    if head.lower().split("@")[0] not in ("/bookquality", "/margins"):
+        return None
+    return rest.strip()
+
+
 def parse_quotes_command(text: str):
     """'/quotes' -> "" ; '/quotes knicks' -> "knicks" ; anything else -> None."""
     head, _, rest = text.strip().partition(" ")
