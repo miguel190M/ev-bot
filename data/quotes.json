@@ -2067,7 +2067,7 @@
      "betfair_ex_au": {
       "Agit Kabayel": 1.13,
       "Draw": 34.0,
-      "Nelson Hysa": 9.4
+      "Nelson Hysa": 9.6
      },
      "pinnacle": {
       "Agit Kabayel": 1.1,
@@ -2136,8 +2136,8 @@
       "Seiya Tsutsumi": 2.46
      },
      "pinnacle": {
-      "Riku Masuda": 1.51,
-      "Seiya Tsutsumi": 2.62
+      "Riku Masuda": 1.53,
+      "Seiya Tsutsumi": 2.55
      },
      "sportsbet": {
       "Draw": 17.0,
@@ -2150,7 +2150,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-28T13:00:46.783782+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -2158,8 +2158,8 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.22,
-      "England": 1.8
+      "Australia": 2.2,
+      "England": 1.81
      },
      "playup": {
       "Australia": 2.2,
@@ -2175,7 +2175,7 @@
     "start": "2026-11-29T08:15:00Z"
    }
   ],
-  "ts": "2026-11-28T12:30:42.132723+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -2201,12 +2201,12 @@
     "away": "Montr\u00e9al Canadiens",
     "books": {
      "betfair_ex_au": {
-      "Montr\u00e9al Canadiens": 2.04,
-      "Vegas Golden Knights": 1.92
+      "Montr\u00e9al Canadiens": 2.02,
+      "Vegas Golden Knights": 1.96
      },
      "pinnacle": {
       "Montr\u00e9al Canadiens": 2.0,
-      "Vegas Golden Knights": 1.91
+      "Vegas Golden Knights": 1.9
      },
      "playup": {
       "Montr\u00e9al Canadiens": 1.95,
@@ -2220,9 +2220,225 @@
     "home": "Vegas Golden Knights",
     "lines": {},
     "start": "2026-11-28T21:10:00Z"
+   },
+   {
+    "away": "Tampa Bay Lightning",
+    "books": {
+     "betfair_ex_au": {
+      "Florida Panthers": 1.96,
+      "Tampa Bay Lightning": 2.0
+     },
+     "pinnacle": {
+      "Florida Panthers": 1.94,
+      "Tampa Bay Lightning": 1.96
+     },
+     "playup": {
+      "Florida Panthers": 1.9,
+      "Tampa Bay Lightning": 1.91
+     },
+     "sportsbet": {
+      "Florida Panthers": 1.85,
+      "Tampa Bay Lightning": 1.96
+     }
+    },
+    "home": "Florida Panthers",
+    "lines": {},
+    "start": "2026-11-28T23:10:00Z"
+   },
+   {
+    "away": "Calgary Flames",
+    "books": {
+     "betfair_ex_au": {
+      "Calgary Flames": 2.68,
+      "New York Rangers": 1.58
+     },
+     "pinnacle": {
+      "Calgary Flames": 2.54,
+      "New York Rangers": 1.58
+     },
+     "playup": {
+      "Calgary Flames": 2.45,
+      "New York Rangers": 1.55
+     },
+     "sportsbet": {
+      "Calgary Flames": 2.47,
+      "New York Rangers": 1.55
+     }
+    },
+    "home": "New York Rangers",
+    "lines": {},
+    "start": "2026-11-29T00:10:00Z"
+   },
+   {
+    "away": "Ottawa Senators",
+    "books": {
+     "betfair_ex_au": {
+      "Carolina Hurricanes": 1.41,
+      "Ottawa Senators": 3.3
+     },
+     "pinnacle": {
+      "Carolina Hurricanes": 1.38,
+      "Ottawa Senators": 3.28
+     },
+     "playup": {
+      "Carolina Hurricanes": 1.38,
+      "Ottawa Senators": 3.1
+     },
+     "sportsbet": {
+      "Carolina Hurricanes": 1.35,
+      "Ottawa Senators": 3.22
+     }
+    },
+    "home": "Carolina Hurricanes",
+    "lines": {},
+    "start": "2026-11-29T00:10:00Z"
+   },
+   {
+    "away": "Nashville Predators",
+    "books": {
+     "betfair_ex_au": {
+      "Detroit Red Wings": 1.95,
+      "Nashville Predators": 2.02
+     },
+     "pinnacle": {
+      "Detroit Red Wings": 1.91,
+      "Nashville Predators": 1.99
+     },
+     "playup": {
+      "Detroit Red Wings": 1.88,
+      "Nashville Predators": 1.92
+     },
+     "sportsbet": {
+      "Detroit Red Wings": 1.9,
+      "Nashville Predators": 1.9
+     }
+    },
+    "home": "Detroit Red Wings",
+    "lines": {},
+    "start": "2026-11-29T00:10:00Z"
+   },
+   {
+    "away": "Winnipeg Jets",
+    "books": {
+     "betfair_ex_au": {
+      "New Jersey Devils": 1.53,
+      "Winnipeg Jets": 2.8
+     },
+     "pinnacle": {
+      "New Jersey Devils": 1.5,
+      "Winnipeg Jets": 2.78
+     },
+     "playup": {
+      "New Jersey Devils": 1.5,
+      "Winnipeg Jets": 2.6
+     },
+     "sportsbet": {
+      "New Jersey Devils": 1.47,
+      "Winnipeg Jets": 2.71
+     }
+    },
+    "home": "New Jersey Devils",
+    "lines": {},
+    "start": "2026-11-29T00:10:00Z"
+   },
+   {
+    "away": "Toronto Maple Leafs",
+    "books": {
+     "betfair_ex_au": {
+      "Pittsburgh Penguins": 1.9,
+      "Toronto Maple Leafs": 2.06
+     },
+     "pinnacle": {
+      "Pittsburgh Penguins": 1.88,
+      "Toronto Maple Leafs": 2.03
+     },
+     "playup": {
+      "Pittsburgh Penguins": 1.83,
+      "Toronto Maple Leafs": 1.98
+     },
+     "sportsbet": {
+      "Pittsburgh Penguins": 1.84,
+      "Toronto Maple Leafs": 1.97
+     }
+    },
+    "home": "Pittsburgh Penguins",
+    "lines": {},
+    "start": "2026-11-29T00:10:00Z"
+   },
+   {
+    "away": "Washington Capitals",
+    "books": {
+     "betfair_ex_au": {
+      "St Louis Blues": 2.04,
+      "Washington Capitals": 1.92
+     },
+     "pinnacle": {
+      "St Louis Blues": 2.01,
+      "Washington Capitals": 1.9
+     },
+     "playup": {
+      "St Louis Blues": 1.95,
+      "Washington Capitals": 1.87
+     },
+     "sportsbet": {
+      "St Louis Blues": 1.9,
+      "Washington Capitals": 1.9
+     }
+    },
+    "home": "St Louis Blues",
+    "lines": {},
+    "start": "2026-11-29T00:10:00Z"
+   },
+   {
+    "away": "New York Islanders",
+    "books": {
+     "betfair_ex_au": {
+      "New York Islanders": 1.88,
+      "Philadelphia Flyers": 2.08
+     },
+     "pinnacle": {
+      "New York Islanders": 1.84,
+      "Philadelphia Flyers": 2.07
+     },
+     "playup": {
+      "New York Islanders": 1.83,
+      "Philadelphia Flyers": 1.98
+     },
+     "sportsbet": {
+      "New York Islanders": 1.84,
+      "Philadelphia Flyers": 1.97
+     }
+    },
+    "home": "Philadelphia Flyers",
+    "lines": {},
+    "start": "2026-11-29T00:40:00Z"
+   },
+   {
+    "away": "Utah Mammoth",
+    "books": {
+     "betfair_ex_au": {
+      "Dallas Stars": 1.7,
+      "Utah Mammoth": 2.36
+     },
+     "pinnacle": {
+      "Dallas Stars": 1.7,
+      "Utah Mammoth": 2.29
+     },
+     "playup": {
+      "Dallas Stars": 1.68,
+      "Utah Mammoth": 2.2
+     },
+     "sportsbet": {
+      "Dallas Stars": 1.66,
+      "Utah Mammoth": 2.23
+     }
+    },
+    "home": "Dallas Stars",
+    "lines": {},
+    "start": "2026-11-29T01:10:00Z"
    }
   ],
-  "ts": "2026-11-28T09:30:42.165770+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2230,22 +2446,22 @@
     "away": "Bolton Wanderers",
     "books": {
      "betfair_ex_au": {
-      "Birmingham City": 1.55,
-      "Bolton Wanderers": 6.4,
+      "Birmingham City": 1.54,
+      "Bolton Wanderers": 6.6,
       "Draw": 4.9
      },
      "pinnacle": {
       "Birmingham City": 1.51,
-      "Bolton Wanderers": 6.11,
-      "Draw": 4.81
+      "Bolton Wanderers": 6.13,
+      "Draw": 4.82
      },
      "playup": {
       "Birmingham City": 1.45,
-      "Bolton Wanderers": 5.75,
+      "Bolton Wanderers": 6.0,
       "Draw": 4.5
      },
      "sportsbet": {
-      "Birmingham City": 1.49,
+      "Birmingham City": 1.48,
       "Bolton Wanderers": 6.0,
       "Draw": 4.6
      }
@@ -2259,23 +2475,23 @@
     "books": {
      "betfair_ex_au": {
       "Bristol City": 5.1,
-      "Draw": 3.95,
-      "West Bromwich Albion": 1.8
+      "Draw": 4.0,
+      "West Bromwich Albion": 1.78
      },
      "pinnacle": {
-      "Bristol City": 4.87,
-      "Draw": 3.85,
-      "West Bromwich Albion": 1.76
+      "Bristol City": 5.01,
+      "Draw": 3.88,
+      "West Bromwich Albion": 1.74
      },
      "playup": {
-      "Bristol City": 4.5,
-      "Draw": 3.6,
-      "West Bromwich Albion": 1.72
+      "Bristol City": 4.75,
+      "Draw": 3.65,
+      "West Bromwich Albion": 1.68
      },
      "sportsbet": {
-      "Bristol City": 4.75,
+      "Bristol City": 4.9,
       "Draw": 3.75,
-      "West Bromwich Albion": 1.74
+      "West Bromwich Albion": 1.73
      }
     },
     "home": "West Bromwich Albion",
@@ -2291,14 +2507,14 @@
       "Millwall": 2.2
      },
      "pinnacle": {
-      "Burnley": 3.32,
+      "Burnley": 3.31,
       "Draw": 3.71,
       "Millwall": 2.17
      },
      "playup": {
-      "Burnley": 3.1,
+      "Burnley": 3.2,
       "Draw": 3.5,
-      "Millwall": 2.12
+      "Millwall": 2.08
      },
      "sportsbet": {
       "Burnley": 3.3,
@@ -2314,18 +2530,18 @@
     "away": "Watford",
     "books": {
      "betfair_ex_au": {
-      "Derby County": 2.4,
+      "Derby County": 2.36,
       "Draw": 3.5,
-      "Watford": 3.3
+      "Watford": 3.35
      },
      "pinnacle": {
-      "Derby County": 2.36,
-      "Draw": 3.37,
-      "Watford": 3.22
+      "Derby County": 2.34,
+      "Draw": 3.36,
+      "Watford": 3.27
      },
      "playup": {
-      "Derby County": 2.3,
-      "Draw": 3.2,
+      "Derby County": 2.28,
+      "Draw": 3.25,
       "Watford": 3.0
      },
      "sportsbet": {
@@ -2343,13 +2559,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.3,
-      "Portsmouth": 3.7,
-      "Wrexham AFC": 2.28
+      "Portsmouth": 3.75,
+      "Wrexham AFC": 2.26
      },
      "pinnacle": {
-      "Draw": 3.28,
+      "Draw": 3.27,
       "Portsmouth": 3.54,
-      "Wrexham AFC": 2.25
+      "Wrexham AFC": 2.26
      },
      "playup": {
       "Draw": 3.1,
@@ -2357,9 +2573,9 @@
       "Wrexham AFC": 2.2
      },
      "sportsbet": {
-      "Draw": 3.15,
-      "Portsmouth": 3.45,
-      "Wrexham AFC": 2.2
+      "Draw": 3.2,
+      "Portsmouth": 3.5,
+      "Wrexham AFC": 2.15
      }
     },
     "home": "Wrexham AFC",
@@ -2370,23 +2586,23 @@
     "away": "Sheffield United",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.8,
+      "Draw": 3.85,
       "Queens Park Rangers": 2.06,
       "Sheffield United": 3.85
      },
      "pinnacle": {
-      "Draw": 3.72,
-      "Queens Park Rangers": 2.01,
-      "Sheffield United": 3.78
+      "Draw": 3.71,
+      "Queens Park Rangers": 2.02,
+      "Sheffield United": 3.73
      },
      "playup": {
       "Draw": 3.5,
-      "Queens Park Rangers": 1.93,
-      "Sheffield United": 3.6
+      "Queens Park Rangers": 1.95,
+      "Sheffield United": 3.55
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "Queens Park Rangers": 2.0,
+      "Draw": 3.6,
+      "Queens Park Rangers": 1.97,
       "Sheffield United": 3.6
      }
     },
@@ -2400,22 +2616,22 @@
      "betfair_ex_au": {
       "Draw": 4.3,
       "Stoke City": 5.0,
-      "West Ham United": 1.73
+      "West Ham United": 1.74
      },
      "pinnacle": {
-      "Draw": 4.3,
-      "Stoke City": 4.74,
-      "West Ham United": 1.69
+      "Draw": 4.32,
+      "Stoke City": 4.8,
+      "West Ham United": 1.68
      },
      "playup": {
       "Draw": 3.85,
-      "Stoke City": 4.6,
-      "West Ham United": 1.65
+      "Stoke City": 4.85,
+      "West Ham United": 1.63
      },
      "sportsbet": {
       "Draw": 4.1,
-      "Stoke City": 4.6,
-      "West Ham United": 1.69
+      "Stoke City": 4.75,
+      "West Ham United": 1.68
      }
     },
     "home": "West Ham United",
@@ -2423,7 +2639,7 @@
     "start": "2026-11-28T15:00:00Z"
    }
   ],
-  "ts": "2026-11-28T11:30:45.877087+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  },
  "soccer_england_league1": {
   "events": [
@@ -2777,7 +2993,7 @@
     "away": "RC Lens",
     "books": {
      "betfair_ex_au": {
-      "Angers": 5.1,
+      "Angers": 5.2,
       "Draw": 4.1,
       "RC Lens": 1.76
      },
@@ -2835,12 +3051,12 @@
      "betfair_ex_au": {
       "Draw": 3.65,
       "Le Mans FC": 4.1,
-      "Lille": 2.0
+      "Lille": 2.02
      },
      "pinnacle": {
-      "Draw": 3.64,
+      "Draw": 3.65,
       "Le Mans FC": 4.11,
-      "Lille": 1.97
+      "Lille": 1.96
      },
      "playup": {
       "Draw": 3.4,
@@ -2866,8 +3082,8 @@
       "Paris Saint Germain": 1.21
      },
      "pinnacle": {
-      "Draw": 7.98,
-      "Lorient": 13.93,
+      "Draw": 7.95,
+      "Lorient": 13.84,
       "Paris Saint Germain": 1.2
      },
      "playup": {
@@ -2894,9 +3110,9 @@
       "Troyes": 5.0
      },
      "pinnacle": {
-      "Draw": 3.95,
+      "Draw": 3.92,
       "Nice": 1.76,
-      "Troyes": 4.78
+      "Troyes": 4.8
      },
      "playup": {
       "Draw": 3.75,
@@ -2914,7 +3130,7 @@
     "start": "2026-11-28T19:45:00Z"
    }
   ],
-  "ts": "2026-11-28T12:30:42.132723+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  },
  "soccer_germany_bundesliga": {
   "events": [
@@ -2922,24 +3138,24 @@
     "away": "Elversberg",
     "books": {
      "betfair_ex_au": {
-      "1. FC K\u00f6ln": 2.08,
+      "1. FC K\u00f6ln": 2.06,
       "Draw": 3.85,
       "Elversberg": 3.8
      },
      "pinnacle": {
-      "1. FC K\u00f6ln": 2.03,
+      "1. FC K\u00f6ln": 2.01,
       "Draw": 3.85,
-      "Elversberg": 3.66
+      "Elversberg": 3.74
      },
      "playup": {
-      "1. FC K\u00f6ln": 1.95,
+      "1. FC K\u00f6ln": 1.92,
       "Draw": 3.65,
-      "Elversberg": 3.4
+      "Elversberg": 3.5
      },
      "sportsbet": {
       "1. FC K\u00f6ln": 1.99,
-      "Draw": 3.75,
-      "Elversberg": 3.5
+      "Draw": 3.7,
+      "Elversberg": 3.6
      }
     },
     "home": "1. FC K\u00f6ln",
@@ -2950,14 +3166,14 @@
     "away": "Bayern Munich",
     "books": {
      "betfair_ex_au": {
-      "Bayern Munich": 1.36,
+      "Bayern Munich": 1.35,
       "Draw": 6.2,
-      "Hamburger SV": 8.6
+      "Hamburger SV": 9.0
      },
      "pinnacle": {
-      "Bayern Munich": 1.35,
-      "Draw": 6.08,
-      "Hamburger SV": 8.04
+      "Bayern Munich": 1.34,
+      "Draw": 6.13,
+      "Hamburger SV": 8.18
      },
      "playup": {
       "Bayern Munich": 1.3,
@@ -2965,7 +3181,7 @@
       "Hamburger SV": 7.75
      },
      "sportsbet": {
-      "Bayern Munich": 1.32,
+      "Bayern Munich": 1.3,
       "Draw": 5.8,
       "Hamburger SV": 8.25
      }
@@ -2980,22 +3196,22 @@
      "betfair_ex_au": {
       "Draw": 3.6,
       "FC Schalke 04": 2.68,
-      "SC Paderborn": 2.8
+      "SC Paderborn": 2.82
      },
      "pinnacle": {
       "Draw": 3.51,
-      "FC Schalke 04": 2.64,
-      "SC Paderborn": 2.77
+      "FC Schalke 04": 2.6,
+      "SC Paderborn": 2.81
      },
      "playup": {
-      "Draw": 3.35,
+      "Draw": 3.4,
       "FC Schalke 04": 2.5,
       "SC Paderborn": 2.6
      },
      "sportsbet": {
       "Draw": 3.45,
       "FC Schalke 04": 2.55,
-      "SC Paderborn": 2.65
+      "SC Paderborn": 2.7
      }
     },
     "home": "SC Paderborn",
@@ -3007,21 +3223,21 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 5.0,
-      "FSV Mainz 05": 1.51,
-      "Union Berlin": 6.8
+      "FSV Mainz 05": 1.5,
+      "Union Berlin": 7.0
      },
      "pinnacle": {
-      "Draw": 4.94,
+      "Draw": 4.93,
       "FSV Mainz 05": 1.49,
-      "Union Berlin": 6.39
+      "Union Berlin": 6.31
      },
      "playup": {
       "Draw": 4.6,
-      "FSV Mainz 05": 1.42,
-      "Union Berlin": 6.0
+      "FSV Mainz 05": 1.45,
+      "Union Berlin": 5.75
      },
      "sportsbet": {
-      "Draw": 4.6,
+      "Draw": 4.75,
       "FSV Mainz 05": 1.46,
       "Union Berlin": 6.5
      }
@@ -3034,13 +3250,13 @@
     "away": "Eintracht Frankfurt",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.7,
+      "Draw": 4.6,
       "Eintracht Frankfurt": 4.0,
       "VfB Stuttgart": 1.85
      },
      "pinnacle": {
-      "Draw": 4.52,
-      "Eintracht Frankfurt": 3.81,
+      "Draw": 4.5,
+      "Eintracht Frankfurt": 3.84,
       "VfB Stuttgart": 1.83
      },
      "playup": {
@@ -3059,7 +3275,7 @@
     "start": "2026-11-28T17:30:00Z"
    }
   ],
-  "ts": "2026-11-28T11:30:45.877087+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
@@ -3334,19 +3550,19 @@
     "away": "Chicago Fire",
     "books": {
      "betfair_ex_au": {
-      "Charlotte FC": 2.76,
+      "Charlotte FC": 2.78,
       "Chicago Fire": 2.48,
       "Draw": 4.0
      },
      "pinnacle": {
-      "Charlotte FC": 2.77,
+      "Charlotte FC": 2.76,
       "Chicago Fire": 2.46,
       "Draw": 3.81
      },
      "playup": {
       "Charlotte FC": 2.6,
       "Chicago Fire": 2.35,
-      "Draw": 3.65
+      "Draw": 3.7
      },
      "sportsbet": {
       "Charlotte FC": 2.65,
@@ -3362,24 +3578,24 @@
     "away": "San Jose Earthquakes",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.7,
-      "Houston Dynamo": 2.12,
-      "San Jose Earthquakes": 3.65
+      "Draw": 3.55,
+      "Houston Dynamo": 2.24,
+      "San Jose Earthquakes": 3.45
      },
      "pinnacle": {
-      "Draw": 3.67,
-      "Houston Dynamo": 2.07,
-      "San Jose Earthquakes": 3.63
+      "Draw": 3.5,
+      "Houston Dynamo": 2.21,
+      "San Jose Earthquakes": 3.42
      },
      "playup": {
-      "Draw": 3.4,
-      "Houston Dynamo": 2.02,
-      "San Jose Earthquakes": 3.4
+      "Draw": 3.35,
+      "Houston Dynamo": 2.15,
+      "San Jose Earthquakes": 3.15
      },
      "sportsbet": {
-      "Draw": 3.6,
-      "Houston Dynamo": 2.03,
-      "San Jose Earthquakes": 3.5
+      "Draw": 3.5,
+      "Houston Dynamo": 2.15,
+      "San Jose Earthquakes": 3.3
      }
     },
     "home": "Houston Dynamo",
@@ -3391,16 +3607,16 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.7,
-      "New England Revolution": 5.4,
-      "Philadelphia Union": 1.63
+      "New England Revolution": 5.5,
+      "Philadelphia Union": 1.62
      },
      "pinnacle": {
-      "Draw": 4.56,
-      "New England Revolution": 5.22,
-      "Philadelphia Union": 1.59
+      "Draw": 4.66,
+      "New England Revolution": 5.41,
+      "Philadelphia Union": 1.57
      },
      "playup": {
-      "Draw": 4.4,
+      "Draw": 4.35,
       "New England Revolution": 5.0,
       "Philadelphia Union": 1.52
      },
@@ -3413,8 +3629,64 @@
     "home": "Philadelphia Union",
     "lines": {},
     "start": "2026-11-28T21:30:00Z"
+   },
+   {
+    "away": "Nashville SC",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.9,
+      "FC Cincinnati": 3.5,
+      "Nashville SC": 2.1
+     },
+     "pinnacle": {
+      "Draw": 3.78,
+      "FC Cincinnati": 3.54,
+      "Nashville SC": 2.07
+     },
+     "playup": {
+      "Draw": 3.65,
+      "FC Cincinnati": 3.25,
+      "Nashville SC": 2.0
+     },
+     "sportsbet": {
+      "Draw": 3.75,
+      "FC Cincinnati": 3.3,
+      "Nashville SC": 2.08
+     }
+    },
+    "home": "FC Cincinnati",
+    "lines": {},
+    "start": "2026-11-28T23:30:00Z"
+   },
+   {
+    "away": "St. Louis City SC",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.5,
+      "Los Angeles FC": 1.64,
+      "St. Louis City SC": 5.3
+     },
+     "pinnacle": {
+      "Draw": 4.45,
+      "Los Angeles FC": 1.61,
+      "St. Louis City SC": 5.15
+     },
+     "playup": {
+      "Draw": 4.2,
+      "Los Angeles FC": 1.55,
+      "St. Louis City SC": 5.0
+     },
+     "sportsbet": {
+      "Draw": 4.4,
+      "Los Angeles FC": 1.6,
+      "St. Louis City SC": 5.0
+     }
+    },
+    "home": "Los Angeles FC",
+    "lines": {},
+    "start": "2026-11-29T01:30:00Z"
    }
   ],
-  "ts": "2026-11-28T09:30:42.165770+00:00"
+  "ts": "2026-11-28T13:30:38.954880+00:00"
  }
 }

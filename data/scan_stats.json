@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-26T13:00:52.235404+00:00",
-  "markets": 18,
-  "markets_sharp": 15,
-  "outcomes": 59,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.617,
-   "ev_pct": 1.0,
-   "threshold_pct": 2.62,
-   "price": 2.62,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-26T13:30:41.659232+00:00",
   "markets": 1,
   "markets_sharp": 0,
@@ -1259,6 +1240,25 @@
   "markets_sharp": 85,
   "outcomes": 410,
   "capped": 5,
+  "flagged": 0,
+  "best": {
+   "gap": 7.919,
+   "ev_pct": 9.42,
+   "threshold_pct": 1.5,
+   "price": 1.43,
+   "outcome": "Granit Shala",
+   "book": "SportsBet",
+   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-28T13:30:38.958076+00:00",
+  "markets": 46,
+  "markets_sharp": 41,
+  "outcomes": 318,
+  "capped": 1,
   "flagged": 0,
   "best": {
    "gap": 7.919,
