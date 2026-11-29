@@ -3399,7 +3399,8 @@
     "lead_hours": 24.0,
     "logged_at": "2026-11-28T09:30:36.246781+00:00",
     "closing_fair_odds": 2.207,
-    "closing_captured_at": "2026-11-29T08:30:41.718012+00:00"
+    "closing_captured_at": "2026-11-29T08:30:41.718012+00:00",
+    "settle_reminded_at": "2026-11-29T20:00:45.571332+00:00"
   },
   "be1d": {
     "event_id": "ce4aa90e3795fbe424511bf32b0f1021",
@@ -3544,7 +3545,8 @@
     "lead_hours": 9.2,
     "logged_at": "2026-11-28T23:30:36.974440+00:00",
     "closing_fair_odds": 2.266,
-    "closing_captured_at": "2026-11-29T08:00:45.736988+00:00"
+    "closing_captured_at": "2026-11-29T08:00:45.736988+00:00",
+    "settle_reminded_at": "2026-11-29T20:00:45.571332+00:00"
   },
   "4dcd": {
     "event_id": "fa5ff410f4cf4432424aee65f4e6f2fa",
@@ -3571,7 +3573,8 @@
     "lead_hours": 10.5,
     "logged_at": "2026-11-29T01:00:42.856479+00:00",
     "closing_fair_odds": 1.433,
-    "closing_captured_at": "2026-11-29T10:30:41.379358+00:00"
+    "closing_captured_at": "2026-11-29T10:30:41.379358+00:00",
+    "settle_reminded_at": "2026-11-29T20:00:45.571332+00:00"
   },
   "093e": {
     "event_id": "4afca42deff5ca6c123b3dff545d0901",
@@ -3598,7 +3601,8 @@
     "lead_hours": 9.5,
     "logged_at": "2026-11-29T01:00:43.534408+00:00",
     "closing_fair_odds": 1.117,
-    "closing_captured_at": "2026-11-29T09:30:48.261025+00:00"
+    "closing_captured_at": "2026-11-29T09:30:48.261025+00:00",
+    "settle_reminded_at": "2026-11-29T20:00:45.571332+00:00"
   },
   "eee6": {
     "event_id": "4afca42deff5ca6c123b3dff545d0901",
@@ -3625,6 +3629,7 @@
     "lead_hours": 9.5,
     "logged_at": "2026-11-29T10:30:38.310026+00:00",
     "alert_price": 1.13,
-    "alert_ev_pct": 2.41
+    "alert_ev_pct": 2.41,
+    "settle_reminded_at": "2026-11-29T20:00:45.571332+00:00"
   }
 }

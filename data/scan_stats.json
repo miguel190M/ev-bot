@@ -1442,5 +1442,24 @@
    "sport_key": "soccer_germany_bundesliga",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-11-29T20:00:44.997121+00:00",
+  "markets": 62,
+  "markets_sharp": 37,
+  "outcomes": 247,
+  "capped": 3,
+  "flagged": 0,
+  "best": {
+   "gap": 2.557,
+   "ev_pct": 4.52,
+   "threshold_pct": 1.96,
+   "price": 1.48,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
