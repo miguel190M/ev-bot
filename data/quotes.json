@@ -2,324 +2,15 @@
  "americanfootball_nfl": {
   "events": [
    {
-    "away": "New England Patriots",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Chargers": 2.66,
-      "New England Patriots": 1.6
-     },
-     "pinnacle": {
-      "Los Angeles Chargers": 2.54,
-      "New England Patriots": 1.58
-     },
-     "playup": {
-      "Los Angeles Chargers": 2.45,
-      "New England Patriots": 1.55
-     },
-     "sportsbet": {
-      "Los Angeles Chargers": 2.45,
-      "New England Patriots": 1.56
-     }
-    },
-    "home": "Los Angeles Chargers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Chargers",
-        3.5,
-        1.8
-       ],
-       [
-        "New England Patriots",
-        -3.5,
-        2.13
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        36.5,
-        1.96
-       ],
-       [
-        "Under",
-        36.5,
-        1.93
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Chargers",
-        3.5,
-        1.83
-       ],
-       [
-        "New England Patriots",
-        -3.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        36.5,
-        1.92
-       ],
-       [
-        "Under",
-        36.5,
-        1.83
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Chargers",
-        3.5,
-        1.83
-       ],
-       [
-        "New England Patriots",
-        -3.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        36.5,
-        1.93
-       ],
-       [
-        "Under",
-        36.5,
-        1.87
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-29T21:05:00Z"
-   },
-   {
-    "away": "Washington Commanders",
-    "books": {
-     "betfair_ex_au": {
-      "Arizona Cardinals": 3.7,
-      "Washington Commanders": 1.36
-     },
-     "pinnacle": {
-      "Arizona Cardinals": 3.5,
-      "Washington Commanders": 1.35
-     },
-     "playup": {
-      "Arizona Cardinals": 3.4,
-      "Washington Commanders": 1.28
-     },
-     "sportsbet": {
-      "Arizona Cardinals": 3.56,
-      "Washington Commanders": 1.3
-     }
-    },
-    "home": "Arizona Cardinals",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Arizona Cardinals",
-        6.5,
-        1.93
-       ],
-       [
-        "Washington Commanders",
-        -6.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        41.5,
-        1.86
-       ],
-       [
-        "Under",
-        41.5,
-        2.03
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Arizona Cardinals",
-        6.5,
-        1.91
-       ],
-       [
-        "Washington Commanders",
-        -6.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        41.5,
-        1.83
-       ],
-       [
-        "Under",
-        41.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Arizona Cardinals",
-        6.5,
-        1.91
-       ],
-       [
-        "Washington Commanders",
-        -6.5,
-        1.89
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        41.5,
-        1.85
-       ],
-       [
-        "Under",
-        41.5,
-        1.96
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-29T21:25:00Z"
-   },
-   {
-    "away": "Seattle Seahawks",
-    "books": {
-     "betfair_ex_au": {
-      "San Francisco 49ers": 2.08,
-      "Seattle Seahawks": 1.9
-     },
-     "pinnacle": {
-      "San Francisco 49ers": 2.04,
-      "Seattle Seahawks": 1.87
-     },
-     "playup": {
-      "San Francisco 49ers": 1.95,
-      "Seattle Seahawks": 1.8
-     },
-     "sportsbet": {
-      "San Francisco 49ers": 2.01,
-      "Seattle Seahawks": 1.83
-     }
-    },
-    "home": "San Francisco 49ers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "San Francisco 49ers",
-        1.0,
-        1.98
-       ],
-       [
-        "Seattle Seahawks",
-        -1.0,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        41.0,
-        2.01
-       ],
-       [
-        "Under",
-        41.0,
-        1.88
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "San Francisco 49ers",
-        1.5,
-        1.86
-       ],
-       [
-        "Seattle Seahawks",
-        -1.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        40.5,
-        1.87
-       ],
-       [
-        "Under",
-        40.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "San Francisco 49ers",
-        1.5,
-        1.87
-       ],
-       [
-        "Seattle Seahawks",
-        -1.5,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        40.5,
-        1.9
-       ],
-       [
-        "Under",
-        40.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-29T21:25:00Z"
-   },
-   {
     "away": "Las Vegas Raiders",
     "books": {
      "betfair_ex_au": {
       "Cleveland Browns": 1.43,
-      "Las Vegas Raiders": 3.25
+      "Las Vegas Raiders": 3.3
      },
      "pinnacle": {
       "Cleveland Browns": 1.42,
-      "Las Vegas Raiders": 3.11
+      "Las Vegas Raiders": 3.09
      },
      "playup": {
       "Cleveland Browns": 1.38,
@@ -337,7 +28,7 @@
        [
         "Cleveland Browns",
         -6.0,
-        1.97
+        1.98
        ],
        [
         "Las Vegas Raiders",
@@ -349,12 +40,12 @@
        [
         "Over",
         38.0,
-        1.96
+        1.94
        ],
        [
         "Under",
         38.0,
-        1.93
+        1.94
        ]
       ]
      },
@@ -362,13 +53,13 @@
       "spreads": [
        [
         "Cleveland Browns",
-        -6.5,
-        1.98
+        -5.5,
+        1.83
        ],
        [
         "Las Vegas Raiders",
-        6.5,
-        1.83
+        5.5,
+        1.95
        ]
       ],
       "totals": [
@@ -414,234 +105,28 @@
     "start": "2026-11-30T01:20:00Z"
    }
   ],
-  "ts": "2026-11-29T20:00:44.995497+00:00"
+  "ts": "2026-11-29T21:30:38.139415+00:00"
  },
  "basketball_nba": {
   "events": [
    {
-    "away": "Boston Celtics",
-    "books": {
-     "betfair_ex_au": {
-      "Boston Celtics": 2.54,
-      "San Antonio Spurs": 1.63
-     },
-     "pinnacle": {
-      "Boston Celtics": 2.52,
-      "San Antonio Spurs": 1.6
-     },
-     "playup": {
-      "Boston Celtics": 2.45,
-      "San Antonio Spurs": 1.57
-     },
-     "sportsbet": {
-      "Boston Celtics": 2.46,
-      "San Antonio Spurs": 1.58
-     }
-    },
-    "home": "San Antonio Spurs",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        4.0,
-        1.92
-       ],
-       [
-        "San Antonio Spurs",
-        -4.0,
-        1.99
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        215.0,
-        1.87
-       ],
-       [
-        "Under",
-        215.0,
-        2.03
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        3.5,
-        1.95
-       ],
-       [
-        "San Antonio Spurs",
-        -3.5,
-        1.85
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        215.5,
-        1.83
-       ],
-       [
-        "Under",
-        215.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        3.5,
-        1.96
-       ],
-       [
-        "San Antonio Spurs",
-        -3.5,
-        1.85
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        214.5,
-        1.83
-       ],
-       [
-        "Under",
-        214.5,
-        1.98
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-29T21:10:00Z"
-   },
-   {
-    "away": "Los Angeles Lakers",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Lakers": 1.53,
-      "Memphis Grizzlies": 2.84
-     },
-     "pinnacle": {
-      "Los Angeles Lakers": 1.49,
-      "Memphis Grizzlies": 2.84
-     },
-     "playup": {
-      "Los Angeles Lakers": 1.48,
-      "Memphis Grizzlies": 2.6
-     },
-     "sportsbet": {
-      "Los Angeles Lakers": 1.5,
-      "Memphis Grizzlies": 2.67
-     }
-    },
-    "home": "Memphis Grizzlies",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -4.5,
-        1.88
-       ],
-       [
-        "Memphis Grizzlies",
-        4.5,
-        2.03
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        229.0,
-        1.99
-       ],
-       [
-        "Under",
-        229.0,
-        1.89
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -4.5,
-        1.9
-       ],
-       [
-        "Memphis Grizzlies",
-        4.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        229.5,
-        1.95
-       ],
-       [
-        "Under",
-        229.5,
-        1.86
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -4.5,
-        1.9
-       ],
-       [
-        "Memphis Grizzlies",
-        4.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        229.5,
-        1.95
-       ],
-       [
-        "Under",
-        229.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-29T21:10:00Z"
-   },
-   {
     "away": "Phoenix Suns",
     "books": {
      "betfair_ex_au": {
-      "Phoenix Suns": 1.57,
-      "Utah Jazz": 2.7
+      "Phoenix Suns": 1.58,
+      "Utah Jazz": 2.68
      },
      "pinnacle": {
-      "Phoenix Suns": 1.56,
-      "Utah Jazz": 2.62
+      "Phoenix Suns": 1.57,
+      "Utah Jazz": 2.61
      },
      "playup": {
       "Phoenix Suns": 1.52,
       "Utah Jazz": 2.5
      },
      "sportsbet": {
-      "Phoenix Suns": 1.52,
-      "Utah Jazz": 2.61
+      "Phoenix Suns": 1.53,
+      "Utah Jazz": 2.58
      }
     },
     "home": "Utah Jazz",
@@ -650,25 +135,25 @@
       "spreads": [
        [
         "Phoenix Suns",
-        -5.0,
-        2.02
+        -4.5,
+        1.93
        ],
        [
         "Utah Jazz",
-        5.0,
-        1.89
+        4.5,
+        1.97
        ]
       ],
       "totals": [
        [
         "Over",
         222.0,
-        1.95
+        1.93
        ],
        [
         "Under",
         222.0,
-        1.93
+        1.96
        ]
       ]
      },
@@ -731,20 +216,20 @@
     "away": "Atlanta Hawks",
     "books": {
      "betfair_ex_au": {
-      "Atlanta Hawks": 2.86,
+      "Atlanta Hawks": 2.88,
       "New York Knicks": 1.52
      },
      "pinnacle": {
-      "Atlanta Hawks": 2.75,
-      "New York Knicks": 1.5
+      "Atlanta Hawks": 2.8,
+      "New York Knicks": 1.49
      },
      "playup": {
       "Atlanta Hawks": 2.75,
-      "New York Knicks": 1.48
+      "New York Knicks": 1.45
      },
      "sportsbet": {
-      "Atlanta Hawks": 2.75,
-      "New York Knicks": 1.48
+      "Atlanta Hawks": 2.77,
+      "New York Knicks": 1.47
      }
     },
     "home": "New York Knicks",
@@ -753,12 +238,12 @@
       "spreads": [
        [
         "Atlanta Hawks",
-        5.0,
-        1.96
+        5.5,
+        1.97
        ],
        [
         "New York Knicks",
-        -5.0,
+        -5.5,
         1.93
        ]
       ],
@@ -766,12 +251,12 @@
        [
         "Over",
         218.0,
-        1.93
+        1.97
        ],
        [
         "Under",
         218.0,
-        1.93
+        1.92
        ]
       ]
      },
@@ -780,12 +265,12 @@
        [
         "Atlanta Hawks",
         5.5,
-        1.88
+        1.93
        ],
        [
         "New York Knicks",
         -5.5,
-        1.95
+        1.88
        ]
       ],
       "totals": [
@@ -817,13 +302,13 @@
       "totals": [
        [
         "Over",
-        217.5,
-        1.89
+        218.5,
+        1.86
        ],
        [
         "Under",
-        217.5,
-        1.91
+        218.5,
+        1.94
        ]
       ]
      }
@@ -834,20 +319,20 @@
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.71,
-      "Toronto Raptors": 2.36
+      "Denver Nuggets": 1.76,
+      "Toronto Raptors": 2.28
      },
      "pinnacle": {
       "Denver Nuggets": 1.69,
       "Toronto Raptors": 2.27
      },
      "playup": {
-      "Denver Nuggets": 1.62,
-      "Toronto Raptors": 2.3
+      "Denver Nuggets": 1.65,
+      "Toronto Raptors": 2.15
      },
      "sportsbet": {
-      "Denver Nuggets": 1.65,
-      "Toronto Raptors": 2.31
+      "Denver Nuggets": 1.7,
+      "Toronto Raptors": 2.2
      }
     },
     "home": "Toronto Raptors",
@@ -883,24 +368,24 @@
        [
         "Denver Nuggets",
         -2.5,
-        1.87
+        1.92
        ],
        [
         "Toronto Raptors",
         2.5,
-        1.95
+        1.88
        ]
       ],
       "totals": [
        [
         "Over",
-        223.5,
-        1.9
+        224.5,
+        1.91
        ],
        [
         "Under",
-        223.5,
-        1.88
+        224.5,
+        1.9
        ]
       ]
      },
@@ -908,24 +393,24 @@
       "spreads": [
        [
         "Denver Nuggets",
-        -3.5,
+        -2.5,
         1.96
        ],
        [
         "Toronto Raptors",
-        3.5,
+        2.5,
         1.84
        ]
       ],
       "totals": [
        [
         "Over",
-        223.5,
+        224.5,
         1.9
        ],
        [
         "Under",
-        223.5,
+        224.5,
         1.9
        ]
       ]
@@ -937,12 +422,12 @@
     "away": "Orlando Magic",
     "books": {
      "betfair_ex_au": {
-      "Detroit Pistons": 1.6,
-      "Orlando Magic": 2.6
+      "Detroit Pistons": 1.62,
+      "Orlando Magic": 2.58
      },
      "pinnacle": {
-      "Detroit Pistons": 1.57,
-      "Orlando Magic": 2.54
+      "Detroit Pistons": 1.58,
+      "Orlando Magic": 2.53
      },
      "playup": {
       "Detroit Pistons": 1.53,
@@ -959,25 +444,25 @@
       "spreads": [
        [
         "Detroit Pistons",
-        -4.5,
-        1.99
+        -4.0,
+        1.94
        ],
        [
         "Orlando Magic",
-        4.5,
-        1.9
+        4.0,
+        1.96
        ]
       ],
       "totals": [
        [
         "Over",
         205.0,
-        1.96
+        1.92
        ],
        [
         "Under",
         205.0,
-        1.91
+        1.97
        ]
       ]
      },
@@ -1040,20 +525,20 @@
     "away": "New Orleans Pelicans",
     "books": {
      "betfair_ex_au": {
-      "New Orleans Pelicans": 4.7,
-      "Portland Trail Blazers": 1.25
+      "New Orleans Pelicans": 5.4,
+      "Portland Trail Blazers": 1.21
      },
      "pinnacle": {
-      "New Orleans Pelicans": 4.41,
-      "Portland Trail Blazers": 1.23
-     },
-     "playup": {
-      "New Orleans Pelicans": 4.5,
+      "New Orleans Pelicans": 4.94,
       "Portland Trail Blazers": 1.2
      },
+     "playup": {
+      "New Orleans Pelicans": 5.0,
+      "Portland Trail Blazers": 1.17
+     },
      "sportsbet": {
-      "New Orleans Pelicans": 4.4,
-      "Portland Trail Blazers": 1.23
+      "New Orleans Pelicans": 5.4,
+      "Portland Trail Blazers": 1.17
      }
     },
     "home": "Portland Trail Blazers",
@@ -1062,25 +547,25 @@
       "spreads": [
        [
         "New Orleans Pelicans",
-        10.5,
-        1.97
+        12.0,
+        1.93
        ],
        [
         "Portland Trail Blazers",
-        -10.5,
-        1.92
+        -12.0,
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
-        228.0,
-        1.93
+        228.5,
+        1.87
        ],
        [
         "Under",
-        228.0,
-        1.94
+        228.5,
+        2.01
        ]
       ]
      },
@@ -1088,25 +573,25 @@
       "spreads": [
        [
         "New Orleans Pelicans",
-        10.5,
-        1.87
+        11.5,
+        1.91
        ],
        [
         "Portland Trail Blazers",
-        -10.5,
-        1.94
+        -11.5,
+        1.87
        ]
       ],
       "totals": [
        [
         "Over",
-        228.5,
-        1.9
+        229.5,
+        1.95
        ],
        [
         "Under",
-        228.5,
-        1.92
+        229.5,
+        1.87
        ]
       ]
      },
@@ -1114,13 +599,13 @@
       "spreads": [
        [
         "New Orleans Pelicans",
-        10.5,
-        1.86
+        11.5,
+        1.92
        ],
        [
         "Portland Trail Blazers",
-        -10.5,
-        1.94
+        -11.5,
+        1.88
        ]
       ],
       "totals": [
@@ -1147,8 +632,8 @@
       "Los Angeles Clippers": 2.4
      },
      "pinnacle": {
-      "Golden State Warriors": 1.68,
-      "Los Angeles Clippers": 2.33
+      "Golden State Warriors": 1.66,
+      "Los Angeles Clippers": 2.36
      },
      "playup": {
       "Golden State Warriors": 1.63,
@@ -1166,24 +651,24 @@
        [
         "Golden State Warriors",
         -3.0,
-        1.93
+        1.9
        ],
        [
         "Los Angeles Clippers",
         3.0,
-        1.98
+        2.0
        ]
       ],
       "totals": [
        [
         "Over",
         216.5,
-        1.96
+        1.97
        ],
        [
         "Under",
         216.5,
-        1.93
+        1.92
        ]
       ]
      },
@@ -1204,7 +689,7 @@
        [
         "Over",
         215.5,
-        1.88
+        1.83
        ],
        [
         "Under",
@@ -1246,7 +731,7 @@
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Timberwolves": 1.31,
+      "Minnesota Timberwolves": 1.3,
       "Sacramento Kings": 4.1
      },
      "pinnacle": {
@@ -1346,7 +831,7 @@
     "start": "2026-11-30T02:10:00Z"
    }
   ],
-  "ts": "2026-11-29T21:00:50.155228+00:00"
+  "ts": "2026-11-29T21:30:38.139415+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -1459,9 +944,9 @@
     "away": "India",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.52,
-      "India": 18.5,
-      "New Zealand": 3.4
+      "Draw": 1.51,
+      "India": 21.0,
+      "New Zealand": 3.35
      }
     },
     "home": "New Zealand",
@@ -1469,7 +954,7 @@
     "start": "2026-11-29T22:00:00Z"
    }
   ],
-  "ts": "2026-11-29T21:00:50.155228+00:00"
+  "ts": "2026-11-29T21:30:38.139415+00:00"
  },
  "icehockey_nhl": {
   "events": [

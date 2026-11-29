@@ -1442,5 +1442,24 @@
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-11-29T21:30:38.140491+00:00",
+  "markets": 25,
+  "markets_sharp": 13,
+  "outcomes": 115,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.665,
+   "ev_pct": -0.7,
+   "threshold_pct": 1.96,
+   "price": 1.96,
+   "outcome": "Denver Nuggets -2.5",
+   "book": "SportsBet",
+   "matchup": "Denver Nuggets @ Toronto Raptors",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
  }
 ]
