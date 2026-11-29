@@ -1423,5 +1423,24 @@
    "sport_key": "soccer_italy_serie_a",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-11-29T11:00:50.676606+00:00",
+  "markets": 11,
+  "markets_sharp": 10,
+  "outcomes": 93,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.042,
+   "ev_pct": -0.22,
+   "threshold_pct": 1.82,
+   "price": 1.41,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
