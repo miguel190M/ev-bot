@@ -138,20 +138,20 @@
     "away": "Indiana Pacers",
     "books": {
      "betfair_ex_au": {
-      "Chicago Bulls": 2.24,
-      "Indiana Pacers": 1.78
+      "Chicago Bulls": 2.26,
+      "Indiana Pacers": 1.76
      },
      "pinnacle": {
       "Chicago Bulls": 2.22,
       "Indiana Pacers": 1.74
      },
      "playup": {
-      "Chicago Bulls": 2.1,
-      "Indiana Pacers": 1.73
+      "Chicago Bulls": 2.15,
+      "Indiana Pacers": 1.68
      },
      "sportsbet": {
-      "Chicago Bulls": 2.09,
-      "Indiana Pacers": 1.77
+      "Chicago Bulls": 2.11,
+      "Indiana Pacers": 1.76
      }
     },
     "home": "Chicago Bulls",
@@ -225,12 +225,12 @@
        [
         "Over",
         230.5,
-        1.85
+        1.95
        ],
        [
         "Under",
         230.5,
-        1.96
+        1.86
        ]
       ]
      }
@@ -241,11 +241,11 @@
     "away": "Oklahoma City Thunder",
     "books": {
      "betfair_ex_au": {
-      "Milwaukee Bucks": 6.6,
+      "Milwaukee Bucks": 6.4,
       "Oklahoma City Thunder": 1.17
      },
      "pinnacle": {
-      "Milwaukee Bucks": 5.5,
+      "Milwaukee Bucks": 5.51,
       "Oklahoma City Thunder": 1.18
      },
      "playup": {
@@ -276,12 +276,12 @@
        [
         "Over",
         223.0,
-        2.0
+        1.99
        ],
        [
         "Under",
         223.0,
-        1.88
+        1.9
        ]
       ]
      },
@@ -289,24 +289,24 @@
       "spreads": [
        [
         "Milwaukee Bucks",
-        12.5,
-        1.94
+        13.5,
+        1.88
        ],
        [
         "Oklahoma City Thunder",
-        -12.5,
-        1.83
+        -13.5,
+        1.93
        ]
       ],
       "totals": [
        [
         "Over",
-        222.5,
-        1.88
+        223.5,
+        1.9
        ],
        [
         "Under",
-        222.5,
+        223.5,
         1.9
        ]
       ]
@@ -344,8 +344,8 @@
     "away": "Philadelphia 76ers",
     "books": {
      "betfair_ex_au": {
-      "Houston Rockets": 1.2,
-      "Philadelphia 76ers": 5.8
+      "Houston Rockets": 1.19,
+      "Philadelphia 76ers": 5.9
      },
      "pinnacle": {
       "Houston Rockets": 1.18,
@@ -372,19 +372,19 @@
        [
         "Philadelphia 76ers",
         13.5,
-        1.97
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
         220.5,
-        1.93
+        1.91
        ],
        [
         "Under",
         220.5,
-        1.96
+        1.97
        ]
       ]
      },
@@ -405,12 +405,12 @@
        [
         "Over",
         220.5,
-        1.91
+        1.87
        ],
        [
         "Under",
         220.5,
-        1.9
+        1.95
        ]
       ]
      },
@@ -444,42 +444,10 @@
     "start": "2026-11-29T01:40:00Z"
    }
   ],
-  "ts": "2026-11-29T00:30:38.886524+00:00"
+  "ts": "2026-11-29T01:00:49.323574+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "California Golden Bears",
-    "books": {
-     "betfair_ex_au": {
-      "California Golden Bears": 3.35,
-      "Minnesota Golden Gophers": 1.39
-     },
-     "pinnacle": {
-      "California Golden Bears": 3.26,
-      "Minnesota Golden Gophers": 1.37
-     },
-     "sportsbet": {
-      "California Golden Bears": 3.13,
-      "Minnesota Golden Gophers": 1.33
-     }
-    },
-    "home": "Minnesota Golden Gophers",
-    "lines": {},
-    "start": "2026-11-29T01:00:00Z"
-   },
-   {
-    "away": "Stonehill Skyhawks",
-    "books": {
-     "sportsbet": {
-      "Notre Dame Fighting Irish": 1.0,
-      "Stonehill Skyhawks": 101.0
-     }
-    },
-    "home": "Notre Dame Fighting Irish",
-    "lines": {},
-    "start": "2026-11-29T01:00:00Z"
-   },
    {
     "away": "Loyola Marymount Lions",
     "books": {
@@ -596,8 +564,8 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.24,
-      "England": 1.8
+      "Australia": 2.26,
+      "England": 1.79
      },
      "pinnacle": {
       "Australia": 2.12,
@@ -617,34 +585,10 @@
     "start": "2026-11-29T08:15:00Z"
    }
   ],
-  "ts": "2026-11-29T00:00:47.661764+00:00"
+  "ts": "2026-11-29T01:00:49.323574+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "New York Islanders",
-    "books": {
-     "betfair_ex_au": {
-      "New York Islanders": 1.87,
-      "Philadelphia Flyers": 2.12
-     },
-     "pinnacle": {
-      "New York Islanders": 1.83,
-      "Philadelphia Flyers": 2.1
-     },
-     "playup": {
-      "New York Islanders": 1.82,
-      "Philadelphia Flyers": 2.0
-     },
-     "sportsbet": {
-      "New York Islanders": 1.82,
-      "Philadelphia Flyers": 1.99
-     }
-    },
-    "home": "Philadelphia Flyers",
-    "lines": {},
-    "start": "2026-11-29T00:40:00Z"
-   },
    {
     "away": "Utah Mammoth",
     "books": {
@@ -875,6 +819,39 @@
    }
   ],
   "ts": "2026-11-28T23:30:43.349500+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "CA Osasuna",
+    "books": {
+     "betfair_ex_au": {
+      "CA Osasuna": 3.95,
+      "Draw": 3.3,
+      "Valencia": 2.22
+     },
+     "pinnacle": {
+      "CA Osasuna": 3.8,
+      "Draw": 3.26,
+      "Valencia": 2.17
+     },
+     "playup": {
+      "CA Osasuna": 3.5,
+      "Draw": 3.15,
+      "Valencia": 2.1
+     },
+     "sportsbet": {
+      "CA Osasuna": 3.8,
+      "Draw": 3.15,
+      "Valencia": 2.12
+     }
+    },
+    "home": "Valencia",
+    "lines": {},
+    "start": "2026-11-29T13:00:00Z"
+   }
+  ],
+  "ts": "2026-11-29T01:00:49.323574+00:00"
  },
  "soccer_usa_mls": {
   "events": [
