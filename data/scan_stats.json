@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-27T07:30:37.037959+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 24,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.651,
-   "ev_pct": 1.17,
-   "threshold_pct": 1.82,
-   "price": 1.82,
-   "outcome": "England",
-   "book": "NextBet",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-27T08:00:48.860632+00:00",
   "markets": 13,
   "markets_sharp": 11,
@@ -1354,6 +1335,25 @@
   "markets_sharp": 4,
   "outcomes": 27,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.996,
+   "ev_pct": 5.56,
+   "threshold_pct": 1.56,
+   "price": 1.56,
+   "outcome": "Riku Masuda",
+   "book": "SportsBet",
+   "matchup": "Seiya Tsutsumi @ Riku Masuda",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-29T07:30:38.715532+00:00",
+  "markets": 13,
+  "markets_sharp": 13,
+  "outcomes": 100,
+  "capped": 1,
   "flagged": 0,
   "best": {
    "gap": 3.996,
