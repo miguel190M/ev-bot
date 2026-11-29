@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-27T05:00:59.406627+00:00",
-  "markets": 11,
-  "markets_sharp": 10,
-  "outcomes": 47,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 6.556,
-   "ev_pct": 8.06,
-   "threshold_pct": 1.5,
-   "price": 1.34,
-   "outcome": "Emanuel Odiase",
-   "book": "SportsBet",
-   "matchup": "Mike Perez @ Emanuel Odiase",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-27T05:30:48.573137+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1383,6 +1364,25 @@
    "book": "Betfair",
    "matchup": "Barcelona @ Deportivo La Coru\u00f1a",
    "sport_key": "soccer_spain_la_liga",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-29T05:30:36.660292+00:00",
+  "markets": 4,
+  "markets_sharp": 4,
+  "outcomes": 24,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.523,
+   "ev_pct": 5.08,
+   "threshold_pct": 1.56,
+   "price": 1.56,
+   "outcome": "Riku Masuda",
+   "book": "SportsBet",
+   "matchup": "Seiya Tsutsumi @ Riku Masuda",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
