@@ -2,90 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Nevada Wolf Pack",
-    "books": {
-     "pinnacle": {
-      "Nevada Wolf Pack": 2.42,
-      "UNLV Rebels": 1.64
-     },
-     "playup": {
-      "Nevada Wolf Pack": 2.4,
-      "UNLV Rebels": 1.57
-     },
-     "sportsbet": {
-      "Nevada Wolf Pack": 2.33,
-      "UNLV Rebels": 1.56
-     }
-    },
-    "home": "UNLV Rebels",
-    "lines": {},
-    "start": "2026-11-29T02:05:00Z"
-   },
-   {
-    "away": "Arizona State Sun Devils",
-    "books": {
-     "pinnacle": {
-      "Arizona State Sun Devils": 3.56,
-      "Arizona Wildcats": 1.34
-     },
-     "playup": {
-      "Arizona State Sun Devils": 3.7,
-      "Arizona Wildcats": 1.28
-     },
-     "sportsbet": {
-      "Arizona State Sun Devils": 3.45,
-      "Arizona Wildcats": 1.28
-     }
-    },
-    "home": "Arizona Wildcats",
-    "lines": {},
-    "start": "2026-11-29T02:10:00Z"
-   },
-   {
-    "away": "Baylor Bears",
-    "books": {
-     "pinnacle": {
-      "Baylor Bears": 2.43,
-      "Houston Cougars": 1.63
-     },
-     "playup": {
-      "Baylor Bears": 2.3,
-      "Houston Cougars": 1.6
-     },
-     "sportsbet": {
-      "Baylor Bears": 2.31,
-      "Houston Cougars": 1.57
-     }
-    },
-    "home": "Houston Cougars",
-    "lines": {},
-    "start": "2026-11-29T02:30:00Z"
-   },
-   {
-    "away": "Texas State Bobcats",
-    "books": {
-     "betfair_ex_au": {
-      "Texas State Bobcats": 1.4,
-      "Utah State Aggies": 3.35
-     },
-     "pinnacle": {
-      "Texas State Bobcats": 1.39,
-      "Utah State Aggies": 3.25
-     },
-     "playup": {
-      "Texas State Bobcats": 1.35,
-      "Utah State Aggies": 3.2
-     },
-     "sportsbet": {
-      "Texas State Bobcats": 1.33,
-      "Utah State Aggies": 3.2
-     }
-    },
-    "home": "Utah State Aggies",
-    "lines": {},
-    "start": "2026-11-29T02:30:00Z"
-   },
-   {
     "away": "Oregon State Beavers",
     "books": {
      "betfair_ex_au": {
@@ -229,7 +145,7 @@
      },
      "pinnacle": {
       "Riku Masuda": 1.44,
-      "Seiya Tsutsumi": 2.85
+      "Seiya Tsutsumi": 2.88
      },
      "sportsbet": {
       "Draw": 15.0,
@@ -242,7 +158,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-29T01:30:48.518663+00:00"
+  "ts": "2026-11-29T02:30:39.782126+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -275,54 +191,6 @@
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Anaheim Ducks",
-    "books": {
-     "betfair_ex_au": {
-      "Anaheim Ducks": 2.36,
-      "Los Angeles Kings": 1.72
-     },
-     "pinnacle": {
-      "Anaheim Ducks": 2.31,
-      "Los Angeles Kings": 1.69
-     },
-     "playup": {
-      "Anaheim Ducks": 2.2,
-      "Los Angeles Kings": 1.68
-     },
-     "sportsbet": {
-      "Anaheim Ducks": 2.22,
-      "Los Angeles Kings": 1.67
-     }
-    },
-    "home": "Los Angeles Kings",
-    "lines": {},
-    "start": "2026-11-29T02:10:00Z"
-   },
-   {
-    "away": "San Jose Sharks",
-    "books": {
-     "betfair_ex_au": {
-      "Colorado Avalanche": 1.48,
-      "San Jose Sharks": 2.98
-     },
-     "pinnacle": {
-      "Colorado Avalanche": 1.45,
-      "San Jose Sharks": 2.96
-     },
-     "playup": {
-      "Colorado Avalanche": 1.42,
-      "San Jose Sharks": 2.85
-     },
-     "sportsbet": {
-      "Colorado Avalanche": 1.42,
-      "San Jose Sharks": 2.9
-     }
-    },
-    "home": "Colorado Avalanche",
-    "lines": {},
-    "start": "2026-11-29T02:10:00Z"
-   },
    {
     "away": "Edmonton Oilers",
     "books": {
@@ -448,6 +316,39 @@
    }
   ],
   "ts": "2026-11-29T02:00:44.688689+00:00"
+ },
+ "soccer_germany_bundesliga": {
+  "events": [
+   {
+    "away": "RB Leipzig",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.0,
+      "RB Leipzig": 2.42,
+      "SC Freiburg": 2.88
+     },
+     "pinnacle": {
+      "Draw": 3.93,
+      "RB Leipzig": 2.36,
+      "SC Freiburg": 2.83
+     },
+     "playup": {
+      "Draw": 3.65,
+      "RB Leipzig": 2.28,
+      "SC Freiburg": 2.7
+     },
+     "sportsbet": {
+      "Draw": 3.8,
+      "RB Leipzig": 2.35,
+      "SC Freiburg": 2.75
+     }
+    },
+    "home": "SC Freiburg",
+    "lines": {},
+    "start": "2026-11-29T14:30:00Z"
+   }
+  ],
+  "ts": "2026-11-29T02:30:39.782126+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
