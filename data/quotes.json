@@ -1,4 +1,33 @@
 {
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Colgate Raiders",
+    "books": {
+     "sportsbet": {
+      "Colgate Raiders": 1.88,
+      "Merrimack Warriors": 1.85
+     }
+    },
+    "home": "Merrimack Warriors",
+    "lines": {},
+    "start": "2026-11-29T17:00:00Z"
+   },
+   {
+    "away": "Maine Black Bears",
+    "books": {
+     "sportsbet": {
+      "Maine Black Bears": 1.71,
+      "Niagara Purple Eagles": 2.05
+     }
+    },
+    "home": "Niagara Purple Eagles",
+    "lines": {},
+    "start": "2026-11-29T17:00:00Z"
+   }
+  ],
+  "ts": "2026-11-29T05:00:49.463387+00:00"
+ },
  "boxing_boxing": {
   "events": [
    {
@@ -76,8 +105,8 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.34,
-      "England": 1.73
+      "Australia": 2.32,
+      "England": 1.74
      },
      "pinnacle": {
       "Australia": 2.17,
@@ -97,7 +126,7 @@
     "start": "2026-11-29T08:15:00Z"
    }
   ],
-  "ts": "2026-11-29T04:00:44.624797+00:00"
+  "ts": "2026-11-29T05:00:49.463387+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -499,19 +528,19 @@
     "away": "CA Osasuna",
     "books": {
      "betfair_ex_au": {
-      "CA Osasuna": 3.95,
+      "CA Osasuna": 3.9,
       "Draw": 3.3,
-      "Valencia": 2.22
+      "Valencia": 2.24
      },
      "pinnacle": {
-      "CA Osasuna": 3.8,
-      "Draw": 3.26,
-      "Valencia": 2.17
+      "CA Osasuna": 3.69,
+      "Draw": 3.24,
+      "Valencia": 2.22
      },
      "playup": {
       "CA Osasuna": 3.5,
-      "Draw": 3.15,
-      "Valencia": 2.1
+      "Draw": 3.1,
+      "Valencia": 2.12
      },
      "sportsbet": {
       "CA Osasuna": 3.8,
@@ -522,8 +551,36 @@
     "home": "Valencia",
     "lines": {},
     "start": "2026-11-29T13:00:00Z"
+   },
+   {
+    "away": "Barcelona",
+    "books": {
+     "betfair_ex_au": {
+      "Barcelona": 1.23,
+      "Deportivo La Coru\u00f1a": 14.0,
+      "Draw": 8.6
+     },
+     "pinnacle": {
+      "Barcelona": 1.2,
+      "Deportivo La Coru\u00f1a": 10.0,
+      "Draw": 7.43
+     },
+     "playup": {
+      "Barcelona": 1.19,
+      "Deportivo La Coru\u00f1a": 11.0,
+      "Draw": 7.0
+     },
+     "sportsbet": {
+      "Barcelona": 1.18,
+      "Deportivo La Coru\u00f1a": 12.5,
+      "Draw": 7.75
+     }
+    },
+    "home": "Deportivo La Coru\u00f1a",
+    "lines": {},
+    "start": "2026-11-29T15:15:00Z"
    }
   ],
-  "ts": "2026-11-29T01:00:49.323574+00:00"
+  "ts": "2026-11-29T05:00:49.463387+00:00"
  }
 }
