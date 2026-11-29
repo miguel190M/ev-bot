@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-27T21:30:40.852125+00:00",
-  "markets": 34,
-  "markets_sharp": 21,
-  "outcomes": 157,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.479,
-   "ev_pct": -0.98,
-   "threshold_pct": 1.5,
-   "price": 1.35,
-   "outcome": "Portland Trail Blazers",
-   "book": "SportsBet",
-   "matchup": "Golden State Warriors @ Portland Trail Blazers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-27T22:00:48.364189+00:00",
   "markets": 68,
   "markets_sharp": 51,
@@ -1458,6 +1439,25 @@
    "outcome": "Denver Nuggets -2.5",
    "book": "SportsBet",
    "matchup": "Denver Nuggets @ Toronto Raptors",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-29T22:00:43.854080+00:00",
+  "markets": 27,
+  "markets_sharp": 15,
+  "outcomes": 116,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -2.953,
+   "ev_pct": -1.45,
+   "threshold_pct": 1.5,
+   "price": 1.3,
+   "outcome": "Minnesota Timberwolves",
+   "book": "Betfair",
+   "matchup": "Minnesota Timberwolves @ Sacramento Kings",
    "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
