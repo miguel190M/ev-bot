@@ -2,106 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Purdue Boilermakers",
-    "books": {
-     "pinnacle": {
-      "Indiana Hoosiers": 1.05,
-      "Purdue Boilermakers": 13.18
-     },
-     "playup": {
-      "Indiana Hoosiers": 1.03,
-      "Purdue Boilermakers": 12.0
-     },
-     "sportsbet": {
-      "Indiana Hoosiers": 1.02,
-      "Purdue Boilermakers": 11.0
-     }
-    },
-    "home": "Indiana Hoosiers",
-    "lines": {},
-    "start": "2026-11-29T00:05:00Z"
-   },
-   {
-    "away": "Tennessee Volunteers",
-    "books": {
-     "pinnacle": {
-      "Tennessee Volunteers": 1.18,
-      "Vanderbilt Commodores": 5.53
-     },
-     "playup": {
-      "Tennessee Volunteers": 1.15,
-      "Vanderbilt Commodores": 5.25
-     },
-     "sportsbet": {
-      "Tennessee Volunteers": 1.13,
-      "Vanderbilt Commodores": 5.4
-     }
-    },
-    "home": "Vanderbilt Commodores",
-    "lines": {},
-    "start": "2026-11-29T00:05:00Z"
-   },
-   {
-    "away": "Auburn Tigers",
-    "books": {
-     "pinnacle": {
-      "Alabama Crimson Tide": 1.2,
-      "Auburn Tigers": 5.06
-     },
-     "playup": {
-      "Alabama Crimson Tide": 1.16,
-      "Auburn Tigers": 5.0
-     },
-     "sportsbet": {
-      "Alabama Crimson Tide": 1.16,
-      "Auburn Tigers": 4.8
-     }
-    },
-    "home": "Alabama Crimson Tide",
-    "lines": {},
-    "start": "2026-11-29T00:30:00Z"
-   },
-   {
-    "away": "Pittsburgh Panthers",
-    "books": {
-     "pinnacle": {
-      "California Golden Bears": 3.99,
-      "Pittsburgh Panthers": 1.28
-     },
-     "playup": {
-      "California Golden Bears": 3.7,
-      "Pittsburgh Panthers": 1.27
-     },
-     "sportsbet": {
-      "California Golden Bears": 3.78,
-      "Pittsburgh Panthers": 1.25
-     }
-    },
-    "home": "California Golden Bears",
-    "lines": {},
-    "start": "2026-11-29T00:30:00Z"
-   },
-   {
-    "away": "Washington Huskies",
-    "books": {
-     "pinnacle": {
-      "Oregon Ducks": 1.18,
-      "Washington Huskies": 5.37
-     },
-     "playup": {
-      "Oregon Ducks": 1.15,
-      "Washington Huskies": 5.25
-     },
-     "sportsbet": {
-      "Oregon Ducks": 1.17,
-      "Washington Huskies": 4.65
-     }
-    },
-    "home": "Oregon Ducks",
-    "lines": {},
-    "start": "2026-11-29T00:30:00Z"
-   },
-   {
     "away": "Arizona State Sun Devils",
     "books": {
      "pinnacle": {
@@ -239,7 +139,7 @@
     "books": {
      "betfair_ex_au": {
       "Chicago Bulls": 2.24,
-      "Indiana Pacers": 1.79
+      "Indiana Pacers": 1.78
      },
      "pinnacle": {
       "Chicago Bulls": 2.22,
@@ -261,24 +161,24 @@
        [
         "Chicago Bulls",
         2.0,
-        1.96
+        1.97
        ],
        [
         "Indiana Pacers",
         -2.0,
-        1.94
+        1.93
        ]
       ],
       "totals": [
        [
         "Over",
         230.5,
-        1.99
+        2.0
        ],
        [
         "Under",
         230.5,
-        1.9
+        1.89
        ]
       ]
      },
@@ -341,8 +241,8 @@
     "away": "Oklahoma City Thunder",
     "books": {
      "betfair_ex_au": {
-      "Milwaukee Bucks": 6.2,
-      "Oklahoma City Thunder": 1.18
+      "Milwaukee Bucks": 6.6,
+      "Oklahoma City Thunder": 1.17
      },
      "pinnacle": {
       "Milwaukee Bucks": 5.5,
@@ -353,8 +253,8 @@
       "Oklahoma City Thunder": 1.15
      },
      "sportsbet": {
-      "Milwaukee Bucks": 6.15,
-      "Oklahoma City Thunder": 1.14
+      "Milwaukee Bucks": 6.4,
+      "Oklahoma City Thunder": 1.13
      }
     },
     "home": "Milwaukee Bucks",
@@ -376,12 +276,12 @@
        [
         "Over",
         223.0,
-        1.97
+        2.0
        ],
        [
         "Under",
         223.0,
-        1.92
+        1.88
        ]
       ]
      },
@@ -402,7 +302,7 @@
        [
         "Over",
         222.5,
-        1.9
+        1.88
        ],
        [
         "Under",
@@ -505,12 +405,12 @@
        [
         "Over",
         220.5,
-        1.87
+        1.91
        ],
        [
         "Under",
         220.5,
-        1.95
+        1.9
        ]
       ]
      },
@@ -544,22 +444,10 @@
     "start": "2026-11-29T01:40:00Z"
    }
   ],
-  "ts": "2026-11-29T00:00:47.661764+00:00"
+  "ts": "2026-11-29T00:30:38.886524+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "South Carolina St Bulldogs",
-    "books": {
-     "sportsbet": {
-      "Duquesne Dukes": 1.02,
-      "South Carolina St Bulldogs": 11.0
-     }
-    },
-    "home": "Duquesne Dukes",
-    "lines": {},
-    "start": "2026-11-29T00:30:00Z"
-   },
    {
     "away": "California Golden Bears",
     "books": {
@@ -642,8 +530,8 @@
       "Seigo Yuri Akui": 1.76
      },
      "pinnacle": {
-      "David Jimenez": 2.15,
-      "Seigo Yuri Akui": 1.73
+      "David Jimenez": 2.27,
+      "Seigo Yuri Akui": 1.66
      },
      "sportsbet": {
       "David Jimenez": 2.25,
@@ -664,8 +552,8 @@
       "Kenshiro Teraji": 1.13
      },
      "pinnacle": {
-      "Jassiel Amador": 6.77,
-      "Kenshiro Teraji": 1.12
+      "Jassiel Amador": 9.14,
+      "Kenshiro Teraji": 1.07
      },
      "sportsbet": {
       "Draw": 21.0,
@@ -686,13 +574,13 @@
       "Seiya Tsutsumi": 3.0
      },
      "pinnacle": {
-      "Riku Masuda": 1.53,
-      "Seiya Tsutsumi": 2.56
+      "Riku Masuda": 1.44,
+      "Seiya Tsutsumi": 2.85
      },
      "sportsbet": {
       "Draw": 15.0,
-      "Riku Masuda": 1.6,
-      "Seiya Tsutsumi": 2.55
+      "Riku Masuda": 1.56,
+      "Seiya Tsutsumi": 2.65
      }
     },
     "home": "Riku Masuda",
@@ -700,7 +588,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-28T23:30:43.349500+00:00"
+  "ts": "2026-11-29T00:30:38.886524+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -733,150 +621,6 @@
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Calgary Flames",
-    "books": {
-     "betfair_ex_au": {
-      "Calgary Flames": 2.46,
-      "New York Rangers": 1.66
-     },
-     "pinnacle": {
-      "Calgary Flames": 2.4,
-      "New York Rangers": 1.65
-     },
-     "playup": {
-      "Calgary Flames": 2.3,
-      "New York Rangers": 1.63
-     },
-     "sportsbet": {
-      "Calgary Flames": 2.38,
-      "New York Rangers": 1.59
-     }
-    },
-    "home": "New York Rangers",
-    "lines": {},
-    "start": "2026-11-29T00:10:00Z"
-   },
-   {
-    "away": "Ottawa Senators",
-    "books": {
-     "betfair_ex_au": {
-      "Carolina Hurricanes": 1.4,
-      "Ottawa Senators": 3.35
-     },
-     "pinnacle": {
-      "Carolina Hurricanes": 1.39,
-      "Ottawa Senators": 3.26
-     },
-     "playup": {
-      "Carolina Hurricanes": 1.4,
-      "Ottawa Senators": 3.0
-     },
-     "sportsbet": {
-      "Carolina Hurricanes": 1.36,
-      "Ottawa Senators": 3.16
-     }
-    },
-    "home": "Carolina Hurricanes",
-    "lines": {},
-    "start": "2026-11-29T00:10:00Z"
-   },
-   {
-    "away": "Nashville Predators",
-    "books": {
-     "betfair_ex_au": {
-      "Detroit Red Wings": 2.1,
-      "Nashville Predators": 1.87
-     },
-     "pinnacle": {
-      "Detroit Red Wings": 2.04,
-      "Nashville Predators": 1.88
-     },
-     "playup": {
-      "Detroit Red Wings": 1.98,
-      "Nashville Predators": 1.83
-     },
-     "sportsbet": {
-      "Detroit Red Wings": 1.97,
-      "Nashville Predators": 1.84
-     }
-    },
-    "home": "Detroit Red Wings",
-    "lines": {},
-    "start": "2026-11-29T00:10:00Z"
-   },
-   {
-    "away": "Winnipeg Jets",
-    "books": {
-     "betfair_ex_au": {
-      "New Jersey Devils": 1.6,
-      "Winnipeg Jets": 2.62
-     },
-     "pinnacle": {
-      "New Jersey Devils": 1.58,
-      "Winnipeg Jets": 2.54
-     },
-     "playup": {
-      "New Jersey Devils": 1.55,
-      "Winnipeg Jets": 2.45
-     },
-     "sportsbet": {
-      "New Jersey Devils": 1.51,
-      "Winnipeg Jets": 2.57
-     }
-    },
-    "home": "New Jersey Devils",
-    "lines": {},
-    "start": "2026-11-29T00:10:00Z"
-   },
-   {
-    "away": "Toronto Maple Leafs",
-    "books": {
-     "betfair_ex_au": {
-      "Pittsburgh Penguins": 1.84,
-      "Toronto Maple Leafs": 2.14
-     },
-     "pinnacle": {
-      "Pittsburgh Penguins": 1.82,
-      "Toronto Maple Leafs": 2.11
-     },
-     "playup": {
-      "Pittsburgh Penguins": 1.77,
-      "Toronto Maple Leafs": 2.05
-     },
-     "sportsbet": {
-      "Pittsburgh Penguins": 1.78,
-      "Toronto Maple Leafs": 2.04
-     }
-    },
-    "home": "Pittsburgh Penguins",
-    "lines": {},
-    "start": "2026-11-29T00:10:00Z"
-   },
-   {
-    "away": "Washington Capitals",
-    "books": {
-     "betfair_ex_au": {
-      "St Louis Blues": 2.32,
-      "Washington Capitals": 1.72
-     },
-     "pinnacle": {
-      "St Louis Blues": 2.25,
-      "Washington Capitals": 1.72
-     },
-     "playup": {
-      "St Louis Blues": 2.15,
-      "Washington Capitals": 1.7
-     },
-     "sportsbet": {
-      "St Louis Blues": 2.16,
-      "Washington Capitals": 1.7
-     }
-    },
-    "home": "St Louis Blues",
-    "lines": {},
-    "start": "2026-11-29T00:10:00Z"
-   },
    {
     "away": "New York Islanders",
     "books": {
