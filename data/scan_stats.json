@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-27T12:30:40.526024+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 14,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.989,
-   "ev_pct": -2.39,
-   "threshold_pct": 1.6,
-   "price": 1.6,
-   "outcome": "New York Knicks",
-   "book": "SportsBet",
-   "matchup": "Miami Heat @ New York Knicks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-27T13:00:51.524502+00:00",
   "markets": 58,
   "markets_sharp": 34,
@@ -1422,6 +1403,25 @@
    "matchup": "India @ New Zealand",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-29T12:30:47.971135+00:00",
+  "markets": 7,
+  "markets_sharp": 7,
+  "outcomes": 63,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.033,
+   "ev_pct": -1.53,
+   "threshold_pct": 1.5,
+   "price": 1.25,
+   "outcome": "AS Roma",
+   "book": "Betfair",
+   "matchup": "Monza @ AS Roma",
+   "sport_key": "soccer_italy_serie_a",
+   "anchor": "pinnacle"
   }
  }
 ]
