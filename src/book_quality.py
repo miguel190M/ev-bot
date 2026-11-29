@@ -20,7 +20,7 @@ from . import config
 from . import ev_calculator as ev
 
 AU_BOOKS = {"bet365_au", "betfair_ex_au", "betr_au", "betright", "dabble_au", "ladbrokes_au", "neds",
-            "picklebet_au", "playup", "pointsbetau", "sportsbet", "tab", "tabtouch", "unibet"}
+            "picklebet_au", "playup", "pointsbetau", "sportsbet", "swiftbet", "tab", "tabtouch", "unibet"}
 BANDS = (("short (<1.5)", 1.5), ("mid (1.5-2.5)", 2.5), ("long (2.5+)", 1e9))
 MIN_MARKETS_SHOWN = 20
 
