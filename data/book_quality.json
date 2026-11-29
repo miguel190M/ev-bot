@@ -3,16 +3,16 @@
   "betfair_ex_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -3.5838562603494366,
-     "outs": 69
+     "ev": -4.172007935686349,
+     "outs": 79
     },
     "mid (1.5-2.5)": {
-     "ev": -2.4757662466238655,
-     "outs": 68
+     "ev": -2.593693646207963,
+     "outs": 72
     },
     "short (<1.5)": {
-     "ev": -0.4569426093599368,
-     "outs": 20
+     "ev": -0.5833786153977591,
+     "outs": 26
     }
    },
    "sports": {
@@ -22,6 +22,14 @@
      "margin": 0.049373011908205644,
      "mkts": 4,
      "outs": 8,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 6,
+     "ev": -0.4632203745876996,
+     "margin": 0.038179175374084995,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -42,10 +50,10 @@
     },
     "cricket_international_t20": {
      "best": 3,
-     "ev": -0.4285294320839296,
-     "margin": 0.029985118317291226,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.48702870221525263,
+     "margin": 0.0324481725044834,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -73,11 +81,11 @@
      "pos": 0
     },
     "soccer_france_ligue_one": {
-     "best": 1,
-     "ev": -0.12319445885196123,
-     "margin": 0.005005044350981924,
-     "mkts": 1,
-     "outs": 3,
+     "best": 2,
+     "ev": -0.43398989509176966,
+     "margin": 0.02406086313829925,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -126,16 +134,16 @@
   "betr_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -8.917899972478251,
-     "outs": 89
+     "ev": -10.296493580845093,
+     "outs": 101
     },
     "mid (1.5-2.5)": {
-     "ev": -4.925357936213983,
-     "outs": 92
+     "ev": -5.180171865611823,
+     "outs": 98
     },
     "short (<1.5)": {
-     "ev": -1.5511943005662026,
-     "outs": 42
+     "ev": -1.8115330061498502,
+     "outs": 50
     }
    },
    "sports": {
@@ -145,6 +153,14 @@
      "margin": 0.8561026684898041,
      "mkts": 14,
      "outs": 28,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 0,
+     "ev": -0.820218442913358,
+     "margin": 0.30980810256625957,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -164,19 +180,19 @@
      "pos": 0
     },
     "boxing_boxing": {
-     "best": 7,
-     "ev": -4.290557921192028,
-     "margin": 1.4712912963042153,
-     "mkts": 21,
-     "outs": 42,
+     "best": 8,
+     "ev": -4.879488240026146,
+     "margin": 1.6804097891977565,
+     "mkts": 24,
+     "outs": 48,
      "pos": 0
     },
     "cricket_international_t20": {
      "best": 1,
-     "ev": -0.72823144859619,
-     "margin": 0.39971915398716873,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.8354628755693659,
+     "margin": 0.4603252145932293,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -204,11 +220,11 @@
      "pos": 0
     },
     "soccer_france_ligue_one": {
-     "best": 1,
-     "ev": -0.16342061423753818,
-     "margin": 0.055984555984555984,
-     "mkts": 1,
-     "outs": 3,
+     "best": 3,
+     "ev": -0.5407866688652182,
+     "margin": 0.1714490572265075,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -257,16 +273,16 @@
   "betright": {
    "bands": {
     "long (2.5+)": {
-     "ev": -10.268103391968094,
-     "outs": 90
+     "ev": -11.611917232474472,
+     "outs": 101
     },
     "mid (1.5-2.5)": {
-     "ev": -4.53766097536022,
-     "outs": 102
+     "ev": -4.941820585967478,
+     "outs": 110
     },
     "short (<1.5)": {
-     "ev": -1.2520177345087742,
-     "outs": 37
+     "ev": -1.435510834429623,
+     "outs": 44
     }
    },
    "sports": {
@@ -276,6 +292,14 @@
      "margin": 0.9460645211301086,
      "mkts": 18,
      "outs": 36,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 1,
+     "ev": -0.9069477946427019,
+     "margin": 0.31210540855536983,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -295,19 +319,19 @@
      "pos": 0
     },
     "boxing_boxing": {
-     "best": 35,
-     "ev": -3.5310200593318193,
-     "margin": 1.0984638707452534,
-     "mkts": 21,
-     "outs": 42,
-     "pos": 6
+     "best": 40,
+     "ev": -4.011546666594894,
+     "margin": 1.2556464144125967,
+     "mkts": 24,
+     "outs": 48,
+     "pos": 7
     },
     "cricket_international_t20": {
-     "best": 3,
-     "ev": -0.5645666597773058,
-     "margin": 0.3133274972029445,
-     "mkts": 7,
-     "outs": 14,
+     "best": 4,
+     "ev": -0.644142190530349,
+     "margin": 0.36018158020160596,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -336,10 +360,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 1,
-     "ev": -0.2163236001180887,
-     "margin": 0.07248006542629315,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.6807402184937537,
+     "margin": 0.2241145698159268,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -388,16 +412,16 @@
   "dabble_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -4.2425739362222155,
-     "outs": 35
+     "ev": -5.231407334886343,
+     "outs": 41
     },
     "mid (1.5-2.5)": {
      "ev": -1.2731357923218845,
      "outs": 27
     },
     "short (<1.5)": {
-     "ev": -0.4866865890665334,
-     "outs": 22
+     "ev": -0.5892173538765255,
+     "outs": 28
     }
    },
    "sports": {
@@ -407,6 +431,14 @@
      "margin": 0.9248666422504537,
      "mkts": 17,
      "outs": 34,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 3,
+     "ev": -1.0913641634741194,
+     "margin": 0.3272210730889564,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -431,16 +463,16 @@
   "ladbrokes_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -6.784608074840747,
-     "outs": 64
+     "ev": -7.916225704480617,
+     "outs": 74
     },
     "mid (1.5-2.5)": {
-     "ev": -4.06987081092856,
-     "outs": 76
+     "ev": -4.279293496632119,
+     "outs": 80
     },
     "short (<1.5)": {
-     "ev": -0.923818910938082,
-     "outs": 27
+     "ev": -1.0657988715342712,
+     "outs": 33
     }
    },
    "sports": {
@@ -452,6 +484,14 @@
      "outs": 36,
      "pos": 0
     },
+    "americanfootball_nfl": {
+     "best": 2,
+     "ev": -0.9677163600318118,
+     "margin": 0.31551886700374876,
+     "mkts": 6,
+     "outs": 12,
+     "pos": 0
+    },
     "basketball_nba": {
      "best": 0,
      "ev": -1.8200270841292874,
@@ -461,11 +501,11 @@
      "pos": 0
     },
     "cricket_international_t20": {
-     "best": 4,
-     "ev": -0.770134573506665,
-     "margin": 0.4031007751937985,
-     "mkts": 7,
-     "outs": 14,
+     "best": 5,
+     "ev": -0.8824035594154047,
+     "margin": 0.460686600221484,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -494,10 +534,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 1,
-     "ev": -0.19124271666758386,
-     "margin": 0.06618819776714502,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.5942776466666514,
+     "margin": 0.20064983222877952,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -538,16 +578,16 @@
   "neds": {
    "bands": {
     "long (2.5+)": {
-     "ev": -7.3592116261426135,
-     "outs": 72
+     "ev": -8.490829255782483,
+     "outs": 82
     },
     "mid (1.5-2.5)": {
-     "ev": -4.285008674462672,
-     "outs": 80
+     "ev": -4.494431360166232,
+     "outs": 84
     },
     "short (<1.5)": {
-     "ev": -0.923818910938082,
-     "outs": 27
+     "ev": -1.0657988715342712,
+     "outs": 33
     }
    },
    "sports": {
@@ -559,6 +599,14 @@
      "outs": 36,
      "pos": 0
     },
+    "americanfootball_nfl": {
+     "best": 2,
+     "ev": -0.9677163600318118,
+     "margin": 0.31551886700374876,
+     "mkts": 6,
+     "outs": 12,
+     "pos": 0
+    },
     "basketball_nba": {
      "best": 0,
      "ev": -1.8200270841292874,
@@ -568,11 +616,11 @@
      "pos": 0
     },
     "cricket_international_t20": {
-     "best": 4,
-     "ev": -0.770134573506665,
-     "margin": 0.4031007751937985,
-     "mkts": 7,
-     "outs": 14,
+     "best": 5,
+     "ev": -0.8824035594154047,
+     "margin": 0.460686600221484,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -601,10 +649,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 1,
-     "ev": -0.19124271666758386,
-     "margin": 0.06618819776714502,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.5942776466666514,
+     "margin": 0.20064983222877952,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -653,16 +701,16 @@
   "picklebet_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -10.52025383450895,
-     "outs": 87
+     "ev": -12.284577947104529,
+     "outs": 99
     },
     "mid (1.5-2.5)": {
-     "ev": -3.650959162497415,
-     "outs": 60
+     "ev": -3.896092891342226,
+     "outs": 64
     },
     "short (<1.5)": {
-     "ev": -1.8582771135378282,
-     "outs": 42
+     "ev": -2.0652728749602947,
+     "outs": 50
     }
    },
    "sports": {
@@ -672,6 +720,14 @@
      "margin": 1.1657778811341535,
      "mkts": 18,
      "outs": 36,
+     "pos": 1
+    },
+    "americanfootball_nfl": {
+     "best": 3,
+     "ev": -1.063711732497537,
+     "margin": 0.35092502928502034,
+     "mkts": 6,
+     "outs": 12,
      "pos": 1
     },
     "basketball_nba": {
@@ -692,10 +748,10 @@
     },
     "boxing_boxing": {
      "best": 0,
-     "ev": -5.196632237205197,
-     "margin": 1.8883647909977725,
-     "mkts": 21,
-     "outs": 42,
+     "ev": -5.925506638823297,
+     "margin": 2.159470122658355,
+     "mkts": 24,
+     "outs": 48,
      "pos": 0
     },
     "soccer_efl_champ": {
@@ -716,10 +772,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 1,
-     "ev": -0.1901462290757675,
-     "margin": 0.06438791732909377,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.614013697822986,
+     "margin": 0.20555699676867523,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -768,16 +824,16 @@
   "playup": {
    "bands": {
     "long (2.5+)": {
-     "ev": -6.311677088067552,
-     "outs": 73
+     "ev": -7.199584452282171,
+     "outs": 83
     },
     "mid (1.5-2.5)": {
-     "ev": -4.206849475448403,
-     "outs": 79
+     "ev": -4.4301597289199615,
+     "outs": 83
     },
     "short (<1.5)": {
-     "ev": -1.1886904809424752,
-     "outs": 27
+     "ev": -1.4596412073869462,
+     "outs": 33
     }
    },
    "sports": {
@@ -789,6 +845,14 @@
      "outs": 36,
      "pos": 1
     },
+    "americanfootball_nfl": {
+     "best": 0,
+     "ev": -0.8012472682391794,
+     "margin": 0.3459436637884412,
+     "mkts": 6,
+     "outs": 12,
+     "pos": 0
+    },
     "basketball_nba": {
      "best": 0,
      "ev": -1.7611073215492545,
@@ -799,10 +863,10 @@
     },
     "cricket_international_t20": {
      "best": 0,
-     "ev": -0.6909488370473673,
-     "margin": 0.373461012311902,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.7923200045708749,
+     "margin": 0.42681258549931655,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -831,10 +895,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -0.226783421656653,
-     "margin": 0.08091076261906238,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.7063333300246142,
+     "margin": 0.2447785425859137,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -883,16 +947,16 @@
   "pointsbetau": {
    "bands": {
     "long (2.5+)": {
-     "ev": -5.5836010480323015,
-     "outs": 67
+     "ev": -6.377237483050228,
+     "outs": 77
     },
     "mid (1.5-2.5)": {
-     "ev": -3.3302227583476034,
-     "outs": 70
+     "ev": -3.526943577555505,
+     "outs": 74
     },
     "short (<1.5)": {
-     "ev": -0.8501453119783612,
-     "outs": 25
+     "ev": -1.015666779046064,
+     "outs": 31
     }
    },
    "sports": {
@@ -902,6 +966,14 @@
      "margin": 0.8027320225023156,
      "mkts": 14,
      "outs": 28,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 1,
+     "ev": -0.7081848788092006,
+     "margin": 0.2586849990840796,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -914,10 +986,10 @@
     },
     "cricket_international_t20": {
      "best": 2,
-     "ev": -0.7158526964206959,
-     "margin": 0.38647802243130447,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.8119120715039382,
+     "margin": 0.43982587218633995,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -945,11 +1017,11 @@
      "pos": 0
     },
     "soccer_france_ligue_one": {
-     "best": 2,
-     "ev": -0.13998446217475757,
-     "margin": 0.05303030303030298,
-     "mkts": 1,
-     "outs": 3,
+     "best": 4,
+     "ev": -0.49161892957584563,
+     "margin": 0.17876129718234957,
+     "mkts": 3,
+     "outs": 9,
      "pos": 1
     },
     "soccer_germany_bundesliga": {
@@ -990,16 +1062,16 @@
   "sportsbet": {
    "bands": {
     "long (2.5+)": {
-     "ev": -4.4698157270778465,
-     "outs": 77
+     "ev": -5.156587878204821,
+     "outs": 87
     },
     "mid (1.5-2.5)": {
-     "ev": -4.118791028788017,
-     "outs": 81
+     "ev": -4.286043618116744,
+     "outs": 85
     },
     "short (<1.5)": {
-     "ev": -1.6365231721159366,
-     "outs": 31
+     "ev": -1.8980549708943801,
+     "outs": 37
     }
    },
    "sports": {
@@ -1009,6 +1081,14 @@
      "margin": 1.2455521276558548,
      "mkts": 18,
      "outs": 36,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 1,
+     "ev": -0.6827941496076719,
+     "margin": 0.30372733356081016,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -1028,11 +1108,11 @@
      "pos": 0
     },
     "cricket_international_t20": {
-     "best": 5,
-     "ev": -0.6434648051806413,
-     "margin": 0.40913589209976986,
-     "mkts": 7,
-     "outs": 14,
+     "best": 6,
+     "ev": -0.7397984137685851,
+     "margin": 0.4670772690595517,
+     "mkts": 8,
+     "outs": 16,
      "pos": 4
     },
     "icehockey_nhl": {
@@ -1060,11 +1140,11 @@
      "pos": 0
     },
     "soccer_france_ligue_one": {
-     "best": 0,
-     "ev": -0.12864496156763816,
-     "margin": 0.046957007258514816,
-     "mkts": 1,
-     "outs": 3,
+     "best": 1,
+     "ev": -0.4650737426061684,
+     "margin": 0.1557292120494549,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1113,16 +1193,16 @@
   "tab": {
    "bands": {
     "long (2.5+)": {
-     "ev": -6.211732481646324,
-     "outs": 67
+     "ev": -7.260767067547864,
+     "outs": 77
     },
     "mid (1.5-2.5)": {
-     "ev": -3.8857092829283078,
-     "outs": 79
+     "ev": -4.098121718014633,
+     "outs": 83
     },
     "short (<1.5)": {
-     "ev": -0.9709479459019397,
-     "outs": 29
+     "ev": -1.1502413684301134,
+     "outs": 35
     }
    },
    "sports": {
@@ -1132,6 +1212,14 @@
      "margin": 1.011327388218466,
      "mkts": 17,
      "outs": 34,
+     "pos": 0
+    },
+    "americanfootball_nfl": {
+     "best": 0,
+     "ev": -0.8707171860098026,
+     "margin": 0.30596319560895013,
+     "mkts": 6,
+     "outs": 12,
      "pos": 0
     },
     "basketball_nba": {
@@ -1152,10 +1240,10 @@
     },
     "cricket_international_t20": {
      "best": 0,
-     "ev": -0.669153200276903,
-     "margin": 0.36632496550417226,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.7596265494151784,
+     "margin": 0.41610851528772197,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "icehockey_nhl": {
@@ -1184,10 +1272,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -0.2128723704416301,
-     "margin": 0.07631257631257649,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.6924222788095913,
+     "margin": 0.2401803562794278,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1228,12 +1316,12 @@
   "tabtouch": {
    "bands": {
     "long (2.5+)": {
-     "ev": -5.251944081530922,
-     "outs": 60
+     "ev": -5.649964448740684,
+     "outs": 64
     },
     "mid (1.5-2.5)": {
-     "ev": -3.253043240646951,
-     "outs": 50
+     "ev": -3.5042752125033814,
+     "outs": 54
     },
     "short (<1.5)": {
      "ev": -0.8847278306128353,
@@ -1259,10 +1347,10 @@
     },
     "cricket_international_t20": {
      "best": 0,
-     "ev": -0.8622610851129806,
-     "margin": 0.46855345911949686,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.9880462266915213,
+     "margin": 0.5354896675651393,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "soccer_efl_champ": {
@@ -1283,10 +1371,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -0.21199664210838853,
-     "margin": 0.08671976940411064,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.7354638395960412,
+     "margin": 0.2730158148550854,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1335,16 +1423,16 @@
   "unibet": {
    "bands": {
     "long (2.5+)": {
-     "ev": -5.311468697119947,
-     "outs": 73
+     "ev": -6.115195215336334,
+     "outs": 83
     },
     "mid (1.5-2.5)": {
-     "ev": -3.2647874177177654,
-     "outs": 60
+     "ev": -3.4689246759638364,
+     "outs": 64
     },
     "short (<1.5)": {
-     "ev": -1.4775462305842584,
-     "outs": 28
+     "ev": -1.7183677590558597,
+     "outs": 34
     }
    },
    "sports": {
@@ -1355,6 +1443,14 @@
      "mkts": 18,
      "outs": 36,
      "pos": 4
+    },
+    "americanfootball_nfl": {
+     "best": 1,
+     "ev": -0.6748908701281036,
+     "margin": 0.30169609697337707,
+     "mkts": 6,
+     "outs": 12,
+     "pos": 0
     },
     "basketball_nba": {
      "best": 1,
@@ -1374,10 +1470,10 @@
     },
     "cricket_international_t20": {
      "best": 0,
-     "ev": -0.6909488370473673,
-     "margin": 0.373461012311902,
-     "mkts": 7,
-     "outs": 14,
+     "ev": -0.7923200045708749,
+     "margin": 0.42681258549931655,
+     "mkts": 8,
+     "outs": 16,
      "pos": 0
     },
     "soccer_efl_champ": {
@@ -1398,10 +1494,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -0.2072321163168528,
-     "margin": 0.08387530473236193,
-     "mkts": 1,
-     "outs": 3,
+     "ev": -0.6796553835992997,
+     "margin": 0.248445104618082,
+     "mkts": 3,
+     "outs": 9,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1450,19 +1546,20 @@
  },
  "ref_markets": {
   "americanfootball_ncaaf": 18,
+  "americanfootball_nfl": 6,
   "basketball_nba": 16,
   "basketball_ncaab": 5,
-  "boxing_boxing": 21,
-  "cricket_international_t20": 7,
+  "boxing_boxing": 24,
+  "cricket_international_t20": 8,
   "icehockey_nhl": 14,
   "soccer_efl_champ": 2,
   "soccer_epl": 6,
-  "soccer_france_ligue_one": 1,
+  "soccer_france_ligue_one": 3,
   "soccer_germany_bundesliga": 1,
   "soccer_italy_serie_a": 3,
   "soccer_netherlands_eredivisie": 4,
   "soccer_spain_la_liga": 3,
   "soccer_usa_mls": 3
  },
- "runs": 14
+ "runs": 15
 }

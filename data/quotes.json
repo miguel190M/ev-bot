@@ -1,4 +1,627 @@
 {
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Atlanta Falcons",
+    "books": {
+     "betfair_ex_au": {
+      "Atlanta Falcons": 3.8,
+      "Minnesota Vikings": 1.35
+     },
+     "pinnacle": {
+      "Atlanta Falcons": 3.55,
+      "Minnesota Vikings": 1.33
+     },
+     "playup": {
+      "Atlanta Falcons": 3.5,
+      "Minnesota Vikings": 1.3
+     },
+     "sportsbet": {
+      "Atlanta Falcons": 3.66,
+      "Minnesota Vikings": 1.29
+     }
+    },
+    "home": "Minnesota Vikings",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Atlanta Falcons",
+        7.0,
+        1.85
+       ],
+       [
+        "Minnesota Vikings",
+        -7.0,
+        2.04
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        41.5,
+        1.93
+       ],
+       [
+        "Under",
+        41.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Atlanta Falcons",
+        6.5,
+        1.94
+       ],
+       [
+        "Minnesota Vikings",
+        -6.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        41.5,
+        1.87
+       ],
+       [
+        "Under",
+        41.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Atlanta Falcons",
+        6.5,
+        1.98
+       ],
+       [
+        "Minnesota Vikings",
+        -6.5,
+        1.83
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        41.5,
+        1.9
+       ],
+       [
+        "Under",
+        41.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "Baltimore Ravens",
+    "books": {
+     "betfair_ex_au": {
+      "Baltimore Ravens": 3.7,
+      "Houston Texans": 1.36
+     },
+     "pinnacle": {
+      "Baltimore Ravens": 3.49,
+      "Houston Texans": 1.34
+     },
+     "playup": {
+      "Baltimore Ravens": 3.4,
+      "Houston Texans": 1.3
+     },
+     "sportsbet": {
+      "Baltimore Ravens": 3.43,
+      "Houston Texans": 1.32
+     }
+    },
+    "home": "Houston Texans",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Baltimore Ravens",
+        6.5,
+        1.95
+       ],
+       [
+        "Houston Texans",
+        -6.5,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        47.5,
+        1.94
+       ],
+       [
+        "Under",
+        47.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Baltimore Ravens",
+        6.5,
+        1.94
+       ],
+       [
+        "Houston Texans",
+        -6.5,
+        1.86
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        47.5,
+        1.92
+       ],
+       [
+        "Under",
+        47.5,
+        1.83
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Baltimore Ravens",
+        6.5,
+        1.9
+       ],
+       [
+        "Houston Texans",
+        -6.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        47.5,
+        1.95
+       ],
+       [
+        "Under",
+        47.5,
+        1.86
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "New Orleans Saints",
+    "books": {
+     "betfair_ex_au": {
+      "Cincinnati Bengals": 1.2,
+      "New Orleans Saints": 5.7
+     },
+     "pinnacle": {
+      "Cincinnati Bengals": 1.18,
+      "New Orleans Saints": 5.17
+     },
+     "playup": {
+      "Cincinnati Bengals": 1.16,
+      "New Orleans Saints": 5.25
+     },
+     "sportsbet": {
+      "Cincinnati Bengals": 1.16,
+      "New Orleans Saints": 5.3
+     }
+    },
+    "home": "Cincinnati Bengals",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Cincinnati Bengals",
+        -10.5,
+        2.16
+       ],
+       [
+        "New Orleans Saints",
+        10.5,
+        1.76
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        48.0,
+        1.95
+       ],
+       [
+        "Under",
+        48.0,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Cincinnati Bengals",
+        -9.5,
+        1.86
+       ],
+       [
+        "New Orleans Saints",
+        9.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        48.5,
+        1.9
+       ],
+       [
+        "Under",
+        48.5,
+        1.87
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Cincinnati Bengals",
+        -9.5,
+        1.86
+       ],
+       [
+        "New Orleans Saints",
+        9.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        48.5,
+        1.91
+       ],
+       [
+        "Under",
+        48.5,
+        1.89
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "New York Giants",
+    "books": {
+     "betfair_ex_au": {
+      "Indianapolis Colts": 3.3,
+      "New York Giants": 1.42
+     },
+     "pinnacle": {
+      "Indianapolis Colts": 3.2,
+      "New York Giants": 1.39
+     },
+     "playup": {
+      "Indianapolis Colts": 3.1,
+      "New York Giants": 1.36
+     },
+     "sportsbet": {
+      "Indianapolis Colts": 3.06,
+      "New York Giants": 1.38
+     }
+    },
+    "home": "Indianapolis Colts",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Indianapolis Colts",
+        5.5,
+        1.89
+       ],
+       [
+        "New York Giants",
+        -5.5,
+        2.0
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        42.0,
+        1.96
+       ],
+       [
+        "Under",
+        42.0,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Indianapolis Colts",
+        5.5,
+        1.86
+       ],
+       [
+        "New York Giants",
+        -5.5,
+        1.91
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        41.5,
+        1.9
+       ],
+       [
+        "Under",
+        41.5,
+        1.87
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Indianapolis Colts",
+        5.5,
+        1.86
+       ],
+       [
+        "New York Giants",
+        -5.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        42.5,
+        2.0
+       ],
+       [
+        "Under",
+        42.5,
+        1.81
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "Tennessee Titans",
+    "books": {
+     "betfair_ex_au": {
+      "Jacksonville Jaguars": 1.13,
+      "Tennessee Titans": 8.0
+     },
+     "pinnacle": {
+      "Jacksonville Jaguars": 1.11,
+      "Tennessee Titans": 7.52
+     },
+     "playup": {
+      "Jacksonville Jaguars": 1.08,
+      "Tennessee Titans": 7.5
+     },
+     "sportsbet": {
+      "Jacksonville Jaguars": 1.09,
+      "Tennessee Titans": 7.5
+     }
+    },
+    "home": "Jacksonville Jaguars",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Jacksonville Jaguars",
+        -14.5,
+        2.15
+       ],
+       [
+        "Tennessee Titans",
+        14.5,
+        1.77
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        48.5,
+        1.99
+       ],
+       [
+        "Under",
+        48.5,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Jacksonville Jaguars",
+        -13.5,
+        1.87
+       ],
+       [
+        "Tennessee Titans",
+        13.5,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        48.5,
+        1.9
+       ],
+       [
+        "Under",
+        48.5,
+        1.87
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Jacksonville Jaguars",
+        -13.5,
+        1.85
+       ],
+       [
+        "Tennessee Titans",
+        13.5,
+        1.96
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        48.5,
+        1.95
+       ],
+       [
+        "Under",
+        48.5,
+        1.86
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "New York Jets",
+    "books": {
+     "betfair_ex_au": {
+      "Miami Dolphins": 3.35,
+      "New York Jets": 1.42
+     },
+     "pinnacle": {
+      "Miami Dolphins": 3.06,
+      "New York Jets": 1.41
+     },
+     "playup": {
+      "Miami Dolphins": 3.0,
+      "New York Jets": 1.38
+     },
+     "sportsbet": {
+      "Miami Dolphins": 3.2,
+      "New York Jets": 1.35
+     }
+    },
+    "home": "Miami Dolphins",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Miami Dolphins",
+        5.5,
+        1.98
+       ],
+       [
+        "New York Jets",
+        -5.5,
+        1.91
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        40.0,
+        1.93
+       ],
+       [
+        "Under",
+        40.0,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Miami Dolphins",
+        5.5,
+        1.93
+       ],
+       [
+        "New York Jets",
+        -5.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.82
+       ],
+       [
+        "Under",
+        39.5,
+        1.94
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Miami Dolphins",
+        5.5,
+        1.95
+       ],
+       [
+        "New York Jets",
+        -5.5,
+        1.86
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        40.5,
+        1.98
+       ],
+       [
+        "Under",
+        40.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T18:00:00Z"
+   }
+  ],
+  "ts": "2026-11-29T06:00:48.469951+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -34,7 +657,7 @@
     "away": "Seigo Yuri Akui",
     "books": {
      "betfair_ex_au": {
-      "David Jimenez": 2.04,
+      "David Jimenez": 2.22,
       "Draw": 18.0,
       "Seigo Yuri Akui": 1.76
      },
@@ -79,8 +702,8 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 2.6,
-      "Riku Masuda": 1.52,
-      "Seiya Tsutsumi": 3.05
+      "Riku Masuda": 1.54,
+      "Seiya Tsutsumi": 2.8
      },
      "pinnacle": {
       "Riku Masuda": 1.44,
@@ -97,7 +720,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-29T05:30:36.659411+00:00"
+  "ts": "2026-11-29T06:00:48.469951+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -105,8 +728,8 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.34,
-      "England": 1.73
+      "Australia": 2.32,
+      "England": 1.75
      },
      "pinnacle": {
       "Australia": 2.17,
@@ -126,7 +749,25 @@
     "start": "2026-11-29T08:15:00Z"
    }
   ],
-  "ts": "2026-11-29T05:30:36.659411+00:00"
+  "ts": "2026-11-29T06:00:48.469951+00:00"
+ },
+ "cricket_test_match": {
+  "events": [
+   {
+    "away": "India",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 1.37,
+      "India": 25.0,
+      "New Zealand": 4.1
+     }
+    },
+    "home": "New Zealand",
+    "lines": {},
+    "start": "2026-11-29T22:00:00Z"
+   }
+  ],
+  "ts": "2026-11-29T06:00:48.469951+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -312,32 +953,60 @@
     "away": "Marseille",
     "books": {
      "betfair_ex_au": {
-      "Auxerre": 3.8,
-      "Draw": 3.9,
-      "Marseille": 2.06
+      "Auxerre": 3.9,
+      "Draw": 3.85,
+      "Marseille": 2.02
      },
      "pinnacle": {
-      "Auxerre": 3.61,
-      "Draw": 3.76,
-      "Marseille": 2.05
+      "Auxerre": 3.81,
+      "Draw": 3.82,
+      "Marseille": 1.97
      },
      "playup": {
-      "Auxerre": 3.4,
-      "Draw": 3.65,
-      "Marseille": 1.95
+      "Auxerre": 3.6,
+      "Draw": 3.6,
+      "Marseille": 1.9
      },
      "sportsbet": {
-      "Auxerre": 3.6,
-      "Draw": 3.75,
-      "Marseille": 1.99
+      "Auxerre": 3.7,
+      "Draw": 3.7,
+      "Marseille": 1.96
      }
     },
     "home": "Auxerre",
     "lines": {},
     "start": "2026-11-29T14:00:00Z"
+   },
+   {
+    "away": "Rennes",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.75,
+      "Rennes": 3.15,
+      "Toulouse": 2.36
+     },
+     "pinnacle": {
+      "Draw": 3.72,
+      "Rennes": 3.07,
+      "Toulouse": 2.29
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Rennes": 3.0,
+      "Toulouse": 2.2
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Rennes": 3.05,
+      "Toulouse": 2.25
+     }
+    },
+    "home": "Toulouse",
+    "lines": {},
+    "start": "2026-11-29T16:15:00Z"
    }
   ],
-  "ts": "2026-11-29T02:00:44.688689+00:00"
+  "ts": "2026-11-29T06:00:48.469951+00:00"
  },
  "soccer_germany_bundesliga": {
   "events": [
