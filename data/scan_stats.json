@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-27T20:30:51.547794+00:00",
-  "markets": 3,
-  "markets_sharp": 0,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.995,
-   "ev_pct": 0.11,
-   "threshold_pct": 1.1,
-   "price": 1.05,
-   "outcome": "Charlie Senior",
-   "book": "SportsBet",
-   "matchup": "James Chereji @ Charlie Senior",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-11-27T21:00:46.765158+00:00",
-  "markets": 4,
-  "markets_sharp": 1,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.995,
-   "ev_pct": 0.11,
-   "threshold_pct": 1.1,
-   "price": 1.05,
-   "outcome": "Charlie Senior",
-   "book": "SportsBet",
-   "matchup": "James Chereji @ Charlie Senior",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-11-27T21:30:40.852125+00:00",
   "markets": 34,
   "markets_sharp": 21,
@@ -1455,6 +1417,25 @@
    "ev_pct": -0.94,
    "threshold_pct": 1.98,
    "price": 1.49,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-29T21:00:50.156982+00:00",
+  "markets": 28,
+  "markets_sharp": 14,
+  "outcomes": 129,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.065,
+   "ev_pct": 0.97,
+   "threshold_pct": 2.04,
+   "price": 1.52,
    "outcome": "Draw",
    "book": "Betfair",
    "matchup": "India @ New Zealand",
