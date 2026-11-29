@@ -1588,7 +1588,7 @@
      "betfair_ex_au": {
       "Draw": 1.41,
       "India": 23.0,
-      "New Zealand": 3.9
+      "New Zealand": 3.85
      }
     },
     "home": "New Zealand",
@@ -1596,7 +1596,7 @@
     "start": "2026-11-29T22:00:00Z"
    }
   ],
-  "ts": "2026-11-29T11:00:50.673824+00:00"
+  "ts": "2026-11-29T12:00:51.627764+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1651,69 +1651,8 @@
   ],
   "ts": "2026-11-29T11:30:39.464804+00:00"
  },
- "soccer_efl_champ": {
-  "events": [
-   {
-    "away": "Cardiff City",
-    "books": {
-     "betfair_ex_au": {
-      "Cardiff City": 3.5,
-      "Draw": 3.9,
-      "Swansea City": 2.16
-     },
-     "pinnacle": {
-      "Cardiff City": 3.33,
-      "Draw": 3.87,
-      "Swansea City": 2.12
-     },
-     "playup": {
-      "Cardiff City": 3.15,
-      "Draw": 3.7,
-      "Swansea City": 2.02
-     },
-     "sportsbet": {
-      "Cardiff City": 3.35,
-      "Draw": 3.7,
-      "Swansea City": 2.1
-     }
-    },
-    "home": "Swansea City",
-    "lines": {},
-    "start": "2026-11-29T12:00:00Z"
-   }
-  ],
-  "ts": "2026-11-29T11:00:50.673824+00:00"
- },
  "soccer_epl": {
   "events": [
-   {
-    "away": "Liverpool",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.2,
-      "Everton": 4.9,
-      "Liverpool": 1.77
-     },
-     "pinnacle": {
-      "Draw": 3.99,
-      "Everton": 4.85,
-      "Liverpool": 1.75
-     },
-     "playup": {
-      "Draw": 3.75,
-      "Everton": 4.5,
-      "Liverpool": 1.72
-     },
-     "sportsbet": {
-      "Draw": 3.9,
-      "Everton": 4.6,
-      "Liverpool": 1.72
-     }
-    },
-    "home": "Everton",
-    "lines": {},
-    "start": "2026-11-29T12:00:00Z"
-   },
    {
     "away": "Bournemouth",
     "books": {
@@ -2247,23 +2186,23 @@
     "away": "CA Osasuna",
     "books": {
      "betfair_ex_au": {
-      "CA Osasuna": 3.9,
-      "Draw": 3.25,
-      "Valencia": 2.28
-     },
-     "pinnacle": {
-      "CA Osasuna": 3.71,
-      "Draw": 3.24,
+      "CA Osasuna": 4.0,
+      "Draw": 3.2,
       "Valencia": 2.24
      },
+     "pinnacle": {
+      "CA Osasuna": 3.82,
+      "Draw": 3.17,
+      "Valencia": 2.23
+     },
      "playup": {
-      "CA Osasuna": 3.4,
+      "CA Osasuna": 3.55,
       "Draw": 3.1,
-      "Valencia": 2.15
+      "Valencia": 2.1
      },
      "sportsbet": {
-      "CA Osasuna": 3.75,
-      "Draw": 3.1,
+      "CA Osasuna": 3.8,
+      "Draw": 3.05,
       "Valencia": 2.15
      }
     },
@@ -2275,24 +2214,24 @@
     "away": "Barcelona",
     "books": {
      "betfair_ex_au": {
-      "Barcelona": 1.24,
-      "Deportivo La Coru\u00f1a": 13.5,
-      "Draw": 7.8
+      "Barcelona": 1.26,
+      "Deportivo La Coru\u00f1a": 12.5,
+      "Draw": 7.6
      },
      "pinnacle": {
-      "Barcelona": 1.24,
-      "Deportivo La Coru\u00f1a": 11.12,
-      "Draw": 7.36
+      "Barcelona": 1.26,
+      "Deportivo La Coru\u00f1a": 10.27,
+      "Draw": 7.09
      },
      "playup": {
-      "Barcelona": 1.2,
-      "Deportivo La Coru\u00f1a": 11.0,
+      "Barcelona": 1.22,
+      "Deportivo La Coru\u00f1a": 9.5,
       "Draw": 6.5
      },
      "sportsbet": {
-      "Barcelona": 1.19,
-      "Deportivo La Coru\u00f1a": 12.0,
-      "Draw": 7.5
+      "Barcelona": 1.22,
+      "Deportivo La Coru\u00f1a": 10.5,
+      "Draw": 7.0
      }
     },
     "home": "Deportivo La Coru\u00f1a",
@@ -2303,19 +2242,19 @@
     "away": "Villarreal",
     "books": {
      "betfair_ex_au": {
-      "Celta Vigo": 2.76,
+      "Celta Vigo": 2.82,
       "Draw": 3.55,
-      "Villarreal": 2.74
+      "Villarreal": 2.7
      },
      "pinnacle": {
-      "Celta Vigo": 2.71,
+      "Celta Vigo": 2.75,
       "Draw": 3.52,
-      "Villarreal": 2.69
+      "Villarreal": 2.65
      },
      "playup": {
-      "Celta Vigo": 2.55,
+      "Celta Vigo": 2.6,
       "Draw": 3.35,
-      "Villarreal": 2.55
+      "Villarreal": 2.5
      },
      "sportsbet": {
       "Celta Vigo": 2.65,
@@ -2332,11 +2271,11 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.75,
-      "Real Sociedad": 2.16,
+      "Real Sociedad": 2.18,
       "Sevilla": 3.55
      },
      "pinnacle": {
-      "Draw": 3.64,
+      "Draw": 3.65,
       "Real Sociedad": 2.17,
       "Sevilla": 3.46
      },
@@ -2356,6 +2295,6 @@
     "start": "2026-11-29T20:00:00Z"
    }
   ],
-  "ts": "2026-11-29T10:00:46.236162+00:00"
+  "ts": "2026-11-29T12:00:51.627764+00:00"
  }
 }

@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-27T12:00:48.809517+00:00",
-  "markets": 11,
-  "markets_sharp": 9,
-  "outcomes": 68,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 10.708,
-   "ev_pct": 12.25,
-   "threshold_pct": 1.54,
-   "price": 1.54,
-   "outcome": "Slawa Spomer",
-   "book": "SportsBet",
-   "matchup": "Eddy Colmenares @ Slawa Spomer",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-27T12:30:40.526024+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1422,6 +1403,25 @@
    "matchup": "Minnesota Wild @ Chicago Blackhawks",
    "sport_key": "icehockey_nhl",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-29T12:00:51.629675+00:00",
+  "markets": 5,
+  "markets_sharp": 4,
+  "outcomes": 39,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.042,
+   "ev_pct": -0.22,
+   "threshold_pct": 1.82,
+   "price": 1.41,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]
