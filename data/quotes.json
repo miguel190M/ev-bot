@@ -622,6 +622,114 @@
   ],
   "ts": "2026-11-29T06:00:48.469951+00:00"
  },
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Miami Heat",
+    "books": {
+     "betfair_ex_au": {
+      "Cleveland Cavaliers": 2.0,
+      "Miami Heat": 1.94
+     },
+     "pinnacle": {
+      "Cleveland Cavaliers": 1.99,
+      "Miami Heat": 1.9
+     },
+     "playup": {
+      "Cleveland Cavaliers": 1.95,
+      "Miami Heat": 1.87
+     },
+     "sportsbet": {
+      "Cleveland Cavaliers": 1.96,
+      "Miami Heat": 1.88
+     }
+    },
+    "home": "Cleveland Cavaliers",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Cleveland Cavaliers",
+        1.0,
+        1.95
+       ],
+       [
+        "Miami Heat",
+        -1.0,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        238.5,
+        1.92
+       ],
+       [
+        "Under",
+        238.5,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Cleveland Cavaliers",
+        1.5,
+        1.85
+       ],
+       [
+        "Miami Heat",
+        -1.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        238.5,
+        1.9
+       ],
+       [
+        "Under",
+        238.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Cleveland Cavaliers",
+        1.5,
+        1.84
+       ],
+       [
+        "Miami Heat",
+        -1.5,
+        1.96
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        238.5,
+        1.9
+       ],
+       [
+        "Under",
+        238.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-29T20:40:00Z"
+   }
+  ],
+  "ts": "2026-11-29T09:00:50.081419+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -647,40 +755,534 @@
     "home": "Niagara Purple Eagles",
     "lines": {},
     "start": "2026-11-29T17:00:00Z"
+   },
+   {
+    "away": "Dartmouth Big Green",
+    "books": {
+     "pinnacle": {
+      "Appalachian St Mountaineers": 1.19,
+      "Dartmouth Big Green": 5.03
+     },
+     "sportsbet": {
+      "Appalachian St Mountaineers": 1.17,
+      "Dartmouth Big Green": 4.6
+     }
+    },
+    "home": "Appalachian St Mountaineers",
+    "lines": {},
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "Memphis Tigers",
+    "books": {
+     "betfair_ex_au": {
+      "Dayton Flyers": 3.7,
+      "Memphis Tigers": 1.34
+     },
+     "pinnacle": {
+      "Dayton Flyers": 3.38,
+      "Memphis Tigers": 1.35
+     },
+     "sportsbet": {
+      "Dayton Flyers": 3.13,
+      "Memphis Tigers": 1.33
+     }
+    },
+    "home": "Dayton Flyers",
+    "lines": {},
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "Loyola (Chi) Ramblers",
+    "books": {
+     "pinnacle": {
+      "Loyola (Chi) Ramblers": 1.85,
+      "Massachusetts Minutemen": 2.0
+     },
+     "sportsbet": {
+      "Loyola (Chi) Ramblers": 1.8,
+      "Massachusetts Minutemen": 1.93
+     }
+    },
+    "home": "Massachusetts Minutemen",
+    "lines": {},
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "Radford Highlanders",
+    "books": {
+     "sportsbet": {
+      "Radford Highlanders": 1.89,
+      "UMass Lowell River Hawks": 1.84
+     }
+    },
+    "home": "UMass Lowell River Hawks",
+    "lines": {},
+    "start": "2026-11-29T18:00:00Z"
+   },
+   {
+    "away": "Canisius Golden Griffins",
+    "books": {
+     "sportsbet": {
+      "Canisius Golden Griffins": 34.0,
+      "UIC Flames": 1.0
+     }
+    },
+    "home": "UIC Flames",
+    "lines": {},
+    "start": "2026-11-29T18:30:00Z"
+   },
+   {
+    "away": "Rice Owls",
+    "books": {
+     "pinnacle": {
+      "Arkansas St Red Wolves": 1.36,
+      "Rice Owls": 3.31
+     },
+     "sportsbet": {
+      "Arkansas St Red Wolves": 1.31,
+      "Rice Owls": 3.22
+     }
+    },
+    "home": "Arkansas St Red Wolves",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "Central Connecticut St Blue Devils",
+    "books": {
+     "sportsbet": {
+      "Central Connecticut St Blue Devils": 4.0,
+      "Fairfield Stags": 1.22
+     }
+    },
+    "home": "Fairfield Stags",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "Howard Bison",
+    "books": {
+     "sportsbet": {
+      "Charleston Cougars": 1.22,
+      "Howard Bison": 3.98
+     }
+    },
+    "home": "Charleston Cougars",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "Davidson Wildcats",
+    "books": {
+     "pinnacle": {
+      "Davidson Wildcats": 1.78,
+      "Florida Atlantic Owls": 2.1
+     },
+     "sportsbet": {
+      "Davidson Wildcats": 1.65,
+      "Florida Atlantic Owls": 2.15
+     }
+    },
+    "home": "Florida Atlantic Owls",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "North Dakota Fighting Hawks",
+    "books": {
+     "pinnacle": {
+      "Green Bay Phoenix": 1.21,
+      "North Dakota Fighting Hawks": 4.68
+     },
+     "sportsbet": {
+      "Green Bay Phoenix": 1.2,
+      "North Dakota Fighting Hawks": 4.25
+     }
+    },
+    "home": "Green Bay Phoenix",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "New Hampshire Wildcats",
+    "books": {
+     "sportsbet": {
+      "Holy Cross Crusaders": 2.5,
+      "New Hampshire Wildcats": 1.49
+     }
+    },
+    "home": "Holy Cross Crusaders",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "IUPUI Jaguars",
+    "books": {
+     "sportsbet": {
+      "IUPUI Jaguars": 6.5,
+      "Tulsa Golden Hurricane": 1.08
+     }
+    },
+    "home": "Tulsa Golden Hurricane",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "NJIT Highlanders",
+    "books": {
+     "sportsbet": {
+      "NJIT Highlanders": 3.7,
+      "Sacred Heart Pioneers": 1.25
+     }
+    },
+    "home": "Sacred Heart Pioneers",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "Utah State Aggies",
+    "books": {
+     "betfair_ex_au": {
+      "New Mexico Lobos": 2.14,
+      "Utah State Aggies": 1.8
+     },
+     "pinnacle": {
+      "New Mexico Lobos": 2.05,
+      "Utah State Aggies": 1.81
+     },
+     "sportsbet": {
+      "New Mexico Lobos": 1.99,
+      "Utah State Aggies": 1.75
+     }
+    },
+    "home": "New Mexico Lobos",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "Quinnipiac Bobcats",
+    "books": {
+     "pinnacle": {
+      "Quinnipiac Bobcats": 5.14,
+      "Yale Bulldogs": 1.18
+     },
+     "sportsbet": {
+      "Quinnipiac Bobcats": 4.65,
+      "Yale Bulldogs": 1.17
+     }
+    },
+    "home": "Yale Bulldogs",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "West Georgia Wolves",
+    "books": {
+     "sportsbet": {
+      "South Carolina Upstate Spartans": 1.85,
+      "West Georgia Wolves": 1.88
+     }
+    },
+    "home": "South Carolina Upstate Spartans",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "UL Monroe Warhawks",
+    "books": {
+     "pinnacle": {
+      "Tulane Green Wave": 1.17,
+      "UL Monroe Warhawks": 5.52
+     },
+     "sportsbet": {
+      "Tulane Green Wave": 1.14,
+      "UL Monroe Warhawks": 5.2
+     }
+    },
+    "home": "Tulane Green Wave",
+    "lines": {},
+    "start": "2026-11-29T19:00:00Z"
+   },
+   {
+    "away": "Vermont Catamounts",
+    "books": {
+     "sportsbet": {
+      "Hofstra Pride": 1.81,
+      "Vermont Catamounts": 1.92
+     }
+    },
+    "home": "Hofstra Pride",
+    "lines": {},
+    "start": "2026-11-29T19:30:00Z"
+   },
+   {
+    "away": "Le Moyne Dolphins",
+    "books": {
+     "sportsbet": {
+      "Lafayette Leopards": 1.36,
+      "Le Moyne Dolphins": 3.0
+     }
+    },
+    "home": "Lafayette Leopards",
+    "lines": {},
+    "start": "2026-11-29T19:30:00Z"
+   },
+   {
+    "away": "Milwaukee Panthers",
+    "books": {
+     "sportsbet": {
+      "Milwaukee Panthers": 12.0,
+      "Oregon St Beavers": 1.02
+     }
+    },
+    "home": "Oregon St Beavers",
+    "lines": {},
+    "start": "2026-11-29T19:30:00Z"
+   },
+   {
+    "away": "Western Carolina Catamounts",
+    "books": {
+     "pinnacle": {
+      "Charlotte 49ers": 1.12,
+      "Western Carolina Catamounts": 6.7
+     },
+     "sportsbet": {
+      "Charlotte 49ers": 1.11,
+      "Western Carolina Catamounts": 6.0
+     }
+    },
+    "home": "Charlotte 49ers",
+    "lines": {},
+    "start": "2026-11-29T20:00:00Z"
+   },
+   {
+    "away": "Eastern Washington Eagles",
+    "books": {
+     "pinnacle": {
+      "Eastern Washington Eagles": 7.77,
+      "Wyoming Cowboys": 1.1
+     },
+     "sportsbet": {
+      "Eastern Washington Eagles": 6.0,
+      "Wyoming Cowboys": 1.1
+     }
+    },
+    "home": "Wyoming Cowboys",
+    "lines": {},
+    "start": "2026-11-29T20:00:00Z"
+   },
+   {
+    "away": "West Florida Argonauts",
+    "books": {
+     "sportsbet": {
+      "Florida St Seminoles": 1.0,
+      "West Florida Argonauts": 67.0
+     }
+    },
+    "home": "Florida St Seminoles",
+    "lines": {},
+    "start": "2026-11-29T20:00:00Z"
+   },
+   {
+    "away": "Maryland-Eastern Shore Hawks",
+    "books": {
+     "sportsbet": {
+      "Longwood Lancers": 1.06,
+      "Maryland-Eastern Shore Hawks": 7.75
+     }
+    },
+    "home": "Longwood Lancers",
+    "lines": {},
+    "start": "2026-11-29T20:00:00Z"
+   },
+   {
+    "away": "Tennessee St Tigers",
+    "books": {
+     "sportsbet": {
+      "Oklahoma St Cowboys": 1.0,
+      "Tennessee St Tigers": 34.0
+     }
+    },
+    "home": "Oklahoma St Cowboys",
+    "lines": {},
+    "start": "2026-11-29T20:00:00Z"
+   },
+   {
+    "away": "South Florida Bulls",
+    "books": {
+     "betfair_ex_au": {
+      "Saint Louis Billikens": 1.49,
+      "South Florida Bulls": 2.88
+     },
+     "pinnacle": {
+      "Saint Louis Billikens": 1.47,
+      "South Florida Bulls": 2.81
+     },
+     "sportsbet": {
+      "Saint Louis Billikens": 1.42,
+      "South Florida Bulls": 2.72
+     }
+    },
+    "home": "Saint Louis Billikens",
+    "lines": {},
+    "start": "2026-11-29T20:30:00Z"
+   },
+   {
+    "away": "Hampton Pirates",
+    "books": {
+     "sportsbet": {
+      "American Eagles": 1.2,
+      "Hampton Pirates": 4.25
+     }
+    },
+    "home": "American Eagles",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "North Dakota St Bison",
+    "books": {
+     "betfair_ex_au": {
+      "Boise State Broncos": 1.17,
+      "North Dakota St Bison": 6.0
+     },
+     "pinnacle": {
+      "Boise State Broncos": 1.16,
+      "North Dakota St Bison": 5.7
+     },
+     "sportsbet": {
+      "Boise State Broncos": 1.14,
+      "North Dakota St Bison": 5.2
+     }
+    },
+    "home": "Boise State Broncos",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "Iona Gaels",
+    "books": {
+     "sportsbet": {
+      "Bryant Bulldogs": 1.82,
+      "Iona Gaels": 1.91
+     }
+    },
+    "home": "Bryant Bulldogs",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "Morehead St Eagles",
+    "books": {
+     "pinnacle": {
+      "East Tennessee St Buccaneers": 1.1,
+      "Morehead St Eagles": 7.7
+     },
+     "sportsbet": {
+      "East Tennessee St Buccaneers": 1.1,
+      "Morehead St Eagles": 6.0
+     }
+    },
+    "home": "East Tennessee St Buccaneers",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "Grambling St Tigers",
+    "books": {
+     "sportsbet": {
+      "Grambling St Tigers": 3.75,
+      "Southern Miss Golden Eagles": 1.25
+     }
+    },
+    "home": "Southern Miss Golden Eagles",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "Queens University Royals",
+    "books": {
+     "sportsbet": {
+      "Houston Cougars": 1.0,
+      "Queens University Royals": 126.0
+     }
+    },
+    "home": "Houston Cougars",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "William & Mary Tribe",
+    "books": {
+     "pinnacle": {
+      "James Madison Dukes": 1.36,
+      "William & Mary Tribe": 3.32
+     },
+     "sportsbet": {
+      "James Madison Dukes": 1.34,
+      "William & Mary Tribe": 3.07
+     }
+    },
+    "home": "James Madison Dukes",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "Portland Pilots",
+    "books": {
+     "sportsbet": {
+      "Portland Pilots": 10.0,
+      "Stanford Cardinal": 1.03
+     }
+    },
+    "home": "Stanford Cardinal",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "UTSA Roadrunners",
+    "books": {
+     "pinnacle": {
+      "SIU-Edwardsville Cougars": 1.91,
+      "UTSA Roadrunners": 1.94
+     },
+     "sportsbet": {
+      "SIU-Edwardsville Cougars": 1.87,
+      "UTSA Roadrunners": 1.87
+     }
+    },
+    "home": "SIU-Edwardsville Cougars",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
+   },
+   {
+    "away": "Tarleton State Texans",
+    "books": {
+     "sportsbet": {
+      "Tarleton State Texans": 1.33,
+      "Texas Southern Tigers": 3.18
+     }
+    },
+    "home": "Texas Southern Tigers",
+    "lines": {},
+    "start": "2026-11-29T21:00:00Z"
    }
   ],
-  "ts": "2026-11-29T05:00:49.463387+00:00"
+  "ts": "2026-11-29T09:00:50.081419+00:00"
  },
  "boxing_boxing": {
   "events": [
-   {
-    "away": "Seigo Yuri Akui",
-    "books": {
-     "betfair_ex_au": {
-      "David Jimenez": 2.16,
-      "Draw": 18.0,
-      "Seigo Yuri Akui": 1.68
-     },
-     "sportsbet": {
-      "David Jimenez": 2.12,
-      "Draw": 18.0,
-      "Seigo Yuri Akui": 1.83
-     }
-    },
-    "home": "David Jimenez",
-    "lines": {},
-    "start": "2026-11-29T09:00:00Z"
-   },
    {
     "away": "Jassiel Amador",
     "books": {
      "betfair_ex_au": {
       "Draw": 24.0,
-      "Jassiel Amador": 8.6,
+      "Jassiel Amador": 9.4,
       "Kenshiro Teraji": 1.11
      },
      "pinnacle": {
-      "Jassiel Amador": 7.75,
+      "Jassiel Amador": 7.89,
       "Kenshiro Teraji": 1.09
      },
      "sportsbet": {
@@ -697,9 +1299,9 @@
     "away": "Seiya Tsutsumi",
     "books": {
      "betfair_ex_au": {
-      "Draw": 2.6,
+      "Draw": 23.0,
       "Riku Masuda": 1.52,
-      "Seiya Tsutsumi": 2.82
+      "Seiya Tsutsumi": 2.8
      },
      "pinnacle": {
       "Riku Masuda": 1.44,
@@ -716,7 +1318,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-29T08:30:41.714989+00:00"
+  "ts": "2026-11-29T09:00:50.081419+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -724,9 +1326,9 @@
     "away": "India",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.44,
-      "India": 22.0,
-      "New Zealand": 3.75
+      "Draw": 1.41,
+      "India": 23.0,
+      "New Zealand": 3.9
      }
     },
     "home": "New Zealand",
@@ -734,7 +1336,7 @@
     "start": "2026-11-29T22:00:00Z"
    }
   ],
-  "ts": "2026-11-29T08:00:45.734506+00:00"
+  "ts": "2026-11-29T09:00:50.081419+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -771,23 +1373,23 @@
     "away": "Cardiff City",
     "books": {
      "betfair_ex_au": {
-      "Cardiff City": 3.35,
-      "Draw": 3.95,
+      "Cardiff City": 3.45,
+      "Draw": 3.9,
       "Swansea City": 2.18
      },
      "pinnacle": {
-      "Cardiff City": 3.34,
+      "Cardiff City": 3.38,
       "Draw": 3.9,
-      "Swansea City": 2.1
+      "Swansea City": 2.09
      },
      "playup": {
-      "Cardiff City": 3.1,
+      "Cardiff City": 3.2,
       "Draw": 3.65,
-      "Swansea City": 2.05
+      "Swansea City": 2.02
      },
      "sportsbet": {
-      "Cardiff City": 3.2,
-      "Draw": 3.8,
+      "Cardiff City": 3.3,
+      "Draw": 3.7,
       "Swansea City": 2.1
      }
     },
@@ -796,7 +1398,7 @@
     "start": "2026-11-29T12:00:00Z"
    }
   ],
-  "ts": "2026-11-29T08:00:45.734506+00:00"
+  "ts": "2026-11-29T09:00:50.081419+00:00"
  },
  "soccer_epl": {
   "events": [
@@ -806,17 +1408,17 @@
      "betfair_ex_au": {
       "Draw": 4.1,
       "Everton": 5.0,
-      "Liverpool": 1.76
+      "Liverpool": 1.77
      },
      "pinnacle": {
-      "Draw": 4.03,
-      "Everton": 4.85,
-      "Liverpool": 1.73
+      "Draw": 4.0,
+      "Everton": 4.87,
+      "Liverpool": 1.74
      },
      "playup": {
       "Draw": 3.85,
-      "Everton": 4.4,
-      "Liverpool": 1.72
+      "Everton": 4.5,
+      "Liverpool": 1.7
      },
      "sportsbet": {
       "Draw": 3.9,
@@ -834,12 +1436,12 @@
      "betfair_ex_au": {
       "Bournemouth": 2.58,
       "Draw": 3.55,
-      "Fulham": 2.96
+      "Fulham": 2.98
      },
      "pinnacle": {
-      "Bournemouth": 2.52,
-      "Draw": 3.46,
-      "Fulham": 2.91
+      "Bournemouth": 2.54,
+      "Draw": 3.45,
+      "Fulham": 2.93
      },
      "playup": {
       "Bournemouth": 2.45,
@@ -860,14 +1462,14 @@
     "away": "Newcastle United",
     "books": {
      "betfair_ex_au": {
-      "Brighton and Hove Albion": 1.58,
+      "Brighton and Hove Albion": 1.57,
       "Draw": 4.7,
       "Newcastle United": 6.2
      },
      "pinnacle": {
-      "Brighton and Hove Albion": 1.53,
+      "Brighton and Hove Albion": 1.54,
       "Draw": 4.59,
-      "Newcastle United": 6.05
+      "Newcastle United": 6.06
      },
      "playup": {
       "Brighton and Hove Albion": 1.5,
@@ -888,24 +1490,24 @@
     "away": "Hull City",
     "books": {
      "betfair_ex_au": {
-      "Crystal Palace": 2.04,
-      "Draw": 3.75,
-      "Hull City": 4.0
+      "Crystal Palace": 2.02,
+      "Draw": 3.85,
+      "Hull City": 3.95
      },
      "pinnacle": {
-      "Crystal Palace": 1.99,
-      "Draw": 3.65,
-      "Hull City": 3.92
+      "Crystal Palace": 1.98,
+      "Draw": 3.73,
+      "Hull City": 3.95
      },
      "playup": {
-      "Crystal Palace": 1.93,
+      "Crystal Palace": 1.95,
       "Draw": 3.6,
-      "Hull City": 3.65
+      "Hull City": 3.6
      },
      "sportsbet": {
-      "Crystal Palace": 1.97,
+      "Crystal Palace": 1.95,
       "Draw": 3.6,
-      "Hull City": 3.8
+      "Hull City": 3.75
      }
     },
     "home": "Crystal Palace",
@@ -916,24 +1518,24 @@
     "away": "Tottenham Hotspur",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.7,
-      "Sunderland": 4.4,
-      "Tottenham Hotspur": 1.97
+      "Draw": 3.6,
+      "Sunderland": 4.3,
+      "Tottenham Hotspur": 2.0
      },
      "pinnacle": {
-      "Draw": 3.51,
-      "Sunderland": 4.3,
-      "Tottenham Hotspur": 1.94
+      "Draw": 3.46,
+      "Sunderland": 4.27,
+      "Tottenham Hotspur": 1.99
      },
      "playup": {
       "Draw": 3.4,
-      "Sunderland": 4.1,
-      "Tottenham Hotspur": 1.88
+      "Sunderland": 3.85,
+      "Tottenham Hotspur": 1.93
      },
      "sportsbet": {
-      "Draw": 3.5,
+      "Draw": 3.45,
       "Sunderland": 4.2,
-      "Tottenham Hotspur": 1.9
+      "Tottenham Hotspur": 1.93
      }
     },
     "home": "Sunderland",
@@ -944,23 +1546,23 @@
     "away": "Manchester City",
     "books": {
      "betfair_ex_au": {
-      "Arsenal": 2.02,
-      "Draw": 3.95,
-      "Manchester City": 3.85
+      "Arsenal": 2.08,
+      "Draw": 3.9,
+      "Manchester City": 3.8
      },
      "pinnacle": {
-      "Arsenal": 1.99,
-      "Draw": 3.8,
-      "Manchester City": 3.77
+      "Arsenal": 2.04,
+      "Draw": 3.75,
+      "Manchester City": 3.72
      },
      "playup": {
-      "Arsenal": 1.95,
-      "Draw": 3.65,
-      "Manchester City": 3.55
+      "Arsenal": 1.98,
+      "Draw": 3.6,
+      "Manchester City": 3.5
      },
      "sportsbet": {
-      "Arsenal": 1.95,
-      "Draw": 3.75,
+      "Arsenal": 1.97,
+      "Draw": 3.7,
       "Manchester City": 3.6
      }
     },
@@ -969,7 +1571,7 @@
     "start": "2026-11-29T16:30:00Z"
    }
   ],
-  "ts": "2026-11-29T08:00:45.734506+00:00"
+  "ts": "2026-11-29T09:00:50.081419+00:00"
  },
  "soccer_france_ligue_one": {
   "events": [
@@ -1390,23 +1992,23 @@
     "books": {
      "betfair_ex_au": {
       "CA Osasuna": 3.9,
-      "Draw": 3.3,
-      "Valencia": 2.24
+      "Draw": 3.25,
+      "Valencia": 2.26
      },
      "pinnacle": {
-      "CA Osasuna": 3.69,
-      "Draw": 3.24,
-      "Valencia": 2.22
+      "CA Osasuna": 3.74,
+      "Draw": 3.22,
+      "Valencia": 2.24
      },
      "playup": {
-      "CA Osasuna": 3.5,
-      "Draw": 3.1,
+      "CA Osasuna": 3.4,
+      "Draw": 3.15,
       "Valencia": 2.12
      },
      "sportsbet": {
-      "CA Osasuna": 3.8,
-      "Draw": 3.15,
-      "Valencia": 2.12
+      "CA Osasuna": 3.7,
+      "Draw": 3.1,
+      "Valencia": 2.2
      }
     },
     "home": "Valencia",
@@ -1417,18 +2019,18 @@
     "away": "Barcelona",
     "books": {
      "betfair_ex_au": {
-      "Barcelona": 1.23,
-      "Deportivo La Coru\u00f1a": 14.0,
-      "Draw": 8.6
+      "Barcelona": 1.22,
+      "Deportivo La Coru\u00f1a": 14.5,
+      "Draw": 8.4
      },
      "pinnacle": {
-      "Barcelona": 1.2,
-      "Deportivo La Coru\u00f1a": 10.0,
-      "Draw": 7.43
+      "Barcelona": 1.21,
+      "Deportivo La Coru\u00f1a": 12.56,
+      "Draw": 7.86
      },
      "playup": {
-      "Barcelona": 1.19,
-      "Deportivo La Coru\u00f1a": 11.0,
+      "Barcelona": 1.18,
+      "Deportivo La Coru\u00f1a": 12.0,
       "Draw": 7.0
      },
      "sportsbet": {
@@ -1440,8 +2042,64 @@
     "home": "Deportivo La Coru\u00f1a",
     "lines": {},
     "start": "2026-11-29T15:15:00Z"
+   },
+   {
+    "away": "Villarreal",
+    "books": {
+     "betfair_ex_au": {
+      "Celta Vigo": 2.78,
+      "Draw": 3.55,
+      "Villarreal": 2.72
+     },
+     "pinnacle": {
+      "Celta Vigo": 2.69,
+      "Draw": 3.52,
+      "Villarreal": 2.71
+     },
+     "playup": {
+      "Celta Vigo": 2.55,
+      "Draw": 3.35,
+      "Villarreal": 2.55
+     },
+     "sportsbet": {
+      "Celta Vigo": 2.65,
+      "Draw": 3.4,
+      "Villarreal": 2.6
+     }
+    },
+    "home": "Celta Vigo",
+    "lines": {},
+    "start": "2026-11-29T17:30:00Z"
+   },
+   {
+    "away": "Sevilla",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.8,
+      "Real Sociedad": 2.16,
+      "Sevilla": 3.6
+     },
+     "pinnacle": {
+      "Draw": 3.71,
+      "Real Sociedad": 2.12,
+      "Sevilla": 3.51
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Real Sociedad": 2.08,
+      "Sevilla": 3.25
+     },
+     "sportsbet": {
+      "Draw": 3.6,
+      "Real Sociedad": 2.08,
+      "Sevilla": 3.4
+     }
+    },
+    "home": "Real Sociedad",
+    "lines": {},
+    "start": "2026-11-29T20:00:00Z"
    }
   ],
-  "ts": "2026-11-29T05:00:49.463387+00:00"
+  "ts": "2026-11-29T09:00:50.081419+00:00"
  }
 }
