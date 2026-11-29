@@ -657,18 +657,14 @@
     "away": "Seigo Yuri Akui",
     "books": {
      "betfair_ex_au": {
-      "David Jimenez": 2.34,
+      "David Jimenez": 2.16,
       "Draw": 18.0,
-      "Seigo Yuri Akui": 1.76
-     },
-     "pinnacle": {
-      "David Jimenez": 2.05,
-      "Seigo Yuri Akui": 1.8
+      "Seigo Yuri Akui": 1.68
      },
      "sportsbet": {
-      "David Jimenez": 2.25,
+      "David Jimenez": 2.12,
       "Draw": 18.0,
-      "Seigo Yuri Akui": 1.75
+      "Seigo Yuri Akui": 1.83
      }
     },
     "home": "David Jimenez",
@@ -680,8 +676,8 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 24.0,
-      "Jassiel Amador": 7.6,
-      "Kenshiro Teraji": 1.13
+      "Jassiel Amador": 8.6,
+      "Kenshiro Teraji": 1.11
      },
      "pinnacle": {
       "Jassiel Amador": 7.75,
@@ -702,12 +698,12 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 2.6,
-      "Riku Masuda": 1.53,
+      "Riku Masuda": 1.52,
       "Seiya Tsutsumi": 2.82
      },
      "pinnacle": {
-      "Riku Masuda": 1.43,
-      "Seiya Tsutsumi": 2.89
+      "Riku Masuda": 1.44,
+      "Seiya Tsutsumi": 2.88
      },
      "sportsbet": {
       "Draw": 15.0,
@@ -720,36 +716,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-29T08:00:45.734506+00:00"
- },
- "cricket_international_t20": {
-  "events": [
-   {
-    "away": "England",
-    "books": {
-     "betfair_ex_au": {
-      "Australia": 2.2,
-      "England": 1.82
-     },
-     "pinnacle": {
-      "Australia": 2.17,
-      "England": 1.73
-     },
-     "playup": {
-      "Australia": 2.08,
-      "England": 1.75
-     },
-     "sportsbet": {
-      "Australia": 2.15,
-      "England": 1.68
-     }
-    },
-    "home": "Australia",
-    "lines": {},
-    "start": "2026-11-29T08:15:00Z"
-   }
-  ],
-  "ts": "2026-11-29T08:00:45.734506+00:00"
+  "ts": "2026-11-29T08:30:41.714989+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1160,14 +1127,14 @@
     "away": "Fiorentina",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.55,
+      "Draw": 3.5,
       "Fiorentina": 2.28,
-      "Udinese": 3.5
+      "Udinese": 3.55
      },
      "pinnacle": {
-      "Draw": 3.46,
-      "Fiorentina": 2.2,
-      "Udinese": 3.48
+      "Draw": 3.49,
+      "Fiorentina": 2.21,
+      "Udinese": 3.49
      },
      "playup": {
       "Draw": 3.25,
@@ -1189,13 +1156,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.3,
-      "Napoli": 1.77,
+      "Napoli": 1.78,
       "Sassuolo": 4.7
      },
      "pinnacle": {
-      "Draw": 4.09,
+      "Draw": 4.17,
       "Napoli": 1.77,
-      "Sassuolo": 4.47
+      "Sassuolo": 4.46
      },
      "playup": {
       "Draw": 3.85,
@@ -1218,12 +1185,12 @@
      "betfair_ex_au": {
       "AS Roma": 1.22,
       "Draw": 8.2,
-      "Monza": 15.0
+      "Monza": 15.5
      },
      "pinnacle": {
-      "AS Roma": 1.2,
-      "Draw": 7.68,
-      "Monza": 12.71
+      "AS Roma": 1.21,
+      "Draw": 7.79,
+      "Monza": 12.99
      },
      "playup": {
       "AS Roma": 1.18,
@@ -1239,9 +1206,37 @@
     "home": "AS Roma",
     "lines": {},
     "start": "2026-11-29T17:00:00Z"
+   },
+   {
+    "away": "Juventus",
+    "books": {
+     "betfair_ex_au": {
+      "Como": 2.0,
+      "Draw": 3.6,
+      "Juventus": 4.3
+     },
+     "pinnacle": {
+      "Como": 1.96,
+      "Draw": 3.59,
+      "Juventus": 4.22
+     },
+     "playup": {
+      "Como": 1.92,
+      "Draw": 3.4,
+      "Juventus": 3.75
+     },
+     "sportsbet": {
+      "Como": 1.95,
+      "Draw": 3.45,
+      "Juventus": 4.1
+     }
+    },
+    "home": "Como",
+    "lines": {},
+    "start": "2026-11-29T19:45:00Z"
    }
   ],
-  "ts": "2026-11-29T07:30:38.713731+00:00"
+  "ts": "2026-11-29T08:30:41.714989+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
@@ -1251,12 +1246,12 @@
      "betfair_ex_au": {
       "ADO Den Haag": 2.94,
       "Draw": 3.85,
-      "FC Utrecht": 2.44
+      "FC Utrecht": 2.46
      },
      "pinnacle": {
       "ADO Den Haag": 2.84,
-      "Draw": 3.83,
-      "FC Utrecht": 2.39
+      "Draw": 3.82,
+      "FC Utrecht": 2.4
      },
      "playup": {
       "ADO Den Haag": 2.75,
@@ -1277,19 +1272,19 @@
     "away": "Ajax",
     "books": {
      "betfair_ex_au": {
-      "Ajax": 3.0,
+      "Ajax": 3.05,
       "Draw": 4.2,
-      "Feyenoord": 2.28
+      "Feyenoord": 2.26
      },
      "pinnacle": {
-      "Ajax": 2.93,
-      "Draw": 4.1,
-      "Feyenoord": 2.24
+      "Ajax": 3.02,
+      "Draw": 4.08,
+      "Feyenoord": 2.2
      },
      "playup": {
-      "Ajax": 2.85,
+      "Ajax": 2.9,
       "Draw": 3.75,
-      "Feyenoord": 2.15
+      "Feyenoord": 2.12
      },
      "sportsbet": {
       "Ajax": 2.85,
@@ -1306,18 +1301,18 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.0,
-      "Fortuna Sittard": 3.95,
-      "Heerenveen": 1.96
+      "Fortuna Sittard": 4.0,
+      "Heerenveen": 1.95
      },
      "pinnacle": {
-      "Draw": 3.96,
-      "Fortuna Sittard": 3.78,
-      "Heerenveen": 1.94
+      "Draw": 4.02,
+      "Fortuna Sittard": 3.89,
+      "Heerenveen": 1.9
      },
      "playup": {
       "Draw": 3.7,
-      "Fortuna Sittard": 3.5,
-      "Heerenveen": 1.9
+      "Fortuna Sittard": 3.6,
+      "Heerenveen": 1.87
      },
      "sportsbet": {
       "Draw": 3.8,
@@ -1339,7 +1334,7 @@
      },
      "pinnacle": {
       "AZ Alkmaar": 1.53,
-      "Draw": 4.85,
+      "Draw": 4.86,
       "FC Zwolle": 5.75
      },
      "playup": {
@@ -1348,9 +1343,9 @@
       "FC Zwolle": 5.5
      },
      "sportsbet": {
-      "AZ Alkmaar": 1.55,
+      "AZ Alkmaar": 1.48,
       "Draw": 4.5,
-      "FC Zwolle": 5.0
+      "FC Zwolle": 5.9
      }
     },
     "home": "FC Zwolle",
@@ -1361,24 +1356,24 @@
     "away": "FC Twente Enschede",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.5,
-      "FC Twente Enschede": 1.73,
-      "NEC Nijmegen": 4.6
+      "Draw": 4.4,
+      "FC Twente Enschede": 1.85,
+      "NEC Nijmegen": 4.1
      },
      "pinnacle": {
-      "Draw": 4.55,
-      "FC Twente Enschede": 1.7,
-      "NEC Nijmegen": 4.41
+      "Draw": 4.16,
+      "FC Twente Enschede": 1.78,
+      "NEC Nijmegen": 3.88
      },
      "playup": {
-      "Draw": 4.2,
-      "FC Twente Enschede": 1.65,
-      "NEC Nijmegen": 4.2
+      "Draw": 4.0,
+      "FC Twente Enschede": 1.75,
+      "NEC Nijmegen": 3.85
      },
      "sportsbet": {
-      "Draw": 4.25,
-      "FC Twente Enschede": 1.65,
-      "NEC Nijmegen": 4.4
+      "Draw": 4.2,
+      "FC Twente Enschede": 1.77,
+      "NEC Nijmegen": 3.9
      }
     },
     "home": "NEC Nijmegen",
@@ -1386,7 +1381,7 @@
     "start": "2026-11-29T19:00:00Z"
    }
   ],
-  "ts": "2026-11-29T07:30:38.713731+00:00"
+  "ts": "2026-11-29T08:30:41.714989+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
