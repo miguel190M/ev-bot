@@ -1604,16 +1604,16 @@
     "away": "Minnesota Wild",
     "books": {
      "betfair_ex_au": {
-      "Chicago Blackhawks": 3.2,
-      "Minnesota Wild": 1.42
+      "Chicago Blackhawks": 3.3,
+      "Minnesota Wild": 1.41
      },
      "pinnacle": {
       "Chicago Blackhawks": 3.27,
       "Minnesota Wild": 1.39
      },
      "playup": {
-      "Chicago Blackhawks": 2.9,
-      "Minnesota Wild": 1.42
+      "Chicago Blackhawks": 3.0,
+      "Minnesota Wild": 1.4
      },
      "sportsbet": {
       "Chicago Blackhawks": 3.02,
@@ -1623,9 +1623,33 @@
     "home": "Chicago Blackhawks",
     "lines": {},
     "start": "2026-11-29T19:10:00Z"
+   },
+   {
+    "away": "Vancouver Canucks",
+    "books": {
+     "betfair_ex_au": {
+      "Boston Bruins": 1.35,
+      "Vancouver Canucks": 3.7
+     },
+     "pinnacle": {
+      "Boston Bruins": 1.33,
+      "Vancouver Canucks": 3.62
+     },
+     "playup": {
+      "Boston Bruins": 1.33,
+      "Vancouver Canucks": 3.3
+     },
+     "sportsbet": {
+      "Boston Bruins": 1.33,
+      "Vancouver Canucks": 3.35
+     }
+    },
+    "home": "Boston Bruins",
+    "lines": {},
+    "start": "2026-11-29T22:00:00Z"
    }
   ],
-  "ts": "2026-11-29T07:30:38.713731+00:00"
+  "ts": "2026-11-29T11:30:39.464804+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1928,13 +1952,13 @@
     "away": "RB Leipzig",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.8,
-      "RB Leipzig": 2.66,
-      "SC Freiburg": 2.74
+      "Draw": 3.85,
+      "RB Leipzig": 2.68,
+      "SC Freiburg": 2.72
      },
      "pinnacle": {
       "Draw": 3.76,
-      "RB Leipzig": 2.62,
+      "RB Leipzig": 2.63,
       "SC Freiburg": 2.65
      },
      "playup": {
@@ -1956,24 +1980,24 @@
     "away": "Augsburg",
     "books": {
      "betfair_ex_au": {
-      "Augsburg": 4.0,
+      "Augsburg": 3.95,
       "Draw": 4.6,
-      "TSG Hoffenheim": 1.86
+      "TSG Hoffenheim": 1.88
      },
      "pinnacle": {
-      "Augsburg": 3.77,
-      "Draw": 4.62,
-      "TSG Hoffenheim": 1.83
+      "Augsburg": 3.7,
+      "Draw": 4.61,
+      "TSG Hoffenheim": 1.85
      },
      "playup": {
-      "Augsburg": 3.55,
-      "Draw": 4.25,
+      "Augsburg": 3.6,
+      "Draw": 4.2,
       "TSG Hoffenheim": 1.77
      },
      "sportsbet": {
-      "Augsburg": 3.8,
+      "Augsburg": 3.75,
       "Draw": 4.3,
-      "TSG Hoffenheim": 1.8
+      "TSG Hoffenheim": 1.81
      }
     },
     "home": "TSG Hoffenheim",
@@ -1984,19 +2008,19 @@
     "away": "Bayer Leverkusen",
     "books": {
      "betfair_ex_au": {
-      "Bayer Leverkusen": 3.25,
-      "Borussia Dortmund": 2.2,
+      "Bayer Leverkusen": 3.3,
+      "Borussia Dortmund": 2.18,
       "Draw": 4.1
      },
      "pinnacle": {
-      "Bayer Leverkusen": 3.15,
-      "Borussia Dortmund": 2.16,
+      "Bayer Leverkusen": 3.19,
+      "Borussia Dortmund": 2.14,
       "Draw": 4.09
      },
      "playup": {
       "Bayer Leverkusen": 3.0,
-      "Borussia Dortmund": 2.1,
-      "Draw": 3.7
+      "Borussia Dortmund": 2.05,
+      "Draw": 3.85
      },
      "sportsbet": {
       "Bayer Leverkusen": 3.1,
@@ -2009,38 +2033,10 @@
     "start": "2026-11-29T18:30:00Z"
    }
   ],
-  "ts": "2026-11-29T10:30:41.374173+00:00"
+  "ts": "2026-11-29T11:30:39.464804+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
-   {
-    "away": "Fiorentina",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 3.65,
-      "Fiorentina": 2.28,
-      "Udinese": 3.4
-     },
-     "pinnacle": {
-      "Draw": 3.41,
-      "Fiorentina": 2.27,
-      "Udinese": 3.43
-     },
-     "playup": {
-      "Draw": 3.3,
-      "Fiorentina": 2.15,
-      "Udinese": 3.15
-     },
-     "sportsbet": {
-      "Draw": 3.45,
-      "Fiorentina": 2.2,
-      "Udinese": 3.25
-     }
-    },
-    "home": "Udinese",
-    "lines": {},
-    "start": "2026-11-29T11:30:00Z"
-   },
    {
     "away": "Napoli",
     "books": {
@@ -2130,34 +2126,6 @@
  },
  "soccer_netherlands_eredivisie": {
   "events": [
-   {
-    "away": "FC Utrecht",
-    "books": {
-     "betfair_ex_au": {
-      "ADO Den Haag": 2.88,
-      "Draw": 4.0,
-      "FC Utrecht": 2.4
-     },
-     "pinnacle": {
-      "ADO Den Haag": 2.84,
-      "Draw": 3.88,
-      "FC Utrecht": 2.37
-     },
-     "playup": {
-      "ADO Den Haag": 2.75,
-      "Draw": 3.6,
-      "FC Utrecht": 2.28
-     },
-     "sportsbet": {
-      "ADO Den Haag": 2.75,
-      "Draw": 3.75,
-      "FC Utrecht": 2.25
-     }
-    },
-    "home": "ADO Den Haag",
-    "lines": {},
-    "start": "2026-11-29T11:15:00Z"
-   },
    {
     "away": "Ajax",
     "books": {

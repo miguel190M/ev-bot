@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-27T11:00:54.379554+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 10.708,
-   "ev_pct": 12.25,
-   "threshold_pct": 1.54,
-   "price": 1.54,
-   "outcome": "Slawa Spomer",
-   "book": "SportsBet",
-   "matchup": "Eddy Colmenares @ Slawa Spomer",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-27T11:30:36.303086+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.616,
-   "ev_pct": -0.95,
-   "threshold_pct": 1.67,
-   "price": 1.67,
-   "outcome": "Werder Bremen",
-   "book": "SportsBet",
-   "matchup": "Borussia Monchengladbach @ Werder Bremen",
-   "sport_key": "soccer_germany_bundesliga",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-27T12:00:48.809517+00:00",
   "markets": 11,
   "markets_sharp": 9,
@@ -1441,6 +1403,25 @@
    "matchup": "India @ New Zealand",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-29T11:30:39.466981+00:00",
+  "markets": 5,
+  "markets_sharp": 5,
+  "outcomes": 39,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.547,
+   "ev_pct": -1.05,
+   "threshold_pct": 1.5,
+   "price": 1.4,
+   "outcome": "Minnesota Wild",
+   "book": "NextBet",
+   "matchup": "Minnesota Wild @ Chicago Blackhawks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "pinnacle"
   }
  }
 ]
