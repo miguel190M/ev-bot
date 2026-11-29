@@ -422,20 +422,20 @@
     "away": "Miami Heat",
     "books": {
      "betfair_ex_au": {
-      "Cleveland Cavaliers": 1.94,
-      "Miami Heat": 2.02
+      "Cleveland Cavaliers": 1.96,
+      "Miami Heat": 2.04
      },
      "pinnacle": {
       "Cleveland Cavaliers": 1.92,
       "Miami Heat": 2.01
      },
      "playup": {
-      "Cleveland Cavaliers": 1.85,
+      "Cleveland Cavaliers": 1.86,
       "Miami Heat": 1.95
      },
      "sportsbet": {
-      "Cleveland Cavaliers": 1.9,
-      "Miami Heat": 1.94
+      "Cleveland Cavaliers": 1.89,
+      "Miami Heat": 1.95
      }
     },
     "home": "Cleveland Cavaliers",
@@ -471,12 +471,12 @@
        [
         "Cleveland Cavaliers",
         -1.5,
-        1.92
+        1.95
        ],
        [
         "Miami Heat",
         1.5,
-        1.88
+        1.83
        ]
       ],
       "totals": [
@@ -526,11 +526,11 @@
     "books": {
      "betfair_ex_au": {
       "Boston Celtics": 2.52,
-      "San Antonio Spurs": 1.63
+      "San Antonio Spurs": 1.64
      },
      "pinnacle": {
-      "Boston Celtics": 2.47,
-      "San Antonio Spurs": 1.62
+      "Boston Celtics": 2.52,
+      "San Antonio Spurs": 1.6
      },
      "playup": {
       "Boston Celtics": 2.45,
@@ -548,24 +548,24 @@
        [
         "Boston Celtics",
         4.0,
-        1.89
+        1.92
        ],
        [
         "San Antonio Spurs",
         -4.0,
-        2.02
+        1.99
        ]
       ],
       "totals": [
        [
         "Over",
         216.0,
-        1.95
+        1.97
        ],
        [
         "Under",
         216.0,
-        1.93
+        1.92
        ]
       ]
      },
@@ -628,12 +628,12 @@
     "away": "Los Angeles Lakers",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Lakers": 1.55,
-      "Memphis Grizzlies": 2.8
+      "Los Angeles Lakers": 1.54,
+      "Memphis Grizzlies": 2.82
      },
      "pinnacle": {
-      "Los Angeles Lakers": 1.51,
-      "Memphis Grizzlies": 2.78
+      "Los Angeles Lakers": 1.53,
+      "Memphis Grizzlies": 2.71
      },
      "playup": {
       "Los Angeles Lakers": 1.48,
@@ -651,12 +651,12 @@
        [
         "Los Angeles Lakers",
         -4.5,
-        1.92
+        1.95
        ],
        [
         "Memphis Grizzlies",
         4.5,
-        1.99
+        1.95
        ]
       ],
       "totals": [
@@ -732,7 +732,7 @@
     "books": {
      "betfair_ex_au": {
       "Phoenix Suns": 1.58,
-      "Utah Jazz": 2.7
+      "Utah Jazz": 2.68
      },
      "pinnacle": {
       "Phoenix Suns": 1.56,
@@ -834,8 +834,8 @@
     "away": "Atlanta Hawks",
     "books": {
      "betfair_ex_au": {
-      "Atlanta Hawks": 2.84,
-      "New York Knicks": 1.53
+      "Atlanta Hawks": 2.8,
+      "New York Knicks": 1.54
      },
      "pinnacle": {
       "Atlanta Hawks": 2.73,
@@ -1048,7 +1048,7 @@
       "Orlando Magic": 2.54
      },
      "playup": {
-      "Detroit Pistons": 1.5,
+      "Detroit Pistons": 1.53,
       "Orlando Magic": 2.5
      },
      "sportsbet": {
@@ -1307,7 +1307,7 @@
        [
         "Over",
         216.5,
-        1.9
+        1.95
        ],
        [
         "Under",
@@ -1353,8 +1353,8 @@
       "Sacramento Kings": 4.0
      },
      "pinnacle": {
-      "Minnesota Timberwolves": 1.29,
-      "Sacramento Kings": 3.85
+      "Minnesota Timberwolves": 1.28,
+      "Sacramento Kings": 3.92
      },
      "playup": {
       "Minnesota Timberwolves": 1.25,
@@ -1372,12 +1372,12 @@
        [
         "Minnesota Timberwolves",
         -9.5,
-        1.98
+        1.95
        ],
        [
         "Sacramento Kings",
         9.5,
-        1.91
+        1.93
        ]
       ],
       "totals": [
@@ -1449,30 +1449,10 @@
     "start": "2026-11-30T02:10:00Z"
    }
   ],
-  "ts": "2026-11-29T20:00:44.995497+00:00"
+  "ts": "2026-11-29T20:30:41.377583+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "South Florida Bulls",
-    "books": {
-     "betfair_ex_au": {
-      "Saint Louis Billikens": 1.44,
-      "South Florida Bulls": 3.15
-     },
-     "pinnacle": {
-      "Saint Louis Billikens": 1.4,
-      "South Florida Bulls": 3.06
-     },
-     "sportsbet": {
-      "Saint Louis Billikens": 1.34,
-      "South Florida Bulls": 3.07
-     }
-    },
-    "home": "Saint Louis Billikens",
-    "lines": {},
-    "start": "2026-11-29T20:30:00Z"
-   },
    {
     "away": "Hampton Pirates",
     "books": {
@@ -1738,9 +1718,9 @@
     "away": "India",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.48,
+      "Draw": 1.49,
       "India": 22.0,
-      "New Zealand": 3.5
+      "New Zealand": 3.45
      }
     },
     "home": "New Zealand",
@@ -1748,7 +1728,7 @@
     "start": "2026-11-29T22:00:00Z"
    }
   ],
-  "ts": "2026-11-29T20:00:44.995497+00:00"
+  "ts": "2026-11-29T20:30:41.377583+00:00"
  },
  "icehockey_nhl": {
   "events": [
