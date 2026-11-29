@@ -657,7 +657,7 @@
     "away": "Seigo Yuri Akui",
     "books": {
      "betfair_ex_au": {
-      "David Jimenez": 2.32,
+      "David Jimenez": 2.34,
       "Draw": 18.0,
       "Seigo Yuri Akui": 1.76
      },
@@ -680,7 +680,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 24.0,
-      "Jassiel Amador": 7.8,
+      "Jassiel Amador": 7.6,
       "Kenshiro Teraji": 1.13
      },
      "pinnacle": {
@@ -720,7 +720,7 @@
     "start": "2026-11-29T11:00:00Z"
    }
   ],
-  "ts": "2026-11-29T07:44:31.723121+00:00"
+  "ts": "2026-11-29T08:00:45.734506+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -728,20 +728,20 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.28,
-      "England": 1.75
+      "Australia": 2.2,
+      "England": 1.82
      },
      "pinnacle": {
       "Australia": 2.17,
       "England": 1.73
      },
      "playup": {
-      "Australia": 2.15,
-      "England": 1.7
+      "Australia": 2.08,
+      "England": 1.75
      },
      "sportsbet": {
-      "Australia": 2.25,
-      "England": 1.63
+      "Australia": 2.15,
+      "England": 1.68
      }
     },
     "home": "Australia",
@@ -749,7 +749,7 @@
     "start": "2026-11-29T08:15:00Z"
    }
   ],
-  "ts": "2026-11-29T07:44:31.723121+00:00"
+  "ts": "2026-11-29T08:00:45.734506+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -757,9 +757,9 @@
     "away": "India",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.42,
-      "India": 24.0,
-      "New Zealand": 3.85
+      "Draw": 1.44,
+      "India": 22.0,
+      "New Zealand": 3.75
      }
     },
     "home": "New Zealand",
@@ -767,7 +767,7 @@
     "start": "2026-11-29T22:00:00Z"
    }
   ],
-  "ts": "2026-11-29T07:00:48.185980+00:00"
+  "ts": "2026-11-29T08:00:45.734506+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -804,24 +804,24 @@
     "away": "Cardiff City",
     "books": {
      "betfair_ex_au": {
-      "Cardiff City": 3.25,
-      "Draw": 4.0,
-      "Swansea City": 2.22
-     },
-     "pinnacle": {
-      "Cardiff City": 3.12,
-      "Draw": 3.97,
+      "Cardiff City": 3.35,
+      "Draw": 3.95,
       "Swansea City": 2.18
      },
-     "playup": {
-      "Cardiff City": 3.0,
-      "Draw": 3.65,
+     "pinnacle": {
+      "Cardiff City": 3.34,
+      "Draw": 3.9,
       "Swansea City": 2.1
      },
-     "sportsbet": {
+     "playup": {
       "Cardiff City": 3.1,
+      "Draw": 3.65,
+      "Swansea City": 2.05
+     },
+     "sportsbet": {
+      "Cardiff City": 3.2,
       "Draw": 3.8,
-      "Swansea City": 2.12
+      "Swansea City": 2.1
      }
     },
     "home": "Swansea City",
@@ -829,7 +829,7 @@
     "start": "2026-11-29T12:00:00Z"
    }
   ],
-  "ts": "2026-11-29T04:00:44.624797+00:00"
+  "ts": "2026-11-29T08:00:45.734506+00:00"
  },
  "soccer_epl": {
   "events": [
@@ -838,13 +838,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.1,
-      "Everton": 4.9,
-      "Liverpool": 1.79
+      "Everton": 5.0,
+      "Liverpool": 1.76
      },
      "pinnacle": {
-      "Draw": 4.07,
-      "Everton": 4.67,
-      "Liverpool": 1.74
+      "Draw": 4.03,
+      "Everton": 4.85,
+      "Liverpool": 1.73
      },
      "playup": {
       "Draw": 3.85,
@@ -854,7 +854,7 @@
      "sportsbet": {
       "Draw": 3.9,
       "Everton": 4.6,
-      "Liverpool": 1.73
+      "Liverpool": 1.71
      }
     },
     "home": "Everton",
@@ -865,24 +865,24 @@
     "away": "Bournemouth",
     "books": {
      "betfair_ex_au": {
-      "Bournemouth": 2.54,
+      "Bournemouth": 2.58,
       "Draw": 3.55,
-      "Fulham": 3.0
-     },
-     "pinnacle": {
-      "Bournemouth": 2.44,
-      "Draw": 3.52,
       "Fulham": 2.96
      },
+     "pinnacle": {
+      "Bournemouth": 2.52,
+      "Draw": 3.46,
+      "Fulham": 2.91
+     },
      "playup": {
-      "Bournemouth": 2.35,
-      "Draw": 3.4,
-      "Fulham": 2.85
+      "Bournemouth": 2.45,
+      "Draw": 3.3,
+      "Fulham": 2.8
      },
      "sportsbet": {
       "Bournemouth": 2.45,
       "Draw": 3.4,
-      "Fulham": 2.8
+      "Fulham": 2.85
      }
     },
     "home": "Fulham",
@@ -893,24 +893,24 @@
     "away": "Newcastle United",
     "books": {
      "betfair_ex_au": {
-      "Brighton and Hove Albion": 1.61,
-      "Draw": 4.6,
-      "Newcastle United": 5.9
+      "Brighton and Hove Albion": 1.58,
+      "Draw": 4.7,
+      "Newcastle United": 6.2
      },
      "pinnacle": {
-      "Brighton and Hove Albion": 1.59,
-      "Draw": 4.55,
-      "Newcastle United": 5.4
+      "Brighton and Hove Albion": 1.53,
+      "Draw": 4.59,
+      "Newcastle United": 6.05
      },
      "playup": {
-      "Brighton and Hove Albion": 1.55,
-      "Draw": 4.4,
-      "Newcastle United": 5.25
+      "Brighton and Hove Albion": 1.5,
+      "Draw": 4.5,
+      "Newcastle United": 5.5
      },
      "sportsbet": {
-      "Brighton and Hove Albion": 1.55,
-      "Draw": 4.3,
-      "Newcastle United": 5.6
+      "Brighton and Hove Albion": 1.52,
+      "Draw": 4.4,
+      "Newcastle United": 5.8
      }
     },
     "home": "Brighton and Hove Albion",
@@ -921,24 +921,24 @@
     "away": "Hull City",
     "books": {
      "betfair_ex_au": {
-      "Crystal Palace": 1.97,
-      "Draw": 3.85,
-      "Hull City": 4.2
+      "Crystal Palace": 2.04,
+      "Draw": 3.75,
+      "Hull City": 4.0
      },
      "pinnacle": {
-      "Crystal Palace": 1.95,
-      "Draw": 3.77,
-      "Hull City": 3.95
+      "Crystal Palace": 1.99,
+      "Draw": 3.65,
+      "Hull City": 3.92
      },
      "playup": {
-      "Crystal Palace": 1.87,
-      "Draw": 3.65,
-      "Hull City": 3.85
+      "Crystal Palace": 1.93,
+      "Draw": 3.6,
+      "Hull City": 3.65
      },
      "sportsbet": {
-      "Crystal Palace": 1.9,
+      "Crystal Palace": 1.97,
       "Draw": 3.6,
-      "Hull City": 4.0
+      "Hull City": 3.8
      }
     },
     "home": "Crystal Palace",
@@ -951,12 +951,12 @@
      "betfair_ex_au": {
       "Draw": 3.7,
       "Sunderland": 4.4,
-      "Tottenham Hotspur": 1.98
+      "Tottenham Hotspur": 1.97
      },
      "pinnacle": {
-      "Draw": 3.5,
-      "Sunderland": 4.26,
-      "Tottenham Hotspur": 1.95
+      "Draw": 3.51,
+      "Sunderland": 4.3,
+      "Tottenham Hotspur": 1.94
      },
      "playup": {
       "Draw": 3.4,
@@ -965,16 +965,44 @@
      },
      "sportsbet": {
       "Draw": 3.5,
-      "Sunderland": 4.1,
+      "Sunderland": 4.2,
       "Tottenham Hotspur": 1.9
      }
     },
     "home": "Sunderland",
     "lines": {},
     "start": "2026-11-29T14:05:00Z"
+   },
+   {
+    "away": "Manchester City",
+    "books": {
+     "betfair_ex_au": {
+      "Arsenal": 2.02,
+      "Draw": 3.95,
+      "Manchester City": 3.85
+     },
+     "pinnacle": {
+      "Arsenal": 1.99,
+      "Draw": 3.8,
+      "Manchester City": 3.77
+     },
+     "playup": {
+      "Arsenal": 1.95,
+      "Draw": 3.65,
+      "Manchester City": 3.55
+     },
+     "sportsbet": {
+      "Arsenal": 1.95,
+      "Draw": 3.75,
+      "Manchester City": 3.6
+     }
+    },
+    "home": "Arsenal",
+    "lines": {},
+    "start": "2026-11-29T16:30:00Z"
    }
   ],
-  "ts": "2026-11-29T04:00:44.624797+00:00"
+  "ts": "2026-11-29T08:00:45.734506+00:00"
  },
  "soccer_france_ligue_one": {
   "events": [
