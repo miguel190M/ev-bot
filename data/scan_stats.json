@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-28T00:30:43.213151+00:00",
-  "markets": 35,
-  "markets_sharp": 26,
-  "outcomes": 185,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.087,
-   "ev_pct": 0.29,
-   "threshold_pct": 2.38,
-   "price": 2.38,
-   "outcome": "Memphis Grizzlies",
-   "book": "SportsBet",
-   "matchup": "Memphis Grizzlies @ Minnesota Timberwolves",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T01:00:45.404844+00:00",
   "markets": 26,
   "markets_sharp": 18,
@@ -1440,6 +1421,25 @@
    "book": "NextBet",
    "matchup": "Las Vegas Raiders @ Cleveland Browns",
    "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-30T00:31:59.976097+00:00",
+  "markets": 6,
+  "markets_sharp": 4,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.203,
+   "ev_pct": -2.7,
+   "threshold_pct": 1.5,
+   "price": 1.28,
+   "outcome": "Minnesota Timberwolves",
+   "book": "Betfair",
+   "matchup": "Minnesota Timberwolves @ Sacramento Kings",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
