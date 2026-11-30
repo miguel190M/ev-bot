@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-28T10:30:38.166352+00:00",
-  "markets": 9,
-  "markets_sharp": 7,
-  "outcomes": 65,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.91,
-   "ev_pct": -1.41,
-   "threshold_pct": 2.5,
-   "price": 2.5,
-   "outcome": "Washington Wizards",
-   "book": "NextBet",
-   "matchup": "Orlando Magic @ Washington Wizards",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-28T11:00:50.945978+00:00",
-  "markets": 31,
-  "markets_sharp": 26,
-  "outcomes": 210,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 7.336,
-   "ev_pct": 8.84,
-   "threshold_pct": 1.5,
-   "price": 1.43,
-   "outcome": "Granit Shala",
-   "book": "SportsBet",
-   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T11:30:45.880551+00:00",
   "markets": 30,
   "markets_sharp": 29,
@@ -1239,6 +1201,25 @@
   "markets": 4,
   "markets_sharp": 2,
   "outcomes": 24,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.857,
+   "ev_pct": -0.62,
+   "threshold_pct": 1.24,
+   "price": 1.12,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-30T11:00:57.712712+00:00",
+  "markets": 2,
+  "markets_sharp": 1,
+  "outcomes": 14,
   "capped": 0,
   "flagged": 0,
   "best": {
