@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-28T12:30:42.136634+00:00",
-  "markets": 22,
-  "markets_sharp": 17,
-  "outcomes": 132,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 7.919,
-   "ev_pct": 9.42,
-   "threshold_pct": 1.5,
-   "price": 1.43,
-   "outcome": "Granit Shala",
-   "book": "SportsBet",
-   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T13:00:46.810541+00:00",
   "markets": 124,
   "markets_sharp": 85,
@@ -1232,6 +1213,25 @@
    "matchup": "India @ New Zealand",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-30T12:30:48.729115+00:00",
+  "markets": 6,
+  "markets_sharp": 3,
+  "outcomes": 40,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.212,
+   "ev_pct": -0.91,
+   "threshold_pct": 2.3,
+   "price": 2.3,
+   "outcome": "Washington Wizards",
+   "book": "NextBet",
+   "matchup": "Washington Wizards @ Charlotte Hornets",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]
