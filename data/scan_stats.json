@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-11-28T08:09:35.292250+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.826,
-   "ev_pct": 1.35,
-   "threshold_pct": 2.18,
-   "price": 2.18,
-   "outcome": "Auckland FC",
-   "book": "Betfair",
-   "matchup": "Auckland FC @ Central Coast Mariners",
-   "sport_key": "soccer_australia_aleague",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-28T08:30:43.255912+00:00",
-  "markets": 28,
-  "markets_sharp": 27,
-  "outcomes": 249,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.693,
-   "ev_pct": -1.14,
-   "threshold_pct": 1.55,
-   "price": 1.55,
-   "outcome": "Birmingham City",
-   "book": "Betfair",
-   "matchup": "Bolton Wanderers @ Birmingham City",
-   "sport_key": "soccer_efl_champ",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-28T09:00:47.862643+00:00",
-  "markets": 95,
-  "markets_sharp": 66,
-  "outcomes": 323,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 5.357,
-   "ev_pct": 6.86,
-   "threshold_pct": 1.5,
-   "price": 1.43,
-   "outcome": "Granit Shala",
-   "book": "SportsBet",
-   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T09:30:42.168907+00:00",
   "markets": 26,
   "markets_sharp": 25,
@@ -1284,6 +1227,25 @@
    "ev_pct": -2.28,
    "threshold_pct": 1.2,
    "price": 1.1,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-30T09:00:52.187303+00:00",
+  "markets": 2,
+  "markets_sharp": 1,
+  "outcomes": 11,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.839,
+   "ev_pct": -0.6,
+   "threshold_pct": 1.24,
+   "price": 1.12,
    "outcome": "Draw",
    "book": "Betfair",
    "matchup": "India @ New Zealand",
