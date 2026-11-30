@@ -1252,5 +1252,24 @@
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-11-30T09:30:40.268109+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.324,
+   "ev_pct": -0.04,
+   "threshold_pct": 4.29,
+   "price": 4.8,
+   "outcome": "Cagliari",
+   "book": "SportsBet",
+   "matchup": "AC Milan @ Cagliari",
+   "sport_key": "soccer_italy_serie_a",
+   "anchor": "pinnacle"
+  }
  }
 ]

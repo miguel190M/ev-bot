@@ -81,32 +81,118 @@
     "away": "Atalanta BC",
     "books": {
      "betfair_ex_au": {
-      "Atalanta BC": 1.92,
-      "Draw": 3.9,
-      "Lecce": 4.3
+      "Atalanta BC": 1.95,
+      "Draw": 3.95,
+      "Lecce": 4.2
      },
      "pinnacle": {
-      "Atalanta BC": 1.88,
-      "Draw": 3.89,
-      "Lecce": 4.11
+      "Atalanta BC": 1.93,
+      "Draw": 3.92,
+      "Lecce": 3.98
      },
      "playup": {
       "Atalanta BC": 1.83,
-      "Draw": 3.7,
-      "Lecce": 3.75
+      "Draw": 3.75,
+      "Lecce": 3.7
      },
      "sportsbet": {
-      "Atalanta BC": 1.85,
+      "Atalanta BC": 1.88,
       "Draw": 3.75,
-      "Lecce": 4.1
+      "Lecce": 3.9
      }
     },
     "home": "Lecce",
-    "lines": {},
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.85
+       ],
+       [
+        "Under",
+        3.0,
+        2.07
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.28
+       ],
+       [
+        "Under",
+        3.5,
+        1.6
+       ]
+      ]
+     }
+    },
     "start": "2026-11-30T17:30:00Z"
+   },
+   {
+    "away": "AC Milan",
+    "books": {
+     "betfair_ex_au": {
+      "AC Milan": 1.83,
+      "Cagliari": 5.0,
+      "Draw": 3.85
+     },
+     "pinnacle": {
+      "AC Milan": 1.83,
+      "Cagliari": 4.63,
+      "Draw": 3.8
+     },
+     "playup": {
+      "AC Milan": 1.72,
+      "Cagliari": 4.4,
+      "Draw": 3.65
+     },
+     "sportsbet": {
+      "AC Milan": 1.76,
+      "Cagliari": 4.8,
+      "Draw": 3.6
+     }
+    },
+    "home": "Cagliari",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.0
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.87
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-30T19:45:00Z"
    }
   ],
-  "ts": "2026-11-30T05:30:40.974266+00:00"
+  "ts": "2026-11-30T09:30:40.267645+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
