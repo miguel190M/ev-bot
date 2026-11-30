@@ -21,7 +21,7 @@ event = {"id": "ev1", "sport_key": "basketball_nba", "commence_time": start,
          "home_team": "Lakers", "away_team": "Celtics", "bookmakers": [
     book("sportsbet", "SportsBet", 2.40, 1.62),        # soft on Lakers
     book("betfair_ex_au", "Betfair", 2.10, 1.85),
-    book("tab", "TAB", 2.05, 1.78), book("neds", "Neds", 2.02, 1.80),
+    book("pointsbetau", "PointsBet", 2.05, 1.78), book("neds", "Neds", 2.02, 1.80),
     book("draftkings", "DraftKings", 2.08, 1.77)]}
 
 odds_fetcher.get_sports_to_scan = lambda: ["basketball_nba", "aussierules_afl"]

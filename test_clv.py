@@ -13,7 +13,7 @@ def event(eid, sport, start, books):
     return {"id": eid, "sport_key": sport, "commence_time": iso(start),
             "home_team": "Storm", "away_team": "Panthers", "bookmakers": books}
 
-refs = [book("tab", 2.0, 1.85), book("neds", 2.05, 1.80), book("ladbrokes_au", 2.02, 1.82)]
+refs = [book("pointsbetau", 2.0, 1.85), book("neds", 2.05, 1.80), book("ladbrokes_au", 2.02, 1.82)]
 soon = event("e_soon", "rugbyleague_nrl", now + timedelta(minutes=30), refs)
 later = event("e_later", "aussierules_afl", now + timedelta(hours=5), refs)
 

@@ -283,7 +283,7 @@ DAILY_SLATE_MAX = int(os.environ.get("DAILY_SLATE_MAX", "8"))
 # these get checked against - and is excluded from that consensus itself,
 # so a book's own price is never compared to a "fair line" that already
 # includes it. Already included in the region pulls at no extra API cost.
-BETTABLE_BOOKS = [b.strip() for b in os.environ.get("BETTABLE_BOOKS", "betfair_ex_au,sportsbet,nextbet").split(",")]
+BETTABLE_BOOKS = [b.strip() for b in os.environ.get("BETTABLE_BOOKS", "betfair_ex_au,sportsbet,nextbet,tab").split(",")]
 
 # NextBet bought PlayUp, and The Odds API has no "nextbet" book - only "playup".
 # PlayUp prices are treated as NextBet prices: the feed key is renamed on the way
@@ -301,6 +301,7 @@ PLACEABLE_BOOKS = {
     "nb": ("nextbet", "NextBet"), "playup": ("nextbet", "NextBet"),
     "sportsbet": ("sportsbet", "SportsBet"), "sb": ("sportsbet", "SportsBet"),
     "betfair": ("betfair_ex_au", "Betfair"), "bf": ("betfair_ex_au", "Betfair"),
+    "tab": ("tab", "TAB"),
 }
 
 # Betfair Exchange charges commission on NET WINNINGS only (never on a

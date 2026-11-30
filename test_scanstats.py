@@ -25,7 +25,7 @@ def event(books):
             "home_team": "Fav", "away_team": "Dog", "bookmakers": books}
 
 
-SOFT = [book(k, h2h(1.22, 4.5)) for k in ("tab", "ladbrokes_au", "neds", "unibet")]
+SOFT = [book(k, h2h(1.22, 4.5)) for k in ("pointsbetau", "ladbrokes_au", "neds", "unibet")]
 
 
 def test_thresholds_by_anchor():
