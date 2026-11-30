@@ -1,13 +1,42 @@
 {
+ "cricket_odi": {
+  "events": [
+   {
+    "away": "Bangladesh",
+    "books": {
+     "betfair_ex_au": {
+      "Bangladesh": 5.7,
+      "South Africa": 1.2
+     },
+     "pinnacle": {
+      "Bangladesh": 4.86,
+      "South Africa": 1.18
+     },
+     "playup": {
+      "Bangladesh": 4.75,
+      "South Africa": 1.19
+     },
+     "sportsbet": {
+      "Bangladesh": 4.9,
+      "South Africa": 1.17
+     }
+    },
+    "home": "South Africa",
+    "lines": {},
+    "start": "2026-12-01T08:00:00Z"
+   }
+  ],
+  "ts": "2026-11-30T08:00:49.856985+00:00"
+ },
  "cricket_test_match": {
   "events": [
    {
     "away": "India",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.11,
-      "India": 19.0,
-      "New Zealand": 17.5
+      "Draw": 1.1,
+      "India": 21.0,
+      "New Zealand": 18.0
      }
     },
     "home": "New Zealand",
@@ -15,7 +44,7 @@
     "start": "2026-11-30T22:00:00Z"
    }
   ],
-  "ts": "2026-11-30T07:00:51.129833+00:00"
+  "ts": "2026-11-30T08:00:49.856985+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -78,5 +107,38 @@
    }
   ],
   "ts": "2026-11-30T05:30:40.974266+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Getafe",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.4,
+      "Espanyol": 2.0,
+      "Getafe": 4.7
+     },
+     "pinnacle": {
+      "Draw": 3.27,
+      "Espanyol": 2.0,
+      "Getafe": 4.41
+     },
+     "playup": {
+      "Draw": 3.15,
+      "Espanyol": 1.92,
+      "Getafe": 4.1
+     },
+     "sportsbet": {
+      "Draw": 3.25,
+      "Espanyol": 1.93,
+      "Getafe": 4.4
+     }
+    },
+    "home": "Espanyol",
+    "lines": {},
+    "start": "2026-11-30T20:00:00Z"
+   }
+  ],
+  "ts": "2026-11-30T08:00:49.856985+00:00"
  }
 }
