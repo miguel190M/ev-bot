@@ -1,4 +1,51 @@
 {
+ "cricket_test_match": {
+  "events": [
+   {
+    "away": "India",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 1.1,
+      "India": 20.0,
+      "New Zealand": 18.0
+     }
+    },
+    "home": "New Zealand",
+    "lines": {},
+    "start": "2026-11-30T22:00:00Z"
+   }
+  ],
+  "ts": "2026-11-30T06:00:50.862314+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Ottawa Senators",
+    "books": {
+     "betfair_ex_au": {
+      "Nashville Predators": 2.24,
+      "Ottawa Senators": 1.76
+     },
+     "pinnacle": {
+      "Nashville Predators": 2.23,
+      "Ottawa Senators": 1.74
+     },
+     "playup": {
+      "Nashville Predators": 2.12,
+      "Ottawa Senators": 1.72
+     },
+     "sportsbet": {
+      "Nashville Predators": 2.15,
+      "Ottawa Senators": 1.71
+     }
+    },
+    "home": "Nashville Predators",
+    "lines": {},
+    "start": "2026-11-30T18:00:00Z"
+   }
+  ],
+  "ts": "2026-11-30T06:00:50.862314+00:00"
+ },
  "soccer_italy_serie_a": {
   "events": [
    {
