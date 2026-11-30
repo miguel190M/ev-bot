@@ -1233,5 +1233,24 @@
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-11-30T11:30:43.753029+00:00",
+  "markets": 2,
+  "markets_sharp": 0,
+  "outcomes": 4,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -7.897,
+   "ev_pct": -6.9,
+   "threshold_pct": 1.0,
+   "price": 1.0,
+   "outcome": "UConn Huskies",
+   "book": "SportsBet",
+   "matchup": "Rider Broncs @ UConn Huskies",
+   "sport_key": "basketball_ncaab",
+   "anchor": "retail_consensus"
+  }
  }
 ]
