@@ -1,124 +1,16 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Las Vegas Raiders",
-    "books": {
-     "betfair_ex_au": {
-      "Cleveland Browns": 1.39,
-      "Las Vegas Raiders": 3.5
-     },
-     "pinnacle": {
-      "Cleveland Browns": 1.37,
-      "Las Vegas Raiders": 3.36
-     },
-     "playup": {
-      "Cleveland Browns": 1.38,
-      "Las Vegas Raiders": 3.1
-     },
-     "sportsbet": {
-      "Cleveland Browns": 1.37,
-      "Las Vegas Raiders": 3.12
-     }
-    },
-    "home": "Cleveland Browns",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Cleveland Browns",
-        -6.0,
-        1.93
-       ],
-       [
-        "Las Vegas Raiders",
-        6.0,
-        1.97
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        37.0,
-        1.94
-       ],
-       [
-        "Under",
-        37.0,
-        1.94
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Cleveland Browns",
-        -6.5,
-        1.95
-       ],
-       [
-        "Las Vegas Raiders",
-        6.5,
-        1.86
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        37.5,
-        1.95
-       ],
-       [
-        "Under",
-        37.5,
-        1.83
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Cleveland Browns",
-        -5.5,
-        1.84
-       ],
-       [
-        "Las Vegas Raiders",
-        5.5,
-        1.97
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        37.5,
-        1.95
-       ],
-       [
-        "Under",
-        37.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-11-30T01:20:00Z"
-   }
-  ],
-  "ts": "2026-11-30T00:30:40.345349+00:00"
- },
  "basketball_nba": {
   "events": [
    {
     "away": "Los Angeles Clippers",
     "books": {
      "betfair_ex_au": {
-      "Golden State Warriors": 1.73,
-      "Los Angeles Clippers": 2.34
+      "Golden State Warriors": 1.74,
+      "Los Angeles Clippers": 2.32
      },
      "pinnacle": {
       "Golden State Warriors": 1.71,
-      "Los Angeles Clippers": 2.27
+      "Los Angeles Clippers": 2.26
      },
      "playup": {
       "Golden State Warriors": 1.63,
@@ -136,7 +28,7 @@
        [
         "Golden State Warriors",
         -3.0,
-        1.97
+        1.98
        ],
        [
         "Los Angeles Clippers",
@@ -148,12 +40,12 @@
        [
         "Over",
         216.5,
-        1.97
+        1.98
        ],
        [
         "Under",
         216.5,
-        1.92
+        1.91
        ]
       ]
      },
@@ -173,13 +65,13 @@
       "totals": [
        [
         "Over",
-        215.5,
-        1.83
+        216.5,
+        1.9
        ],
        [
         "Under",
-        215.5,
-        1.91
+        216.5,
+        1.88
        ]
       ]
      },
@@ -210,18 +102,18 @@
       ]
      }
     },
-    "start": "2026-11-30T01:40:00Z"
+    "start": "2026-11-30T01:41:00Z"
    },
    {
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
       "Minnesota Timberwolves": 1.28,
-      "Sacramento Kings": 4.4
+      "Sacramento Kings": 4.3
      },
      "pinnacle": {
-      "Minnesota Timberwolves": 1.25,
-      "Sacramento Kings": 4.19
+      "Minnesota Timberwolves": 1.26,
+      "Sacramento Kings": 4.07
      },
      "playup": {
       "Minnesota Timberwolves": 1.23,
@@ -239,24 +131,24 @@
        [
         "Minnesota Timberwolves",
         -10.0,
-        1.96
+        2.01
        ],
        [
         "Sacramento Kings",
         10.0,
-        1.93
+        1.88
        ]
       ],
       "totals": [
        [
         "Over",
-        219.5,
-        1.98
+        218.0,
+        1.96
        ],
        [
         "Under",
-        219.5,
-        1.88
+        218.0,
+        1.91
        ]
       ]
      },
@@ -265,7 +157,7 @@
        [
         "Minnesota Timberwolves",
         -9.5,
-        1.86
+        1.9
        ],
        [
         "Sacramento Kings",
@@ -276,13 +168,13 @@
       "totals": [
        [
         "Over",
-        219.5,
+        218.5,
         1.9
        ],
        [
         "Under",
-        219.5,
-        1.9
+        218.5,
+        1.87
        ]
       ]
      },
@@ -302,13 +194,13 @@
       "totals": [
        [
         "Over",
-        219.5,
-        1.9
+        218.5,
+        1.94
        ],
        [
         "Under",
-        219.5,
-        1.9
+        218.5,
+        1.86
        ]
       ]
      }
@@ -316,6 +208,6 @@
     "start": "2026-11-30T02:10:00Z"
    }
   ],
-  "ts": "2026-11-30T01:00:59.329813+00:00"
+  "ts": "2026-11-30T01:30:40.731163+00:00"
  }
 }
