@@ -106,6 +106,13 @@ def test_playup_feed_prices_are_nextbet():
     assert config.PLACEABLE_BOOKS["playup"] == ("nextbet", "NextBet")
 
 
+def test_tab_is_a_bettable_and_placeable_book():
+    assert "tab" in config.BETTABLE_BOOKS
+    assert config.PLACEABLE_BOOKS["tab"] == ("tab", "TAB")
+    assert tc.parse_bet_book("/bet ab12 10 on tab") == "tab"
+    assert config.get_commission_rate("tab", "basketball_nba") == 0.0
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):

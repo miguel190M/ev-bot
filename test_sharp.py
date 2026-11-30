@@ -15,7 +15,7 @@ def event(books, sport="tennis_x"):
             "home_team": "Fav", "away_team": "Dog", "bookmakers": books}
 
 
-SOFT = [book(k, h2h(1.22, 4.5)) for k in ("tab", "ladbrokes_au", "neds", "unibet")]
+SOFT = [book(k, h2h(1.22, 4.5)) for k in ("pointsbetau", "ladbrokes_au", "neds", "unibet")]
 
 
 def dog_alerts(books):
@@ -73,7 +73,7 @@ def test_closing_fair_odds_use_pinnacle_when_present():
 def test_totals_line_not_quoted_by_pinnacle_keeps_consensus_fallback():
     def tot(point, over, under):
         return [{"name": "Over", "price": over, "point": point}, {"name": "Under", "price": under, "point": point}]
-    soft = [book(k, tot(2.5, 1.95, 1.9), "totals") for k in ("tab", "ladbrokes_au", "neds", "unibet")]
+    soft = [book(k, tot(2.5, 1.95, 1.9), "totals") for k in ("pointsbetau", "ladbrokes_au", "neds", "unibet")]
     pin = book("pinnacle", tot(2.75, 1.9, 2.0), "totals")          # different line
     sb = book("sportsbet", tot(2.5, 2.3, 1.6), "totals")
     out = ev.find_positive_ev(event(soft + [pin, sb], sport="soccer_epl"))
