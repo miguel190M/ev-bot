@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-28T11:30:45.880551+00:00",
-  "markets": 30,
-  "markets_sharp": 29,
-  "outcomes": 267,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.39,
-   "ev_pct": -0.89,
-   "threshold_pct": 1.5,
-   "price": 1.24,
-   "outcome": "PSV Eindhoven",
-   "book": "Betfair",
-   "matchup": "Go Ahead Eagles @ PSV Eindhoven",
-   "sport_key": "soccer_netherlands_eredivisie",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-28T12:00:47.567374+00:00",
-  "markets": 32,
-  "markets_sharp": 27,
-  "outcomes": 219,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 7.919,
-   "ev_pct": 9.42,
-   "threshold_pct": 1.5,
-   "price": 1.43,
-   "outcome": "Granit Shala",
-   "book": "SportsBet",
-   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T12:30:42.136634+00:00",
   "markets": 22,
   "markets_sharp": 17,
@@ -1250,6 +1212,25 @@
    "book": "SportsBet",
    "matchup": "Rider Broncs @ UConn Huskies",
    "sport_key": "basketball_ncaab",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-11-30T12:00:54.120798+00:00",
+  "markets": 4,
+  "markets_sharp": 2,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.821,
+   "ev_pct": 0.62,
+   "threshold_pct": 1.44,
+   "price": 1.22,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
   }
  }
