@@ -21,6 +21,24 @@ SPORT_MARKET_OVERRIDES = {
     "americanfootball_nfl": "h2h,totals,spreads",   # 2 regions x 3 markets = 6/pull
     "aussierules_afl": "h2h,totals",
     "rugbyleague_nrl": "h2h,totals",
+    # 2026-12-01: spend the unused monthly credits (burn was ~330/day vs a 667/day
+    # budget). NHL + college basketball totals, and soccer totals again (the earlier
+    # soccer totals produced 0 alerts, so judge this with /breakdown market and
+    # remove these lines if it still does). 2 regions x 2 markets = 4/pull.
+    "icehockey_nhl": "h2h,totals",
+    "basketball_ncaab": "h2h,totals",
+    "soccer_epl": "h2h,totals",
+    "soccer_spain_la_liga": "h2h,totals",
+    "soccer_italy_serie_a": "h2h,totals",
+    "soccer_germany_bundesliga": "h2h,totals",
+    "soccer_uefa_champs_league": "h2h,totals",
+    "soccer_uefa_europa_league": "h2h,totals",
+    "soccer_france_ligue_one": "h2h,totals",
+    "soccer_efl_champ": "h2h,totals",
+    "soccer_england_league1": "h2h,totals",
+    "soccer_netherlands_eredivisie": "h2h,totals",
+    "soccer_usa_mls": "h2h,totals",
+    "soccer_australia_aleague": "h2h,totals",
 }
 
 
@@ -213,6 +231,14 @@ THROTTLED_SPORTS = {
     "americanfootball_ncaaf", "basketball_ncaab",   # trial sports: slowed after they pushed burn to ~480/day
 }
 THROTTLED_NEAR_INTERVAL_MINUTES = float(os.environ.get("THROTTLED_NEAR_INTERVAL_MINUTES", "120"))
+# 2026-12-01: busier sports get a faster near-zone cadence (60 min instead of 120)
+# to use spare credits and catch price moves sooner.
+FAST_THROTTLE_MINUTES = float(os.environ.get("FAST_THROTTLE_MINUTES", "60"))
+FAST_THROTTLED_SPORTS = {
+    "americanfootball_nfl", "icehockey_nhl", "basketball_ncaab", "soccer_epl",
+    "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga",
+    "soccer_uefa_champs_league",
+}
 
 # Runs fire a few seconds apart from exactly 30/60/... minutes, so an interval
 # check is allowed to be this many minutes early rather than slipping a whole run.
@@ -233,6 +259,8 @@ def get_far_interval_hours(sport_key: str) -> float:
 
 def get_near_interval_minutes(sport_key: str) -> float:
     """0 = pull on every run."""
+    if sport_key in FAST_THROTTLED_SPORTS:
+        return FAST_THROTTLE_MINUTES
     return THROTTLED_NEAR_INTERVAL_MINUTES if sport_key in THROTTLED_SPORTS else 0.0
 
 # Skip the run entirely (no credits spent, no Telegram polling) while inside

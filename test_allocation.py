@@ -20,9 +20,12 @@ def test_costs_per_pull():
     assert cost("americanfootball_nfl") == 6            # au,eu x h2h,totals,spreads
     for k in ("aussierules_afl", "rugbyleague_nrl"):
         assert cost(k) == 4, k                          # au,eu x h2h,totals
-    for k in ("baseball_mlb", "icehockey_nhl", "soccer_epl", "soccer_uefa_europa_league", "soccer_france_ligue_one",
+    # 2026-12-01: NHL, NCAAB and soccer totals added (au,eu x h2h,totals)
+    for k in ("icehockey_nhl", "basketball_ncaab", "soccer_epl", "soccer_uefa_europa_league", "soccer_france_ligue_one",
               "soccer_england_league1", "soccer_netherlands_eredivisie",
-              "soccer_germany_bundesliga", "soccer_uefa_champs_league", "boxing_boxing", "cricket_big_bash"):
+              "soccer_germany_bundesliga", "soccer_uefa_champs_league"):
+        assert cost(k) == 4, k
+    for k in ("baseball_mlb", "boxing_boxing", "cricket_big_bash"):
         assert cost(k) == 2, k
 
 
@@ -35,7 +38,7 @@ def test_niche_windows_and_intervals():
 
 def test_throttle_membership():
     assert config.get_near_interval_minutes("basketball_nba") == 0          # NBA unthrottled
-    assert config.get_near_interval_minutes("soccer_epl") == 120
+    assert config.get_near_interval_minutes("soccer_epl") == 60
     assert config.get_near_interval_minutes("boxing_boxing") == 0
     assert config.get_near_interval_minutes("aussierules_afl") == 0
 
@@ -81,16 +84,11 @@ def test_run_scan_throttles_popular_not_nba_and_niche_far_is_hourly():
                 st[k] = (NOW - timedelta(minutes=30)).isoformat()
             json.dump(st, open("data/far_scan_state.json", "w"))
             assert _scan(sports, ev) == ["basketball_nba"]
-            # 65 minutes after the first run: boxing due again, EPL still throttled
+            # 65 minutes after the first run: boxing due again, and EPL too (60-min fast cadence since 2026-12-01)
             for k in list(st):
                 st[k] = (NOW - timedelta(minutes=65)).isoformat()
             json.dump(st, open("data/far_scan_state.json", "w"))
-            assert sorted(_scan(sports, ev)) == ["basketball_nba", "boxing_boxing"]
-            # 2h+ later EPL is due too
-            for k in list(st):
-                st[k] = (NOW - timedelta(minutes=125)).isoformat()
-            json.dump(st, open("data/far_scan_state.json", "w"))
-            assert "soccer_epl" in _scan(sports, ev)
+            assert sorted(_scan(sports, ev)) == ["basketball_nba", "boxing_boxing", "soccer_epl"]
         finally:
             os.chdir(old)
 
