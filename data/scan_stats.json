@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-28T09:30:42.168907+00:00",
-  "markets": 26,
-  "markets_sharp": 25,
-  "outcomes": 228,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.168,
-   "ev_pct": 2.51,
-   "threshold_pct": 2.34,
-   "price": 2.34,
-   "outcome": "Peterborough United",
-   "book": "Betfair",
-   "matchup": "Cambridge United @ Peterborough United",
-   "sport_key": "soccer_england_league1",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-28T10:00:47.217223+00:00",
-  "markets": 20,
-  "markets_sharp": 15,
-  "outcomes": 114,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 8.781,
-   "ev_pct": 10.28,
-   "threshold_pct": 1.5,
-   "price": 1.43,
-   "outcome": "Granit Shala",
-   "book": "SportsBet",
-   "matchup": "Kolbeinn Kristinsson @ Granit Shala",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T10:30:38.166352+00:00",
   "markets": 9,
   "markets_sharp": 7,
@@ -1270,6 +1232,25 @@
    "matchup": "AC Milan @ Cagliari",
    "sport_key": "soccer_italy_serie_a",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-30T10:00:56.962481+00:00",
+  "markets": 4,
+  "markets_sharp": 2,
+  "outcomes": 24,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.857,
+   "ev_pct": -0.62,
+   "threshold_pct": 1.24,
+   "price": 1.12,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "India @ New Zealand",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]

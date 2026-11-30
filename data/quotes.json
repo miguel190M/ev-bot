@@ -26,7 +26,7 @@
     "start": "2026-12-01T08:00:00Z"
    }
   ],
-  "ts": "2026-11-30T09:00:52.186890+00:00"
+  "ts": "2026-11-30T10:00:56.961996+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -35,8 +35,8 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 1.12,
-      "India": 19.0,
-      "New Zealand": 17.5
+      "India": 16.5,
+      "New Zealand": 19.5
      }
     },
     "home": "New Zealand",
@@ -44,7 +44,7 @@
     "start": "2026-11-30T22:00:00Z"
    }
   ],
-  "ts": "2026-11-30T09:00:52.186890+00:00"
+  "ts": "2026-11-30T10:00:56.961996+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -56,24 +56,53 @@
       "Ottawa Senators": 1.76
      },
      "pinnacle": {
-      "Nashville Predators": 2.23,
-      "Ottawa Senators": 1.74
+      "Nashville Predators": 2.26,
+      "Ottawa Senators": 1.71
      },
      "playup": {
       "Nashville Predators": 2.12,
       "Ottawa Senators": 1.72
      },
      "sportsbet": {
-      "Nashville Predators": 2.15,
-      "Ottawa Senators": 1.71
+      "Nashville Predators": 2.13,
+      "Ottawa Senators": 1.72
      }
     },
     "home": "Nashville Predators",
-    "lines": {},
-    "start": "2026-11-30T18:00:00Z"
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.96
+       ],
+       [
+        "Under",
+        6.0,
+        1.92
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.77
+       ],
+       [
+        "Under",
+        5.5,
+        2.06
+       ]
+      ]
+     }
+    },
+    "start": "2026-11-30T18:10:00Z"
    }
   ],
-  "ts": "2026-11-30T06:00:50.862314+00:00"
+  "ts": "2026-11-30T10:00:56.961996+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
