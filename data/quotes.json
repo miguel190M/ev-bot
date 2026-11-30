@@ -1,4 +1,112 @@
 {
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Carolina Panthers",
+    "books": {
+     "betfair_ex_au": {
+      "Carolina Panthers": 2.68,
+      "Tampa Bay Buccaneers": 1.58
+     },
+     "pinnacle": {
+      "Carolina Panthers": 2.65,
+      "Tampa Bay Buccaneers": 1.54
+     },
+     "playup": {
+      "Carolina Panthers": 2.5,
+      "Tampa Bay Buccaneers": 1.53
+     },
+     "sportsbet": {
+      "Carolina Panthers": 2.48,
+      "Tampa Bay Buccaneers": 1.54
+     }
+    },
+    "home": "Tampa Bay Buccaneers",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Carolina Panthers",
+        3.5,
+        1.93
+       ],
+       [
+        "Tampa Bay Buccaneers",
+        -3.5,
+        1.98
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        43.5,
+        1.94
+       ],
+       [
+        "Under",
+        43.5,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Carolina Panthers",
+        3.5,
+        1.86
+       ],
+       [
+        "Tampa Bay Buccaneers",
+        -3.5,
+        1.94
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        43.5,
+        1.83
+       ],
+       [
+        "Under",
+        43.5,
+        1.92
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Carolina Panthers",
+        3.5,
+        1.85
+       ],
+       [
+        "Tampa Bay Buccaneers",
+        -3.5,
+        1.96
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        43.5,
+        1.85
+       ],
+       [
+        "Under",
+        43.5,
+        1.96
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T01:15:00Z"
+   }
+  ],
+  "ts": "2026-11-30T13:30:40.164249+00:00"
+ },
  "basketball_nba": {
   "events": [
    {
@@ -353,24 +461,24 @@
     "away": "Atalanta BC",
     "books": {
      "betfair_ex_au": {
-      "Atalanta BC": 1.95,
-      "Draw": 3.95,
+      "Atalanta BC": 1.91,
+      "Draw": 4.0,
       "Lecce": 4.2
      },
      "pinnacle": {
-      "Atalanta BC": 1.93,
-      "Draw": 3.92,
-      "Lecce": 3.98
+      "Atalanta BC": 1.86,
+      "Draw": 3.97,
+      "Lecce": 4.2
      },
      "playup": {
-      "Atalanta BC": 1.83,
+      "Atalanta BC": 1.8,
       "Draw": 3.75,
-      "Lecce": 3.7
+      "Lecce": 3.85
      },
      "sportsbet": {
-      "Atalanta BC": 1.88,
-      "Draw": 3.75,
-      "Lecce": 3.9
+      "Atalanta BC": 1.84,
+      "Draw": 3.8,
+      "Lecce": 4.0
      }
     },
     "home": "Lecce",
@@ -380,12 +488,12 @@
        [
         "Over",
         3.0,
-        1.85
+        1.88
        ],
        [
         "Under",
         3.0,
-        2.07
+        2.03
        ]
       ]
      },
@@ -394,12 +502,12 @@
        [
         "Over",
         3.5,
-        2.28
+        2.3
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.58
        ]
       ]
      }
@@ -410,23 +518,23 @@
     "away": "AC Milan",
     "books": {
      "betfair_ex_au": {
-      "AC Milan": 1.83,
-      "Cagliari": 5.0,
-      "Draw": 3.85
+      "AC Milan": 1.86,
+      "Cagliari": 4.8,
+      "Draw": 3.8
      },
      "pinnacle": {
       "AC Milan": 1.83,
-      "Cagliari": 4.63,
-      "Draw": 3.8
+      "Cagliari": 4.62,
+      "Draw": 3.78
      },
      "playup": {
-      "AC Milan": 1.72,
-      "Cagliari": 4.4,
-      "Draw": 3.65
+      "AC Milan": 1.77,
+      "Cagliari": 4.25,
+      "Draw": 3.55
      },
      "sportsbet": {
-      "AC Milan": 1.76,
-      "Cagliari": 4.8,
+      "AC Milan": 1.78,
+      "Cagliari": 4.6,
       "Draw": 3.6
      }
     },
@@ -437,12 +545,12 @@
        [
         "Over",
         2.5,
-        2.0
+        1.99
        ],
        [
         "Under",
         2.5,
-        1.91
+        1.92
        ]
       ]
      },
@@ -464,7 +572,7 @@
     "start": "2026-11-30T19:45:00Z"
    }
   ],
-  "ts": "2026-11-30T09:30:40.267645+00:00"
+  "ts": "2026-11-30T13:30:40.164249+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
