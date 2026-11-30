@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-28T21:30:40.905105+00:00",
-  "markets": 20,
-  "markets_sharp": 11,
-  "outcomes": 97,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.689,
-   "ev_pct": 7.94,
-   "threshold_pct": 2.25,
-   "price": 2.25,
-   "outcome": "David Jimenez",
-   "book": "SportsBet",
-   "matchup": "Seigo Yuri Akui @ David Jimenez",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-28T22:00:48.696523+00:00",
   "markets": 64,
   "markets_sharp": 53,
@@ -1231,6 +1212,25 @@
    "book": "Betfair",
    "matchup": "Bangladesh @ South Africa",
    "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-11-30T21:30:52.575540+00:00",
+  "markets": 52,
+  "markets_sharp": 33,
+  "outcomes": 260,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -2.378,
+   "ev_pct": -0.88,
+   "threshold_pct": 1.5,
+   "price": 1.29,
+   "outcome": "Evansville Purple Aces",
+   "book": "TAB",
+   "matchup": "Chicago St Cougars @ Evansville Purple Aces",
+   "sport_key": "basketball_ncaab",
    "anchor": "pinnacle"
   }
  }
