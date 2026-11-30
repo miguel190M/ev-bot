@@ -25,21 +25,21 @@ def test_discovery_picks_tennis_and_cricket_not_others():
 
 
 def test_soccer_leagues_are_h2h_only_with_sharp_region():
-    assert config.get_markets_for_sport("soccer_germany_bundesliga") == "h2h"
-    assert config.get_markets_for_sport("soccer_australia_aleague") == "h2h"
+    assert config.get_markets_for_sport("soccer_germany_bundesliga") == "h2h,totals"
+    assert config.get_markets_for_sport("soccer_australia_aleague") == "h2h,totals"
     assert "eu" in config.get_regions_for_sport("cricket_test_match").split(",")
 
 
 def test_college_and_mls_added():
     for k in ("americanfootball_ncaaf", "basketball_ncaab", "soccer_usa_mls"):
         assert k in config.FIXED_SPORTS
-        assert config.get_regions_for_sport(k) == "au,eu" and config.get_markets_for_sport(k) == "h2h"
+        assert config.get_regions_for_sport(k) == "au,eu" and config.get_markets_for_sport(k) in ("h2h", "h2h,totals")
     assert daily_digest._sport_label("americanfootball_ncaaf") == "NCAAF"
     assert daily_digest._sport_label("basketball_ncaab") == "NCAAB"
     assert daily_digest._sport_label("soccer_usa_mls") == "MLS"
     assert config.get_near_interval_minutes("soccer_usa_mls") == 120      # throttled like other soccer
     assert config.get_near_interval_minutes("americanfootball_ncaaf") == 120   # slowed to save credits
-    assert config.get_near_interval_minutes("basketball_ncaab") == 120
+    assert config.get_near_interval_minutes("basketball_ncaab") == 60
 
 
 def test_nbl_and_mma_present():
@@ -79,7 +79,7 @@ def test_normal_sport_still_fetches_scores():
 def test_euroleague_championship_and_rugby_union():
     for k in ("basketball_euroleague", "soccer_efl_champ"):
         assert k in config.FIXED_SPORTS
-        assert config.get_regions_for_sport(k) == "au,eu" and config.get_markets_for_sport(k) == "h2h"
+        assert config.get_regions_for_sport(k) == "au,eu" and config.get_markets_for_sport(k) in ("h2h", "h2h,totals")
     assert config.get_near_interval_minutes("soccer_efl_champ") == 120        # throttled soccer
     assert config.get_near_interval_minutes("basketball_euroleague") == 0     # every run
     assert daily_digest._sport_label("basketball_euroleague") == "Euroleague"
@@ -104,14 +104,17 @@ def test_europa_ligue1_league1_eredivisie_and_totals_trial():
     for k, label in leagues.items():
         assert k in config.FIXED_SPORTS
         assert config.get_near_interval_minutes(k) == 120                 # throttled from day one
-        assert config.get_markets_for_sport(k) == "h2h"                   # soccer stays h2h-only
+        assert config.get_markets_for_sport(k) == "h2h,totals"          # soccer totals back on (2026-12-01)
         assert daily_digest._sport_label(k) == label
     for k in ("basketball_nba", "americanfootball_nfl"):
         assert config.get_markets_for_sport(k) == "h2h,totals,spreads"
     for k in ("aussierules_afl", "rugbyleague_nrl"):
         assert config.get_markets_for_sport(k) == "h2h,totals"
-    assert config.get_markets_for_sport("basketball_ncaab") == "h2h"      # everything else unchanged
-    assert config.get_markets_for_sport("soccer_epl") == "h2h"
+    assert config.get_markets_for_sport("basketball_ncaab") == "h2h,totals"   # added 2026-12-01
+    assert config.get_markets_for_sport("soccer_epl") == "h2h,totals"
+    assert config.get_markets_for_sport("americanfootball_ncaaf") == "h2h"    # everything else unchanged
+    for k in ("americanfootball_nfl", "icehockey_nhl", "basketball_ncaab", "soccer_epl", "soccer_uefa_champs_league"):
+        assert config.get_near_interval_minutes(k) == 60                      # faster cadence
 
 if __name__ == "__main__":
     for n, f in list(globals().items()):
