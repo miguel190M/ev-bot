@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-29T01:00:49.324586+00:00",
-  "markets": 11,
-  "markets_sharp": 8,
-  "outcomes": 57,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.461,
-   "ev_pct": 6.89,
-   "threshold_pct": 5.43,
-   "price": 6.4,
-   "outcome": "Milwaukee Bucks",
-   "book": "SportsBet",
-   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T01:30:48.519384+00:00",
   "markets": 6,
   "markets_sharp": 5,
@@ -1232,6 +1213,25 @@
    "matchup": "Bangladesh @ South Africa",
    "sport_key": "cricket_odi",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T01:30:38.109327+00:00",
+  "markets": 7,
+  "markets_sharp": 5,
+  "outcomes": 38,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.535,
+   "ev_pct": -2.51,
+   "threshold_pct": 1.02,
+   "price": 1.01,
+   "outcome": "Arizona St Sun Devils",
+   "book": "SportsBet",
+   "matchup": "Montana Grizzlies @ Arizona St Sun Devils",
+   "sport_key": "basketball_ncaab",
+   "anchor": "retail_consensus"
   }
  }
 ]

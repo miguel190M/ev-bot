@@ -1,320 +1,6 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Carolina Panthers",
-    "books": {
-     "betfair_ex_au": {
-      "Carolina Panthers": 2.68,
-      "Tampa Bay Buccaneers": 1.58
-     },
-     "pinnacle": {
-      "Carolina Panthers": 2.62,
-      "Tampa Bay Buccaneers": 1.55
-     },
-     "playup": {
-      "Carolina Panthers": 2.5,
-      "Tampa Bay Buccaneers": 1.53
-     },
-     "sportsbet": {
-      "Carolina Panthers": 2.55,
-      "Tampa Bay Buccaneers": 1.52
-     }
-    },
-    "home": "Tampa Bay Buccaneers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Carolina Panthers",
-        3.5,
-        1.91
-       ],
-       [
-        "Tampa Bay Buccaneers",
-        -3.5,
-        2.0
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        43.5,
-        1.94
-       ],
-       [
-        "Under",
-        43.5,
-        1.94
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Carolina Panthers",
-        3.5,
-        1.86
-       ],
-       [
-        "Tampa Bay Buccaneers",
-        -3.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        43.5,
-        1.88
-       ],
-       [
-        "Under",
-        43.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Carolina Panthers",
-        3.5,
-        1.83
-       ],
-       [
-        "Tampa Bay Buccaneers",
-        -3.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        43.5,
-        1.9
-       ],
-       [
-        "Under",
-        43.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-01T01:15:00Z"
-   }
-  ],
-  "ts": "2026-12-01T00:30:41.340033+00:00"
- },
  "basketball_nba": {
   "events": [
-   {
-    "away": "Boston Celtics",
-    "books": {
-     "betfair_ex_au": {
-      "Boston Celtics": 1.74,
-      "Dallas Mavericks": 2.34
-     },
-     "pinnacle": {
-      "Boston Celtics": 1.7,
-      "Dallas Mavericks": 2.31
-     },
-     "playup": {
-      "Boston Celtics": 1.68,
-      "Dallas Mavericks": 2.15
-     },
-     "sportsbet": {
-      "Boston Celtics": 1.69,
-      "Dallas Mavericks": 2.22
-     }
-    },
-    "home": "Dallas Mavericks",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        -2.5,
-        1.89
-       ],
-       [
-        "Dallas Mavericks",
-        2.5,
-        2.02
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.0,
-        1.96
-       ],
-       [
-        "Under",
-        220.0,
-        1.93
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        -2.5,
-        1.9
-       ],
-       [
-        "Dallas Mavericks",
-        2.5,
-        1.91
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        219.5,
-        1.88
-       ],
-       [
-        "Under",
-        219.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        -2.5,
-        1.88
-       ],
-       [
-        "Dallas Mavericks",
-        2.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        219.5,
-        1.85
-       ],
-       [
-        "Under",
-        219.5,
-        1.96
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-01T01:10:00Z"
-   },
-   {
-    "away": "San Antonio Spurs",
-    "books": {
-     "betfair_ex_au": {
-      "Milwaukee Bucks": 3.95,
-      "San Antonio Spurs": 1.33
-     },
-     "pinnacle": {
-      "Milwaukee Bucks": 3.85,
-      "San Antonio Spurs": 1.3
-     },
-     "playup": {
-      "Milwaukee Bucks": 3.8,
-      "San Antonio Spurs": 1.26
-     },
-     "sportsbet": {
-      "Milwaukee Bucks": 3.95,
-      "San Antonio Spurs": 1.27
-     }
-    },
-    "home": "Milwaukee Bucks",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Milwaukee Bucks",
-        8.0,
-        1.96
-       ],
-       [
-        "San Antonio Spurs",
-        -8.0,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        229.5,
-        1.89
-       ],
-       [
-        "Under",
-        229.5,
-        2.0
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Milwaukee Bucks",
-        8.5,
-        1.87
-       ],
-       [
-        "San Antonio Spurs",
-        -8.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        230.5,
-        1.91
-       ],
-       [
-        "Under",
-        230.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Milwaukee Bucks",
-        8.5,
-        1.9
-       ],
-       [
-        "San Antonio Spurs",
-        -8.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        230.5,
-        1.94
-       ],
-       [
-        "Under",
-        230.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-01T01:10:00Z"
-   },
    {
     "away": "New Orleans Pelicans",
     "books": {
@@ -419,7 +105,7 @@
     "start": "2026-12-01T03:10:00Z"
    }
   ],
-  "ts": "2026-12-01T01:00:48.896256+00:00"
+  "ts": "2026-12-01T01:30:38.108953+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -465,7 +151,7 @@
     "start": "2026-12-01T02:00:00Z"
    }
   ],
-  "ts": "2026-12-01T00:30:41.340033+00:00"
+  "ts": "2026-12-01T01:30:38.108953+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -502,12 +188,12 @@
     "away": "Montr\u00e9al Canadiens",
     "books": {
      "betfair_ex_au": {
-      "Montr\u00e9al Canadiens": 1.85,
-      "Utah Mammoth": 2.14
+      "Montr\u00e9al Canadiens": 1.84,
+      "Utah Mammoth": 2.16
      },
      "pinnacle": {
-      "Montr\u00e9al Canadiens": 1.83,
-      "Utah Mammoth": 2.1
+      "Montr\u00e9al Canadiens": 1.81,
+      "Utah Mammoth": 2.12
      },
      "playup": {
       "Montr\u00e9al Canadiens": 1.8,
@@ -525,12 +211,12 @@
        [
         "Over",
         6.5,
-        1.97
+        1.96
        ],
        [
         "Under",
         6.5,
-        1.92
+        1.93
        ]
       ]
      },
@@ -552,6 +238,6 @@
     "start": "2026-12-01T02:40:00Z"
    }
   ],
-  "ts": "2026-12-01T00:30:41.340033+00:00"
+  "ts": "2026-12-01T01:30:38.108953+00:00"
  }
 }
