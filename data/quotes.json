@@ -38,7 +38,7 @@
     "books": {
      "betfair_ex_au": {
       "Bangladesh": 7.2,
-      "South Africa": 1.15
+      "South Africa": 1.16
      },
      "pinnacle": {
       "Bangladesh": 5.22,
@@ -58,6 +58,68 @@
     "start": "2026-12-01T08:00:00Z"
    }
   ],
-  "ts": "2026-12-01T06:30:42.785599+00:00"
+  "ts": "2026-12-01T07:00:53.253845+00:00"
+ },
+ "soccer_england_league1": {
+  "events": [
+   {
+    "away": "Peterborough United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.95,
+      "Leyton Orient": 2.16,
+      "Peterborough United": 3.35
+     },
+     "pinnacle": {
+      "Draw": 3.87,
+      "Leyton Orient": 2.13,
+      "Peterborough United": 3.18
+     },
+     "playup": {
+      "Draw": 3.65,
+      "Leyton Orient": 2.1,
+      "Peterborough United": 3.0
+     },
+     "sportsbet": {
+      "Draw": 3.7,
+      "Leyton Orient": 2.07,
+      "Peterborough United": 3.15
+     }
+    },
+    "home": "Leyton Orient",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.01
+       ],
+       [
+        "Under",
+        3.0,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.58
+       ],
+       [
+        "Under",
+        2.5,
+        2.3
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:00:00Z"
+   }
+  ],
+  "ts": "2026-12-01T07:00:53.253845+00:00"
  }
 }
