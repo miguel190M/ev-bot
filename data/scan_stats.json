@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-29T22:30:41.765749+00:00",
-  "markets": 21,
-  "markets_sharp": 12,
-  "outcomes": 98,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.084,
-   "ev_pct": 2.95,
-   "threshold_pct": 5.04,
-   "price": 5.85,
-   "outcome": "New Orleans Pelicans",
-   "book": "SportsBet",
-   "matchup": "New Orleans Pelicans @ Portland Trail Blazers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-29T23:00:50.473214+00:00",
-  "markets": 18,
-  "markets_sharp": 12,
-  "outcomes": 84,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.637,
-   "ev_pct": 0.29,
-   "threshold_pct": 1.93,
-   "price": 1.93,
-   "outcome": "Atlanta Hawks 5.5",
-   "book": "NextBet",
-   "matchup": "Atlanta Hawks @ New York Knicks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T23:30:40.385918+00:00",
   "markets": 6,
   "markets_sharp": 4,
@@ -1118,6 +1080,25 @@
    "matchup": "Vancouver Canucks @ Washington Capitals",
    "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-01T23:01:00.371006+00:00",
+  "markets": 138,
+  "markets_sharp": 92,
+  "outcomes": 604,
+  "capped": 6,
+  "flagged": 0,
+  "best": {
+   "gap": -1.303,
+   "ev_pct": 0.65,
+   "threshold_pct": 1.95,
+   "price": 1.95,
+   "outcome": "Cleveland Cavaliers",
+   "book": "Betfair",
+   "matchup": "Indiana Pacers @ Cleveland Cavaliers",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]
