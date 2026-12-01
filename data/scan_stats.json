@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-29T21:30:38.140491+00:00",
-  "markets": 25,
-  "markets_sharp": 13,
-  "outcomes": 115,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.665,
-   "ev_pct": -0.7,
-   "threshold_pct": 1.96,
-   "price": 1.96,
-   "outcome": "Denver Nuggets -2.5",
-   "book": "SportsBet",
-   "matchup": "Denver Nuggets @ Toronto Raptors",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T22:00:43.854080+00:00",
   "markets": 27,
   "markets_sharp": 15,
@@ -1118,6 +1099,25 @@
    "matchup": "England @ Australia",
    "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T21:30:42.334645+00:00",
+  "markets": 42,
+  "markets_sharp": 34,
+  "outcomes": 250,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 2.453,
+   "ev_pct": 5.81,
+   "threshold_pct": 3.36,
+   "price": 2.18,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ Washington Capitals",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
   }
  }
 ]
