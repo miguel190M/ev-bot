@@ -66,24 +66,24 @@
     "away": "Peterborough United",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.95,
-      "Leyton Orient": 2.16,
-      "Peterborough United": 3.35
+      "Draw": 4.1,
+      "Leyton Orient": 2.12,
+      "Peterborough United": 3.4
      },
      "pinnacle": {
-      "Draw": 3.87,
-      "Leyton Orient": 2.13,
-      "Peterborough United": 3.18
+      "Draw": 3.93,
+      "Leyton Orient": 2.1,
+      "Peterborough United": 3.27
      },
      "playup": {
       "Draw": 3.65,
-      "Leyton Orient": 2.1,
-      "Peterborough United": 3.0
+      "Leyton Orient": 2.05,
+      "Peterborough United": 3.1
      },
      "sportsbet": {
-      "Draw": 3.7,
-      "Leyton Orient": 2.07,
-      "Peterborough United": 3.15
+      "Draw": 3.8,
+      "Leyton Orient": 2.03,
+      "Peterborough United": 3.2
      }
     },
     "home": "Leyton Orient",
@@ -93,12 +93,12 @@
        [
         "Over",
         3.0,
-        2.01
+        1.98
        ],
        [
         "Under",
         3.0,
-        1.85
+        1.89
        ]
       ]
      },
@@ -118,9 +118,636 @@
      }
     },
     "start": "2026-12-01T19:00:00Z"
+   },
+   {
+    "away": "Wycombe Wanderers",
+    "books": {
+     "betfair_ex_au": {
+      "Barnsley": 3.05,
+      "Draw": 4.0,
+      "Wycombe Wanderers": 2.28
+     },
+     "pinnacle": {
+      "Barnsley": 2.94,
+      "Draw": 4.05,
+      "Wycombe Wanderers": 2.22
+     },
+     "playup": {
+      "Barnsley": 2.85,
+      "Draw": 3.75,
+      "Wycombe Wanderers": 2.15
+     },
+     "sportsbet": {
+      "Barnsley": 2.85,
+      "Draw": 3.8,
+      "Wycombe Wanderers": 2.18
+     }
+    },
+    "home": "Barnsley",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.04
+       ],
+       [
+        "Under",
+        3.25,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Luton",
+    "books": {
+     "betfair_ex_au": {
+      "Blackpool": 5.5,
+      "Draw": 4.8,
+      "Luton": 1.61
+     },
+     "pinnacle": {
+      "Blackpool": 5.2,
+      "Draw": 4.73,
+      "Luton": 1.57
+     },
+     "playup": {
+      "Blackpool": 5.0,
+      "Draw": 4.4,
+      "Luton": 1.52
+     },
+     "sportsbet": {
+      "Blackpool": 5.2,
+      "Draw": 4.4,
+      "Luton": 1.55
+     }
+    },
+    "home": "Blackpool",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.06
+       ],
+       [
+        "Under",
+        3.25,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Milton Keynes Dons",
+    "books": {
+     "betfair_ex_au": {
+      "Bradford City": 2.1,
+      "Draw": 3.7,
+      "Milton Keynes Dons": 3.65
+     },
+     "pinnacle": {
+      "Bradford City": 2.1,
+      "Draw": 3.73,
+      "Milton Keynes Dons": 3.42
+     },
+     "playup": {
+      "Bradford City": 2.05,
+      "Draw": 3.4,
+      "Milton Keynes Dons": 3.35
+     },
+     "sportsbet": {
+      "Bradford City": 2.05,
+      "Draw": 3.5,
+      "Milton Keynes Dons": 3.35
+     }
+    },
+    "home": "Bradford City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        2.03
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Bromley FC",
+    "books": {
+     "betfair_ex_au": {
+      "Bromley FC": 8.0,
+      "Draw": 5.1,
+      "Plymouth Argyle": 1.47
+     },
+     "pinnacle": {
+      "Bromley FC": 6.91,
+      "Draw": 4.84,
+      "Plymouth Argyle": 1.45
+     },
+     "playup": {
+      "Bromley FC": 6.5,
+      "Draw": 4.5,
+      "Plymouth Argyle": 1.42
+     },
+     "sportsbet": {
+      "Bromley FC": 6.75,
+      "Draw": 4.75,
+      "Plymouth Argyle": 1.41
+     }
+    },
+    "home": "Plymouth Argyle",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.83
+       ],
+       [
+        "Under",
+        2.75,
+        2.05
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.25
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Wigan Athletic",
+    "books": {
+     "betfair_ex_au": {
+      "Burton Albion": 3.1,
+      "Draw": 3.6,
+      "Wigan Athletic": 2.42
+     },
+     "pinnacle": {
+      "Burton Albion": 3.0,
+      "Draw": 3.61,
+      "Wigan Athletic": 2.35
+     },
+     "playup": {
+      "Burton Albion": 2.9,
+      "Draw": 3.35,
+      "Wigan Athletic": 2.28
+     },
+     "sportsbet": {
+      "Burton Albion": 2.85,
+      "Draw": 3.4,
+      "Wigan Athletic": 2.3
+     }
+    },
+    "home": "Burton Albion",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.87
+       ],
+       [
+        "Under",
+        2.5,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.82
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Leicester City",
+    "books": {
+     "betfair_ex_au": {
+      "Cambridge United": 4.0,
+      "Draw": 3.95,
+      "Leicester City": 1.98
+     },
+     "pinnacle": {
+      "Cambridge United": 3.76,
+      "Draw": 3.86,
+      "Leicester City": 1.95
+     },
+     "playup": {
+      "Cambridge United": 3.7,
+      "Draw": 3.5,
+      "Leicester City": 1.9
+     },
+     "sportsbet": {
+      "Cambridge United": 3.75,
+      "Draw": 3.6,
+      "Leicester City": 1.89
+     }
+    },
+    "home": "Cambridge United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.98
+       ],
+       [
+        "Under",
+        2.75,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Stevenage",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.4,
+      "Huddersfield Town": 1.53,
+      "Stevenage": 8.0
+     },
+     "pinnacle": {
+      "Draw": 4.21,
+      "Huddersfield Town": 1.52,
+      "Stevenage": 6.93
+     },
+     "playup": {
+      "Draw": 4.0,
+      "Huddersfield Town": 1.48,
+      "Stevenage": 6.5
+     },
+     "sportsbet": {
+      "Draw": 4.1,
+      "Huddersfield Town": 1.46,
+      "Stevenage": 7.25
+     }
+    },
+    "home": "Huddersfield Town",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.83
+       ],
+       [
+        "Under",
+        2.25,
+        2.05
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.02
+       ],
+       [
+        "Under",
+        2.5,
+        1.75
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Stockport County FC",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.1,
+      "Mansfield Town": 4.4,
+      "Stockport County FC": 1.82
+     },
+     "pinnacle": {
+      "Draw": 4.15,
+      "Mansfield Town": 4.24,
+      "Stockport County FC": 1.78
+     },
+     "playup": {
+      "Draw": 3.75,
+      "Mansfield Town": 4.1,
+      "Stockport County FC": 1.75
+     },
+     "sportsbet": {
+      "Draw": 3.9,
+      "Mansfield Town": 4.2,
+      "Stockport County FC": 1.74
+     }
+    },
+    "home": "Mansfield Town",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.95
+       ],
+       [
+        "Under",
+        3.0,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.55
+       ],
+       [
+        "Under",
+        2.5,
+        2.35
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Wimbledon",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Notts County": 1.86,
+      "Wimbledon": 5.0
+     },
+     "pinnacle": {
+      "Draw": 3.52,
+      "Notts County": 1.83,
+      "Wimbledon": 4.79
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Notts County": 1.72,
+      "Wimbledon": 4.6
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Notts County": 1.78,
+      "Wimbledon": 4.6
+     }
+    },
+    "home": "Notts County",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.91
+       ],
+       [
+        "Under",
+        2.25,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.1
+       ],
+       [
+        "Under",
+        2.5,
+        1.7
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Sheffield Wednesday",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.75,
+      "Oxford United": 2.18,
+      "Sheffield Wednesday": 3.45
+     },
+     "pinnacle": {
+      "Draw": 3.74,
+      "Oxford United": 2.17,
+      "Sheffield Wednesday": 3.25
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Oxford United": 2.12,
+      "Sheffield Wednesday": 3.1
+     },
+     "sportsbet": {
+      "Draw": 3.6,
+      "Oxford United": 2.07,
+      "Sheffield Wednesday": 3.25
+     }
+    },
+    "home": "Oxford United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.83
+       ],
+       [
+        "Under",
+        2.75,
+        2.05
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.63
+       ],
+       [
+        "Under",
+        2.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T19:45:00Z"
+   },
+   {
+    "away": "Doncaster Rovers",
+    "books": {
+     "betfair_ex_au": {
+      "Doncaster Rovers": 6.2,
+      "Draw": 4.9,
+      "Reading": 1.55
+     },
+     "pinnacle": {
+      "Doncaster Rovers": 5.8,
+      "Draw": 4.74,
+      "Reading": 1.52
+     },
+     "playup": {
+      "Doncaster Rovers": 5.5,
+      "Draw": 4.35,
+      "Reading": 1.5
+     },
+     "sportsbet": {
+      "Doncaster Rovers": 5.6,
+      "Draw": 4.6,
+      "Reading": 1.49
+     }
+    },
+    "home": "Reading",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.06
+       ],
+       [
+        "Under",
+        3.25,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.28
+       ],
+       [
+        "Under",
+        3.5,
+        1.6
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T20:00:00Z"
    }
   ],
-  "ts": "2026-12-01T07:00:53.253845+00:00"
+  "ts": "2026-12-01T11:00:53.621488+00:00"
  },
  "soccer_epl": {
   "events": [
