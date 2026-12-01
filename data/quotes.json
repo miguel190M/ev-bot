@@ -1,111 +1,35 @@
 {
- "basketball_nba": {
+ "basketball_ncaab": {
   "events": [
    {
-    "away": "New Orleans Pelicans",
+    "away": "Southern Indiana Screaming Eagles",
     "books": {
-     "betfair_ex_au": {
-      "New Orleans Pelicans": 1.87,
-      "Sacramento Kings": 2.12
-     },
-     "pinnacle": {
-      "New Orleans Pelicans": 1.84,
-      "Sacramento Kings": 2.1
-     },
-     "playup": {
-      "New Orleans Pelicans": 1.77,
-      "Sacramento Kings": 2.05
-     },
      "sportsbet": {
-      "New Orleans Pelicans": 1.81,
-      "Sacramento Kings": 2.05
+      "Southern Indiana Screaming Eagles": 2.16,
+      "West Georgia Wolves": 1.65
      }
     },
-    "home": "Sacramento Kings",
+    "home": "West Georgia Wolves",
     "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "New Orleans Pelicans",
-        -2.0,
-        1.99
-       ],
-       [
-        "Sacramento Kings",
-        2.0,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        232.5,
-        1.93
-       ],
-       [
-        "Under",
-        232.5,
-        1.95
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "New Orleans Pelicans",
-        -1.5,
-        1.87
-       ],
-       [
-        "Sacramento Kings",
-        1.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        232.5,
-        1.87
-       ],
-       [
-        "Under",
-        232.5,
-        1.95
-       ]
-      ]
-     },
      "sportsbet": {
-      "spreads": [
-       [
-        "New Orleans Pelicans",
-        -1.5,
-        1.86
-       ],
-       [
-        "Sacramento Kings",
-        1.5,
-        1.94
-       ]
-      ],
       "totals": [
        [
         "Over",
-        232.5,
-        1.85
+        148.5,
+        1.8
        ],
        [
         "Under",
-        232.5,
-        1.96
+        148.5,
+        1.83
        ]
       ]
      }
     },
-    "start": "2026-12-01T03:10:00Z"
+    "start": "2026-12-01T16:00:00Z"
    }
   ],
-  "ts": "2026-12-01T03:00:59.131738+00:00"
+  "ts": "2026-12-01T04:00:49.929548+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -113,8 +37,8 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 6.2,
-      "South Africa": 1.18
+      "Bangladesh": 6.4,
+      "South Africa": 1.17
      },
      "pinnacle": {
       "Bangladesh": 4.86,
@@ -134,6 +58,6 @@
     "start": "2026-12-01T08:00:00Z"
    }
   ],
-  "ts": "2026-12-01T03:00:59.131738+00:00"
+  "ts": "2026-12-01T04:00:49.929548+00:00"
  }
 }
