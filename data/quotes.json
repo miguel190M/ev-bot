@@ -5,7 +5,7 @@
     "away": "Southern Indiana Screaming Eagles",
     "books": {
      "sportsbet": {
-      "Southern Indiana Screaming Eagles": 2.16,
+      "Southern Indiana Screaming Eagles": 2.15,
       "West Georgia Wolves": 1.65
      }
     },
@@ -15,12 +15,12 @@
       "totals": [
        [
         "Over",
-        148.5,
-        1.8
+        147.5,
+        1.83
        ],
        [
         "Under",
-        148.5,
+        147.5,
         1.83
        ]
       ]
@@ -29,36 +29,7 @@
     "start": "2026-12-01T16:00:00Z"
    }
   ],
-  "ts": "2026-12-01T04:00:49.929548+00:00"
- },
- "cricket_odi": {
-  "events": [
-   {
-    "away": "Bangladesh",
-    "books": {
-     "betfair_ex_au": {
-      "Bangladesh": 7.0,
-      "South Africa": 1.16
-     },
-     "pinnacle": {
-      "Bangladesh": 5.22,
-      "South Africa": 1.16
-     },
-     "playup": {
-      "Bangladesh": 6.5,
-      "South Africa": 1.12
-     },
-     "sportsbet": {
-      "Bangladesh": 5.75,
-      "South Africa": 1.13
-     }
-    },
-    "home": "South Africa",
-    "lines": {},
-    "start": "2026-12-01T08:00:00Z"
-   }
-  ],
-  "ts": "2026-12-01T07:30:42.295641+00:00"
+  "ts": "2026-12-01T08:00:49.189303+00:00"
  },
  "soccer_england_league1": {
   "events": [
@@ -121,5 +92,67 @@
    }
   ],
   "ts": "2026-12-01T07:00:53.253845+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Ipswich Town",
+    "books": {
+     "betfair_ex_au": {
+      "Coventry City": 2.5,
+      "Draw": 3.65,
+      "Ipswich Town": 3.05
+     },
+     "pinnacle": {
+      "Coventry City": 2.45,
+      "Draw": 3.5,
+      "Ipswich Town": 2.97
+     },
+     "playup": {
+      "Coventry City": 2.35,
+      "Draw": 3.4,
+      "Ipswich Town": 2.85
+     },
+     "sportsbet": {
+      "Coventry City": 2.35,
+      "Draw": 3.45,
+      "Ipswich Town": 2.9
+     }
+    },
+    "home": "Coventry City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.9
+       ],
+       [
+        "Under",
+        2.75,
+        1.99
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.68
+       ],
+       [
+        "Under",
+        2.5,
+        2.15
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-01T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-01T08:00:49.189303+00:00"
  }
 }
