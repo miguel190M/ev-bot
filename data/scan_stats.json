@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-29T01:30:48.519384+00:00",
-  "markets": 6,
-  "markets_sharp": 5,
-  "outcomes": 32,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.238,
-   "ev_pct": 4.8,
-   "threshold_pct": 1.56,
-   "price": 1.56,
-   "outcome": "Riku Masuda",
-   "book": "SportsBet",
-   "matchup": "Seiya Tsutsumi @ Riku Masuda",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-29T02:00:44.689272+00:00",
-  "markets": 14,
-  "markets_sharp": 14,
-  "outcomes": 76,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.604,
-   "ev_pct": 1.65,
-   "threshold_pct": 2.25,
-   "price": 2.25,
-   "outcome": "Australia",
-   "book": "SportsBet",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T02:30:39.782782+00:00",
   "markets": 4,
   "markets_sharp": 4,
@@ -1232,6 +1194,25 @@
    "matchup": "Montana Grizzlies @ Arizona St Sun Devils",
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-01T02:00:53.597442+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.199,
+   "ev_pct": 5.48,
+   "threshold_pct": 5.29,
+   "price": 6.2,
+   "outcome": "Bangladesh",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
   }
  }
 ]
