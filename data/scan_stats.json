@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-11-28T23:30:43.350828+00:00",
-  "markets": 14,
-  "markets_sharp": 12,
-  "outcomes": 78,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 6.303,
-   "ev_pct": 12.02,
-   "threshold_pct": 5.71,
-   "price": 6.8,
-   "outcome": "Milwaukee Bucks",
-   "book": "SportsBet",
-   "matchup": "Oklahoma City Thunder @ Milwaukee Bucks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-28T23:48:18.203724+00:00",
-  "markets": 9,
-  "markets_sharp": 6,
-  "outcomes": 42,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.627,
-   "ev_pct": 0.33,
-   "threshold_pct": 1.96,
-   "price": 1.96,
-   "outcome": "Under 230.5",
-   "book": "SportsBet",
-   "matchup": "Indiana Pacers @ Chicago Bulls",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-29T00:00:47.663630+00:00",
-  "markets": 41,
-  "markets_sharp": 36,
-  "outcomes": 212,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 0.721,
-   "ev_pct": 3.0,
-   "threshold_pct": 2.28,
-   "price": 2.28,
-   "outcome": "Australia",
-   "book": "SportsBet",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T00:30:38.887871+00:00",
   "markets": 12,
   "markets_sharp": 9,
@@ -1250,6 +1193,25 @@
    "book": "TAB",
    "matchup": "Denver Nuggets @ Detroit Pistons",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T00:00:52.650008+00:00",
+  "markets": 22,
+  "markets_sharp": 17,
+  "outcomes": 146,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.199,
+   "ev_pct": 5.48,
+   "threshold_pct": 5.29,
+   "price": 6.2,
+   "outcome": "Bangladesh",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
    "anchor": "pinnacle"
   }
  }
