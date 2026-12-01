@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-29T11:30:39.466981+00:00",
-  "markets": 5,
-  "markets_sharp": 5,
-  "outcomes": 39,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.547,
-   "ev_pct": -1.05,
-   "threshold_pct": 1.5,
-   "price": 1.4,
-   "outcome": "Minnesota Wild",
-   "book": "NextBet",
-   "matchup": "Minnesota Wild @ Chicago Blackhawks",
-   "sport_key": "icehockey_nhl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T12:00:51.629675+00:00",
   "markets": 5,
   "markets_sharp": 4,
@@ -1136,6 +1117,25 @@
    "book": "Betfair",
    "matchup": "Luton @ Blackpool",
    "sport_key": "soccer_england_league1",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T11:30:54.441777+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.69,
+   "ev_pct": -0.75,
+   "threshold_pct": 1.94,
+   "price": 1.94,
+   "outcome": "England",
+   "book": "Betfair",
+   "matchup": "England @ Australia",
+   "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
   }
  }
