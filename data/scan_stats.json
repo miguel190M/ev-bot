@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-29T03:00:46.190515+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 6,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.604,
-   "ev_pct": 1.65,
-   "threshold_pct": 2.25,
-   "price": 2.25,
-   "outcome": "Australia",
-   "book": "SportsBet",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T03:30:42.424345+00:00",
   "markets": 8,
   "markets_sharp": 8,
@@ -1212,6 +1193,25 @@
    "book": "Betfair",
    "matchup": "Montr\u00e9al Canadiens @ Utah Mammoth",
    "sport_key": "icehockey_nhl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T03:00:59.131979+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.199,
+   "ev_pct": 5.48,
+   "threshold_pct": 5.29,
+   "price": 6.2,
+   "outcome": "Bangladesh",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
    "anchor": "pinnacle"
   }
  }
