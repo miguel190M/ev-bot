@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-29T00:30:38.887871+00:00",
-  "markets": 12,
-  "markets_sharp": 9,
-  "outcomes": 60,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.238,
-   "ev_pct": 4.8,
-   "threshold_pct": 1.56,
-   "price": 1.56,
-   "outcome": "Riku Masuda",
-   "book": "SportsBet",
-   "matchup": "Seiya Tsutsumi @ Riku Masuda",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-29T01:00:49.324586+00:00",
   "markets": 11,
   "markets_sharp": 8,
@@ -1212,6 +1193,25 @@
    "book": "Betfair",
    "matchup": "Bangladesh @ South Africa",
    "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T00:30:41.341422+00:00",
+  "markets": 36,
+  "markets_sharp": 27,
+  "outcomes": 188,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.937,
+   "ev_pct": -1.04,
+   "threshold_pct": 1.9,
+   "price": 1.9,
+   "outcome": "Boston Celtics -2.5",
+   "book": "NextBet",
+   "matchup": "Boston Celtics @ Dallas Mavericks",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
