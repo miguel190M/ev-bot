@@ -828,14 +828,39 @@
   ],
   "ts": "2026-12-01T20:00:47.619063+00:00"
  },
+ "basketball_nbl": {
+  "events": [
+   {
+    "away": "S.E. Melbourne Phoenix",
+    "books": {
+     "betfair_ex_au": {
+      "Adelaide 36ers": 1.58,
+      "S.E. Melbourne Phoenix": 2.56
+     },
+     "playup": {
+      "Adelaide 36ers": 1.52,
+      "S.E. Melbourne Phoenix": 2.5
+     },
+     "sportsbet": {
+      "Adelaide 36ers": 1.55,
+      "S.E. Melbourne Phoenix": 2.46
+     }
+    },
+    "home": "Adelaide 36ers",
+    "lines": {},
+    "start": "2026-12-02T08:36:00Z"
+   }
+  ],
+  "ts": "2026-12-01T21:00:53.977138+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
     "away": "Boston College Eagles",
     "books": {
      "betfair_ex_au": {
-      "Boston College Eagles": 4.6,
-      "Georgia Bulldogs": 1.25
+      "Boston College Eagles": 4.5,
+      "Georgia Bulldogs": 1.26
      },
      "pinnacle": {
       "Boston College Eagles": 4.44,
@@ -928,8 +953,8 @@
     "away": "Columbia Lions",
     "books": {
      "betfair_ex_au": {
-      "Columbia Lions": 5.5,
-      "St. John's Red Storm": 1.01
+      "Columbia Lions": 34.0,
+      "St. John's Red Storm": 1.02
      },
      "sportsbet": {
       "Columbia Lions": 67.0,
@@ -942,13 +967,13 @@
       "totals": [
        [
         "Over",
-        156.5,
-        1.93
+        155.0,
+        1.92
        ],
        [
         "Under",
-        156.5,
-        1.88
+        155.0,
+        1.9
        ]
       ]
      },
@@ -956,12 +981,12 @@
       "totals": [
        [
         "Over",
-        155.5,
+        154.5,
         1.8
        ],
        [
         "Under",
-        155.5,
+        154.5,
         1.83
        ]
       ]
@@ -973,8 +998,8 @@
     "away": "Villanova Wildcats",
     "books": {
      "pinnacle": {
-      "Temple Owls": 4.58,
-      "Villanova Wildcats": 1.22
+      "Temple Owls": 4.8,
+      "Villanova Wildcats": 1.2
      },
      "sportsbet": {
       "Temple Owls": 4.6,
@@ -987,13 +1012,13 @@
       "totals": [
        [
         "Over",
-        145.5,
-        1.83
+        146.5,
+        1.93
        ],
        [
         "Under",
-        145.5,
-        1.99
+        146.5,
+        1.88
        ]
       ]
      },
@@ -1074,12 +1099,12 @@
        [
         "Over",
         152.5,
-        1.96
+        1.98
        ],
        [
         "Under",
         152.5,
-        1.86
+        1.85
        ]
       ]
      },
@@ -1104,8 +1129,8 @@
     "away": "Arkansas-Little Rock Trojans",
     "books": {
      "pinnacle": {
-      "Arkansas-Little Rock Trojans": 2.38,
-      "Jacksonville St Gamecocks": 1.62
+      "Arkansas-Little Rock Trojans": 2.39,
+      "Jacksonville St Gamecocks": 1.61
      },
      "sportsbet": {
       "Arkansas-Little Rock Trojans": 2.27,
@@ -1124,7 +1149,7 @@
        [
         "Under",
         143.0,
-        1.89
+        1.88
        ]
       ]
      },
@@ -1149,8 +1174,8 @@
     "away": "Auburn Tigers",
     "books": {
      "pinnacle": {
-      "Auburn Tigers": 1.61,
-      "Clemson Tigers": 2.39
+      "Auburn Tigers": 1.6,
+      "Clemson Tigers": 2.42
      },
      "sportsbet": {
       "Auburn Tigers": 1.62,
@@ -1198,8 +1223,8 @@
       "Fordham Rams": 1.22
      },
      "sportsbet": {
-      "Boston Univ. Terriers": 4.0,
-      "Fordham Rams": 1.22
+      "Boston Univ. Terriers": 4.25,
+      "Fordham Rams": 1.2
      }
     },
     "home": "Fordham Rams",
@@ -1243,8 +1268,8 @@
       "Rhode Island Rams": 1.16
      },
      "sportsbet": {
-      "Brown Bears": 5.2,
-      "Rhode Island Rams": 1.14
+      "Brown Bears": 5.0,
+      "Rhode Island Rams": 1.15
      }
     },
     "home": "Rhode Island Rams",
@@ -1268,7 +1293,7 @@
        [
         "Over",
         140.5,
-        1.83
+        1.8
        ],
        [
         "Under",
@@ -1423,8 +1448,8 @@
       "Tennessee Volunteers": 1.43
      },
      "sportsbet": {
-      "Florida St Seminoles": 2.9,
-      "Tennessee Volunteers": 1.38
+      "Florida St Seminoles": 2.86,
+      "Tennessee Volunteers": 1.39
      }
     },
     "home": "Tennessee Volunteers",
@@ -1433,13 +1458,13 @@
       "totals": [
        [
         "Over",
-        150.0,
-        1.88
+        151.5,
+        1.99
        ],
        [
         "Under",
-        150.0,
-        1.93
+        151.5,
+        1.84
        ]
       ]
      },
@@ -1550,12 +1575,12 @@
     "away": "Mercer Bears",
     "books": {
      "pinnacle": {
-      "Georgia St Panthers": 1.86,
-      "Mercer Bears": 1.99
+      "Georgia St Panthers": 1.81,
+      "Mercer Bears": 2.06
      },
      "sportsbet": {
-      "Georgia St Panthers": 1.82,
-      "Mercer Bears": 1.91
+      "Georgia St Panthers": 1.75,
+      "Mercer Bears": 1.99
      }
     },
     "home": "Georgia St Panthers",
@@ -1595,12 +1620,12 @@
     "away": "Iowa Hawkeyes",
     "books": {
      "pinnacle": {
-      "Iowa Hawkeyes": 2.13,
-      "Purdue Boilermakers": 1.76
+      "Iowa Hawkeyes": 2.2,
+      "Purdue Boilermakers": 1.71
      },
      "sportsbet": {
-      "Iowa Hawkeyes": 2.03,
-      "Purdue Boilermakers": 1.73
+      "Iowa Hawkeyes": 2.08,
+      "Purdue Boilermakers": 1.69
      }
     },
     "home": "Purdue Boilermakers",
@@ -1610,12 +1635,12 @@
        [
         "Over",
         132.5,
-        1.9
+        1.89
        ],
        [
         "Under",
         132.5,
-        1.92
+        1.93
        ]
       ]
      },
@@ -1651,7 +1676,7 @@
        [
         "Over",
         150.5,
-        1.89
+        1.88
        ],
        [
         "Under",
@@ -1681,12 +1706,12 @@
     "away": "Wofford Terriers",
     "books": {
      "pinnacle": {
-      "La Salle Explorers": 1.5,
-      "Wofford Terriers": 2.69
+      "La Salle Explorers": 1.47,
+      "Wofford Terriers": 2.78
      },
      "sportsbet": {
-      "La Salle Explorers": 1.43,
-      "Wofford Terriers": 2.69
+      "La Salle Explorers": 1.39,
+      "Wofford Terriers": 2.83
      }
     },
     "home": "La Salle Explorers",
@@ -1695,13 +1720,13 @@
       "totals": [
        [
         "Over",
-        155.0,
-        1.94
+        156.5,
+        1.93
        ],
        [
         "Under",
-        155.0,
-        1.88
+        156.5,
+        1.89
        ]
       ]
      },
@@ -1778,12 +1803,12 @@
        [
         "Over",
         159.0,
-        1.84
+        1.83
        ],
        [
         "Under",
         159.0,
-        1.98
+        1.99
        ]
       ]
      },
@@ -1808,8 +1833,8 @@
     "away": "Pittsburgh Panthers",
     "books": {
      "pinnacle": {
-      "Missouri Tigers": 1.33,
-      "Pittsburgh Panthers": 3.51
+      "Missouri Tigers": 1.32,
+      "Pittsburgh Panthers": 3.55
      },
      "sportsbet": {
       "Missouri Tigers": 1.28,
@@ -1939,8 +1964,8 @@
     "away": "Arkansas Razorbacks",
     "books": {
      "pinnacle": {
-      "Arkansas Razorbacks": 1.9,
-      "North Carolina Tar Heels": 1.95
+      "Arkansas Razorbacks": 1.95,
+      "North Carolina Tar Heels": 1.9
      },
      "sportsbet": {
       "Arkansas Razorbacks": 1.86,
@@ -2115,8 +2140,8 @@
     "away": "Tennessee Tech Golden Eagles",
     "books": {
      "pinnacle": {
-      "Middle Tennessee Blue Raiders": 2.32,
-      "Tennessee Tech Golden Eagles": 1.65
+      "Middle Tennessee Blue Raiders": 2.29,
+      "Tennessee Tech Golden Eagles": 1.66
      },
      "sportsbet": {
       "Middle Tennessee Blue Raiders": 2.21,
@@ -2130,12 +2155,12 @@
        [
         "Over",
         164.0,
-        1.96
+        1.94
        ],
        [
         "Under",
         164.0,
-        1.86
+        1.87
        ]
       ]
      },
@@ -2221,7 +2246,7 @@
        [
         "Under",
         153.0,
-        1.88
+        1.87
        ]
       ]
      },
@@ -2229,12 +2254,12 @@
       "totals": [
        [
         "Over",
-        151.5,
+        152.5,
         1.8
        ],
        [
         "Under",
-        151.5,
+        152.5,
         1.83
        ]
       ]
@@ -2374,7 +2399,7 @@
     "books": {
      "pinnacle": {
       "SMU Mustangs": 1.13,
-      "Stephen F. Austin Lumberjacks": 6.43
+      "Stephen F. Austin Lumberjacks": 6.47
      },
      "sportsbet": {
       "SMU Mustangs": 1.11,
@@ -2505,7 +2530,7 @@
     "books": {
      "pinnacle": {
       "Colorado Buffaloes": 1.27,
-      "UTEP Miners": 3.96
+      "UTEP Miners": 3.95
      },
      "sportsbet": {
       "Colorado Buffaloes": 1.2,
@@ -2518,12 +2543,12 @@
       "totals": [
        [
         "Over",
-        142.5,
+        141.5,
         1.91
        ],
        [
         "Under",
-        142.5,
+        141.5,
         1.91
        ]
       ]
@@ -2550,7 +2575,7 @@
     "books": {
      "pinnacle": {
       "Colorado St Rams": 1.1,
-      "UT-Arlington Mavericks": 7.86
+      "UT-Arlington Mavericks": 7.82
      },
      "sportsbet": {
       "Colorado St Rams": 1.06,
@@ -2563,13 +2588,13 @@
       "totals": [
        [
         "Over",
-        153.5,
-        1.91
+        152.5,
+        1.93
        ],
        [
         "Under",
-        153.5,
-        1.91
+        152.5,
+        1.89
        ]
       ]
      },
@@ -2643,8 +2668,8 @@
       "Texas Longhorns": 2.88
      },
      "sportsbet": {
-      "Louisville Cardinals": 1.42,
-      "Texas Longhorns": 2.72
+      "Louisville Cardinals": 1.4,
+      "Texas Longhorns": 2.79
      }
     },
     "home": "Louisville Cardinals",
@@ -2757,12 +2782,12 @@
       "totals": [
        [
         "Over",
-        146.5,
+        145.5,
         1.83
        ],
        [
         "Under",
-        146.5,
+        145.5,
         1.8
        ]
       ]
@@ -2774,8 +2799,8 @@
     "away": "Ole Miss Rebels",
     "books": {
      "pinnacle": {
-      "Ole Miss Rebels": 2.08,
-      "Virginia Tech Hokies": 1.79
+      "Ole Miss Rebels": 2.07,
+      "Virginia Tech Hokies": 1.8
      },
      "sportsbet": {
       "Ole Miss Rebels": 1.98,
@@ -2789,12 +2814,12 @@
        [
         "Over",
         146.5,
-        1.97
+        1.96
        ],
        [
         "Under",
         146.5,
-        1.85
+        1.86
        ]
       ]
      },
@@ -2909,8 +2934,8 @@
     "away": "Hawai'i Rainbow Warriors",
     "books": {
      "pinnacle": {
-      "Hawai'i Rainbow Warriors": 2.99,
-      "San Diego Toreros": 1.42
+      "Hawai'i Rainbow Warriors": 2.97,
+      "San Diego Toreros": 1.43
      },
      "sportsbet": {
       "Hawai'i Rainbow Warriors": 2.87,
@@ -2929,7 +2954,7 @@
        [
         "Under",
         140.0,
-        1.93
+        1.94
        ]
       ]
      },
@@ -3006,7 +3031,7 @@
        [
         "Over",
         138.0,
-        1.88
+        1.89
        ],
        [
         "Under",
@@ -3036,7 +3061,7 @@
     "away": "Oregon Ducks",
     "books": {
      "pinnacle": {
-      "Oregon Ducks": 6.21,
+      "Oregon Ducks": 6.3,
       "UCLA Bruins": 1.14
      },
      "sportsbet": {
@@ -3056,7 +3081,7 @@
        [
         "Under",
         145.5,
-        1.95
+        1.96
        ]
       ]
      },
@@ -3078,7 +3103,7 @@
     "start": "2026-12-02T03:00:00Z"
    }
   ],
-  "ts": "2026-12-01T20:00:47.619063+00:00"
+  "ts": "2026-12-01T21:00:53.977138+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -3086,7 +3111,7 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.92,
+      "Australia": 1.91,
       "England": 2.08
      },
      "pinnacle": {
@@ -3107,7 +3132,7 @@
     "start": "2026-12-02T08:15:00Z"
    }
   ],
-  "ts": "2026-12-01T20:00:47.619063+00:00"
+  "ts": "2026-12-01T21:00:53.977138+00:00"
  },
  "icehockey_nhl": {
   "events": [

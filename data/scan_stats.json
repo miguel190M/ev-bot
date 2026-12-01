@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-29T20:30:41.379183+00:00",
-  "markets": 31,
-  "markets_sharp": 16,
-  "outcomes": 143,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.918,
-   "ev_pct": -0.94,
-   "threshold_pct": 1.98,
-   "price": 1.49,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-11-29T21:00:50.156982+00:00",
-  "markets": 28,
-  "markets_sharp": 14,
-  "outcomes": 129,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.065,
-   "ev_pct": 0.97,
-   "threshold_pct": 2.04,
-   "price": 1.52,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-11-29T21:30:38.140491+00:00",
   "markets": 25,
   "markets_sharp": 13,
@@ -1137,6 +1099,25 @@
    "matchup": "Vancouver Canucks @ Washington Capitals",
    "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-01T21:00:53.981024+00:00",
+  "markets": 101,
+  "markets_sharp": 60,
+  "outcomes": 382,
+  "capped": 6,
+  "flagged": 0,
+  "best": {
+   "gap": 1.225,
+   "ev_pct": 3.22,
+   "threshold_pct": 2.0,
+   "price": 2.0,
+   "outcome": "Australia",
+   "book": "TAB",
+   "matchup": "England @ Australia",
+   "sport_key": "cricket_international_t20",
+   "anchor": "pinnacle"
   }
  }
 ]
