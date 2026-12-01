@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-29T12:00:51.629675+00:00",
-  "markets": 5,
-  "markets_sharp": 4,
-  "outcomes": 39,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.042,
-   "ev_pct": -0.22,
-   "threshold_pct": 1.82,
-   "price": 1.41,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-11-29T12:30:47.971135+00:00",
   "markets": 7,
   "markets_sharp": 7,
@@ -1137,6 +1118,25 @@
    "matchup": "England @ Australia",
    "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-01T12:00:53.584291+00:00",
+  "markets": 52,
+  "markets_sharp": 19,
+  "outcomes": 152,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -1.85,
+   "ev_pct": 0.21,
+   "threshold_pct": 2.06,
+   "price": 1.53,
+   "outcome": "Charleston Southern Buccaneers",
+   "book": "SportsBet",
+   "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
+   "sport_key": "basketball_ncaab",
+   "anchor": "retail_consensus"
   }
  }
 ]
