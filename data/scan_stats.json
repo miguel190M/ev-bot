@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-30T09:00:52.187303+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 11,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.839,
-   "ev_pct": -0.6,
-   "threshold_pct": 1.24,
-   "price": 1.12,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-11-30T09:30:40.268109+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 28,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -4.324,
-   "ev_pct": -0.04,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Cagliari",
-   "book": "SportsBet",
-   "matchup": "AC Milan @ Cagliari",
-   "sport_key": "soccer_italy_serie_a",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-30T10:00:56.962481+00:00",
   "markets": 4,
   "markets_sharp": 2,
@@ -1251,6 +1213,25 @@
    "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
    "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-02T10:00:53.768392+00:00",
+  "markets": 4,
+  "markets_sharp": 2,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.112,
+   "ev_pct": 0.49,
+   "threshold_pct": 2.6,
+   "price": 1.8,
+   "outcome": "Over 3.5",
+   "book": "NextBet",
+   "matchup": "Atl\u00e9tico Madrid @ Barcelona",
+   "sport_key": "soccer_spain_la_liga",
+   "anchor": "retail_consensus"
   }
  }
 ]

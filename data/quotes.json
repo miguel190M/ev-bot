@@ -1,33 +1,4 @@
 {
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "S.E. Melbourne Phoenix",
-    "books": {
-     "betfair_ex_au": {
-      "Adelaide 36ers": 1.55,
-      "S.E. Melbourne Phoenix": 2.78
-     },
-     "pinnacle": {
-      "Adelaide 36ers": 1.46,
-      "S.E. Melbourne Phoenix": 2.75
-     },
-     "playup": {
-      "Adelaide 36ers": 1.36,
-      "S.E. Melbourne Phoenix": 3.1
-     },
-     "sportsbet": {
-      "Adelaide 36ers": 1.47,
-      "S.E. Melbourne Phoenix": 2.7
-     }
-    },
-    "home": "Adelaide 36ers",
-    "lines": {},
-    "start": "2026-12-02T08:36:00Z"
-   }
-  ],
-  "ts": "2026-12-02T08:30:44.494915+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -326,14 +297,14 @@
     "away": "Real Madrid",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.0,
+      "Draw": 5.9,
       "Real Madrid": 1.43,
       "Real Sociedad": 7.4
      },
      "pinnacle": {
-      "Draw": 5.71,
+      "Draw": 5.92,
       "Real Madrid": 1.4,
-      "Real Sociedad": 6.89
+      "Real Sociedad": 6.92
      },
      "playup": {
       "Draw": 5.25,
@@ -353,12 +324,12 @@
        [
         "Over",
         3.75,
-        1.93
+        1.97
        ],
        [
         "Under",
         3.75,
-        1.95
+        1.93
        ]
       ]
      },
@@ -367,19 +338,76 @@
        [
         "Over",
         3.5,
-        1.72
+        1.75
        ],
        [
         "Under",
         3.5,
-        2.08
+        2.02
        ]
       ]
      }
     },
     "start": "2026-12-02T18:00:00Z"
+   },
+   {
+    "away": "Atl\u00e9tico Madrid",
+    "books": {
+     "betfair_ex_au": {
+      "Atl\u00e9tico Madrid": 7.2,
+      "Barcelona": 1.43,
+      "Draw": 6.0
+     },
+     "pinnacle": {
+      "Atl\u00e9tico Madrid": 7.05,
+      "Barcelona": 1.4,
+      "Draw": 5.84
+     },
+     "playup": {
+      "Atl\u00e9tico Madrid": 6.75,
+      "Barcelona": 1.35,
+      "Draw": 5.25
+     },
+     "sportsbet": {
+      "Atl\u00e9tico Madrid": 6.5,
+      "Barcelona": 1.39,
+      "Draw": 5.5
+     }
+    },
+    "home": "Barcelona",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        2.04
+       ],
+       [
+        "Under",
+        3.75,
+        1.87
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.8
+       ],
+       [
+        "Under",
+        3.5,
+        1.95
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T20:30:00Z"
    }
   ],
-  "ts": "2026-12-02T06:00:55.887732+00:00"
+  "ts": "2026-12-02T10:00:53.767909+00:00"
  }
 }
