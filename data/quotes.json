@@ -58,29 +58,47 @@
   ],
   "ts": "2026-12-02T08:00:47.686363+00:00"
  },
+ "boxing_boxing": {
+  "events": [
+   {
+    "away": "Riku Kitani",
+    "books": {
+     "sportsbet": {
+      "Draw": 16.0,
+      "Kai Watanabe": 1.31,
+      "Riku Kitani": 4.0
+     }
+    },
+    "home": "Kai Watanabe",
+    "lines": {},
+    "start": "2026-12-03T08:00:00Z"
+   }
+  ],
+  "ts": "2026-12-02T11:30:39.890359+00:00"
+ },
  "soccer_epl": {
   "events": [
    {
     "away": "Crystal Palace",
     "books": {
      "betfair_ex_au": {
-      "Chelsea": 1.65,
-      "Crystal Palace": 5.4,
+      "Chelsea": 1.67,
+      "Crystal Palace": 5.3,
       "Draw": 4.6
      },
      "pinnacle": {
-      "Chelsea": 1.64,
-      "Crystal Palace": 5.06,
-      "Draw": 4.45
+      "Chelsea": 1.67,
+      "Crystal Palace": 4.96,
+      "Draw": 4.32
      },
      "playup": {
-      "Chelsea": 1.58,
-      "Crystal Palace": 4.85,
-      "Draw": 4.35
+      "Chelsea": 1.63,
+      "Crystal Palace": 4.75,
+      "Draw": 4.1
      },
      "sportsbet": {
-      "Chelsea": 1.6,
-      "Crystal Palace": 5.1,
+      "Chelsea": 1.62,
+      "Crystal Palace": 5.0,
       "Draw": 4.3
      }
     },
@@ -91,12 +109,12 @@
        [
         "Over",
         3.25,
-        2.09
+        2.16
        ],
        [
         "Under",
         3.25,
-        1.81
+        1.78
        ]
       ]
      },
@@ -122,22 +140,22 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.7,
-      "Hull City": 4.1,
-      "Nottingham Forest": 2.02
+      "Hull City": 4.2,
+      "Nottingham Forest": 2.0
      },
      "pinnacle": {
-      "Draw": 3.6,
-      "Hull City": 4.1,
-      "Nottingham Forest": 1.96
+      "Draw": 3.56,
+      "Hull City": 4.19,
+      "Nottingham Forest": 1.97
      },
      "playup": {
       "Draw": 3.5,
-      "Hull City": 3.75,
-      "Nottingham Forest": 1.95
+      "Hull City": 3.85,
+      "Nottingham Forest": 1.92
      },
      "sportsbet": {
       "Draw": 3.5,
-      "Hull City": 3.9,
+      "Hull City": 4.0,
       "Nottingham Forest": 1.95
      }
     },
@@ -148,12 +166,12 @@
        [
         "Over",
         2.5,
-        2.04
+        2.1
        ],
        [
         "Under",
         2.5,
-        1.86
+        1.83
        ]
       ]
      },
@@ -162,12 +180,12 @@
        [
         "Over",
         2.5,
-        1.98
+        2.02
        ],
        [
         "Under",
         2.5,
-        1.8
+        1.77
        ]
       ]
      }
@@ -179,12 +197,12 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.3,
-      "Leeds United": 5.2,
-      "Manchester City": 1.72
+      "Leeds United": 5.1,
+      "Manchester City": 1.73
      },
      "pinnacle": {
-      "Draw": 4.16,
-      "Leeds United": 4.83,
+      "Draw": 4.17,
+      "Leeds United": 4.85,
       "Manchester City": 1.71
      },
      "playup": {
@@ -194,8 +212,8 @@
      },
      "sportsbet": {
       "Draw": 4.1,
-      "Leeds United": 4.9,
-      "Manchester City": 1.66
+      "Leeds United": 4.8,
+      "Manchester City": 1.67
      }
     },
     "home": "Manchester City",
@@ -205,7 +223,7 @@
        [
         "Over",
         3.0,
-        2.11
+        2.14
        ],
        [
         "Under",
@@ -240,9 +258,9 @@
       "Sunderland": 11.5
      },
      "pinnacle": {
-      "Draw": 5.75,
-      "Liverpool": 1.32,
-      "Sunderland": 9.84
+      "Draw": 5.78,
+      "Liverpool": 1.31,
+      "Sunderland": 10.38
      },
      "playup": {
       "Draw": 5.5,
@@ -251,8 +269,8 @@
      },
      "sportsbet": {
       "Draw": 5.8,
-      "Liverpool": 1.28,
-      "Sunderland": 10.0
+      "Liverpool": 1.27,
+      "Sunderland": 10.5
      }
     },
     "home": "Liverpool",
@@ -262,7 +280,7 @@
        [
         "Over",
         3.0,
-        2.02
+        2.03
        ],
        [
         "Under",
@@ -287,9 +305,237 @@
      }
     },
     "start": "2026-12-02T19:30:00Z"
+   },
+   {
+    "away": "Arsenal",
+    "books": {
+     "betfair_ex_au": {
+      "Arsenal": 2.04,
+      "Brentford": 4.0,
+      "Draw": 3.75
+     },
+     "pinnacle": {
+      "Arsenal": 2.03,
+      "Brentford": 3.86,
+      "Draw": 3.64
+     },
+     "playup": {
+      "Arsenal": 1.95,
+      "Brentford": 3.7,
+      "Draw": 3.5
+     },
+     "sportsbet": {
+      "Arsenal": 1.97,
+      "Brentford": 3.8,
+      "Draw": 3.5
+     }
+    },
+    "home": "Brentford",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.1
+       ],
+       [
+        "Under",
+        2.75,
+        1.82
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T20:15:00Z"
+   },
+   {
+    "away": "Everton",
+    "books": {
+     "betfair_ex_au": {
+      "Aston Villa": 2.02,
+      "Draw": 3.8,
+      "Everton": 4.0
+     },
+     "pinnacle": {
+      "Aston Villa": 1.98,
+      "Draw": 3.71,
+      "Everton": 3.99
+     },
+     "playup": {
+      "Aston Villa": 1.92,
+      "Draw": 3.55,
+      "Everton": 3.75
+     },
+     "sportsbet": {
+      "Aston Villa": 1.95,
+      "Draw": 3.6,
+      "Everton": 3.8
+     }
+    },
+    "home": "Aston Villa",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.05
+       ],
+       [
+        "Under",
+        2.75,
+        1.86
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.77
+       ],
+       [
+        "Under",
+        2.5,
+        2.02
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T20:15:00Z"
+   },
+   {
+    "away": "Brighton and Hove Albion",
+    "books": {
+     "betfair_ex_au": {
+      "Bournemouth": 2.22,
+      "Brighton and Hove Albion": 3.5,
+      "Draw": 3.7
+     },
+     "pinnacle": {
+      "Bournemouth": 2.22,
+      "Brighton and Hove Albion": 3.41,
+      "Draw": 3.56
+     },
+     "playup": {
+      "Bournemouth": 2.12,
+      "Brighton and Hove Albion": 3.2,
+      "Draw": 3.5
+     },
+     "sportsbet": {
+      "Bournemouth": 2.12,
+      "Brighton and Hove Albion": 3.35,
+      "Draw": 3.5
+     }
+    },
+    "home": "Bournemouth",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.0
+       ],
+       [
+        "Under",
+        2.75,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.75
+       ],
+       [
+        "Under",
+        2.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T20:15:00Z"
+   },
+   {
+    "away": "Manchester United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.9,
+      "Manchester United": 2.86,
+      "Newcastle United": 2.5
+     },
+     "pinnacle": {
+      "Draw": 3.72,
+      "Manchester United": 2.78,
+      "Newcastle United": 2.52
+     },
+     "playup": {
+      "Draw": 3.55,
+      "Manchester United": 2.7,
+      "Newcastle United": 2.4
+     },
+     "sportsbet": {
+      "Draw": 3.7,
+      "Manchester United": 2.75,
+      "Newcastle United": 2.35
+     }
+    },
+    "home": "Newcastle United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.93
+       ],
+       [
+        "Under",
+        3.0,
+        1.98
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.35
+       ],
+       [
+        "Under",
+        3.5,
+        1.58
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T20:15:00Z"
    }
   ],
-  "ts": "2026-12-02T07:30:50.532064+00:00"
+  "ts": "2026-12-02T11:30:39.890359+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
