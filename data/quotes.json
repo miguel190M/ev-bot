@@ -5,8 +5,8 @@
     "away": "Utah Jazz",
     "books": {
      "betfair_ex_au": {
-      "Golden State Warriors": 1.57,
-      "Utah Jazz": 2.7
+      "Golden State Warriors": 1.53,
+      "Utah Jazz": 2.84
      },
      "pinnacle": {
       "Golden State Warriors": 1.55,
@@ -17,8 +17,8 @@
       "Utah Jazz": 2.5
      },
      "sportsbet": {
-      "Golden State Warriors": 1.5,
-      "Utah Jazz": 2.65
+      "Golden State Warriors": 1.49,
+      "Utah Jazz": 2.71
      }
     },
     "home": "Golden State Warriors",
@@ -59,7 +59,7 @@
        [
         "Utah Jazz",
         4.5,
-        1.87
+        1.9
        ]
       ],
       "totals": [
@@ -80,29 +80,29 @@
        [
         "Golden State Warriors",
         -4.5,
-        1.9
+        1.84
        ],
        [
         "Utah Jazz",
         4.5,
-        1.9
+        1.96
        ]
       ],
       "totals": [
        [
         "Over",
-        216.5,
-        1.87
+        217.5,
+        1.95
        ],
        [
         "Under",
-        216.5,
-        1.93
+        217.5,
+        1.86
        ]
       ]
      }
     },
-    "start": "2026-12-02T03:10:00Z"
+    "start": "2026-12-02T03:11:00Z"
    },
    {
     "away": "Minnesota Timberwolves",
@@ -120,7 +120,7 @@
       "Portland Trail Blazers": 1.57
      },
      "sportsbet": {
-      "Minnesota Timberwolves": 2.43,
+      "Minnesota Timberwolves": 2.42,
       "Portland Trail Blazers": 1.59
      }
     },
@@ -208,7 +208,7 @@
     "start": "2026-12-02T04:10:00Z"
    }
   ],
-  "ts": "2026-12-02T03:00:49.674780+00:00"
+  "ts": "2026-12-02T03:10:19.898657+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -264,117 +264,6 @@
     "home": "Australia",
     "lines": {},
     "start": "2026-12-02T08:15:00Z"
-   }
-  ],
-  "ts": "2026-12-02T03:00:49.674780+00:00"
- },
- "icehockey_nhl": {
-  "events": [
-   {
-    "away": "Minnesota Wild",
-    "books": {
-     "betfair_ex_au": {
-      "Anaheim Ducks": 2.26,
-      "Minnesota Wild": 1.77
-     },
-     "pinnacle": {
-      "Anaheim Ducks": 2.31,
-      "Minnesota Wild": 1.69
-     },
-     "playup": {
-      "Anaheim Ducks": 2.15,
-      "Minnesota Wild": 1.7
-     },
-     "sportsbet": {
-      "Anaheim Ducks": 2.23,
-      "Minnesota Wild": 1.66
-     }
-    },
-    "home": "Anaheim Ducks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.0
-       ],
-       [
-        "Under",
-        6.5,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.97
-       ],
-       [
-        "Under",
-        6.5,
-        1.84
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T03:10:00Z"
-   },
-   {
-    "away": "Vegas Golden Knights",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Kings": 2.14,
-      "Vegas Golden Knights": 1.84
-     },
-     "pinnacle": {
-      "Los Angeles Kings": 2.12,
-      "Vegas Golden Knights": 1.81
-     },
-     "playup": {
-      "Los Angeles Kings": 2.02,
-      "Vegas Golden Knights": 1.8
-     },
-     "sportsbet": {
-      "Los Angeles Kings": 2.02,
-      "Vegas Golden Knights": 1.79
-     }
-    },
-    "home": "Los Angeles Kings",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.96
-       ],
-       [
-        "Under",
-        6.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.11
-       ],
-       [
-        "Under",
-        6.5,
-        1.73
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T03:10:00Z"
    }
   ],
   "ts": "2026-12-02T03:00:49.674780+00:00"
