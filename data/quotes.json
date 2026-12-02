@@ -1,132 +1,24 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Minnesota Timberwolves",
-    "books": {
-     "betfair_ex_au": {
-      "Minnesota Timberwolves": 2.58,
-      "Portland Trail Blazers": 1.61
-     },
-     "pinnacle": {
-      "Minnesota Timberwolves": 2.6,
-      "Portland Trail Blazers": 1.57
-     },
-     "playup": {
-      "Minnesota Timberwolves": 2.45,
-      "Portland Trail Blazers": 1.53
-     },
-     "sportsbet": {
-      "Minnesota Timberwolves": 2.49,
-      "Portland Trail Blazers": 1.56
-     }
-    },
-    "home": "Portland Trail Blazers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Minnesota Timberwolves",
-        4.0,
-        2.03
-       ],
-       [
-        "Portland Trail Blazers",
-        -4.0,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.0,
-        1.99
-       ],
-       [
-        "Under",
-        220.0,
-        1.9
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Minnesota Timberwolves",
-        4.5,
-        1.87
-       ],
-       [
-        "Portland Trail Blazers",
-        -4.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.5,
-        1.91
-       ],
-       [
-        "Under",
-        220.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Minnesota Timberwolves",
-        4.5,
-        1.9
-       ],
-       [
-        "Portland Trail Blazers",
-        -4.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.5,
-        1.9
-       ],
-       [
-        "Under",
-        220.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T04:10:00Z"
-   }
-  ],
-  "ts": "2026-12-02T04:00:51.786944+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.56,
-      "S.E. Melbourne Phoenix": 2.6
+      "Adelaide 36ers": 1.53,
+      "S.E. Melbourne Phoenix": 2.86
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.53,
-      "S.E. Melbourne Phoenix": 2.49
+      "Adelaide 36ers": 1.46,
+      "S.E. Melbourne Phoenix": 2.76
      },
      "playup": {
-      "Adelaide 36ers": 1.55,
-      "S.E. Melbourne Phoenix": 2.5
+      "Adelaide 36ers": 1.45,
+      "S.E. Melbourne Phoenix": 2.7
      },
      "sportsbet": {
-      "Adelaide 36ers": 1.55,
-      "S.E. Melbourne Phoenix": 2.46
+      "Adelaide 36ers": 1.46,
+      "S.E. Melbourne Phoenix": 2.71
      }
     },
     "home": "Adelaide 36ers",
@@ -134,7 +26,7 @@
     "start": "2026-12-02T08:36:00Z"
    }
   ],
-  "ts": "2026-12-02T01:00:47.691611+00:00"
+  "ts": "2026-12-02T05:00:55.221672+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -174,8 +66,8 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.86,
-      "England": 2.14
+      "Australia": 1.87,
+      "England": 2.12
      },
      "pinnacle": {
       "Australia": 1.87,
@@ -195,6 +87,6 @@
     "start": "2026-12-02T08:15:00Z"
    }
   ],
-  "ts": "2026-12-02T04:00:51.786944+00:00"
+  "ts": "2026-12-02T05:00:55.221672+00:00"
  }
 }
