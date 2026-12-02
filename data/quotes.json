@@ -2,114 +2,11 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "Los Angeles Clippers",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Clippers": 3.25,
-      "Phoenix Suns": 1.44
-     },
-     "pinnacle": {
-      "Los Angeles Clippers": 3.09,
-      "Phoenix Suns": 1.43
-     },
-     "playup": {
-      "Los Angeles Clippers": 3.0,
-      "Phoenix Suns": 1.38
-     },
-     "sportsbet": {
-      "Los Angeles Clippers": 3.1,
-      "Phoenix Suns": 1.39
-     }
-    },
-    "home": "Phoenix Suns",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Clippers",
-        6.5,
-        1.96
-       ],
-       [
-        "Phoenix Suns",
-        -6.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.97
-       ],
-       [
-        "Under",
-        222.5,
-        1.92
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Clippers",
-        6.5,
-        1.95
-       ],
-       [
-        "Phoenix Suns",
-        -6.5,
-        1.86
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.92
-       ],
-       [
-        "Under",
-        222.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Clippers",
-        6.5,
-        1.96
-       ],
-       [
-        "Phoenix Suns",
-        -6.5,
-        1.85
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.95
-       ],
-       [
-        "Under",
-        222.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:10:00Z"
-   },
-   {
     "away": "Utah Jazz",
     "books": {
      "betfair_ex_au": {
-      "Golden State Warriors": 1.56,
-      "Utah Jazz": 2.72
+      "Golden State Warriors": 1.57,
+      "Utah Jazz": 2.68
      },
      "pinnacle": {
       "Golden State Warriors": 1.54,
@@ -120,8 +17,8 @@
       "Utah Jazz": 2.5
      },
      "sportsbet": {
-      "Golden State Warriors": 1.51,
-      "Utah Jazz": 2.64
+      "Golden State Warriors": 1.5,
+      "Utah Jazz": 2.65
      }
     },
     "home": "Golden State Warriors",
@@ -211,20 +108,20 @@
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Timberwolves": 2.28,
-      "Portland Trail Blazers": 1.75
+      "Minnesota Timberwolves": 2.48,
+      "Portland Trail Blazers": 1.66
      },
      "pinnacle": {
-      "Minnesota Timberwolves": 2.24,
-      "Portland Trail Blazers": 1.71
+      "Minnesota Timberwolves": 2.47,
+      "Portland Trail Blazers": 1.62
      },
      "playup": {
-      "Minnesota Timberwolves": 2.1,
-      "Portland Trail Blazers": 1.68
+      "Minnesota Timberwolves": 2.3,
+      "Portland Trail Blazers": 1.6
      },
      "sportsbet": {
-      "Minnesota Timberwolves": 2.17,
-      "Portland Trail Blazers": 1.72
+      "Minnesota Timberwolves": 2.43,
+      "Portland Trail Blazers": 1.59
      }
     },
     "home": "Portland Trail Blazers",
@@ -233,25 +130,25 @@
       "spreads": [
        [
         "Minnesota Timberwolves",
-        2.5,
-        1.99
+        4.0,
+        1.93
        ],
        [
         "Portland Trail Blazers",
-        -2.5,
-        1.9
+        -4.0,
+        1.97
        ]
       ],
       "totals": [
        [
         "Over",
-        217.5,
-        1.91
+        220.0,
+        1.98
        ],
        [
         "Under",
-        217.5,
-        1.96
+        220.0,
+        1.91
        ]
       ]
      },
@@ -259,25 +156,25 @@
       "spreads": [
        [
         "Minnesota Timberwolves",
-        2.5,
-        1.88
+        3.5,
+        1.95
        ],
        [
         "Portland Trail Blazers",
-        -2.5,
-        1.88
+        -3.5,
+        1.8
        ]
       ],
       "totals": [
        [
         "Over",
-        217.5,
-        1.9
+        219.5,
+        1.88
        ],
        [
         "Under",
-        217.5,
-        1.87
+        219.5,
+        1.9
        ]
       ]
      },
@@ -285,25 +182,25 @@
       "spreads": [
        [
         "Minnesota Timberwolves",
-        2.5,
-        1.9
+        4.5,
+        1.88
        ],
        [
         "Portland Trail Blazers",
-        -2.5,
-        1.9
+        -4.5,
+        1.92
        ]
       ],
       "totals": [
        [
         "Over",
-        217.5,
-        1.94
+        219.5,
+        1.9
        ],
        [
         "Under",
-        217.5,
-        1.86
+        219.5,
+        1.9
        ]
       ]
      }
@@ -311,7 +208,7 @@
     "start": "2026-12-02T04:10:00Z"
    }
   ],
-  "ts": "2026-12-02T02:00:59.519331+00:00"
+  "ts": "2026-12-02T02:30:46.247518+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -344,227 +241,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Wake Forest Demon Deacons",
-    "books": {
-     "pinnacle": {
-      "LSU Tigers": 1.17,
-      "Wake Forest Demon Deacons": 5.38
-     },
-     "sportsbet": {
-      "LSU Tigers": 1.17,
-      "Wake Forest Demon Deacons": 4.65
-     }
-    },
-    "home": "LSU Tigers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        149.0,
-        1.94
-       ],
-       [
-        "Under",
-        149.0,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        149.5,
-        1.83
-       ],
-       [
-        "Under",
-        149.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:05:00Z"
-   },
-   {
-    "away": "Ole Miss Rebels",
-    "books": {
-     "pinnacle": {
-      "Ole Miss Rebels": 2.06,
-      "Virginia Tech Hokies": 1.81
-     },
-     "sportsbet": {
-      "Ole Miss Rebels": 2.03,
-      "Virginia Tech Hokies": 1.73
-     }
-    },
-    "home": "Virginia Tech Hokies",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.97
-       ],
-       [
-        "Under",
-        146.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.8
-       ],
-       [
-        "Under",
-        145.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:05:00Z"
-   },
-   {
-    "away": "Duke Blue Devils",
-    "books": {
-     "pinnacle": {
-      "Duke Blue Devils": 2.41,
-      "Florida Gators": 1.64
-     },
-     "sportsbet": {
-      "Duke Blue Devils": 2.33,
-      "Florida Gators": 1.56
-     }
-    },
-    "home": "Florida Gators",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        151.0,
-        1.89
-       ],
-       [
-        "Under",
-        151.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.8
-       ],
-       [
-        "Under",
-        151.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:30:00Z"
-   },
-   {
-    "away": "Hawai'i Rainbow Warriors",
-    "books": {
-     "pinnacle": {
-      "Hawai'i Rainbow Warriors": 2.98,
-      "San Diego Toreros": 1.42
-     },
-     "sportsbet": {
-      "Hawai'i Rainbow Warriors": 2.87,
-      "San Diego Toreros": 1.38
-     }
-    },
-    "home": "San Diego Toreros",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        140.0,
-        1.86
-       ],
-       [
-        "Under",
-        140.0,
-        1.96
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        139.5,
-        1.8
-       ],
-       [
-        "Under",
-        139.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:30:00Z"
-   },
-   {
-    "away": "Hofstra Pride",
-    "books": {
-     "sportsbet": {
-      "Hofstra Pride": 34.0,
-      "Saint Mary's Gaels": 1.0
-     }
-    },
-    "home": "Saint Mary's Gaels",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        140.0,
-        1.92
-       ],
-       [
-        "Under",
-        140.0,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        140.5,
-        1.83
-       ],
-       [
-        "Under",
-        140.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:30:00Z"
-   },
    {
     "away": "Norfolk St Spartans",
     "books": {
