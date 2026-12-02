@@ -297,8 +297,8 @@
     "away": "Massachusetts Minutemen",
     "books": {
      "pinnacle": {
-      "Eastern Michigan Eagles": 1.78,
-      "Massachusetts Minutemen": 2.1
+      "Eastern Michigan Eagles": 1.75,
+      "Massachusetts Minutemen": 2.14
      },
      "sportsbet": {
       "Eastern Michigan Eagles": 1.67,
@@ -396,8 +396,8 @@
     "away": "Minnesota Golden Gophers",
     "books": {
      "betfair_ex_au": {
-      "Michigan St Spartans": 1.28,
-      "Minnesota Golden Gophers": 4.1
+      "Michigan St Spartans": 1.3,
+      "Minnesota Golden Gophers": 4.2
      },
      "pinnacle": {
       "Michigan St Spartans": 1.26,
@@ -589,8 +589,8 @@
     "away": "Bucknell Bison",
     "books": {
      "sportsbet": {
-      "Bucknell Bison": 3.32,
-      "Delaware Blue Hens": 1.3
+      "Bucknell Bison": 3.14,
+      "Delaware Blue Hens": 1.33
      }
     },
     "home": "Delaware Blue Hens",
@@ -616,7 +616,7 @@
     "away": "Buffalo Bulls",
     "books": {
      "pinnacle": {
-      "Buffalo Bulls": 3.83,
+      "Buffalo Bulls": 3.82,
       "Western Michigan Broncos": 1.29
      },
      "sportsbet": {
@@ -630,13 +630,13 @@
       "totals": [
        [
         "Over",
-        148.0,
-        1.94
+        147.0,
+        1.91
        ],
        [
         "Under",
-        148.0,
-        1.88
+        147.0,
+        1.91
        ]
       ]
      },
@@ -900,11 +900,11 @@
     "away": "Dartmouth Big Green",
     "books": {
      "pinnacle": {
-      "Dartmouth Big Green": 9.54,
+      "Dartmouth Big Green": 9.5,
       "Davidson Wildcats": 1.07
      },
      "sportsbet": {
-      "Dartmouth Big Green": 8.0,
+      "Dartmouth Big Green": 7.75,
       "Davidson Wildcats": 1.06
      }
     },
@@ -915,12 +915,12 @@
        [
         "Over",
         141.0,
-        1.91
+        1.98
        ],
        [
         "Under",
         141.0,
-        1.91
+        1.84
        ]
       ]
      },
@@ -1017,7 +1017,7 @@
     "away": "Tenn-Martin Skyhawks",
     "books": {
      "sportsbet": {
-      "Eastern Kentucky Colonels": 2.4,
+      "Eastern Kentucky Colonels": 2.39,
       "Tenn-Martin Skyhawks": 1.53
      }
     },
@@ -1027,12 +1027,12 @@
       "totals": [
        [
         "Over",
-        147.5,
-        1.8
+        146.5,
+        1.83
        ],
        [
         "Under",
-        147.5,
+        146.5,
         1.83
        ]
       ]
@@ -1174,8 +1174,8 @@
       "SIU-Edwardsville Cougars": 2.61
      },
      "sportsbet": {
-      "Indiana St Sycamores": 1.48,
-      "SIU-Edwardsville Cougars": 2.53
+      "Indiana St Sycamores": 1.45,
+      "SIU-Edwardsville Cougars": 2.62
      }
     },
     "home": "Indiana St Sycamores",
@@ -1363,8 +1363,8 @@
       "Oakland Golden Grizzlies": 1.39
      },
      "sportsbet": {
-      "Northern Kentucky Norse": 3.12,
-      "Oakland Golden Grizzlies": 1.33
+      "Northern Kentucky Norse": 2.99,
+      "Oakland Golden Grizzlies": 1.36
      }
     },
     "home": "Oakland Golden Grizzlies",
@@ -1570,9 +1570,504 @@
      }
     },
     "start": "2026-12-03T00:00:00Z"
+   },
+   {
+    "away": "Kentucky Wildcats",
+    "books": {
+     "betfair_ex_au": {
+      "Kentucky Wildcats": 8.0,
+      "Virginia Cavaliers": 1.12
+     },
+     "pinnacle": {
+      "Kentucky Wildcats": 8.1,
+      "Virginia Cavaliers": 1.09
+     },
+     "sportsbet": {
+      "Kentucky Wildcats": 7.0,
+      "Virginia Cavaliers": 1.07
+     }
+    },
+    "home": "Virginia Cavaliers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        154.0,
+        1.92
+       ],
+       [
+        "Under",
+        154.0,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        153.5,
+        1.83
+       ],
+       [
+        "Under",
+        153.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:15:00Z"
+   },
+   {
+    "away": "Vanderbilt Commodores",
+    "books": {
+     "betfair_ex_au": {
+      "Notre Dame Fighting Irish": 3.25,
+      "Vanderbilt Commodores": 1.41
+     },
+     "pinnacle": {
+      "Notre Dame Fighting Irish": 3.17,
+      "Vanderbilt Commodores": 1.38
+     },
+     "sportsbet": {
+      "Notre Dame Fighting Irish": 3.04,
+      "Vanderbilt Commodores": 1.35
+     }
+    },
+    "home": "Notre Dame Fighting Irish",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        152.0,
+        1.88
+       ],
+       [
+        "Under",
+        152.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        152.5,
+        1.83
+       ],
+       [
+        "Under",
+        152.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:15:00Z"
+   },
+   {
+    "away": "Samford Bulldogs",
+    "books": {
+     "pinnacle": {
+      "Samford Bulldogs": 2.93,
+      "UAB Blazers": 1.43
+     },
+     "sportsbet": {
+      "Samford Bulldogs": 2.81,
+      "UAB Blazers": 1.4
+     }
+    },
+    "home": "UAB Blazers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        159.5,
+        1.94
+       ],
+       [
+        "Under",
+        159.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        158.5,
+        1.83
+       ],
+       [
+        "Under",
+        158.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:30:00Z"
+   },
+   {
+    "away": "Bellarmine Knights",
+    "books": {
+     "sportsbet": {
+      "Bellarmine Knights": 1.71,
+      "Morehead St Eagles": 2.05
+     }
+    },
+    "home": "Morehead St Eagles",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        142.5,
+        1.83
+       ],
+       [
+        "Under",
+        142.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:45:00Z"
+   },
+   {
+    "away": "Arkansas-Pine Bluff Golden Lions",
+    "books": {
+     "sportsbet": {
+      "Arkansas-Pine Bluff Golden Lions": 126.0,
+      "Saint Louis Billikens": 1.0
+     }
+    },
+    "home": "Saint Louis Billikens",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        162.5,
+        1.83
+       ],
+       [
+        "Under",
+        162.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Central Arkansas Bears",
+    "books": {
+     "sportsbet": {
+      "Central Arkansas Bears": 126.0,
+      "Houston Cougars": 1.0
+     }
+    },
+    "home": "Houston Cougars",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        143.5,
+        1.97
+       ],
+       [
+        "Under",
+        143.5,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        140.5,
+        1.8
+       ],
+       [
+        "Under",
+        140.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Charleston Cougars",
+    "books": {
+     "pinnacle": {
+      "Charleston Cougars": 2.64,
+      "Charlotte 49ers": 1.52
+     },
+     "sportsbet": {
+      "Charleston Cougars": 2.72,
+      "Charlotte 49ers": 1.42
+     }
+    },
+    "home": "Charlotte 49ers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        155.0,
+        1.91
+       ],
+       [
+        "Under",
+        155.0,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        154.5,
+        1.8
+       ],
+       [
+        "Under",
+        154.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Chicago St Cougars",
+    "books": {
+     "sportsbet": {
+      "Chicago St Cougars": 81.0,
+      "Murray St Racers": 1.0
+     }
+    },
+    "home": "Murray St Racers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        149.5,
+        1.8
+       ],
+       [
+        "Under",
+        149.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Illinois St Redbirds",
+    "books": {
+     "sportsbet": {
+      "Eastern Illinois Panthers": 12.0,
+      "Illinois St Redbirds": 1.02
+     }
+    },
+    "home": "Eastern Illinois Panthers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        139.5,
+        1.89
+       ],
+       [
+        "Under",
+        139.5,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        140.5,
+        1.83
+       ],
+       [
+        "Under",
+        140.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Grand Canyon Antelopes",
+    "books": {
+     "pinnacle": {
+      "Grand Canyon Antelopes": 2.91,
+      "Oklahoma St Cowboys": 1.44
+     },
+     "sportsbet": {
+      "Grand Canyon Antelopes": 2.86,
+      "Oklahoma St Cowboys": 1.39
+     }
+    },
+    "home": "Oklahoma St Cowboys",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        164.0,
+        1.88
+       ],
+       [
+        "Under",
+        164.0,
+        1.94
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        164.5,
+        1.83
+       ],
+       [
+        "Under",
+        164.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Houston Christian Huskies",
+    "books": {
+     "sportsbet": {
+      "Houston Christian Huskies": 1.92,
+      "Louisiana Ragin' Cajuns": 1.81
+     }
+    },
+    "home": "Louisiana Ragin' Cajuns",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        132.5,
+        1.8
+       ],
+       [
+        "Under",
+        132.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "UNC Asheville Bulldogs",
+    "books": {
+     "sportsbet": {
+      "Lipscomb Bisons": 1.28,
+      "UNC Asheville Bulldogs": 3.45
+     }
+    },
+    "home": "Lipscomb Bisons",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        157.5,
+        1.83
+       ],
+       [
+        "Under",
+        157.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
+   },
+   {
+    "away": "Louisiana Tech Bulldogs",
+    "books": {
+     "pinnacle": {
+      "Louisiana Tech Bulldogs": 5.94,
+      "Texas State Bobcats": 1.15
+     },
+     "sportsbet": {
+      "Louisiana Tech Bulldogs": 5.4,
+      "Texas State Bobcats": 1.13
+     }
+    },
+    "home": "Texas State Bobcats",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        139.0,
+        1.89
+       ],
+       [
+        "Under",
+        139.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        139.5,
+        1.8
+       ],
+       [
+        "Under",
+        139.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T01:00:00Z"
    }
   ],
-  "ts": "2026-12-02T12:00:54.537773+00:00"
+  "ts": "2026-12-02T13:00:49.980748+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -1591,6 +2086,64 @@
    }
   ],
   "ts": "2026-12-02T12:30:56.934770+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Tampa Bay Lightning",
+    "books": {
+     "betfair_ex_au": {
+      "Montr\u00e9al Canadiens": 1.81,
+      "Tampa Bay Lightning": 2.22
+     },
+     "pinnacle": {
+      "Montr\u00e9al Canadiens": 1.77,
+      "Tampa Bay Lightning": 2.17
+     },
+     "playup": {
+      "Montr\u00e9al Canadiens": 1.72,
+      "Tampa Bay Lightning": 2.12
+     },
+     "sportsbet": {
+      "Montr\u00e9al Canadiens": 1.73,
+      "Tampa Bay Lightning": 2.12
+     }
+    },
+    "home": "Montr\u00e9al Canadiens",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.99
+       ],
+       [
+        "Under",
+        6.0,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.78
+       ],
+       [
+        "Under",
+        5.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:40:00Z"
+   }
+  ],
+  "ts": "2026-12-02T13:00:49.980748+00:00"
  },
  "soccer_epl": {
   "events": [
