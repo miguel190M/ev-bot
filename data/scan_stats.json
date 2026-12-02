@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-30T12:30:48.729115+00:00",
-  "markets": 6,
-  "markets_sharp": 3,
-  "outcomes": 40,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.212,
-   "ev_pct": -0.91,
-   "threshold_pct": 2.3,
-   "price": 2.3,
-   "outcome": "Washington Wizards",
-   "book": "NextBet",
-   "matchup": "Washington Wizards @ Charlotte Hornets",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-30T13:00:57.340855+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -1194,6 +1175,25 @@
    "matchup": "UMass Lowell River Hawks @ Georgetown Hoyas",
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-02T12:30:56.936499+00:00",
+  "markets": 7,
+  "markets_sharp": 5,
+  "outcomes": 41,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.613,
+   "ev_pct": 0.34,
+   "threshold_pct": 1.95,
+   "price": 1.95,
+   "outcome": "Memphis Grizzlies 7.5",
+   "book": "TAB",
+   "matchup": "Memphis Grizzlies @ Detroit Pistons",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]

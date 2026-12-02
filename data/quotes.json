@@ -1,4 +1,215 @@
 {
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Denver Nuggets",
+    "books": {
+     "betfair_ex_au": {
+      "Denver Nuggets": 1.46,
+      "Philadelphia 76ers": 3.05
+     },
+     "pinnacle": {
+      "Denver Nuggets": 1.41,
+      "Philadelphia 76ers": 3.07
+     },
+     "playup": {
+      "Denver Nuggets": 1.44,
+      "Philadelphia 76ers": 2.75
+     },
+     "sportsbet": {
+      "Denver Nuggets": 1.43,
+      "Philadelphia 76ers": 2.94
+     }
+    },
+    "home": "Philadelphia 76ers",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Denver Nuggets",
+        -6.0,
+        1.89
+       ],
+       [
+        "Philadelphia 76ers",
+        6.0,
+        1.99
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.97
+       ],
+       [
+        "Under",
+        226.5,
+        1.9
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Denver Nuggets",
+        -6.5,
+        1.88
+       ],
+       [
+        "Philadelphia 76ers",
+        6.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.9
+       ],
+       [
+        "Under",
+        226.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Denver Nuggets",
+        -5.5,
+        1.88
+       ],
+       [
+        "Philadelphia 76ers",
+        5.5,
+        1.92
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.9
+       ],
+       [
+        "Under",
+        226.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:10:00Z"
+   },
+   {
+    "away": "Memphis Grizzlies",
+    "books": {
+     "betfair_ex_au": {
+      "Detroit Pistons": 1.43,
+      "Memphis Grizzlies": 3.25
+     },
+     "pinnacle": {
+      "Detroit Pistons": 1.4,
+      "Memphis Grizzlies": 3.13
+     },
+     "playup": {
+      "Detroit Pistons": 1.33,
+      "Memphis Grizzlies": 3.25
+     },
+     "sportsbet": {
+      "Detroit Pistons": 1.36,
+      "Memphis Grizzlies": 3.29
+     }
+    },
+    "home": "Detroit Pistons",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Detroit Pistons",
+        -7.5,
+        2.0
+       ],
+       [
+        "Memphis Grizzlies",
+        7.5,
+        1.89
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        216.5,
+        1.88
+       ],
+       [
+        "Under",
+        216.5,
+        1.99
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Detroit Pistons",
+        -7.5,
+        1.9
+       ],
+       [
+        "Memphis Grizzlies",
+        7.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        216.5,
+        1.87
+       ],
+       [
+        "Under",
+        216.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Detroit Pistons",
+        -7.5,
+        1.88
+       ],
+       [
+        "Memphis Grizzlies",
+        7.5,
+        1.92
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        216.5,
+        1.9
+       ],
+       [
+        "Under",
+        216.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-02T12:30:56.934770+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -1379,7 +1590,7 @@
     "start": "2026-12-03T08:00:00Z"
    }
   ],
-  "ts": "2026-12-02T11:30:39.890359+00:00"
+  "ts": "2026-12-02T12:30:56.934770+00:00"
  },
  "soccer_epl": {
   "events": [
