@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-30T21:30:52.575540+00:00",
-  "markets": 52,
-  "markets_sharp": 33,
-  "outcomes": 260,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": -2.378,
-   "ev_pct": -0.88,
-   "threshold_pct": 1.5,
-   "price": 1.29,
-   "outcome": "Evansville Purple Aces",
-   "book": "TAB",
-   "matchup": "Chicago St Cougars @ Evansville Purple Aces",
-   "sport_key": "basketball_ncaab",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-11-30T22:00:47.990145+00:00",
-  "markets": 22,
-  "markets_sharp": 17,
-  "outcomes": 148,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.424,
-   "ev_pct": 8.85,
-   "threshold_pct": 5.43,
-   "price": 6.4,
-   "outcome": "Bangladesh",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-30T22:30:41.436059+00:00",
   "markets": 54,
   "markets_sharp": 35,
@@ -1193,6 +1155,25 @@
    "book": "Betfair",
    "matchup": "Toronto Raptors @ San Antonio Spurs",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-02T22:00:50.670767+00:00",
+  "markets": 162,
+  "markets_sharp": 99,
+  "outcomes": 725,
+  "capped": 5,
+  "flagged": 0,
+  "best": {
+   "gap": -0.229,
+   "ev_pct": 1.27,
+   "threshold_pct": 1.5,
+   "price": 1.31,
+   "outcome": "Kai Watanabe",
+   "book": "SportsBet",
+   "matchup": "Riku Kitani @ Kai Watanabe",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
