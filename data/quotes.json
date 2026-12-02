@@ -10,11 +10,11 @@
      },
      "pinnacle": {
       "Adelaide 36ers": 1.38,
-      "S.E. Melbourne Phoenix": 3.11
+      "S.E. Melbourne Phoenix": 3.09
      },
      "playup": {
-      "Adelaide 36ers": 1.4,
-      "S.E. Melbourne Phoenix": 2.9
+      "Adelaide 36ers": 1.36,
+      "S.E. Melbourne Phoenix": 3.1
      },
      "sportsbet": {
       "Adelaide 36ers": 1.44,
@@ -26,7 +26,7 @@
     "start": "2026-12-02T08:36:00Z"
    }
   ],
-  "ts": "2026-12-02T07:00:49.053823+00:00"
+  "ts": "2026-12-02T07:30:50.532064+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -66,12 +66,12 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.87,
+      "Australia": 1.86,
       "England": 2.14
      },
      "pinnacle": {
-      "Australia": 1.81,
-      "England": 2.05
+      "Australia": 1.83,
+      "England": 2.03
      },
      "playup": {
       "Australia": 1.8,
@@ -87,7 +87,240 @@
     "start": "2026-12-02T08:15:00Z"
    }
   ],
-  "ts": "2026-12-02T07:00:49.053823+00:00"
+  "ts": "2026-12-02T07:30:50.532064+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Crystal Palace",
+    "books": {
+     "betfair_ex_au": {
+      "Chelsea": 1.65,
+      "Crystal Palace": 5.4,
+      "Draw": 4.6
+     },
+     "pinnacle": {
+      "Chelsea": 1.64,
+      "Crystal Palace": 5.06,
+      "Draw": 4.45
+     },
+     "playup": {
+      "Chelsea": 1.58,
+      "Crystal Palace": 4.85,
+      "Draw": 4.35
+     },
+     "sportsbet": {
+      "Chelsea": 1.6,
+      "Crystal Palace": 5.1,
+      "Draw": 4.3
+     }
+    },
+    "home": "Chelsea",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.09
+       ],
+       [
+        "Under",
+        3.25,
+        1.81
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.3
+       ],
+       [
+        "Under",
+        3.5,
+        1.6
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T19:30:00Z"
+   },
+   {
+    "away": "Nottingham Forest",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Hull City": 4.1,
+      "Nottingham Forest": 2.02
+     },
+     "pinnacle": {
+      "Draw": 3.6,
+      "Hull City": 4.1,
+      "Nottingham Forest": 1.96
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Hull City": 3.75,
+      "Nottingham Forest": 1.95
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Hull City": 3.9,
+      "Nottingham Forest": 1.95
+     }
+    },
+    "home": "Hull City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.04
+       ],
+       [
+        "Under",
+        2.5,
+        1.86
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.98
+       ],
+       [
+        "Under",
+        2.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T19:30:00Z"
+   },
+   {
+    "away": "Leeds United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.3,
+      "Leeds United": 5.2,
+      "Manchester City": 1.72
+     },
+     "pinnacle": {
+      "Draw": 4.16,
+      "Leeds United": 4.83,
+      "Manchester City": 1.71
+     },
+     "playup": {
+      "Draw": 3.85,
+      "Leeds United": 4.6,
+      "Manchester City": 1.68
+     },
+     "sportsbet": {
+      "Draw": 4.1,
+      "Leeds United": 4.9,
+      "Manchester City": 1.66
+     }
+    },
+    "home": "Manchester City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.11
+       ],
+       [
+        "Under",
+        3.0,
+        1.8
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.65
+       ],
+       [
+        "Under",
+        2.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T19:30:00Z"
+   },
+   {
+    "away": "Sunderland",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 6.2,
+      "Liverpool": 1.32,
+      "Sunderland": 11.5
+     },
+     "pinnacle": {
+      "Draw": 5.75,
+      "Liverpool": 1.32,
+      "Sunderland": 9.84
+     },
+     "playup": {
+      "Draw": 5.5,
+      "Liverpool": 1.28,
+      "Sunderland": 10.0
+     },
+     "sportsbet": {
+      "Draw": 5.8,
+      "Liverpool": 1.28,
+      "Sunderland": 10.0
+     }
+    },
+    "home": "Liverpool",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.02
+       ],
+       [
+        "Under",
+        3.0,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.58
+       ],
+       [
+        "Under",
+        2.5,
+        2.35
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T19:30:00Z"
+   }
+  ],
+  "ts": "2026-12-02T07:30:50.532064+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
