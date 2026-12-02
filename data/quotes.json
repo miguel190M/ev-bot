@@ -5,12 +5,12 @@
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.45,
-      "S.E. Melbourne Phoenix": 3.1
+      "Adelaide 36ers": 1.51,
+      "S.E. Melbourne Phoenix": 2.84
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.38,
-      "S.E. Melbourne Phoenix": 3.09
+      "Adelaide 36ers": 1.41,
+      "S.E. Melbourne Phoenix": 2.94
      },
      "playup": {
       "Adelaide 36ers": 1.36,
@@ -18,7 +18,7 @@
      },
      "sportsbet": {
       "Adelaide 36ers": 1.44,
-      "S.E. Melbourne Phoenix": 2.82
+      "S.E. Melbourne Phoenix": 2.8
      }
     },
     "home": "Adelaide 36ers",
@@ -26,7 +26,7 @@
     "start": "2026-12-02T08:36:00Z"
    }
   ],
-  "ts": "2026-12-02T07:30:50.532064+00:00"
+  "ts": "2026-12-02T08:00:47.686363+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -34,8 +34,8 @@
     "away": "UMBC Retrievers",
     "books": {
      "sportsbet": {
-      "Army Knights": 1.57,
-      "UMBC Retrievers": 2.31
+      "Army Knights": 1.56,
+      "UMBC Retrievers": 2.34
      }
     },
     "home": "Army Knights",
@@ -44,21 +44,48 @@
       "totals": [
        [
         "Over",
-        145.5,
-        1.8
+        146.5,
+        1.83
        ],
        [
         "Under",
-        145.5,
+        146.5,
         1.83
        ]
       ]
      }
     },
     "start": "2026-12-02T16:00:00Z"
+   },
+   {
+    "away": "Jackson St Tigers",
+    "books": {
+     "sportsbet": {
+      "Jackson St Tigers": 81.0,
+      "Memphis Tigers": 1.0
+     }
+    },
+    "home": "Memphis Tigers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        160.5,
+        1.8
+       ],
+       [
+        "Under",
+        160.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T17:00:00Z"
    }
   ],
-  "ts": "2026-12-02T04:00:51.786944+00:00"
+  "ts": "2026-12-02T08:00:47.686363+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -66,16 +93,16 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.86,
-      "England": 2.14
+      "Australia": 1.92,
+      "England": 2.08
      },
      "pinnacle": {
-      "Australia": 1.83,
-      "England": 2.03
+      "Australia": 1.78,
+      "England": 2.09
      },
      "playup": {
-      "Australia": 1.8,
-      "England": 2.0
+      "Australia": 1.87,
+      "England": 1.91
      },
      "sportsbet": {
       "Australia": 1.8,
@@ -87,7 +114,7 @@
     "start": "2026-12-02T08:15:00Z"
    }
   ],
-  "ts": "2026-12-02T07:30:50.532064+00:00"
+  "ts": "2026-12-02T08:00:47.686363+00:00"
  },
  "soccer_epl": {
   "events": [
