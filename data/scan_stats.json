@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-30T05:30:40.974499+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -5.015,
-   "ev_pct": -3.09,
-   "threshold_pct": 1.92,
-   "price": 1.92,
-   "outcome": "Atalanta BC",
-   "book": "Betfair",
-   "matchup": "Atalanta BC @ Lecce",
-   "sport_key": "soccer_italy_serie_a",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-30T06:00:50.862589+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -1193,6 +1174,25 @@
    "book": "Betfair",
    "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-02T05:30:44.012333+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.121,
+   "ev_pct": 2.06,
+   "threshold_pct": 2.18,
+   "price": 2.18,
+   "outcome": "England",
+   "book": "Betfair",
+   "matchup": "England @ Australia",
+   "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
   }
  }
