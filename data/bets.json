@@ -3793,14 +3793,17 @@
     "large_edge": false,
     "arb_hedge": false,
     "stake": 15.0,
-    "status": "open",
-    "profit": null,
+    "status": "won",
+    "profit": 17.7,
     "source": "live",
     "bookmaker_key": "sportsbet",
     "alerted_at": "2026-12-01T20:00:47.624724+00:00",
     "lead_hours": 4.2,
     "logged_at": "2026-12-01T20:30:39.766914+00:00",
     "closing_fair_odds": 2.224,
-    "closing_captured_at": "2026-12-02T00:00:54.855999+00:00"
+    "closing_captured_at": "2026-12-02T00:00:54.855999+00:00",
+    "clv_pct": -1.98,
+    "net_clv_pct": -1.98,
+    "resolved_at": "2026-12-02T04:30:39.227136+00:00"
   }
 }
