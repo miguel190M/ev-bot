@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-11-30T13:00:57.340855+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 11,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.909,
-   "ev_pct": -1.49,
-   "threshold_pct": 1.42,
-   "price": 1.21,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-11-30T13:30:40.165174+00:00",
-  "markets": 7,
-  "markets_sharp": 6,
-  "outcomes": 48,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.306,
-   "ev_pct": -1.73,
-   "threshold_pct": 1.58,
-   "price": 1.58,
-   "outcome": "Tampa Bay Buccaneers",
-   "book": "Betfair",
-   "matchup": "Carolina Panthers @ Tampa Bay Buccaneers",
-   "sport_key": "americanfootball_nfl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-11-30T20:01:02.232636+00:00",
   "markets": 56,
   "markets_sharp": 36,
@@ -1213,6 +1175,25 @@
    "matchup": "Kentucky Wildcats @ Virginia Cavaliers",
    "sport_key": "basketball_ncaab",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-02T13:30:46.366294+00:00",
+  "markets": 1,
+  "markets_sharp": 0,
+  "outcomes": 3,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.401,
+   "ev_pct": -1.78,
+   "threshold_pct": 1.62,
+   "price": 1.31,
+   "outcome": "Kai Watanabe",
+   "book": "SportsBet",
+   "matchup": "Riku Kitani @ Kai Watanabe",
+   "sport_key": "boxing_boxing",
+   "anchor": "retail_consensus"
   }
  }
 ]
