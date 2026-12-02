@@ -6,11 +6,11 @@
     "books": {
      "betfair_ex_au": {
       "Golden State Warriors": 1.57,
-      "Utah Jazz": 2.68
+      "Utah Jazz": 2.7
      },
      "pinnacle": {
-      "Golden State Warriors": 1.54,
-      "Utah Jazz": 2.64
+      "Golden State Warriors": 1.55,
+      "Utah Jazz": 2.65
      },
      "playup": {
       "Golden State Warriors": 1.53,
@@ -108,16 +108,16 @@
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Timberwolves": 2.48,
-      "Portland Trail Blazers": 1.66
-     },
-     "pinnacle": {
-      "Minnesota Timberwolves": 2.47,
+      "Minnesota Timberwolves": 2.58,
       "Portland Trail Blazers": 1.62
      },
-     "playup": {
-      "Minnesota Timberwolves": 2.3,
+     "pinnacle": {
+      "Minnesota Timberwolves": 2.54,
       "Portland Trail Blazers": 1.6
+     },
+     "playup": {
+      "Minnesota Timberwolves": 2.35,
+      "Portland Trail Blazers": 1.57
      },
      "sportsbet": {
       "Minnesota Timberwolves": 2.43,
@@ -131,12 +131,12 @@
        [
         "Minnesota Timberwolves",
         4.0,
-        1.93
+        1.99
        ],
        [
         "Portland Trail Blazers",
         -4.0,
-        1.97
+        1.92
        ]
       ],
       "totals": [
@@ -156,20 +156,20 @@
       "spreads": [
        [
         "Minnesota Timberwolves",
-        3.5,
-        1.95
+        4.5,
+        1.87
        ],
        [
         "Portland Trail Blazers",
-        -3.5,
-        1.8
+        -4.5,
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
         219.5,
-        1.88
+        1.83
        ],
        [
         "Under",
@@ -208,7 +208,7 @@
     "start": "2026-12-02T04:10:00Z"
    }
   ],
-  "ts": "2026-12-02T02:30:46.247518+00:00"
+  "ts": "2026-12-02T03:00:49.674780+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -239,105 +239,14 @@
   ],
   "ts": "2026-12-02T01:00:47.691611+00:00"
  },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "Norfolk St Spartans",
-    "books": {
-     "sportsbet": {
-      "Norfolk St Spartans": 14.0,
-      "Seattle Redhawks": 1.01
-     }
-    },
-    "home": "Seattle Redhawks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        138.0,
-        1.9
-       ],
-       [
-        "Under",
-        138.0,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        139.5,
-        1.83
-       ],
-       [
-        "Under",
-        139.5,
-        1.8
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T03:00:00Z"
-   },
-   {
-    "away": "Oregon Ducks",
-    "books": {
-     "pinnacle": {
-      "Oregon Ducks": 6.29,
-      "UCLA Bruins": 1.14
-     },
-     "sportsbet": {
-      "Oregon Ducks": 5.4,
-      "UCLA Bruins": 1.13
-     }
-    },
-    "home": "UCLA Bruins",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.93
-       ],
-       [
-        "Under",
-        145.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.8
-       ],
-       [
-        "Under",
-        145.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T03:00:00Z"
-   }
-  ],
-  "ts": "2026-12-02T02:00:59.519331+00:00"
- },
  "cricket_international_t20": {
   "events": [
    {
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.88,
-      "England": 2.12
+      "Australia": 1.87,
+      "England": 2.14
      },
      "pinnacle": {
       "Australia": 1.87,
@@ -357,77 +266,24 @@
     "start": "2026-12-02T08:15:00Z"
    }
   ],
-  "ts": "2026-12-02T02:00:59.519331+00:00"
+  "ts": "2026-12-02T03:00:49.674780+00:00"
  },
  "icehockey_nhl": {
   "events": [
    {
-    "away": "Dallas Stars",
-    "books": {
-     "betfair_ex_au": {
-      "Dallas Stars": 1.54,
-      "Seattle Kraken": 2.84
-     },
-     "pinnacle": {
-      "Dallas Stars": 1.51,
-      "Seattle Kraken": 2.74
-     },
-     "playup": {
-      "Dallas Stars": 1.52,
-      "Seattle Kraken": 2.55
-     },
-     "sportsbet": {
-      "Dallas Stars": 1.48,
-      "Seattle Kraken": 2.66
-     }
-    },
-    "home": "Seattle Kraken",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.95
-       ],
-       [
-        "Under",
-        6.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        1.77
-       ],
-       [
-        "Under",
-        5.5,
-        2.06
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-02T02:50:00Z"
-   },
-   {
     "away": "Minnesota Wild",
     "books": {
      "betfair_ex_au": {
-      "Anaheim Ducks": 2.34,
-      "Minnesota Wild": 1.72
+      "Anaheim Ducks": 2.26,
+      "Minnesota Wild": 1.77
      },
      "pinnacle": {
       "Anaheim Ducks": 2.31,
       "Minnesota Wild": 1.69
      },
      "playup": {
-      "Anaheim Ducks": 2.25,
-      "Minnesota Wild": 1.65
+      "Anaheim Ducks": 2.15,
+      "Minnesota Wild": 1.7
      },
      "sportsbet": {
       "Anaheim Ducks": 2.23,
@@ -441,7 +297,7 @@
        [
         "Over",
         6.5,
-        1.99
+        2.0
        ],
        [
         "Under",
@@ -471,12 +327,12 @@
     "away": "Vegas Golden Knights",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Kings": 2.16,
+      "Los Angeles Kings": 2.14,
       "Vegas Golden Knights": 1.84
      },
      "pinnacle": {
-      "Los Angeles Kings": 2.1,
-      "Vegas Golden Knights": 1.83
+      "Los Angeles Kings": 2.12,
+      "Vegas Golden Knights": 1.81
      },
      "playup": {
       "Los Angeles Kings": 2.02,
@@ -521,6 +377,6 @@
     "start": "2026-12-02T03:10:00Z"
    }
   ],
-  "ts": "2026-12-02T02:00:59.519331+00:00"
+  "ts": "2026-12-02T03:00:49.674780+00:00"
  }
 }
