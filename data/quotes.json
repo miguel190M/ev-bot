@@ -5,20 +5,20 @@
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.53,
-      "S.E. Melbourne Phoenix": 2.86
+      "Adelaide 36ers": 1.46,
+      "S.E. Melbourne Phoenix": 3.1
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.46,
-      "S.E. Melbourne Phoenix": 2.76
+      "Adelaide 36ers": 1.37,
+      "S.E. Melbourne Phoenix": 3.13
      },
      "playup": {
-      "Adelaide 36ers": 1.45,
-      "S.E. Melbourne Phoenix": 2.7
+      "Adelaide 36ers": 1.42,
+      "S.E. Melbourne Phoenix": 2.85
      },
      "sportsbet": {
-      "Adelaide 36ers": 1.46,
-      "S.E. Melbourne Phoenix": 2.71
+      "Adelaide 36ers": 1.44,
+      "S.E. Melbourne Phoenix": 2.82
      }
     },
     "home": "Adelaide 36ers",
@@ -26,7 +26,7 @@
     "start": "2026-12-02T08:36:00Z"
    }
   ],
-  "ts": "2026-12-02T05:00:55.221672+00:00"
+  "ts": "2026-12-02T06:00:55.887732+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -66,12 +66,12 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.83,
-      "England": 2.18
+      "Australia": 1.85,
+      "England": 2.16
      },
      "pinnacle": {
-      "Australia": 1.87,
-      "England": 1.99
+      "Australia": 1.85,
+      "England": 2.0
      },
      "playup": {
       "Australia": 1.8,
@@ -87,6 +87,68 @@
     "start": "2026-12-02T08:15:00Z"
    }
   ],
-  "ts": "2026-12-02T05:30:44.012060+00:00"
+  "ts": "2026-12-02T06:00:55.887732+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Real Madrid",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 6.0,
+      "Real Madrid": 1.43,
+      "Real Sociedad": 7.4
+     },
+     "pinnacle": {
+      "Draw": 5.71,
+      "Real Madrid": 1.4,
+      "Real Sociedad": 6.89
+     },
+     "playup": {
+      "Draw": 5.25,
+      "Real Madrid": 1.36,
+      "Real Sociedad": 6.5
+     },
+     "sportsbet": {
+      "Draw": 5.6,
+      "Real Madrid": 1.37,
+      "Real Sociedad": 6.75
+     }
+    },
+    "home": "Real Sociedad",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        1.93
+       ],
+       [
+        "Under",
+        3.75,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.72
+       ],
+       [
+        "Under",
+        3.5,
+        2.08
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-02T18:00:00Z"
+   }
+  ],
+  "ts": "2026-12-02T06:00:55.887732+00:00"
  }
 }

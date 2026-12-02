@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-11-30T06:00:50.862589+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.479,
-   "ev_pct": -2.28,
-   "threshold_pct": 1.2,
-   "price": 1.1,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "India @ New Zealand",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-11-30T07:00:51.130121+00:00",
   "markets": 1,
   "markets_sharp": 0,
@@ -1193,6 +1174,25 @@
    "book": "Betfair",
    "matchup": "England @ Australia",
    "sport_key": "cricket_international_t20",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-02T06:00:55.887996+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 30,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.052,
+   "ev_pct": 1.55,
+   "threshold_pct": 1.5,
+   "price": 1.44,
+   "outcome": "Adelaide 36ers",
+   "book": "SportsBet",
+   "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
