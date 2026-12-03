@@ -78,7 +78,7 @@ def test_hedge_arb_at_mirrored_line():
     assert len(arbs) == 1
     o, a = arbs[0], arbs[0]["arb"]
     assert o["market_key"] == "spreads" and o["outcome"] == "LA Lakers 5.5" and o["bookmaker_key"] == "betfair_ex_au"
-    eff_b = 1 + 1.30 * 0.94
+    eff_b = 1 + 1.30 * (1 - config.DEFAULT_COMMISSION_RATE)
     assert abs(a["stake"] - round(20 * 2.10 / eff_b, 2)) < 0.011 and a["profit_pct"] >= config.ARB_MIN_PROFIT_PCT
     # no hedge when the other side's price doesn't make an arb
     assert ev.find_hedge_arbs(event([sp("betfair_ex_au", -5.5, 1.95, 1.90)]), held) == []

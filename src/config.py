@@ -315,7 +315,11 @@ COMMISSION_BOOKS = {"betfair_ex_au"}
 SPORT_COMMISSION_RATES = {
     "rugbyleague_nrl": 0.10,
 }
-DEFAULT_COMMISSION_RATE = float(os.environ.get("BETFAIR_COMMISSION_DEFAULT", "0.06"))
+# 2026-12-03: the November Betfair statement shows ~6% up to 8 Nov but ~3% (2.94-3.06%)
+# on every winning market from 18 Nov, so the default is 3%. If Betfair puts the
+# rate back up, set BETFAIR_COMMISSION_DEFAULT=0.06. NRL keeps its own 10% rate
+# (not checked against a statement). Already-logged bets keep the rate they were logged with.
+DEFAULT_COMMISSION_RATE = float(os.environ.get("BETFAIR_COMMISSION_DEFAULT", "0.03"))
 
 
 def get_commission_rate(book_key: str, sport_key: str) -> float:
