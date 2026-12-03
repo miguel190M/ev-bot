@@ -51,7 +51,7 @@ def test_arb_found_with_equal_payout_stake():
     arbs = ev.find_hedge_arbs(ev_, [("a1", held())])
     assert len(arbs) == 1
     o, a = arbs[0], arbs[0]["arb"]
-    eff_b = 1 + 1.30 * 0.94
+    eff_b = 1 + 1.30 * (1 - config.DEFAULT_COMMISSION_RATE)
     assert o["outcome"] == "Beta" and o["bookmaker_key"] == "betfair_ex_au" and o["price"] == 2.30
     assert abs(a["stake"] - round(20 * 2.10 / eff_b, 2)) < 0.011
     assert abs(a["payout"] - 42.0) < 1e-9
@@ -89,11 +89,12 @@ def test_default_minimum_is_five_percent_roi():
     assert config.ARB_MIN_PROFIT_PCT == 5.0
     def arbs(price):
         return ev.find_hedge_arbs(event(SOFT + [book("betfair_ex_au", h2h(2.0, price))]), [("a1", held())])
-    for price in (2.05, 2.10, 2.17):                        # real arbs, but under 5% -> no alert
-        assert arbs(price) == [], price
-    for price in (2.18, 2.30):
-        a = arbs(price)
-        assert len(a) == 1 and a[0]["arb"]["profit_pct"] >= 5.0, price
+    with mock.patch.object(config, "DEFAULT_COMMISSION_RATE", 0.06):   # the figures above assume 6% (default is 3% since 2026-12-03)
+        for price in (2.05, 2.10, 2.17):                    # real arbs, but under 5% -> no alert
+            assert arbs(price) == [], price
+        for price in (2.18, 2.30):
+            a = arbs(price)
+            assert len(a) == 1 and a[0]["arb"]["profit_pct"] >= 5.0, price
 
 
 def test_arb_threshold_setting():
