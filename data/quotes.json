@@ -266,7 +266,277 @@
     "start": "2026-12-04T11:30:00Z"
    }
   ],
-  "ts": "2026-12-03T11:30:45.177325+00:00"
+  "ts": "2026-12-03T12:30:44.660321+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Columbus Blue Jackets",
+    "books": {
+     "betfair_ex_au": {
+      "Carolina Hurricanes": 1.35,
+      "Columbus Blue Jackets": 3.75
+     },
+     "pinnacle": {
+      "Carolina Hurricanes": 1.33,
+      "Columbus Blue Jackets": 3.65
+     },
+     "playup": {
+      "Carolina Hurricanes": 1.33,
+      "Columbus Blue Jackets": 3.4
+     },
+     "sportsbet": {
+      "Carolina Hurricanes": 1.31,
+      "Columbus Blue Jackets": 3.5
+     }
+    },
+    "home": "Carolina Hurricanes",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.87
+       ],
+       [
+        "Under",
+        6.0,
+        2.01
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.08
+       ],
+       [
+        "Under",
+        6.5,
+        1.75
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T00:10:00Z"
+   },
+   {
+    "away": "Colorado Avalanche",
+    "books": {
+     "betfair_ex_au": {
+      "Colorado Avalanche": 1.7,
+      "Detroit Red Wings": 2.38
+     },
+     "pinnacle": {
+      "Colorado Avalanche": 1.68,
+      "Detroit Red Wings": 2.32
+     },
+     "playup": {
+      "Colorado Avalanche": 1.65,
+      "Detroit Red Wings": 2.25
+     },
+     "sportsbet": {
+      "Colorado Avalanche": 1.64,
+      "Detroit Red Wings": 2.26
+     }
+    },
+    "home": "Detroit Red Wings",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        2.01
+       ],
+       [
+        "Under",
+        6.0,
+        1.86
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.76
+       ],
+       [
+        "Under",
+        5.5,
+        2.07
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T00:10:00Z"
+   },
+   {
+    "away": "Florida Panthers",
+    "books": {
+     "betfair_ex_au": {
+      "Florida Panthers": 1.69,
+      "Toronto Maple Leafs": 2.38
+     },
+     "pinnacle": {
+      "Florida Panthers": 1.67,
+      "Toronto Maple Leafs": 2.35
+     },
+     "playup": {
+      "Florida Panthers": 1.63,
+      "Toronto Maple Leafs": 2.28
+     },
+     "sportsbet": {
+      "Florida Panthers": 1.6,
+      "Toronto Maple Leafs": 2.34
+     }
+    },
+    "home": "Toronto Maple Leafs",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.01
+       ],
+       [
+        "Under",
+        6.5,
+        1.86
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.06
+       ],
+       [
+        "Under",
+        6.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T00:10:00Z"
+   },
+   {
+    "away": "New Jersey Devils",
+    "books": {
+     "betfair_ex_au": {
+      "New Jersey Devils": 2.22,
+      "Ottawa Senators": 1.8
+     },
+     "pinnacle": {
+      "New Jersey Devils": 2.19,
+      "Ottawa Senators": 1.76
+     },
+     "playup": {
+      "New Jersey Devils": 2.12,
+      "Ottawa Senators": 1.72
+     },
+     "sportsbet": {
+      "New Jersey Devils": 2.1,
+      "Ottawa Senators": 1.74
+     }
+    },
+    "home": "Ottawa Senators",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.94
+       ],
+       [
+        "Under",
+        6.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.73
+       ],
+       [
+        "Under",
+        5.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T00:10:00Z"
+   },
+   {
+    "away": "San Jose Sharks",
+    "books": {
+     "betfair_ex_au": {
+      "New York Rangers": 1.59,
+      "San Jose Sharks": 2.6
+     },
+     "pinnacle": {
+      "New York Rangers": 1.56,
+      "San Jose Sharks": 2.61
+     },
+     "playup": {
+      "New York Rangers": 1.55,
+      "San Jose Sharks": 2.45
+     },
+     "sportsbet": {
+      "New York Rangers": 1.55,
+      "San Jose Sharks": 2.46
+     }
+    },
+    "home": "New York Rangers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.01
+       ],
+       [
+        "Under",
+        6.5,
+        1.87
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.03
+       ],
+       [
+        "Under",
+        6.5,
+        1.79
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-03T12:30:44.660321+00:00"
  },
  "soccer_epl": {
   "events": [

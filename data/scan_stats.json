@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-01T12:30:41.516061+00:00",
-  "markets": 13,
-  "markets_sharp": 12,
-  "outcomes": 78,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.284,
-   "ev_pct": -0.78,
-   "threshold_pct": 1.5,
-   "price": 1.32,
-   "outcome": "Washington Capitals",
-   "book": "TAB",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "sport_key": "icehockey_nhl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T13:00:53.102875+00:00",
   "markets": 71,
   "markets_sharp": 22,
@@ -1212,6 +1193,25 @@
    "book": "SportsBet",
    "matchup": "Francis Waitai @ Max McIntyre",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T12:30:44.661240+00:00",
+  "markets": 11,
+  "markets_sharp": 8,
+  "outcomes": 58,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.66,
+   "ev_pct": 0.84,
+   "threshold_pct": 1.5,
+   "price": 1.17,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
    "anchor": "pinnacle"
   }
  }
