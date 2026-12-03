@@ -144,6 +144,114 @@
   ],
   "ts": "2026-12-03T09:30:41.810940+00:00"
  },
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Washington Wizards",
+    "books": {
+     "betfair_ex_au": {
+      "Miami Heat": 1.25,
+      "Washington Wizards": 4.8
+     },
+     "pinnacle": {
+      "Miami Heat": 1.23,
+      "Washington Wizards": 4.45
+     },
+     "playup": {
+      "Miami Heat": 1.18,
+      "Washington Wizards": 4.6
+     },
+     "sportsbet": {
+      "Miami Heat": 1.22,
+      "Washington Wizards": 4.55
+     }
+    },
+    "home": "Miami Heat",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Miami Heat",
+        -10.5,
+        1.94
+       ],
+       [
+        "Washington Wizards",
+        10.5,
+        1.94
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        231.5,
+        1.93
+       ],
+       [
+        "Under",
+        231.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Miami Heat",
+        -10.5,
+        1.88
+       ],
+       [
+        "Washington Wizards",
+        10.5,
+        1.88
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        231.5,
+        1.9
+       ],
+       [
+        "Under",
+        231.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Miami Heat",
+        -10.5,
+        1.94
+       ],
+       [
+        "Washington Wizards",
+        10.5,
+        1.86
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        231.5,
+        1.91
+       ],
+       [
+        "Under",
+        231.5,
+        1.89
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T00:40:00Z"
+   }
+  ],
+  "ts": "2026-12-03T13:00:54.862122+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -237,7 +345,7 @@
     "start": "2026-12-04T10:00:00Z"
    }
   ],
-  "ts": "2026-12-03T12:00:54.285591+00:00"
+  "ts": "2026-12-03T13:00:54.862122+00:00"
  },
  "cricket_odi": {
   "events": [
