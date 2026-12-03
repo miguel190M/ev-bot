@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-01T01:00:48.896908+00:00",
-  "markets": 10,
-  "markets_sharp": 7,
-  "outcomes": 68,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.199,
-   "ev_pct": 5.48,
-   "threshold_pct": 5.29,
-   "price": 6.2,
-   "outcome": "Bangladesh",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T01:30:38.109327+00:00",
   "markets": 7,
   "markets_sharp": 5,
@@ -1173,6 +1154,25 @@
    "outcome": "Dallas Mavericks",
    "book": "TAB",
    "matchup": "Orlando Magic @ Dallas Mavericks",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T01:00:50.142456+00:00",
+  "markets": 55,
+  "markets_sharp": 36,
+  "outcomes": 309,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.092,
+   "ev_pct": 2.71,
+   "threshold_pct": 2.8,
+   "price": 2.8,
+   "outcome": "Milwaukee Bucks",
+   "book": "TAB",
+   "matchup": "New York Knicks @ Milwaukee Bucks",
    "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
