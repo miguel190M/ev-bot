@@ -1,16 +1,124 @@
 {
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Kansas City Chiefs",
+    "books": {
+     "betfair_ex_au": {
+      "Kansas City Chiefs": 1.89,
+      "Los Angeles Rams": 2.1
+     },
+     "pinnacle": {
+      "Kansas City Chiefs": 1.84,
+      "Los Angeles Rams": 2.08
+     },
+     "playup": {
+      "Kansas City Chiefs": 1.78,
+      "Los Angeles Rams": 2.05
+     },
+     "sportsbet": {
+      "Kansas City Chiefs": 1.79,
+      "Los Angeles Rams": 2.07
+     }
+    },
+    "home": "Los Angeles Rams",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        -1.5,
+        1.95
+       ],
+       [
+        "Los Angeles Rams",
+        1.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        42.5,
+        1.85
+       ],
+       [
+        "Under",
+        42.5,
+        2.04
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        -1.5,
+        1.9
+       ],
+       [
+        "Los Angeles Rams",
+        1.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        42.5,
+        1.86
+       ],
+       [
+        "Under",
+        42.5,
+        1.94
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        -1.5,
+        1.9
+       ],
+       [
+        "Los Angeles Rams",
+        1.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        42.5,
+        1.83
+       ],
+       [
+        "Under",
+        42.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T01:15:00Z"
+   }
+  ],
+  "ts": "2026-12-03T13:30:42.511043+00:00"
+ },
  "basketball_euroleague": {
   "events": [
    {
     "away": "Valencia Basket",
     "books": {
      "betfair_ex_au": {
-      "Anadolu Efes": 2.08,
-      "Valencia Basket": 1.87
+      "Anadolu Efes": 2.16,
+      "Valencia Basket": 1.82
      },
      "pinnacle": {
-      "Anadolu Efes": 2.01,
-      "Valencia Basket": 1.85
+      "Anadolu Efes": 2.08,
+      "Valencia Basket": 1.79
      },
      "sportsbet": {
       "Anadolu Efes": 2.03,
@@ -26,11 +134,11 @@
     "books": {
      "betfair_ex_au": {
       "Fenerbahce SK": 1.35,
-      "KK Crvena zvezda": 3.6
+      "KK Crvena zvezda": 3.75
      },
      "pinnacle": {
-      "Fenerbahce SK": 1.33,
-      "KK Crvena zvezda": 3.46
+      "Fenerbahce SK": 1.34,
+      "KK Crvena zvezda": 3.45
      },
      "sportsbet": {
       "Fenerbahce SK": 1.29,
@@ -46,15 +154,15 @@
     "books": {
      "betfair_ex_au": {
       "Hapoel Tel Aviv": 1.45,
-      "Pallacanestro Olimpia Milano": 3.1
+      "Pallacanestro Olimpia Milano": 3.15
      },
      "pinnacle": {
-      "Hapoel Tel Aviv": 1.42,
-      "Pallacanestro Olimpia Milano": 2.97
+      "Hapoel Tel Aviv": 1.41,
+      "Pallacanestro Olimpia Milano": 3.02
      },
      "sportsbet": {
-      "Hapoel Tel Aviv": 1.34,
-      "Pallacanestro Olimpia Milano": 3.18
+      "Hapoel Tel Aviv": 1.38,
+      "Pallacanestro Olimpia Milano": 2.98
      }
     },
     "home": "Hapoel Tel Aviv",
@@ -65,16 +173,16 @@
     "away": "Paris Basketball",
     "books": {
      "betfair_ex_au": {
-      "FC Bayern M\u00fcnchen": 1.96,
-      "Paris Basketball": 1.99
+      "FC Bayern M\u00fcnchen": 2.1,
+      "Paris Basketball": 1.87
      },
      "pinnacle": {
-      "FC Bayern M\u00fcnchen": 1.92,
-      "Paris Basketball": 1.93
+      "FC Bayern M\u00fcnchen": 2.04,
+      "Paris Basketball": 1.83
      },
      "sportsbet": {
-      "FC Bayern M\u00fcnchen": 1.84,
-      "Paris Basketball": 1.93
+      "FC Bayern M\u00fcnchen": 1.93,
+      "Paris Basketball": 1.83
      }
     },
     "home": "FC Bayern M\u00fcnchen",
@@ -85,16 +193,16 @@
     "away": "FC Barcelona B\u00e0squet",
     "books": {
      "betfair_ex_au": {
-      "FC Barcelona B\u00e0squet": 4.6,
+      "FC Barcelona B\u00e0squet": 4.7,
       "Real Madrid": 1.26
      },
      "pinnacle": {
-      "FC Barcelona B\u00e0squet": 4.48,
+      "FC Barcelona B\u00e0squet": 4.47,
       "Real Madrid": 1.23
      },
      "sportsbet": {
-      "FC Barcelona B\u00e0squet": 4.4,
-      "Real Madrid": 1.2
+      "FC Barcelona B\u00e0squet": 4.7,
+      "Real Madrid": 1.18
      }
     },
     "home": "Real Madrid",
@@ -105,12 +213,12 @@
     "away": "KK Partizan NIS",
     "books": {
      "betfair_ex_au": {
-      "KK Partizan NIS": 2.22,
-      "Virtus Segafredo Bologna": 1.77
+      "KK Partizan NIS": 2.18,
+      "Virtus Segafredo Bologna": 1.83
      },
      "pinnacle": {
-      "KK Partizan NIS": 2.16,
-      "Virtus Segafredo Bologna": 1.74
+      "KK Partizan NIS": 2.14,
+      "Virtus Segafredo Bologna": 1.75
      },
      "sportsbet": {
       "KK Partizan NIS": 2.09,
@@ -125,16 +233,16 @@
     "away": "Maccabi Tel Aviv",
     "books": {
      "betfair_ex_au": {
-      "Maccabi Tel Aviv": 1.97,
-      "Saski Baskonia": 2.02
+      "Maccabi Tel Aviv": 1.88,
+      "Saski Baskonia": 2.12
      },
      "pinnacle": {
       "Maccabi Tel Aviv": 1.85,
       "Saski Baskonia": 2.0
      },
      "sportsbet": {
-      "Maccabi Tel Aviv": 1.83,
-      "Saski Baskonia": 1.93
+      "Maccabi Tel Aviv": 1.87,
+      "Saski Baskonia": 1.89
      }
     },
     "home": "Saski Baskonia",
@@ -142,7 +250,7 @@
     "start": "2026-12-03T20:00:00Z"
    }
   ],
-  "ts": "2026-12-03T09:30:41.810940+00:00"
+  "ts": "2026-12-03T13:30:42.511043+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -353,11 +461,11 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 6.6,
+      "Bangladesh": 6.4,
       "South Africa": 1.17
      },
      "pinnacle": {
-      "Bangladesh": 6.19,
+      "Bangladesh": 6.15,
       "South Africa": 1.12
      },
      "playup": {
@@ -374,7 +482,7 @@
     "start": "2026-12-04T11:30:00Z"
    }
   ],
-  "ts": "2026-12-03T12:30:44.660321+00:00"
+  "ts": "2026-12-03T13:30:42.511043+00:00"
  },
  "icehockey_nhl": {
   "events": [
