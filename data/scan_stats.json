@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-01T04:00:49.929727+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 12,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.424,
-   "ev_pct": 8.85,
-   "threshold_pct": 5.43,
-   "price": 6.4,
-   "outcome": "Bangladesh",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T05:00:49.578060+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1212,6 +1193,25 @@
    "book": "Betfair",
    "matchup": "Minnesota Timberwolves @ Los Angeles Clippers",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T04:00:50.652692+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 3,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.194,
+   "ev_pct": -2.69,
+   "threshold_pct": 1.5,
+   "price": 1.31,
+   "outcome": "Kai Watanabe",
+   "book": "SportsBet",
+   "matchup": "Riku Kitani @ Kai Watanabe",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
