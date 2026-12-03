@@ -5,11 +5,11 @@
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Clippers": 2.48,
-      "Minnesota Timberwolves": 1.66
+      "Los Angeles Clippers": 2.52,
+      "Minnesota Timberwolves": 1.63
      },
      "pinnacle": {
-      "Los Angeles Clippers": 2.42,
+      "Los Angeles Clippers": 2.43,
       "Minnesota Timberwolves": 1.63
      },
      "playup": {
@@ -40,12 +40,12 @@
        [
         "Over",
         220.0,
-        1.89
+        1.93
        ],
        [
         "Under",
         220.0,
-        2.0
+        1.96
        ]
       ]
      },
@@ -59,7 +59,7 @@
        [
         "Minnesota Timberwolves",
         -3.5,
-        1.83
+        1.87
        ]
       ],
       "totals": [
@@ -105,7 +105,7 @@
     "start": "2026-12-03T03:40:00Z"
    }
   ],
-  "ts": "2026-12-03T02:44:49.847541+00:00"
+  "ts": "2026-12-03T03:00:51.190938+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -139,154 +139,19 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Fresno St Bulldogs",
-    "books": {
-     "pinnacle": {
-      "Fresno St Bulldogs": 6.95,
-      "Santa Clara Broncos": 1.12
-     },
-     "sportsbet": {
-      "Fresno St Bulldogs": 6.0,
-      "Santa Clara Broncos": 1.1
-     }
-    },
-    "home": "Santa Clara Broncos",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        161.0,
-        1.86
-       ],
-       [
-        "Under",
-        161.0,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        160.5,
-        1.8
-       ],
-       [
-        "Under",
-        160.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-03T03:00:00Z"
-   },
-   {
-    "away": "Pacific Tigers",
-    "books": {
-     "pinnacle": {
-      "Nevada Wolf Pack": 1.14,
-      "Pacific Tigers": 6.3
-     },
-     "sportsbet": {
-      "Nevada Wolf Pack": 1.11,
-      "Pacific Tigers": 5.9
-     }
-    },
-    "home": "Nevada Wolf Pack",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        140.0,
-        1.88
-       ],
-       [
-        "Under",
-        140.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        139.5,
-        1.8
-       ],
-       [
-        "Under",
-        139.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-03T03:00:00Z"
-   },
-   {
-    "away": "UNLV Rebels",
-    "books": {
-     "pinnacle": {
-      "San Francisco Dons": 1.92,
-      "UNLV Rebels": 1.93
-     },
-     "sportsbet": {
-      "San Francisco Dons": 1.87,
-      "UNLV Rebels": 1.86
-     }
-    },
-    "home": "San Francisco Dons",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        152.5,
-        1.91
-       ],
-       [
-        "Under",
-        152.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        152.5,
-        1.8
-       ],
-       [
-        "Under",
-        152.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-03T03:00:00Z"
-   },
-   {
     "away": "Washington Huskies",
     "books": {
      "betfair_ex_au": {
-      "USC Trojans": 1.11,
-      "Washington Huskies": 8.8
+      "USC Trojans": 1.12,
+      "Washington Huskies": 8.6
      },
      "pinnacle": {
       "USC Trojans": 1.08,
-      "Washington Huskies": 8.59
+      "Washington Huskies": 8.87
      },
      "sportsbet": {
-      "USC Trojans": 1.08,
-      "Washington Huskies": 6.5
+      "USC Trojans": 1.06,
+      "Washington Huskies": 7.75
      }
     },
     "home": "USC Trojans",
@@ -296,12 +161,12 @@
        [
         "Over",
         150.5,
-        1.99
+        1.98
        ],
        [
         "Under",
         150.5,
-        1.84
+        1.85
        ]
       ]
      },
@@ -323,7 +188,7 @@
     "start": "2026-12-03T03:30:00Z"
    }
   ],
-  "ts": "2026-12-03T02:00:49.603600+00:00"
+  "ts": "2026-12-03T03:00:51.190938+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -331,8 +196,8 @@
     "away": "Riku Kitani",
     "books": {
      "pinnacle": {
-      "Kai Watanabe": 1.3,
-      "Riku Kitani": 3.65
+      "Kai Watanabe": 1.31,
+      "Riku Kitani": 3.6
      },
      "sportsbet": {
       "Draw": 16.0,
@@ -345,68 +210,6 @@
     "start": "2026-12-03T08:00:00Z"
    }
   ],
-  "ts": "2026-12-03T02:00:49.603600+00:00"
- },
- "soccer_usa_mls": {
-  "events": [
-   {
-    "away": "Houston Dynamo",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 3.6,
-      "Houston Dynamo": 4.0,
-      "San Jose Earthquakes": 2.06
-     },
-     "pinnacle": {
-      "Draw": 3.43,
-      "Houston Dynamo": 3.98,
-      "San Jose Earthquakes": 2.05
-     },
-     "playup": {
-      "Draw": 3.3,
-      "Houston Dynamo": 3.65,
-      "San Jose Earthquakes": 1.98
-     },
-     "sportsbet": {
-      "Draw": 3.35,
-      "Houston Dynamo": 3.75,
-      "San Jose Earthquakes": 2.05
-     }
-    },
-    "home": "San Jose Earthquakes",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        2.01
-       ],
-       [
-        "Under",
-        2.5,
-        1.88
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.93
-       ],
-       [
-        "Under",
-        2.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-03T03:00:00Z"
-   }
-  ],
-  "ts": "2026-12-03T01:00:50.141257+00:00"
+  "ts": "2026-12-03T03:00:51.190938+00:00"
  }
 }
