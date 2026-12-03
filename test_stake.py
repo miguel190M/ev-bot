@@ -80,6 +80,18 @@ def test_stake_flows_into_opportunity_and_alert():
     assert "Suggested stake" not in msg and "/bet ab12 <stake>" in msg
 
 
+def test_bonus_bet_risks_no_cash():
+    from src import bets
+    b = {"stake": 7.0, "price": 1.98, "commission": 0.0, "bonus_stake": 5.0}
+    bets._apply_win_loss(b, won=False)
+    assert b["profit"] == -2.0                                    # only the $2 cash part is lost
+    won = {"stake": 7.0, "price": 1.98, "commission": 0.0, "bonus_stake": 5.0}
+    bets._apply_win_loss(won, won=True)
+    ledger = {"a": won, "b": {"status": "lost", "stake": 10.0, "profit": -10.0}}
+    won["status"] = "won"
+    assert bets.compute_stats(ledger)["total_staked"] == 12.0     # 7 - 5 bonus + 10
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):
