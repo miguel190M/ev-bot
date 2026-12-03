@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-01T21:00:53.981024+00:00",
-  "markets": 101,
-  "markets_sharp": 60,
-  "outcomes": 382,
-  "capped": 6,
-  "flagged": 0,
-  "best": {
-   "gap": 1.225,
-   "ev_pct": 3.22,
-   "threshold_pct": 2.0,
-   "price": 2.0,
-   "outcome": "Australia",
-   "book": "TAB",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-01T21:30:42.334645+00:00",
-  "markets": 42,
-  "markets_sharp": 34,
-  "outcomes": 250,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.453,
-   "ev_pct": 5.81,
-   "threshold_pct": 3.36,
-   "price": 2.18,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-01T22:00:55.512478+00:00",
   "markets": 140,
   "markets_sharp": 93,
@@ -1231,6 +1193,25 @@
    "book": "SportsBet",
    "matchup": "Jesse Hart @ Zak Chelli",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T21:30:53.263673+00:00",
+  "markets": 24,
+  "markets_sharp": 18,
+  "outcomes": 120,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.915,
+   "ev_pct": -0.25,
+   "threshold_pct": 1.66,
+   "price": 1.66,
+   "outcome": "New York Rangers",
+   "book": "Betfair",
+   "matchup": "San Jose Sharks @ New York Rangers",
+   "sport_key": "icehockey_nhl",
    "anchor": "pinnacle"
   }
  }
