@@ -5,8 +5,8 @@
     "away": "Sacramento Kings",
     "books": {
      "betfair_ex_au": {
-      "Phoenix Suns": 1.33,
-      "Sacramento Kings": 3.95
+      "Phoenix Suns": 1.31,
+      "Sacramento Kings": 4.0
      },
      "pinnacle": {
       "Phoenix Suns": 1.3,
@@ -109,10 +109,10 @@
     "books": {
      "betfair_ex_au": {
       "Los Angeles Clippers": 2.78,
-      "Minnesota Timberwolves": 1.55
+      "Minnesota Timberwolves": 1.54
      },
      "pinnacle": {
-      "Los Angeles Clippers": 2.61,
+      "Los Angeles Clippers": 2.62,
       "Minnesota Timberwolves": 1.54
      },
      "playup": {
@@ -120,8 +120,8 @@
       "Minnesota Timberwolves": 1.5
      },
      "sportsbet": {
-      "Los Angeles Clippers": 2.55,
-      "Minnesota Timberwolves": 1.54
+      "Los Angeles Clippers": 2.65,
+      "Minnesota Timberwolves": 1.51
      }
     },
     "home": "Los Angeles Clippers",
@@ -142,13 +142,13 @@
       "totals": [
        [
         "Over",
-        216.0,
-        1.88
+        217.0,
+        1.89
        ],
        [
         "Under",
-        216.0,
-        2.0
+        217.0,
+        1.98
        ]
       ]
      },
@@ -168,13 +168,13 @@
       "totals": [
        [
         "Over",
-        216.5,
-        1.92
+        217.5,
+        1.88
        ],
        [
         "Under",
-        216.5,
-        1.9
+        217.5,
+        1.88
        ]
       ]
      },
@@ -182,25 +182,25 @@
       "spreads": [
        [
         "Los Angeles Clippers",
-        4.5,
-        1.9
+        5.5,
+        1.84
        ],
        [
         "Minnesota Timberwolves",
-        -4.5,
-        1.9
+        -5.5,
+        1.96
        ]
       ],
       "totals": [
        [
         "Over",
         216.5,
-        1.91
+        1.9
        ],
        [
         "Under",
         216.5,
-        1.89
+        1.9
        ]
       ]
      }
@@ -208,7 +208,7 @@
     "start": "2026-12-03T03:40:00Z"
    }
   ],
-  "ts": "2026-12-03T01:30:39.448005+00:00"
+  "ts": "2026-12-03T02:00:49.603600+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -242,109 +242,15 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Austin Peay Governors",
-    "books": {
-     "pinnacle": {
-      "Austin Peay Governors": 8.51,
-      "Wyoming Cowboys": 1.09
-     },
-     "sportsbet": {
-      "Austin Peay Governors": 7.75,
-      "Wyoming Cowboys": 1.06
-     }
-    },
-    "home": "Wyoming Cowboys",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        149.0,
-        1.85
-       ],
-       [
-        "Under",
-        149.0,
-        1.98
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        148.5,
-        1.8
-       ],
-       [
-        "Under",
-        148.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-03T02:00:00Z"
-   },
-   {
-    "away": "California Golden Bears",
-    "books": {
-     "betfair_ex_au": {
-      "California Golden Bears": 1.98,
-      "Utah Utes": 1.97
-     },
-     "pinnacle": {
-      "California Golden Bears": 1.93,
-      "Utah Utes": 1.93
-     },
-     "sportsbet": {
-      "California Golden Bears": 1.91,
-      "Utah Utes": 1.82
-     }
-    },
-    "home": "Utah Utes",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        141.5,
-        1.9
-       ],
-       [
-        "Under",
-        141.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        140.5,
-        1.8
-       ],
-       [
-        "Under",
-        140.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-03T02:00:00Z"
-   },
-   {
     "away": "Alabama Crimson Tide",
     "books": {
      "betfair_ex_au": {
-      "Alabama Crimson Tide": 3.0,
-      "Miami Hurricanes": 1.47
+      "Alabama Crimson Tide": 2.94,
+      "Miami Hurricanes": 1.51
      },
      "pinnacle": {
-      "Alabama Crimson Tide": 3.04,
-      "Miami Hurricanes": 1.44
+      "Alabama Crimson Tide": 2.97,
+      "Miami Hurricanes": 1.45
      },
      "sportsbet": {
       "Alabama Crimson Tide": 2.76,
@@ -388,15 +294,15 @@
     "away": "Georgia Tech Yellow Jackets",
     "books": {
      "betfair_ex_au": {
-      "Georgia Tech Yellow Jackets": 8.6,
+      "Georgia Tech Yellow Jackets": 8.8,
       "Mississippi St Bulldogs": 1.11
      },
      "pinnacle": {
-      "Georgia Tech Yellow Jackets": 8.17,
-      "Mississippi St Bulldogs": 1.09
+      "Georgia Tech Yellow Jackets": 8.8,
+      "Mississippi St Bulldogs": 1.08
      },
      "sportsbet": {
-      "Georgia Tech Yellow Jackets": 7.5,
+      "Georgia Tech Yellow Jackets": 8.0,
       "Mississippi St Bulldogs": 1.06
      }
     },
@@ -407,12 +313,12 @@
        [
         "Over",
         158.5,
-        1.94
+        1.92
        ],
        [
         "Under",
         158.5,
-        1.88
+        1.9
        ]
       ]
      },
@@ -441,11 +347,11 @@
       "Texas A&M Aggies": 1.17
      },
      "pinnacle": {
-      "Stanford Cardinal": 5.99,
+      "Stanford Cardinal": 5.91,
       "Texas A&M Aggies": 1.15
      },
      "sportsbet": {
-      "Stanford Cardinal": 5.4,
+      "Stanford Cardinal": 5.5,
       "Texas A&M Aggies": 1.13
      }
     },
@@ -455,13 +361,13 @@
       "totals": [
        [
         "Over",
-        155.5,
-        1.85
+        154.5,
+        1.9
        ],
        [
         "Under",
-        155.5,
-        1.97
+        154.5,
+        1.92
        ]
       ]
      },
@@ -469,12 +375,12 @@
       "totals": [
        [
         "Over",
-        156.5,
-        1.83
+        154.5,
+        1.8
        ],
        [
         "Under",
-        156.5,
+        154.5,
         1.83
        ]
       ]
@@ -626,7 +532,7 @@
      },
      "pinnacle": {
       "USC Trojans": 1.08,
-      "Washington Huskies": 8.6
+      "Washington Huskies": 8.59
      },
      "sportsbet": {
       "USC Trojans": 1.08,
@@ -640,12 +546,12 @@
        [
         "Over",
         150.5,
-        1.97
+        1.99
        ],
        [
         "Under",
         150.5,
-        1.85
+        1.84
        ]
       ]
      },
@@ -667,7 +573,7 @@
     "start": "2026-12-03T03:30:00Z"
    }
   ],
-  "ts": "2026-12-03T01:00:50.141257+00:00"
+  "ts": "2026-12-03T02:00:49.603600+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -689,7 +595,7 @@
     "start": "2026-12-03T08:00:00Z"
    }
   ],
-  "ts": "2026-12-03T01:00:50.141257+00:00"
+  "ts": "2026-12-03T02:00:49.603600+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -698,11 +604,11 @@
     "books": {
      "betfair_ex_au": {
       "Utah Mammoth": 1.88,
-      "Winnipeg Jets": 2.12
+      "Winnipeg Jets": 2.1
      },
      "pinnacle": {
-      "Utah Mammoth": 1.85,
-      "Winnipeg Jets": 2.06
+      "Utah Mammoth": 1.88,
+      "Winnipeg Jets": 2.03
      },
      "playup": {
       "Utah Mammoth": 1.8,
@@ -719,13 +625,13 @@
       "totals": [
        [
         "Over",
-        6.0,
-        1.85
+        6.5,
+        2.06
        ],
        [
         "Under",
-        6.0,
-        2.05
+        6.5,
+        1.84
        ]
       ]
      },
@@ -747,7 +653,7 @@
     "start": "2026-12-03T02:40:00Z"
    }
   ],
-  "ts": "2026-12-03T01:00:50.141257+00:00"
+  "ts": "2026-12-03T02:00:49.603600+00:00"
  },
  "soccer_usa_mls": {
   "events": [
