@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-01T11:30:54.441777+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.69,
-   "ev_pct": -0.75,
-   "threshold_pct": 1.94,
-   "price": 1.94,
-   "outcome": "England",
-   "book": "Betfair",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-01T12:00:53.584291+00:00",
-  "markets": 52,
-  "markets_sharp": 19,
-  "outcomes": 152,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": -1.85,
-   "ev_pct": 0.21,
-   "threshold_pct": 2.06,
-   "price": 1.53,
-   "outcome": "Charleston Southern Buccaneers",
-   "book": "SportsBet",
-   "matchup": "The Citadel Bulldogs @ Charleston Southern Buccaneers",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-01T12:30:41.516061+00:00",
   "markets": 13,
   "markets_sharp": 12,
@@ -1231,6 +1193,25 @@
    "book": "Betfair",
    "matchup": "Bangladesh @ South Africa",
    "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T12:00:54.286213+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 17,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.826,
+   "ev_pct": -0.33,
+   "threshold_pct": 1.5,
+   "price": 1.11,
+   "outcome": "Max McIntyre",
+   "book": "SportsBet",
+   "matchup": "Francis Waitai @ Max McIntyre",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
