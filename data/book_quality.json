@@ -166,16 +166,16 @@
   "betr_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -101.23456984333018,
-     "outs": 1064
+     "ev": -101.4692867550539,
+     "outs": 1065
     },
     "mid (1.5-2.5)": {
      "ev": -57.185169816706996,
      "outs": 1169
     },
     "short (<1.5)": {
-     "ev": -20.940686733181572,
-     "outs": 633
+     "ev": -20.97986712044232,
+     "outs": 634
     }
    },
    "sports": {
@@ -221,10 +221,10 @@
     },
     "boxing_boxing": {
      "best": 15,
-     "ev": -9.657568556868696,
-     "margin": 3.3039561953097563,
-     "mkts": 47,
-     "outs": 94,
+     "ev": -9.931465855853169,
+     "margin": 3.371868967895426,
+     "mkts": 48,
+     "outs": 96,
      "pos": 1
     },
     "cricket_international_t20": {
@@ -329,16 +329,16 @@
   "betright": {
    "bands": {
     "long (2.5+)": {
-     "ev": -111.16581726228867,
-     "outs": 1009
+     "ev": -111.34951530146064,
+     "outs": 1010
     },
     "mid (1.5-2.5)": {
      "ev": -62.226289374749456,
      "outs": 1254
     },
     "short (<1.5)": {
-     "ev": -18.808377588552748,
-     "outs": 617
+     "ev": -18.83857835326453,
+     "outs": 618
     }
    },
    "sports": {
@@ -383,11 +383,11 @@
      "pos": 0
     },
     "boxing_boxing": {
-     "best": 74,
-     "ev": -7.890000471158786,
-     "margin": 2.442902428293979,
-     "mkts": 47,
-     "outs": 94,
+     "best": 76,
+     "ev": -8.103899275042542,
+     "margin": 2.4938283542199047,
+     "mkts": 48,
+     "outs": 96,
      "pos": 17
     },
     "cricket_international_t20": {
@@ -2050,7 +2050,7 @@
   "basketball_nba": 336,
   "basketball_nbl": 17,
   "basketball_ncaab": 572,
-  "boxing_boxing": 62,
+  "boxing_boxing": 63,
   "cricket_international_t20": 35,
   "cricket_odi": 22,
   "icehockey_nhl": 129,
@@ -2064,5 +2064,5 @@
   "soccer_spain_la_liga": 21,
   "soccer_usa_mls": 15
  },
- "runs": 149
+ "runs": 150
 }

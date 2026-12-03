@@ -144,6 +144,79 @@
   ],
   "ts": "2026-12-03T09:30:41.810940+00:00"
  },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Western Illinois Leathernecks",
+    "books": {
+     "sportsbet": {
+      "Indiana Hoosiers": 1.0,
+      "Western Illinois Leathernecks": 126.0
+     }
+    },
+    "home": "Indiana Hoosiers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        143.5,
+        1.96
+       ],
+       [
+        "Under",
+        143.5,
+        1.86
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        143.5,
+        1.83
+       ],
+       [
+        "Under",
+        143.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T23:00:00Z"
+   },
+   {
+    "away": "Princeton Tigers",
+    "books": {
+     "sportsbet": {
+      "Princeton Tigers": 1.71,
+      "Vermont Catamounts": 2.06
+     }
+    },
+    "home": "Vermont Catamounts",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        137.5,
+        1.83
+       ],
+       [
+        "Under",
+        137.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T23:00:00Z"
+   }
+  ],
+  "ts": "2026-12-03T11:00:56.637900+00:00"
+ },
  "boxing_boxing": {
   "events": [
    {
@@ -164,7 +237,7 @@
     "start": "2026-12-04T10:00:00Z"
    }
   ],
-  "ts": "2026-12-03T10:00:59.651399+00:00"
+  "ts": "2026-12-03T11:00:56.637900+00:00"
  },
  "soccer_epl": {
   "events": [

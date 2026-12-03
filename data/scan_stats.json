@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-01T10:30:46.694739+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.175,
-   "ev_pct": -1.24,
-   "threshold_pct": 1.93,
-   "price": 1.93,
-   "outcome": "England",
-   "book": "Betfair",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-01T11:00:53.622610+00:00",
-  "markets": 24,
-  "markets_sharp": 14,
-  "outcomes": 168,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.981,
-   "ev_pct": -2.37,
-   "threshold_pct": 1.61,
-   "price": 1.61,
-   "outcome": "Luton",
-   "book": "Betfair",
-   "matchup": "Luton @ Blackpool",
-   "sport_key": "soccer_england_league1",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T11:30:54.441777+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1221,6 +1183,25 @@
   "markets_sharp": 1,
   "outcomes": 3,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.826,
+   "ev_pct": -0.33,
+   "threshold_pct": 1.5,
+   "price": 1.11,
+   "outcome": "Max McIntyre",
+   "book": "SportsBet",
+   "matchup": "Francis Waitai @ Max McIntyre",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T11:00:56.638268+00:00",
+  "markets": 5,
+  "markets_sharp": 2,
+  "outcomes": 13,
+  "capped": 1,
   "flagged": 0,
   "best": {
    "gap": -1.826,
