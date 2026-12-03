@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-01T03:00:59.131979+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 28,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.199,
-   "ev_pct": 5.48,
-   "threshold_pct": 5.29,
-   "price": 6.2,
-   "outcome": "Bangladesh",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T04:00:49.929727+00:00",
   "markets": 3,
   "markets_sharp": 1,
@@ -1212,6 +1193,25 @@
    "book": "Betfair",
    "matchup": "Washington Huskies @ USC Trojans",
    "sport_key": "basketball_ncaab",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T03:30:42.111197+00:00",
+  "markets": 3,
+  "markets_sharp": 2,
+  "outcomes": 20,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.178,
+   "ev_pct": -0.62,
+   "threshold_pct": 2.56,
+   "price": 2.56,
+   "outcome": "Los Angeles Clippers",
+   "book": "Betfair",
+   "matchup": "Minnesota Timberwolves @ Los Angeles Clippers",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
