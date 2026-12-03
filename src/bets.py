@@ -289,7 +289,8 @@ def _apply_win_loss(bet: dict, won: bool):
         bet["profit"] = round(gross_profit * (1 - commission), 2)
     else:
         bet["status"] = "lost"
-        bet["profit"] = round(-bet["stake"], 2)
+        # a bonus bet (bet["bonus_stake"] of the stake) risks no cash: a loss costs only the cash part
+        bet["profit"] = round(-(bet["stake"] - bet.get("bonus_stake", 0.0)), 2)
 
 
 def is_three_way_sport(sport_key: str) -> bool:
@@ -412,7 +413,7 @@ def compute_stats(bets: dict) -> dict:
     # genuinely at risk, so they're excluded from win/loss and ROI math -
     # counted as resolved, but kept separate from the profit calculation.
     decided = won + lost
-    total_staked = sum(b["stake"] for b in decided)
+    total_staked = sum(b["stake"] - b.get("bonus_stake", 0.0) for b in decided)   # bonus bets risk no cash
     total_profit = sum(b["profit"] for b in decided)
     roi = (total_profit / total_staked * 100) if total_staked > 0 else 0.0
 
