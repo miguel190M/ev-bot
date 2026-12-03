@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-01T23:01:00.371006+00:00",
-  "markets": 138,
-  "markets_sharp": 92,
-  "outcomes": 604,
-  "capped": 6,
-  "flagged": 0,
-  "best": {
-   "gap": -1.303,
-   "ev_pct": 0.65,
-   "threshold_pct": 1.95,
-   "price": 1.95,
-   "outcome": "Cleveland Cavaliers",
-   "book": "Betfair",
-   "matchup": "Indiana Pacers @ Cleveland Cavaliers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-01T23:30:41.217473+00:00",
-  "markets": 42,
-  "markets_sharp": 32,
-  "outcomes": 250,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.162,
-   "ev_pct": 3.26,
-   "threshold_pct": 3.42,
-   "price": 2.21,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Vancouver Canucks @ Washington Capitals",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-02T00:00:54.854937+00:00",
   "markets": 95,
   "markets_sharp": 63,
@@ -1250,6 +1212,25 @@
    "book": "SportsBet",
    "matchup": "Jesse Hart @ Zak Chelli",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T23:30:41.926142+00:00",
+  "markets": 36,
+  "markets_sharp": 27,
+  "outcomes": 196,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.188,
+   "ev_pct": -0.48,
+   "threshold_pct": 1.71,
+   "price": 1.71,
+   "outcome": "Buffalo Sabres",
+   "book": "Betfair",
+   "matchup": "Buffalo Sabres @ Calgary Flames",
+   "sport_key": "icehockey_nhl",
    "anchor": "pinnacle"
   }
  }
