@@ -1,24 +1,49 @@
 {
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "Valencia Basket",
+    "books": {
+     "betfair_ex_au": {
+      "Anadolu Efes": 2.08,
+      "Valencia Basket": 1.87
+     },
+     "pinnacle": {
+      "Anadolu Efes": 2.01,
+      "Valencia Basket": 1.85
+     },
+     "sportsbet": {
+      "Anadolu Efes": 2.03,
+      "Valencia Basket": 1.76
+     }
+    },
+    "home": "Anadolu Efes",
+    "lines": {},
+    "start": "2026-12-03T17:30:00Z"
+   }
+  ],
+  "ts": "2026-12-03T05:30:38.856187+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Perth Wildcats",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Bullets": 1.99,
-      "Perth Wildcats": 1.95
+      "Brisbane Bullets": 1.81,
+      "Perth Wildcats": 2.18
      },
      "pinnacle": {
-      "Brisbane Bullets": 1.94,
-      "Perth Wildcats": 1.85
+      "Brisbane Bullets": 1.71,
+      "Perth Wildcats": 2.15
      },
      "playup": {
-      "Brisbane Bullets": 1.9,
-      "Perth Wildcats": 1.9
+      "Brisbane Bullets": 1.75,
+      "Perth Wildcats": 2.0
      },
      "sportsbet": {
-      "Brisbane Bullets": 1.83,
-      "Perth Wildcats": 1.98
+      "Brisbane Bullets": 1.8,
+      "Perth Wildcats": 2.02
      }
     },
     "home": "Brisbane Bullets",
@@ -26,7 +51,7 @@
     "start": "2026-12-03T09:06:00Z"
    }
   ],
-  "ts": "2026-12-03T01:30:39.448005+00:00"
+  "ts": "2026-12-03T05:30:38.856187+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -48,6 +73,6 @@
     "start": "2026-12-03T08:00:00Z"
    }
   ],
-  "ts": "2026-12-03T05:00:48.591132+00:00"
+  "ts": "2026-12-03T05:30:38.856187+00:00"
  }
 }
