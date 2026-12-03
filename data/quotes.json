@@ -30,12 +30,12 @@
     "away": "Perth Wildcats",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Bullets": 1.75,
-      "Perth Wildcats": 2.3
+      "Brisbane Bullets": 1.76,
+      "Perth Wildcats": 2.26
      },
      "pinnacle": {
       "Brisbane Bullets": 1.69,
-      "Perth Wildcats": 2.18
+      "Perth Wildcats": 2.19
      },
      "playup": {
       "Brisbane Bullets": 1.72,
@@ -51,24 +51,68 @@
     "start": "2026-12-03T09:06:00Z"
    }
   ],
-  "ts": "2026-12-03T07:30:54.661059+00:00"
+  "ts": "2026-12-03T08:00:54.296075+00:00"
  },
- "boxing_boxing": {
+ "soccer_epl": {
   "events": [
    {
-    "away": "Riku Kitani",
+    "away": "Fulham",
     "books": {
+     "betfair_ex_au": {
+      "Draw": 3.9,
+      "Fulham": 4.9,
+      "Tottenham Hotspur": 1.83
+     },
+     "pinnacle": {
+      "Draw": 3.81,
+      "Fulham": 4.7,
+      "Tottenham Hotspur": 1.79
+     },
+     "playup": {
+      "Draw": 3.65,
+      "Fulham": 4.5,
+      "Tottenham Hotspur": 1.75
+     },
      "sportsbet": {
-      "Draw": 16.0,
-      "Kai Watanabe": 1.31,
-      "Riku Kitani": 4.0
+      "Draw": 3.75,
+      "Fulham": 4.7,
+      "Tottenham Hotspur": 1.76
      }
     },
-    "home": "Kai Watanabe",
-    "lines": {},
-    "start": "2026-12-03T08:00:00Z"
+    "home": "Tottenham Hotspur",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.93
+       ],
+       [
+        "Under",
+        2.5,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.87
+       ],
+       [
+        "Under",
+        2.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-03T20:00:00Z"
    }
   ],
-  "ts": "2026-12-03T07:30:54.661059+00:00"
+  "ts": "2026-12-03T08:00:54.296075+00:00"
  }
 }

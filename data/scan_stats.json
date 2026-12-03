@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-01T08:00:49.189630+00:00",
-  "markets": 4,
-  "markets_sharp": 1,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -6.707,
-   "ev_pct": -4.21,
-   "threshold_pct": 2.5,
-   "price": 2.5,
-   "outcome": "Coventry City",
-   "book": "Betfair",
-   "matchup": "Ipswich Town @ Coventry City",
-   "sport_key": "soccer_epl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T08:30:42.812400+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1194,6 +1175,25 @@
    "matchup": "Riku Kitani @ Kai Watanabe",
    "sport_key": "boxing_boxing",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-03T08:00:54.296440+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 22,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.166,
+   "ev_pct": -1.41,
+   "threshold_pct": 1.76,
+   "price": 1.76,
+   "outcome": "Brisbane Bullets",
+   "book": "Betfair",
+   "matchup": "Perth Wildcats @ Brisbane Bullets",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
   }
  }
 ]
