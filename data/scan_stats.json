@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-01T00:30:41.341422+00:00",
-  "markets": 36,
-  "markets_sharp": 27,
-  "outcomes": 188,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.937,
-   "ev_pct": -1.04,
-   "threshold_pct": 1.9,
-   "price": 1.9,
-   "outcome": "Boston Celtics -2.5",
-   "book": "NextBet",
-   "matchup": "Boston Celtics @ Dallas Mavericks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-01T01:00:48.896908+00:00",
   "markets": 10,
   "markets_sharp": 7,
@@ -1174,6 +1155,25 @@
    "book": "SportsBet",
    "matchup": "Riku Kitani @ Kai Watanabe",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-03T00:30:46.543761+00:00",
+  "markets": 27,
+  "markets_sharp": 18,
+  "outcomes": 176,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.959,
+   "ev_pct": 1.04,
+   "threshold_pct": 2.0,
+   "price": 2.0,
+   "outcome": "Dallas Mavericks",
+   "book": "TAB",
+   "matchup": "Orlando Magic @ Dallas Mavericks",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
