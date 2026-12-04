@@ -1,4 +1,33 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "Jacksonville State Gamecocks",
+    "books": {
+     "betfair_ex_au": {
+      "Jacksonville State Gamecocks": 5.3,
+      "Liberty Flames": 1.21
+     },
+     "pinnacle": {
+      "Jacksonville State Gamecocks": 4.88,
+      "Liberty Flames": 1.2
+     },
+     "playup": {
+      "Jacksonville State Gamecocks": 4.9,
+      "Liberty Flames": 1.18
+     },
+     "sportsbet": {
+      "Jacksonville State Gamecocks": 5.2,
+      "Liberty Flames": 1.14
+     }
+    },
+    "home": "Liberty Flames",
+    "lines": {},
+    "start": "2026-12-04T23:00:00Z"
+   }
+  ],
+  "ts": "2026-12-04T11:00:51.390433+00:00"
+ },
  "basketball_euroleague": {
   "events": [
    {
@@ -64,29 +93,137 @@
   ],
   "ts": "2026-12-04T09:00:58.995065+00:00"
  },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Brown Bears",
+    "books": {
+     "sportsbet": {
+      "Brown Bears": 2.13,
+      "Bryant Bulldogs": 1.66
+     }
+    },
+    "home": "Bryant Bulldogs",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        137.5,
+        1.83
+       ],
+       [
+        "Under",
+        137.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T23:00:00Z"
+   },
+   {
+    "away": "Columbia Lions",
+    "books": {
+     "sportsbet": {
+      "Columbia Lions": 1.17,
+      "New Haven Chargers": 4.6
+     }
+    },
+    "home": "New Haven Chargers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        131.5,
+        1.83
+       ],
+       [
+        "Under",
+        131.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T23:00:00Z"
+   },
+   {
+    "away": "Tennessee St Tigers",
+    "books": {
+     "sportsbet": {
+      "Grambling St Tigers": 3.16,
+      "Tennessee St Tigers": 1.33
+     }
+    },
+    "home": "Grambling St Tigers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        153.5,
+        1.8
+       ],
+       [
+        "Under",
+        153.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T23:00:00Z"
+   }
+  ],
+  "ts": "2026-12-04T11:00:51.390433+00:00"
+ },
  "boxing_boxing": {
   "events": [
    {
     "away": "Charles Martin",
     "books": {
      "betfair_ex_au": {
-      "Charles Martin": 3.75,
+      "Charles Martin": 4.1,
       "Draw": 17.0,
-      "Vladyslav Sirenko": 1.24
+      "Vladyslav Sirenko": 1.28
      },
      "pinnacle": {
       "Charles Martin": 4.43,
       "Vladyslav Sirenko": 1.22
      },
      "sportsbet": {
-      "Charles Martin": 3.8,
+      "Charles Martin": 4.25,
       "Draw": 18.0,
-      "Vladyslav Sirenko": 1.33
+      "Vladyslav Sirenko": 1.28
      }
     },
     "home": "Vladyslav Sirenko",
     "lines": {},
     "start": "2026-12-04T15:00:00Z"
+   },
+   {
+    "away": "Jesse Hart",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 15.0,
+      "Jesse Hart": 2.46,
+      "Zak Chelli": 1.69
+     },
+     "pinnacle": {
+      "Jesse Hart": 2.34,
+      "Zak Chelli": 1.62
+     },
+     "sportsbet": {
+      "Draw": 18.0,
+      "Jesse Hart": 2.5,
+      "Zak Chelli": 1.63
+     }
+    },
+    "home": "Zak Chelli",
+    "lines": {},
+    "start": "2026-12-04T17:30:00Z"
    },
    {
     "away": "Andrew Tabiti",
@@ -108,29 +245,7 @@
     },
     "home": "Jack Massey",
     "lines": {},
-    "start": "2026-12-04T18:10:00Z"
-   },
-   {
-    "away": "Jesse Hart",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 15.0,
-      "Jesse Hart": 2.46,
-      "Zak Chelli": 1.68
-     },
-     "pinnacle": {
-      "Jesse Hart": 2.34,
-      "Zak Chelli": 1.62
-     },
-     "sportsbet": {
-      "Draw": 18.0,
-      "Jesse Hart": 2.5,
-      "Zak Chelli": 1.63
-     }
-    },
-    "home": "Zak Chelli",
-    "lines": {},
-    "start": "2026-12-04T19:00:00Z"
+    "start": "2026-12-04T18:20:00Z"
    },
    {
     "away": "Jevgenijs Aleksejevs",
@@ -200,7 +315,7 @@
      "betfair_ex_au": {
       "Adam Azim": 1.1,
       "Draw": 20.0,
-      "Gabriel Gollaz Valenzuela": 9.0
+      "Gabriel Gollaz Valenzuela": 10.0
      },
      "pinnacle": {
       "Adam Azim": 1.06,
@@ -217,7 +332,7 @@
     "start": "2026-12-04T22:00:00Z"
    }
   ],
-  "ts": "2026-12-04T10:00:58.745859+00:00"
+  "ts": "2026-12-04T11:00:51.390433+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -225,8 +340,8 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 6.6,
-      "South Africa": 1.17
+      "Bangladesh": 6.2,
+      "South Africa": 1.18
      },
      "pinnacle": {
       "Bangladesh": 6.15,
@@ -246,7 +361,7 @@
     "start": "2026-12-04T11:30:00Z"
    }
   ],
-  "ts": "2026-12-04T10:30:42.445078+00:00"
+  "ts": "2026-12-04T11:00:51.390433+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -503,23 +618,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.0,
-      "Groningen": 2.26,
-      "SC Telstar": 3.2
+      "Groningen": 2.22,
+      "SC Telstar": 3.25
      },
      "pinnacle": {
-      "Draw": 3.75,
-      "Groningen": 2.23,
-      "SC Telstar": 3.12
+      "Draw": 3.83,
+      "Groningen": 2.2,
+      "SC Telstar": 3.17
      },
      "playup": {
-      "Draw": 3.55,
-      "Groningen": 2.2,
-      "SC Telstar": 2.9
+      "Draw": 3.65,
+      "Groningen": 2.1,
+      "SC Telstar": 3.0
      },
      "sportsbet": {
-      "Draw": 3.6,
-      "Groningen": 2.18,
-      "SC Telstar": 2.95
+      "Draw": 3.7,
+      "Groningen": 2.1,
+      "SC Telstar": 3.1
      }
     },
     "home": "SC Telstar",
@@ -534,7 +649,7 @@
        [
         "Under",
         3.0,
-        1.93
+        1.94
        ]
       ]
      },
@@ -542,13 +657,13 @@
       "totals": [
        [
         "Over",
-        2.5,
-        1.55
+        3.5,
+        2.35
        ],
        [
         "Under",
-        2.5,
-        2.35
+        3.5,
+        1.55
        ]
       ]
      }
@@ -556,7 +671,7 @@
     "start": "2026-12-04T19:00:00Z"
    }
   ],
-  "ts": "2026-12-04T07:00:56.388801+00:00"
+  "ts": "2026-12-04T11:00:51.390433+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
