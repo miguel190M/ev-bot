@@ -2,30 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Jacksonville State Gamecocks",
-    "books": {
-     "betfair_ex_au": {
-      "Jacksonville State Gamecocks": 5.2,
-      "Liberty Flames": 1.21
-     },
-     "pinnacle": {
-      "Jacksonville State Gamecocks": 4.91,
-      "Liberty Flames": 1.21
-     },
-     "playup": {
-      "Jacksonville State Gamecocks": 4.9,
-      "Liberty Flames": 1.18
-     },
-     "sportsbet": {
-      "Jacksonville State Gamecocks": 4.65,
-      "Liberty Flames": 1.17
-     }
-    },
-    "home": "Liberty Flames",
-    "lines": {},
-    "start": "2026-12-04T23:00:00Z"
-   },
-   {
     "away": "Louisiana Tech Bulldogs",
     "books": {
      "betfair_ex_au": {
@@ -130,20 +106,20 @@
     "away": "Philadelphia 76ers",
     "books": {
      "betfair_ex_au": {
-      "Atlanta Hawks": 2.02,
+      "Atlanta Hawks": 2.06,
       "Philadelphia 76ers": 1.94
      },
      "pinnacle": {
-      "Atlanta Hawks": 1.96,
-      "Philadelphia 76ers": 1.96
+      "Atlanta Hawks": 1.99,
+      "Philadelphia 76ers": 1.93
      },
      "playup": {
       "Atlanta Hawks": 1.98,
-      "Philadelphia 76ers": 1.9
+      "Philadelphia 76ers": 1.86
      },
      "sportsbet": {
-      "Atlanta Hawks": 1.93,
-      "Philadelphia 76ers": 1.91
+      "Atlanta Hawks": 1.92,
+      "Philadelphia 76ers": 1.92
      }
     },
     "home": "Atlanta Hawks",
@@ -153,24 +129,24 @@
        [
         "Atlanta Hawks",
         1.0,
-        1.92
+        1.94
        ],
        [
         "Philadelphia 76ers",
         -1.0,
-        2.01
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
-        227.0,
-        1.99
+        225.5,
+        1.9
        ],
        [
         "Under",
-        227.0,
-        1.9
+        225.5,
+        1.99
        ]
       ]
      },
@@ -179,12 +155,12 @@
        [
         "Atlanta Hawks",
         1.5,
-        1.86
+        1.87
        ],
        [
         "Philadelphia 76ers",
         -1.5,
-        2.0
+        1.98
        ]
       ],
       "totals": [
@@ -216,12 +192,12 @@
       "totals": [
        [
         "Over",
-        226.5,
+        225.5,
         1.86
        ],
        [
         "Under",
-        226.5,
+        225.5,
         1.94
        ]
       ]
@@ -333,7 +309,7 @@
     "start": "2026-12-05T02:40:00Z"
    }
   ],
-  "ts": "2026-12-04T22:38:16.800325+00:00"
+  "ts": "2026-12-04T23:00:50.116203+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -366,141 +342,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Brown Bears",
-    "books": {
-     "pinnacle": {
-      "Brown Bears": 2.14,
-      "Bryant Bulldogs": 1.75
-     },
-     "sportsbet": {
-      "Brown Bears": 2.05,
-      "Bryant Bulldogs": 1.71
-     }
-    },
-    "home": "Bryant Bulldogs",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        137.0,
-        1.85
-       ],
-       [
-        "Under",
-        137.0,
-        1.97
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        136.5,
-        1.8
-       ],
-       [
-        "Under",
-        136.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T23:00:00Z"
-   },
-   {
-    "away": "Columbia Lions",
-    "books": {
-     "pinnacle": {
-      "Columbia Lions": 1.25,
-      "New Haven Chargers": 4.21
-     },
-     "sportsbet": {
-      "Columbia Lions": 1.22,
-      "New Haven Chargers": 4.0
-     }
-    },
-    "home": "New Haven Chargers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        129.5,
-        1.9
-       ],
-       [
-        "Under",
-        129.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        129.5,
-        1.8
-       ],
-       [
-        "Under",
-        129.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T23:00:00Z"
-   },
-   {
-    "away": "Tennessee St Tigers",
-    "books": {
-     "pinnacle": {
-      "Grambling St Tigers": 3.99,
-      "Tennessee St Tigers": 1.27
-     },
-     "sportsbet": {
-      "Grambling St Tigers": 4.0,
-      "Tennessee St Tigers": 1.22
-     }
-    },
-    "home": "Grambling St Tigers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        154.5,
-        1.93
-       ],
-       [
-        "Under",
-        154.5,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        153.5,
-        1.8
-       ],
-       [
-        "Under",
-        153.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T23:00:00Z"
-   },
    {
     "away": "Mt. St. Mary's Mountaineers",
     "books": {
@@ -681,11 +522,11 @@
     "away": "Lafayette Leopards",
     "books": {
      "pinnacle": {
-      "Fairleigh Dickinson Knights": 1.99,
-      "Lafayette Leopards": 1.87
+      "Fairleigh Dickinson Knights": 1.98,
+      "Lafayette Leopards": 1.88
      },
      "sportsbet": {
-      "Fairleigh Dickinson Knights": 1.96,
+      "Fairleigh Dickinson Knights": 1.95,
       "Lafayette Leopards": 1.78
      }
     },
@@ -695,13 +536,13 @@
       "totals": [
        [
         "Over",
-        138.0,
-        1.93
+        139.0,
+        1.83
        ],
        [
         "Under",
-        138.0,
-        1.89
+        139.0,
+        1.99
        ]
       ]
      },
@@ -709,12 +550,12 @@
       "totals": [
        [
         "Over",
-        138.5,
+        139.5,
         1.83
        ],
        [
         "Under",
-        138.5,
+        139.5,
         1.83
        ]
       ]
@@ -767,12 +608,12 @@
     "away": "UConn Huskies",
     "books": {
      "betfair_ex_au": {
-      "Illinois Fighting Illini": 1.55,
-      "UConn Huskies": 2.7
+      "Illinois Fighting Illini": 1.53,
+      "UConn Huskies": 2.74
      },
      "pinnacle": {
-      "Illinois Fighting Illini": 1.54,
-      "UConn Huskies": 2.67
+      "Illinois Fighting Illini": 1.53,
+      "UConn Huskies": 2.69
      },
      "sportsbet": {
       "Illinois Fighting Illini": 1.45,
@@ -786,12 +627,12 @@
        [
         "Over",
         163.0,
-        1.97
+        1.96
        ],
        [
         "Under",
         163.0,
-        1.88
+        1.89
        ]
       ]
      },
@@ -875,13 +716,13 @@
       "totals": [
        [
         "Over",
-        145.5,
+        144.5,
         1.93
        ],
        [
         "Under",
-        145.5,
-        1.89
+        144.5,
+        1.88
        ]
       ]
      },
@@ -1000,8 +841,8 @@
       "North Texas Mean Green": 1.25
      },
      "sportsbet": {
-      "Bradley Braves": 3.96,
-      "North Texas Mean Green": 1.22
+      "Bradley Braves": 3.75,
+      "North Texas Mean Green": 1.25
      }
     },
     "home": "North Texas Mean Green",
@@ -1025,7 +866,7 @@
        [
         "Over",
         131.5,
-        1.83
+        1.8
        ],
        [
         "Under",
@@ -1090,8 +931,8 @@
       "Norfolk St Spartans": 1.32
      },
      "sportsbet": {
-      "Florida A&M Rattlers": 3.32,
-      "Norfolk St Spartans": 1.3
+      "Florida A&M Rattlers": 3.45,
+      "Norfolk St Spartans": 1.28
      }
     },
     "home": "Norfolk St Spartans",
@@ -1114,12 +955,12 @@
       "totals": [
        [
         "Over",
-        136.5,
+        137.5,
         1.8
        ],
        [
         "Under",
-        136.5,
+        137.5,
         1.83
        ]
       ]
@@ -1135,8 +976,8 @@
       "Loyola Marymount Lions": 1.68
      },
      "sportsbet": {
-      "Hawai'i Rainbow Warriors": 2.29,
-      "Loyola Marymount Lions": 1.58
+      "Hawai'i Rainbow Warriors": 2.26,
+      "Loyola Marymount Lions": 1.59
      }
     },
     "home": "Loyola Marymount Lions",
@@ -1173,7 +1014,7 @@
     "start": "2026-12-05T03:00:00Z"
    }
   ],
-  "ts": "2026-12-04T22:00:50.490927+00:00"
+  "ts": "2026-12-04T23:00:50.116203+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -1549,7 +1390,7 @@
     "away": "Marco Tulio Silva",
     "books": {
      "betfair_ex_au": {
-      "Jun Yong Park": 2.68,
+      "Jun Yong Park": 2.7,
       "Marco Tulio Silva": 1.58
      },
      "pinnacle": {
@@ -1598,11 +1439,11 @@
     "books": {
      "betfair_ex_au": {
       "Matthieu Duclos": 1.84,
-      "Modestino Rodrigues": 2.16
+      "Modestino Rodrigues": 2.14
      },
      "pinnacle": {
-      "Matthieu Duclos": 1.83,
-      "Modestino Rodrigues": 2.05
+      "Matthieu Duclos": 1.82,
+      "Modestino Rodrigues": 2.06
      }
     },
     "home": "Matthieu Duclos",
@@ -1645,7 +1486,7 @@
     "away": "Uran Satybaldiev",
     "books": {
      "betfair_ex_au": {
-      "Ivan Gnizditskiy": 2.34,
+      "Ivan Gnizditskiy": 2.36,
       "Uran Satybaldiev": 1.71
      },
      "pinnacle": {
@@ -1666,15 +1507,15 @@
     "books": {
      "betfair_ex_au": {
       "Ion Cutelaba": 2.58,
-      "Magomed Tuchalov": 1.6
+      "Magomed Tuchalov": 1.58
      },
      "pinnacle": {
-      "Ion Cutelaba": 2.56,
+      "Ion Cutelaba": 2.55,
       "Magomed Tuchalov": 1.56
      },
      "sportsbet": {
-      "Ion Cutelaba": 2.52,
-      "Magomed Tuchalov": 1.53
+      "Ion Cutelaba": 2.44,
+      "Magomed Tuchalov": 1.56
      }
     },
     "home": "Ion Cutelaba",
@@ -1705,7 +1546,7 @@
     "away": "Levan Chokheli",
     "books": {
      "betfair_ex_au": {
-      "Islam Dulatov": 1.69,
+      "Islam Dulatov": 1.68,
       "Levan Chokheli": 2.4
      },
      "pinnacle": {
@@ -1746,7 +1587,7 @@
     "books": {
      "betfair_ex_au": {
       "Ian Garry": 1.68,
-      "Yaroslav Amosov": 2.44
+      "Yaroslav Amosov": 2.42
      },
      "pinnacle": {
       "Ian Garry": 1.66,
@@ -1766,7 +1607,7 @@
     "books": {
      "betfair_ex_au": {
       "Israel Adesanya": 1.58,
-      "Roman Kopylov": 2.58
+      "Roman Kopylov": 2.62
      },
      "pinnacle": {
       "Israel Adesanya": 1.58,
@@ -1778,7 +1619,7 @@
     "start": "2026-12-05T20:45:00Z"
    }
   ],
-  "ts": "2026-12-04T22:00:50.490927+00:00"
+  "ts": "2026-12-04T23:00:50.116203+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
