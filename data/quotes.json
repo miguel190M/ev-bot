@@ -1,132 +1,24 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Utah Jazz",
-    "books": {
-     "betfair_ex_au": {
-      "Portland Trail Blazers": 1.25,
-      "Utah Jazz": 4.7
-     },
-     "pinnacle": {
-      "Portland Trail Blazers": 1.24,
-      "Utah Jazz": 4.42
-     },
-     "playup": {
-      "Portland Trail Blazers": 1.22,
-      "Utah Jazz": 4.1
-     },
-     "sportsbet": {
-      "Portland Trail Blazers": 1.25,
-      "Utah Jazz": 4.15
-     }
-    },
-    "home": "Portland Trail Blazers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Portland Trail Blazers",
-        -10.5,
-        1.95
-       ],
-       [
-        "Utah Jazz",
-        10.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        226.5,
-        1.88
-       ],
-       [
-        "Under",
-        226.5,
-        2.01
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Portland Trail Blazers",
-        -10.5,
-        1.92
-       ],
-       [
-        "Utah Jazz",
-        10.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        226.5,
-        1.87
-       ],
-       [
-        "Under",
-        226.5,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Portland Trail Blazers",
-        -10.5,
-        1.94
-       ],
-       [
-        "Utah Jazz",
-        10.5,
-        1.86
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        227.5,
-        1.94
-       ],
-       [
-        "Under",
-        227.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T03:10:00Z"
-   }
-  ],
-  "ts": "2026-12-04T03:01:00.802877+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 1.48,
-      "New Zealand Breakers": 2.86
+      "Melbourne United": 1.56,
+      "New Zealand Breakers": 2.74
      },
      "pinnacle": {
-      "Melbourne United": 1.41,
-      "New Zealand Breakers": 2.87
-     },
-     "playup": {
-      "Melbourne United": 1.44,
-      "New Zealand Breakers": 2.8
-     },
-     "sportsbet": {
       "Melbourne United": 1.49,
       "New Zealand Breakers": 2.65
+     },
+     "playup": {
+      "Melbourne United": 1.45,
+      "New Zealand Breakers": 2.6
+     },
+     "sportsbet": {
+      "Melbourne United": 1.51,
+      "New Zealand Breakers": 2.55
      }
     },
     "home": "New Zealand Breakers",
@@ -137,20 +29,20 @@
     "away": "Sydney Kings",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 2.26,
-      "Sydney Kings": 1.7
+      "Illawarra Hawks": 2.18,
+      "Sydney Kings": 1.82
      },
      "pinnacle": {
-      "Illawarra Hawks": 2.21,
-      "Sydney Kings": 1.66
+      "Illawarra Hawks": 2.12,
+      "Sydney Kings": 1.74
      },
      "playup": {
-      "Illawarra Hawks": 2.3,
-      "Sydney Kings": 1.62
+      "Illawarra Hawks": 2.1,
+      "Sydney Kings": 1.68
      },
      "sportsbet": {
-      "Illawarra Hawks": 2.28,
-      "Sydney Kings": 1.63
+      "Illawarra Hawks": 2.15,
+      "Sydney Kings": 1.7
      }
     },
     "home": "Illawarra Hawks",
@@ -158,57 +50,7 @@
     "start": "2026-12-04T08:36:00Z"
    }
   ],
-  "ts": "2026-12-04T00:00:49.150908+00:00"
- },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "Cal Baptist Lancers",
-    "books": {
-     "pinnacle": {
-      "Cal Baptist Lancers": 7.24,
-      "UC San Diego Tritons": 1.11
-     },
-     "sportsbet": {
-      "Cal Baptist Lancers": 6.0,
-      "UC San Diego Tritons": 1.11
-     }
-    },
-    "home": "UC San Diego Tritons",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        147.5,
-        1.99
-       ],
-       [
-        "Under",
-        147.5,
-        1.83
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.8
-       ],
-       [
-        "Under",
-        146.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T03:30:00Z"
-   }
-  ],
-  "ts": "2026-12-04T03:01:00.802877+00:00"
+  "ts": "2026-12-04T04:00:57.542733+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -380,7 +222,7 @@
     "start": "2026-12-04T22:00:00Z"
    }
   ],
-  "ts": "2026-12-04T03:01:00.802877+00:00"
+  "ts": "2026-12-04T04:00:57.542733+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -389,7 +231,7 @@
     "books": {
      "betfair_ex_au": {
       "Bangladesh": 6.4,
-      "South Africa": 1.17
+      "South Africa": 1.18
      },
      "pinnacle": {
       "Bangladesh": 6.15,
@@ -409,170 +251,6 @@
     "start": "2026-12-04T11:30:00Z"
    }
   ],
-  "ts": "2026-12-04T03:01:00.802877+00:00"
- },
- "icehockey_nhl": {
-  "events": [
-   {
-    "away": "Dallas Stars",
-    "books": {
-     "betfair_ex_au": {
-      "Dallas Stars": 1.48,
-      "Seattle Kraken": 3.0
-     },
-     "pinnacle": {
-      "Dallas Stars": 1.46,
-      "Seattle Kraken": 2.94
-     },
-     "playup": {
-      "Dallas Stars": 1.45,
-      "Seattle Kraken": 2.8
-     },
-     "sportsbet": {
-      "Dallas Stars": 1.44,
-      "Seattle Kraken": 2.8
-     }
-    },
-    "home": "Seattle Kraken",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.9
-       ],
-       [
-        "Under",
-        6.0,
-        1.99
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.08
-       ],
-       [
-        "Under",
-        6.5,
-        1.75
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T03:10:00Z"
-   },
-   {
-    "away": "Minnesota Wild",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Kings": 2.36,
-      "Minnesota Wild": 1.71
-     },
-     "pinnacle": {
-      "Los Angeles Kings": 2.28,
-      "Minnesota Wild": 1.71
-     },
-     "playup": {
-      "Los Angeles Kings": 2.2,
-      "Minnesota Wild": 1.68
-     },
-     "sportsbet": {
-      "Los Angeles Kings": 2.22,
-      "Minnesota Wild": 1.67
-     }
-    },
-    "home": "Los Angeles Kings",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        2.02
-       ],
-       [
-        "Under",
-        6.0,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.13
-       ],
-       [
-        "Under",
-        6.5,
-        1.72
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T03:10:00Z"
-   },
-   {
-    "away": "Utah Mammoth",
-    "books": {
-     "betfair_ex_au": {
-      "Utah Mammoth": 2.66,
-      "Vegas Golden Knights": 1.59
-     },
-     "pinnacle": {
-      "Utah Mammoth": 2.59,
-      "Vegas Golden Knights": 1.56
-     },
-     "playup": {
-      "Utah Mammoth": 2.5,
-      "Vegas Golden Knights": 1.55
-     },
-     "sportsbet": {
-      "Utah Mammoth": 2.49,
-      "Vegas Golden Knights": 1.54
-     }
-    },
-    "home": "Vegas Golden Knights",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.97
-       ],
-       [
-        "Under",
-        6.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.93
-       ],
-       [
-        "Under",
-        6.5,
-        1.87
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T03:10:00Z"
-   }
-  ],
-  "ts": "2026-12-04T02:30:41.973120+00:00"
+  "ts": "2026-12-04T04:00:57.542733+00:00"
  }
 }
