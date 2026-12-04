@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T20:00:53.314081+00:00",
-  "markets": 178,
-  "markets_sharp": 113,
-  "outcomes": 839,
-  "capped": 5,
-  "flagged": 0,
-  "best": {
-   "gap": 0.463,
-   "ev_pct": 1.96,
-   "threshold_pct": 1.5,
-   "price": 1.31,
-   "outcome": "Kai Watanabe",
-   "book": "SportsBet",
-   "matchup": "Riku Kitani @ Kai Watanabe",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T21:00:52.140468+00:00",
   "markets": 129,
   "markets_sharp": 78,
@@ -1316,6 +1297,25 @@
   "markets_sharp": 55,
   "outcomes": 327,
   "capped": 5,
+  "flagged": 0,
+  "best": {
+   "gap": 9.035,
+   "ev_pct": 11.64,
+   "threshold_pct": 2.6,
+   "price": 2.6,
+   "outcome": "Billy Stanbury",
+   "book": "SportsBet",
+   "matchup": "Billy Stanbury @ William Crolla",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T20:30:41.884699+00:00",
+  "markets": 8,
+  "markets_sharp": 2,
+  "outcomes": 30,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 9.035,
