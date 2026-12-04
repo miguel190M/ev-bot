@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T21:30:41.286869+00:00",
-  "markets": 34,
-  "markets_sharp": 24,
-  "outcomes": 226,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.674,
-   "ev_pct": -1.17,
-   "threshold_pct": 1.5,
-   "price": 1.14,
-   "outcome": "San Antonio Spurs",
-   "book": "Betfair",
-   "matchup": "Toronto Raptors @ San Antonio Spurs",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T22:00:50.670767+00:00",
   "markets": 162,
   "markets_sharp": 99,
@@ -1316,6 +1297,25 @@
   "markets_sharp": 43,
   "outcomes": 223,
   "capped": 4,
+  "flagged": 0,
+  "best": {
+   "gap": 9.035,
+   "ev_pct": 11.64,
+   "threshold_pct": 2.6,
+   "price": 2.6,
+   "outcome": "Billy Stanbury",
+   "book": "SportsBet",
+   "matchup": "Billy Stanbury @ William Crolla",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T21:30:42.852312+00:00",
+  "markets": 22,
+  "markets_sharp": 12,
+  "outcomes": 105,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 9.035,
