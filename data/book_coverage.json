@@ -2,10 +2,10 @@
  "books": {
   "betanysports": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 186
+     "h2h": 191
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -14,16 +14,19 @@
     },
     "basketball_nba": {
      "h2h": 603,
-     "spreads": 618,
-     "totals": 618
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_ncaab": {
-     "h2h": 271,
-     "totals": 321
+     "h2h": 282,
+     "totals": 333
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_epl": {
      "h2h": 63,
@@ -49,16 +52,19 @@
   },
   "betclic_fr": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "h2h": 42
     },
     "basketball_nba": {
-     "h2h": 415
+     "h2h": 417
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 4
     },
     "soccer_efl_champ": {
      "h2h": 64
@@ -95,11 +101,11 @@
   },
   "betfair_ex_au": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 13,
-     "h2h_lay": 13
+     "h2h": 18,
+     "h2h_lay": 18
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -110,20 +116,20 @@
      "h2h_lay": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "h2h_lay": 618
+     "h2h": 620,
+     "h2h_lay": 620
     },
     "basketball_nbl": {
-     "h2h": 39,
-     "h2h_lay": 39
+     "h2h": 40,
+     "h2h_lay": 40
     },
     "basketball_ncaab": {
-     "h2h": 246,
-     "h2h_lay": 257
+     "h2h": 247,
+     "h2h_lay": 259
     },
     "boxing_boxing": {
-     "h2h": 304,
-     "h2h_lay": 303
+     "h2h": 306,
+     "h2h_lay": 305
     },
     "cricket_international_t20": {
      "h2h": 67,
@@ -138,8 +144,12 @@
      "h2h_lay": 68
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "h2h_lay": 320
+     "h2h": 324,
+     "h2h_lay": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12,
+     "h2h_lay": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19,
@@ -194,11 +204,11 @@
   },
   "betfair_ex_eu": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 14,
-     "h2h_lay": 13
+     "h2h": 19,
+     "h2h_lay": 18
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -209,20 +219,20 @@
      "h2h_lay": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "h2h_lay": 618
+     "h2h": 620,
+     "h2h_lay": 620
     },
     "basketball_nbl": {
-     "h2h": 39,
-     "h2h_lay": 39
+     "h2h": 40,
+     "h2h_lay": 40
     },
     "basketball_ncaab": {
-     "h2h": 246,
-     "h2h_lay": 250
+     "h2h": 247,
+     "h2h_lay": 251
     },
     "boxing_boxing": {
-     "h2h": 304,
-     "h2h_lay": 303
+     "h2h": 306,
+     "h2h_lay": 305
     },
     "cricket_international_t20": {
      "h2h": 67,
@@ -235,6 +245,10 @@
     "cricket_test_match": {
      "h2h": 68,
      "h2h_lay": 68
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12,
+     "h2h_lay": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19,
@@ -289,22 +303,22 @@
   },
   "betmgm": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 573,
-     "spreads": 581,
-     "totals": 618
+     "h2h": 575,
+     "spreads": 582,
+     "totals": 620
     }
    },
    "title": "BetMGM"
   },
   "betonlineag": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 192
+     "h2h": 197
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -315,26 +329,26 @@
      "h2h": 32
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_ncaab": {
-     "h2h": 1168,
-     "totals": 886
+     "h2h": 1184,
+     "totals": 904
     },
     "boxing_boxing": {
-     "h2h": 542
+     "h2h": 549
     },
     "cricket_international_t20": {
      "h2h": 64
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
     },
     "mma_mixed_martial_arts": {
-     "h2h": 539
+     "h2h": 558
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -386,25 +400,25 @@
   },
   "betr_au": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 183
+     "h2h": 187
     },
     "americanfootball_nfl": {
      "h2h": 47
     },
     "basketball_nba": {
-     "h2h": 616
+     "h2h": 618
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1323
+     "h2h": 1339
     },
     "boxing_boxing": {
-     "h2h": 490
+     "h2h": 495
     },
     "cricket_international_t20": {
      "h2h": 65
@@ -416,7 +430,10 @@
      "h2h": 64
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -459,25 +476,25 @@
   },
   "betright": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 197
+     "h2h": 202
     },
     "americanfootball_nfl": {
      "h2h": 47
     },
     "basketball_nba": {
-     "h2h": 617
+     "h2h": 619
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1345
+     "h2h": 1361
     },
     "boxing_boxing": {
-     "h2h": 477
+     "h2h": 482
     },
     "cricket_international_t20": {
      "h2h": 65
@@ -486,7 +503,10 @@
      "h2h": 44
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -529,22 +549,22 @@
   },
   "betrivers": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 616,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 618,
+     "spreads": 620,
+     "totals": 620
     }
    },
    "title": "BetRivers"
   },
   "betsson": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 135
+     "h2h": 140
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -555,24 +575,27 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
+     "h2h": 620,
      "spreads": 258,
-     "totals": 618
+     "totals": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 711
+     "h2h": 722
     },
     "boxing_boxing": {
-     "h2h": 528
+     "h2h": 535
     },
     "cricket_international_t20": {
      "h2h": 64
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 11
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -624,43 +647,43 @@
   },
   "betus": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 611,
-     "spreads": 615,
-     "totals": 615
+     "h2h": 613,
+     "spreads": 617,
+     "totals": 617
     }
    },
    "title": "BetUS"
   },
   "bovada": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 614,
-     "spreads": 615,
-     "totals": 615
+     "h2h": 616,
+     "spreads": 617,
+     "totals": 617
     }
    },
    "title": "Bovada"
   },
   "circasports": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 567,
-     "spreads": 572,
-     "totals": 572
+     "h2h": 569,
+     "spreads": 574,
+     "totals": 574
     }
    },
    "title": "Circa Sports"
   },
   "codere_it": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "h2h": 47
@@ -669,11 +692,11 @@
      "h2h": 30
     },
     "basketball_nba": {
-     "h2h": 609,
-     "totals": 609
+     "h2h": 611,
+     "totals": 611
     },
     "icehockey_nhl": {
-     "h2h": 319
+     "h2h": 323
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -725,10 +748,10 @@
   },
   "coolbet": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 197
+     "h2h": 202
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -744,11 +767,14 @@
      "totals": 397
     },
     "basketball_nbl": {
-     "h2h": 38
+     "h2h": 39
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -800,10 +826,10 @@
   },
   "dabble_au": {
    "first_seen": "2026-11-25T13:00:50.455301+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 184
+     "h2h": 189
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -811,9 +837,9 @@
      "totals": 47
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 616,
-     "totals": 617
+     "h2h": 620,
+     "spreads": 618,
+     "totals": 619
     },
     "soccer_epl": {
      "h2h": 63
@@ -823,22 +849,22 @@
   },
   "draftkings": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     }
    },
    "title": "DraftKings"
   },
   "everygame": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 196
+     "h2h": 201
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -846,17 +872,17 @@
      "totals": 47
     },
     "basketball_nba": {
-     "h2h": 616,
-     "spreads": 616,
-     "totals": 617
+     "h2h": 618,
+     "spreads": 618,
+     "totals": 619
     },
     "basketball_ncaab": {
-     "h2h": 1105,
-     "totals": 777
+     "h2h": 1122,
+     "totals": 795
     },
     "icehockey_nhl": {
-     "h2h": 300,
-     "totals": 157
+     "h2h": 304,
+     "totals": 161
     },
     "soccer_epl": {
      "h2h": 63
@@ -878,34 +904,34 @@
   },
   "fanatics": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 617,
-     "spreads": 618,
-     "totals": 617
+     "h2h": 619,
+     "spreads": 620,
+     "totals": 619
     }
    },
    "title": "Fanatics"
   },
   "fanduel": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     }
    },
    "title": "FanDuel"
   },
   "gtbets": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 176
+     "h2h": 180
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -916,13 +942,13 @@
      "h2h": 32
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_ncaab": {
-     "h2h": 1182,
-     "totals": 759
+     "h2h": 1198,
+     "totals": 775
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -934,8 +960,8 @@
      "h2h": 8
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -972,10 +998,10 @@
   },
   "ladbrokes_au": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 200
+     "h2h": 205
     },
     "americanfootball_nfl": {
      "h2h": 47
@@ -984,13 +1010,13 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618
+     "h2h": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "boxing_boxing": {
-     "h2h": 403
+     "h2h": 409
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -1002,7 +1028,10 @@
      "h2h": 66
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1042,10 +1071,10 @@
   },
   "leovegas_se": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 193
+     "h2h": 198
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1055,14 +1084,14 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618
+     "h2h": 620,
+     "spreads": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1251
+     "h2h": 1267
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -1074,7 +1103,7 @@
      "h2h": 68
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1126,22 +1155,22 @@
   },
   "lowvig": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     }
    },
    "title": "LowVig.ag"
   },
   "marathonbet": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 188
+     "h2h": 193
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1152,13 +1181,16 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1210,11 +1242,11 @@
   },
   "matchbook": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 170,
-     "h2h_lay": 170
+     "h2h": 174,
+     "h2h_lay": 174
     },
     "americanfootball_nfl": {
      "h2h": 43,
@@ -1241,9 +1273,13 @@
      "h2h_lay": 20
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "h2h_lay": 320,
-     "totals": 176
+     "h2h": 324,
+     "h2h_lay": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 11,
+     "h2h_lay": 11
     },
     "soccer_australia_aleague": {
      "h2h": 19,
@@ -1301,10 +1337,10 @@
   },
   "mybookieag": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 194
+     "h2h": 199
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1315,17 +1351,17 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 617,
-     "spreads": 617,
-     "totals": 617
+     "h2h": 619,
+     "spreads": 619,
+     "totals": 619
     },
     "basketball_ncaab": {
-     "h2h": 301,
-     "totals": 321
+     "h2h": 312,
+     "totals": 332
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
     },
     "soccer_epl": {
      "h2h": 63,
@@ -1347,10 +1383,10 @@
   },
   "neds": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 200
+     "h2h": 205
     },
     "americanfootball_nfl": {
      "h2h": 47
@@ -1359,10 +1395,10 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618
+     "h2h": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -1374,7 +1410,7 @@
      "h2h": 66
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1417,10 +1453,10 @@
   },
   "nordicbet": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 96
+     "h2h": 101
     },
     "americanfootball_nfl": {
      "h2h": 46,
@@ -1431,16 +1467,16 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
+     "h2h": 620,
      "spreads": 258,
-     "totals": 618
+     "totals": 620
     },
     "basketball_ncaab": {
-     "h2h": 600,
-     "totals": 332
+     "h2h": 611,
+     "totals": 342
     },
     "boxing_boxing": {
-     "h2h": 526
+     "h2h": 533
     },
     "cricket_international_t20": {
      "h2h": 65
@@ -1449,7 +1485,10 @@
      "h2h": 20
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 11
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1501,7 +1540,7 @@
   },
   "onexbet": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "spreads": 44,
@@ -1511,20 +1550,23 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 617,
-     "spreads": 617,
-     "totals": 617
+     "h2h": 619,
+     "spreads": 619,
+     "totals": 619
     },
     "basketball_ncaab": {
-     "h2h": 1403,
-     "totals": 827
+     "h2h": 1421,
+     "totals": 845
     },
     "boxing_boxing": {
-     "h2h": 530
+     "h2h": 537
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_efl_champ": {
      "h2h": 64,
@@ -1573,10 +1615,10 @@
   },
   "picklebet_au": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 200
+     "h2h": 204
     },
     "americanfootball_nfl": {
      "h2h": 47
@@ -1585,16 +1627,16 @@
      "h2h": 32
     },
     "basketball_nba": {
-     "h2h": 618
+     "h2h": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1473
+     "h2h": 1491
     },
     "boxing_boxing": {
-     "h2h": 475
+     "h2h": 480
     },
     "icehockey_nhl": {
      "h2h": 66
@@ -1640,10 +1682,10 @@
   },
   "pinnacle": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 196
+     "h2h": 201
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1654,19 +1696,19 @@
      "h2h": 30
     },
     "basketball_nba": {
-     "h2h": 617,
-     "spreads": 617,
-     "totals": 617
+     "h2h": 619,
+     "spreads": 619,
+     "totals": 619
     },
     "basketball_nbl": {
-     "h2h": 38
+     "h2h": 39
     },
     "basketball_ncaab": {
-     "h2h": 1015,
-     "totals": 793
+     "h2h": 1031,
+     "totals": 811
     },
     "boxing_boxing": {
-     "h2h": 402
+     "h2h": 405
     },
     "cricket_international_t20": {
      "h2h": 50
@@ -1678,8 +1720,11 @@
      "h2h": 16
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1731,10 +1776,10 @@
   },
   "playup": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 197
+     "h2h": 202
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1742,12 +1787,12 @@
      "totals": 47
     },
     "basketball_nba": {
-     "h2h": 615,
-     "spreads": 615,
-     "totals": 615
+     "h2h": 617,
+     "spreads": 617,
+     "totals": 617
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -1756,7 +1801,7 @@
      "h2h": 44
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1808,7 +1853,7 @@
   },
   "pmu_fr": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "h2h": 46,
@@ -1819,11 +1864,14 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "totals": 618
+     "h2h": 620,
+     "totals": 620
     },
     "boxing_boxing": {
-     "h2h": 109
+     "h2h": 110
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 4
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1871,10 +1919,10 @@
   },
   "pointsbetau": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 171
+     "h2h": 175
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1885,16 +1933,16 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 617,
-     "spreads": 617,
-     "totals": 617
+     "h2h": 619,
+     "spreads": 619,
+     "totals": 619
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1302,
-     "totals": 867
+     "h2h": 1317,
+     "totals": 884
     },
     "cricket_international_t20": {
      "h2h": 66
@@ -1906,8 +1954,11 @@
      "h2h": 20
     },
     "icehockey_nhl": {
-     "h2h": 307,
-     "totals": 176
+     "h2h": 311,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -1947,7 +1998,7 @@
   },
   "sport888": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "h2h": 47,
@@ -1958,20 +2009,23 @@
      "h2h": 32
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 617,
-     "totals": 616
+     "h2h": 620,
+     "spreads": 619,
+     "totals": 618
     },
     "basketball_ncaab": {
-     "h2h": 1422,
-     "totals": 880
+     "h2h": 1439,
+     "totals": 898
     },
     "cricket_test_match": {
      "h2h": 20
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 8
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2011,10 +2065,10 @@
   },
   "sportsbet": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 197
+     "h2h": 202
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -2025,19 +2079,19 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1496,
-     "totals": 886
+     "h2h": 1514,
+     "totals": 904
     },
     "boxing_boxing": {
-     "h2h": 540
+     "h2h": 547
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -2046,8 +2100,11 @@
      "h2h": 44
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 5
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2090,10 +2147,10 @@
   },
   "swiftbet": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 183
+     "h2h": 187
     },
     "americanfootball_nfl": {
      "h2h": 47
@@ -2102,16 +2159,16 @@
      "h2h": 27
     },
     "basketball_nba": {
-     "h2h": 618
+     "h2h": 620
     },
     "basketball_ncaab": {
-     "h2h": 1310
+     "h2h": 1327
     },
     "cricket_international_t20": {
      "h2h": 67
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2154,10 +2211,10 @@
   },
   "tab": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 184
+     "h2h": 189
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -2168,16 +2225,16 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1182,
-     "totals": 639
+     "h2h": 1195,
+     "totals": 654
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -2189,7 +2246,10 @@
      "h2h": 63
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 4
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2229,7 +2289,7 @@
   },
   "tabtouch": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "spreads": 47,
@@ -2239,19 +2299,19 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1251,
-     "totals": 876
+     "h2h": 1267,
+     "totals": 894
     },
     "boxing_boxing": {
-     "h2h": 383
+     "h2h": 390
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -2263,8 +2323,11 @@
      "h2h": 68
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 12
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2316,7 +2379,7 @@
   },
   "tipico_de": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_nfl": {
      "h2h": 47,
@@ -2324,13 +2387,13 @@
      "totals": 46
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 592,
-     "totals": 592
+     "h2h": 620,
+     "spreads": 594,
+     "totals": 594
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 164
+     "h2h": 324,
+     "totals": 168
     },
     "soccer_efl_champ": {
      "h2h": 64,
@@ -2369,10 +2432,10 @@
   },
   "unibet": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 193
+     "h2h": 198
     },
     "americanfootball_nfl": {
      "h2h": 43,
@@ -2382,17 +2445,17 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 559,
-     "spreads": 559
+     "h2h": 561,
+     "spreads": 561
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "basketball_ncaab": {
-     "h2h": 1239
+     "h2h": 1255
     },
     "boxing_boxing": {
-     "h2h": 383
+     "h2h": 390
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -2404,11 +2467,11 @@
      "h2h": 68
     },
     "icehockey_nhl": {
-     "h2h": 292,
-     "totals": 152
+     "h2h": 296,
+     "totals": 156
     },
     "mma_mixed_martial_arts": {
-     "h2h": 507
+     "h2h": 526
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2457,22 +2520,25 @@
   },
   "unibet_fr": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_euroleague": {
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618
+     "h2h": 620
     },
     "basketball_nbl": {
-     "h2h": 39
+     "h2h": 40
     },
     "boxing_boxing": {
      "h2h": 43
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 4
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2512,10 +2578,10 @@
   },
   "unibet_nl": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 187
+     "h2h": 191
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -2526,17 +2592,17 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     },
     "basketball_ncaab": {
-     "h2h": 1248,
-     "totals": 859
+     "h2h": 1263,
+     "totals": 876
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 176
+     "h2h": 324,
+     "totals": 180
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2588,10 +2654,10 @@
   },
   "unibet_se": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 197
+     "h2h": 202
     },
     "americanfootball_nfl": {
      "h2h": 47,
@@ -2601,11 +2667,11 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 617
+     "h2h": 620,
+     "spreads": 619
     },
     "basketball_ncaab": {
-     "h2h": 1251
+     "h2h": 1267
     },
     "cricket_international_t20": {
      "h2h": 67
@@ -2617,7 +2683,7 @@
      "h2h": 68
     },
     "icehockey_nhl": {
-     "h2h": 320
+     "h2h": 324
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2669,10 +2735,10 @@
   },
   "williamhill": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "americanfootball_ncaaf": {
-     "h2h": 93
+     "h2h": 98
     },
     "americanfootball_nfl": {
      "h2h": 47
@@ -2681,17 +2747,17 @@
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 613,
-     "totals": 615
+     "h2h": 620,
+     "spreads": 615,
+     "totals": 617
     },
     "basketball_ncaab": {
-     "h2h": 461,
-     "totals": 280
+     "h2h": 469,
+     "totals": 289
     },
     "icehockey_nhl": {
-     "h2h": 320,
-     "totals": 173
+     "h2h": 324,
+     "totals": 177
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2739,31 +2805,31 @@
   },
   "williamhill_us": {
    "first_seen": "2026-11-25T20:00:54.973050+00:00",
-   "last_seen": "2026-12-04T12:30:41.841597+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_nba": {
-     "h2h": 618,
-     "spreads": 618,
-     "totals": 618
+     "h2h": 620,
+     "spreads": 620,
+     "totals": 620
     }
    },
    "title": "Caesars"
   },
   "winamax_de": {
    "first_seen": "2026-11-25T12:00:51.439654+00:00",
-   "last_seen": "2026-12-04T13:01:05.491334+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_euroleague": {
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 611
+     "h2h": 613
     },
     "boxing_boxing": {
      "h2h": 23
     },
     "icehockey_nhl": {
-     "h2h": 319
+     "h2h": 323
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2803,19 +2869,22 @@
   },
   "winamax_fr": {
    "first_seen": "2026-11-25T11:30:38.821855+00:00",
-   "last_seen": "2026-12-04T13:30:53.183730+00:00",
+   "last_seen": "2026-12-04T20:00:50.123603+00:00",
    "sports": {
     "basketball_euroleague": {
      "h2h": 34
     },
     "basketball_nba": {
-     "h2h": 612
+     "h2h": 614
     },
     "boxing_boxing": {
-     "h2h": 188
+     "h2h": 189
     },
     "icehockey_nhl": {
-     "h2h": 319
+     "h2h": 323
+    },
+    "mma_mixed_martial_arts": {
+     "h2h": 4
     },
     "soccer_australia_aleague": {
      "h2h": 19
@@ -2854,12 +2923,12 @@
    "title": "Winamax (FR)"
   }
  },
- "runs": 302,
+ "runs": 303,
  "since": "2026-11-25T11:30:38.821855+00:00",
  "slate": {
   "americanfootball_ncaaf": {
-   "h2h": 200,
-   "h2h_lay": 178
+   "h2h": 205,
+   "h2h_lay": 183
   },
   "americanfootball_nfl": {
    "h2h": 47,
@@ -2872,23 +2941,23 @@
    "h2h_lay": 34
   },
   "basketball_nba": {
-   "h2h": 618,
-   "h2h_lay": 618,
-   "spreads": 618,
-   "totals": 618
+   "h2h": 620,
+   "h2h_lay": 620,
+   "spreads": 620,
+   "totals": 620
   },
   "basketball_nbl": {
-   "h2h": 39,
-   "h2h_lay": 39
+   "h2h": 40,
+   "h2h_lay": 40
   },
   "basketball_ncaab": {
-   "h2h": 1502,
-   "h2h_lay": 257,
-   "totals": 886
+   "h2h": 1520,
+   "h2h_lay": 259,
+   "totals": 904
   },
   "boxing_boxing": {
-   "h2h": 586,
-   "h2h_lay": 303
+   "h2h": 593,
+   "h2h_lay": 305
   },
   "cricket_international_t20": {
    "h2h": 67,
@@ -2903,12 +2972,13 @@
    "h2h_lay": 68
   },
   "icehockey_nhl": {
-   "h2h": 320,
-   "h2h_lay": 320,
-   "totals": 176
+   "h2h": 324,
+   "h2h_lay": 324,
+   "totals": 180
   },
   "mma_mixed_martial_arts": {
-   "h2h": 622
+   "h2h": 643,
+   "h2h_lay": 12
   },
   "soccer_australia_aleague": {
    "h2h": 19,
@@ -2968,5 +3038,5 @@
    "totals": 12
   }
  },
- "updated": "2026-12-04T13:30:53.183730+00:00"
+ "updated": "2026-12-04T20:00:50.123603+00:00"
 }
