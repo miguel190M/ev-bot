@@ -30,16 +30,16 @@
     "away": "Sydney Kings",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 2.32,
-      "Sydney Kings": 1.74
+      "Illawarra Hawks": 2.36,
+      "Sydney Kings": 1.72
      },
      "pinnacle": {
-      "Illawarra Hawks": 2.19,
-      "Sydney Kings": 1.69
+      "Illawarra Hawks": 2.23,
+      "Sydney Kings": 1.67
      },
      "playup": {
-      "Illawarra Hawks": 2.1,
-      "Sydney Kings": 1.7
+      "Illawarra Hawks": 2.15,
+      "Sydney Kings": 1.68
      },
      "sportsbet": {
       "Illawarra Hawks": 2.17,
@@ -51,7 +51,7 @@
     "start": "2026-12-04T08:36:00Z"
    }
   ],
-  "ts": "2026-12-04T07:30:51.055286+00:00"
+  "ts": "2026-12-04T08:00:50.266797+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -76,7 +76,7 @@
     "away": "Charles Martin",
     "books": {
      "betfair_ex_au": {
-      "Charles Martin": 3.75,
+      "Charles Martin": 4.1,
       "Draw": 17.0,
       "Vladyslav Sirenko": 1.33
      },
@@ -103,8 +103,8 @@
       "Jack Massey": 2.1
      },
      "pinnacle": {
-      "Andrew Tabiti": 1.72,
-      "Jack Massey": 2.17
+      "Andrew Tabiti": 1.84,
+      "Jack Massey": 2.0
      },
      "sportsbet": {
       "Andrew Tabiti": 1.76,
@@ -125,8 +125,8 @@
       "Zak Chelli": 1.67
      },
      "pinnacle": {
-      "Jesse Hart": 2.2,
-      "Zak Chelli": 1.7
+      "Jesse Hart": 2.28,
+      "Zak Chelli": 1.66
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -160,13 +160,13 @@
     "away": "Bobby Faulkner",
     "books": {
      "betfair_ex_au": {
-      "Bobby Faulkner": 1.01,
-      "Draw": 1.02,
-      "Elliott Whale": 1.2
+      "Bobby Faulkner": 3.35,
+      "Draw": 1.01,
+      "Elliott Whale": 1.37
      },
      "pinnacle": {
-      "Bobby Faulkner": 2.89,
-      "Elliott Whale": 1.43
+      "Bobby Faulkner": 3.2,
+      "Elliott Whale": 1.37
      },
      "sportsbet": {
       "Bobby Faulkner": 3.3,
@@ -182,7 +182,7 @@
     "away": "Johanna Wonyou",
     "books": {
      "betfair_ex_au": {
-      "Draw": 13.0,
+      "Draw": 24.0,
       "Francesca Hennessy": 1.27,
       "Johanna Wonyou": 4.1
      },
@@ -223,7 +223,7 @@
     "start": "2026-12-04T22:00:00Z"
    }
   ],
-  "ts": "2026-12-04T07:30:51.055286+00:00"
+  "ts": "2026-12-04T08:00:50.266797+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -232,7 +232,7 @@
     "books": {
      "betfair_ex_au": {
       "Bangladesh": 6.2,
-      "South Africa": 1.18
+      "South Africa": 1.19
      },
      "pinnacle": {
       "Bangladesh": 6.15,
@@ -243,8 +243,8 @@
       "South Africa": 1.13
      },
      "sportsbet": {
-      "Bangladesh": 5.5,
-      "South Africa": 1.14
+      "Bangladesh": 5.75,
+      "South Africa": 1.13
      }
     },
     "home": "South Africa",
@@ -252,7 +252,131 @@
     "start": "2026-12-04T11:30:00Z"
    }
   ],
-  "ts": "2026-12-04T07:00:56.388801+00:00"
+  "ts": "2026-12-04T08:00:50.266797+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "West Ham United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.5,
+      "Sheffield United": 3.15,
+      "West Ham United": 2.48
+     },
+     "pinnacle": {
+      "Draw": 3.48,
+      "Sheffield United": 3.01,
+      "West Ham United": 2.4
+     },
+     "playup": {
+      "Draw": 3.3,
+      "Sheffield United": 2.9,
+      "West Ham United": 2.3
+     },
+     "sportsbet": {
+      "Draw": 3.35,
+      "Sheffield United": 3.0,
+      "West Ham United": 2.4
+     }
+    },
+    "home": "Sheffield United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.96
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.88
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-04T08:00:50.266797+00:00"
+ },
+ "soccer_france_ligue_one": {
+  "events": [
+   {
+    "away": "Paris Saint Germain",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 5.5,
+      "Paris Saint Germain": 1.46,
+      "Toulouse": 7.4
+     },
+     "pinnacle": {
+      "Draw": 5.28,
+      "Paris Saint Germain": 1.42,
+      "Toulouse": 6.98
+     },
+     "playup": {
+      "Draw": 4.85,
+      "Paris Saint Germain": 1.38,
+      "Toulouse": 6.5
+     },
+     "sportsbet": {
+      "Draw": 5.1,
+      "Paris Saint Germain": 1.4,
+      "Toulouse": 6.75
+     }
+    },
+    "home": "Toulouse",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.83
+       ],
+       [
+        "Under",
+        3.25,
+        2.07
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.0
+       ],
+       [
+        "Under",
+        3.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T19:45:00Z"
+   }
+  ],
+  "ts": "2026-12-04T08:00:50.266797+00:00"
  },
  "soccer_germany_bundesliga": {
   "events": [
@@ -316,6 +440,68 @@
   ],
   "ts": "2026-12-04T07:30:51.055286+00:00"
  },
+ "soccer_italy_serie_a": {
+  "events": [
+   {
+    "away": "AS Roma",
+    "books": {
+     "betfair_ex_au": {
+      "AS Roma": 1.86,
+      "Bologna": 4.8,
+      "Draw": 3.85
+     },
+     "pinnacle": {
+      "AS Roma": 1.85,
+      "Bologna": 4.61,
+      "Draw": 3.65
+     },
+     "playup": {
+      "AS Roma": 1.77,
+      "Bologna": 4.2,
+      "Draw": 3.6
+     },
+     "sportsbet": {
+      "AS Roma": 1.81,
+      "Bologna": 4.4,
+      "Draw": 3.6
+     }
+    },
+    "home": "Bologna",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.93
+       ],
+       [
+        "Under",
+        2.5,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T19:45:00Z"
+   }
+  ],
+  "ts": "2026-12-04T08:00:50.266797+00:00"
+ },
  "soccer_netherlands_eredivisie": {
   "events": [
    {
@@ -377,5 +563,67 @@
    }
   ],
   "ts": "2026-12-04T07:00:56.388801+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Espanyol",
+    "books": {
+     "betfair_ex_au": {
+      "Alav\u00e9s": 2.0,
+      "Draw": 3.6,
+      "Espanyol": 4.4
+     },
+     "pinnacle": {
+      "Alav\u00e9s": 1.97,
+      "Draw": 3.41,
+      "Espanyol": 4.33
+     },
+     "playup": {
+      "Alav\u00e9s": 1.88,
+      "Draw": 3.35,
+      "Espanyol": 4.0
+     },
+     "sportsbet": {
+      "Alav\u00e9s": 1.94,
+      "Draw": 3.4,
+      "Espanyol": 4.1
+     }
+    },
+    "home": "Alav\u00e9s",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.97
+       ],
+       [
+        "Under",
+        2.25,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.2
+       ],
+       [
+        "Under",
+        2.5,
+        1.65
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-04T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-04T08:00:50.266797+00:00"
  }
 }

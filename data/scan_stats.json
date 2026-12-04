@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T08:00:47.686889+00:00",
-  "markets": 6,
-  "markets_sharp": 2,
-  "outcomes": 26,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": -0.239,
-   "ev_pct": 1.27,
-   "threshold_pct": 1.51,
-   "price": 1.51,
-   "outcome": "Adelaide 36ers",
-   "book": "Betfair",
-   "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T08:30:44.495536+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1230,6 +1211,25 @@
    "outcome": "Jesse Hart",
    "book": "SportsBet",
    "matchup": "Jesse Hart @ Zak Chelli",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T08:00:50.267676+00:00",
+  "markets": 18,
+  "markets_sharp": 15,
+  "outcomes": 117,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 5.359,
+   "ev_pct": 7.61,
+   "threshold_pct": 2.25,
+   "price": 2.25,
+   "outcome": "Jack Massey",
+   "book": "SportsBet",
+   "matchup": "Andrew Tabiti @ Jack Massey",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
