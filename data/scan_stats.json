@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T05:30:44.012333+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.121,
-   "ev_pct": 2.06,
-   "threshold_pct": 2.18,
-   "price": 2.18,
-   "outcome": "England",
-   "book": "Betfair",
-   "matchup": "England @ Australia",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T06:00:55.887996+00:00",
   "markets": 4,
   "markets_sharp": 3,
@@ -1250,6 +1231,25 @@
    "book": "Betfair",
    "matchup": "Melbourne United @ New Zealand Breakers",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T06:00:53.471437+00:00",
+  "markets": 11,
+  "markets_sharp": 10,
+  "outcomes": 69,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 8.8,
+   "ev_pct": 11.3,
+   "threshold_pct": 2.5,
+   "price": 2.5,
+   "outcome": "Jesse Hart",
+   "book": "SportsBet",
+   "matchup": "Jesse Hart @ Zak Chelli",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
