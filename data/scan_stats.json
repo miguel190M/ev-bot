@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T07:00:49.054186+00:00",
-  "markets": 2,
-  "markets_sharp": 2,
-  "outcomes": 16,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.477,
-   "ev_pct": 1.02,
-   "threshold_pct": 1.5,
-   "price": 1.44,
-   "outcome": "Adelaide 36ers",
-   "book": "SportsBet",
-   "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T07:30:50.532537+00:00",
   "markets": 10,
   "markets_sharp": 7,
@@ -1231,6 +1212,25 @@
    "book": "Betfair",
    "matchup": "Melbourne United @ New Zealand Breakers",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T07:00:56.389329+00:00",
+  "markets": 12,
+  "markets_sharp": 10,
+  "outcomes": 72,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 5.789,
+   "ev_pct": 8.29,
+   "threshold_pct": 2.5,
+   "price": 2.5,
+   "outcome": "Jesse Hart",
+   "book": "SportsBet",
+   "matchup": "Jesse Hart @ Zak Chelli",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
