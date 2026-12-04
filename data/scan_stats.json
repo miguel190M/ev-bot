@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-02T12:30:56.936499+00:00",
-  "markets": 7,
-  "markets_sharp": 5,
-  "outcomes": 41,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.613,
-   "ev_pct": 0.34,
-   "threshold_pct": 1.95,
-   "price": 1.95,
-   "outcome": "Memphis Grizzlies 7.5",
-   "book": "TAB",
-   "matchup": "Memphis Grizzlies @ Detroit Pistons",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-02T13:00:49.983920+00:00",
-  "markets": 106,
-  "markets_sharp": 31,
-  "outcomes": 304,
-  "capped": 6,
-  "flagged": 0,
-  "best": {
-   "gap": -1.683,
-   "ev_pct": -0.18,
-   "threshold_pct": 1.5,
-   "price": 1.12,
-   "outcome": "Virginia Cavaliers",
-   "book": "Betfair",
-   "matchup": "Kentucky Wildcats @ Virginia Cavaliers",
-   "sport_key": "basketball_ncaab",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T13:30:46.366294+00:00",
   "markets": 1,
   "markets_sharp": 0,
@@ -1324,6 +1286,25 @@
    "price": 2.25,
    "outcome": "Jack Massey",
    "book": "SportsBet",
+   "matchup": "Andrew Tabiti @ Jack Massey",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T13:01:05.498018+00:00",
+  "markets": 10,
+  "markets_sharp": 9,
+  "outcomes": 60,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 3.15,
+   "ev_pct": 5.29,
+   "threshold_pct": 2.14,
+   "price": 2.14,
+   "outcome": "Jack Massey",
+   "book": "Betfair",
    "matchup": "Andrew Tabiti @ Jack Massey",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
