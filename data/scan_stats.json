@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T08:30:44.495536+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.128,
-   "ev_pct": 5.2,
-   "threshold_pct": 3.07,
-   "price": 3.1,
-   "outcome": "S.E. Melbourne Phoenix",
-   "book": "NextBet",
-   "matchup": "S.E. Melbourne Phoenix @ Adelaide 36ers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-02T10:00:53.768392+00:00",
   "markets": 4,
   "markets_sharp": 2,
@@ -1220,6 +1201,25 @@
   "markets": 18,
   "markets_sharp": 15,
   "outcomes": 117,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 5.359,
+   "ev_pct": 7.61,
+   "threshold_pct": 2.25,
+   "price": 2.25,
+   "outcome": "Jack Massey",
+   "book": "SportsBet",
+   "matchup": "Andrew Tabiti @ Jack Massey",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T08:30:47.115845+00:00",
+  "markets": 10,
+  "markets_sharp": 9,
+  "outcomes": 61,
   "capped": 0,
   "flagged": 0,
   "best": {
