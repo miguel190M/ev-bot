@@ -1,4 +1,29 @@
 {
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "Panathinaikos",
+    "books": {
+     "betfair_ex_au": {
+      "Be\u015fikta\u015f J.K.": 3.2,
+      "Panathinaikos": 1.41
+     },
+     "pinnacle": {
+      "Be\u015fikta\u015f J.K.": 3.12,
+      "Panathinaikos": 1.39
+     },
+     "sportsbet": {
+      "Be\u015fikta\u015f J.K.": 3.02,
+      "Panathinaikos": 1.37
+     }
+    },
+    "home": "Be\u015fikta\u015f J.K.",
+    "lines": {},
+    "start": "2026-12-04T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-04T05:00:54.122981+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
@@ -6,19 +31,19 @@
     "books": {
      "betfair_ex_au": {
       "Melbourne United": 1.57,
-      "New Zealand Breakers": 2.72
+      "New Zealand Breakers": 2.66
      },
      "pinnacle": {
-      "Melbourne United": 1.54,
-      "New Zealand Breakers": 2.5
+      "Melbourne United": 1.49,
+      "New Zealand Breakers": 2.67
      },
      "playup": {
       "Melbourne United": 1.52,
-      "New Zealand Breakers": 2.45
+      "New Zealand Breakers": 2.5
      },
      "sportsbet": {
-      "Melbourne United": 1.56,
-      "New Zealand Breakers": 2.44
+      "Melbourne United": 1.51,
+      "New Zealand Breakers": 2.55
      }
     },
     "home": "New Zealand Breakers",
@@ -29,16 +54,16 @@
     "away": "Sydney Kings",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 2.2,
-      "Sydney Kings": 1.82
+      "Illawarra Hawks": 2.18,
+      "Sydney Kings": 1.83
      },
      "pinnacle": {
-      "Illawarra Hawks": 2.12,
-      "Sydney Kings": 1.74
+      "Illawarra Hawks": 2.13,
+      "Sydney Kings": 1.73
      },
      "playup": {
       "Illawarra Hawks": 2.1,
-      "Sydney Kings": 1.68
+      "Sydney Kings": 1.7
      },
      "sportsbet": {
       "Illawarra Hawks": 2.15,
@@ -50,7 +75,7 @@
     "start": "2026-12-04T08:36:00Z"
    }
   ],
-  "ts": "2026-12-04T04:36:59.726442+00:00"
+  "ts": "2026-12-04T05:00:54.122981+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -222,7 +247,7 @@
     "start": "2026-12-04T22:00:00Z"
    }
   ],
-  "ts": "2026-12-04T04:00:57.542733+00:00"
+  "ts": "2026-12-04T05:00:54.122981+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -230,8 +255,8 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 6.4,
-      "South Africa": 1.18
+      "Bangladesh": 6.0,
+      "South Africa": 1.19
      },
      "pinnacle": {
       "Bangladesh": 6.15,
@@ -251,6 +276,6 @@
     "start": "2026-12-04T11:30:00Z"
    }
   ],
-  "ts": "2026-12-04T04:00:57.542733+00:00"
+  "ts": "2026-12-04T05:00:54.122981+00:00"
  }
 }
