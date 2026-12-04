@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T12:00:54.540216+00:00",
-  "markets": 80,
-  "markets_sharp": 25,
-  "outcomes": 240,
-  "capped": 3,
-  "flagged": 0,
-  "best": {
-   "gap": -1.957,
-   "ev_pct": -0.88,
-   "threshold_pct": 1.08,
-   "price": 1.04,
-   "outcome": "Georgetown Hoyas",
-   "book": "TAB",
-   "matchup": "UMass Lowell River Hawks @ Georgetown Hoyas",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-02T12:30:56.936499+00:00",
   "markets": 7,
   "markets_sharp": 5,
@@ -1325,6 +1306,25 @@
    "outcome": "Vladyslav Sirenko",
    "book": "Betfair",
    "matchup": "Charles Martin @ Vladyslav Sirenko",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T12:30:41.850751+00:00",
+  "markets": 12,
+  "markets_sharp": 11,
+  "outcomes": 72,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 10.25,
+   "ev_pct": 12.5,
+   "threshold_pct": 2.25,
+   "price": 2.25,
+   "outcome": "Jack Massey",
+   "book": "SportsBet",
+   "matchup": "Andrew Tabiti @ Jack Massey",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
