@@ -1,217 +1,6 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Kansas City Chiefs",
-    "books": {
-     "betfair_ex_au": {
-      "Kansas City Chiefs": 2.0,
-      "Los Angeles Rams": 1.99
-     },
-     "pinnacle": {
-      "Kansas City Chiefs": 1.96,
-      "Los Angeles Rams": 1.93
-     },
-     "playup": {
-      "Kansas City Chiefs": 1.86,
-      "Los Angeles Rams": 1.95
-     },
-     "sportsbet": {
-      "Kansas City Chiefs": 1.94,
-      "Los Angeles Rams": 1.9
-     }
-    },
-    "home": "Los Angeles Rams",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Kansas City Chiefs",
-        -1.0,
-        2.03
-       ],
-       [
-        "Los Angeles Rams",
-        1.0,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        43.0,
-        1.97
-       ],
-       [
-        "Under",
-        43.0,
-        1.92
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Kansas City Chiefs",
-        1.5,
-        1.82
-       ],
-       [
-        "Los Angeles Rams",
-        -1.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        43.5,
-        1.94
-       ],
-       [
-        "Under",
-        43.5,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Kansas City Chiefs",
-        0.5,
-        1.91
-       ],
-       [
-        "Los Angeles Rams",
-        -0.5,
-        1.89
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        43.5,
-        1.97
-       ],
-       [
-        "Under",
-        43.5,
-        1.84
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T01:15:00Z"
-   }
-  ],
-  "ts": "2026-12-04T00:30:53.783900+00:00"
- },
  "basketball_nba": {
   "events": [
-   {
-    "away": "Cleveland Cavaliers",
-    "books": {
-     "betfair_ex_au": {
-      "Chicago Bulls": 2.64,
-      "Cleveland Cavaliers": 1.59
-     },
-     "pinnacle": {
-      "Chicago Bulls": 2.57,
-      "Cleveland Cavaliers": 1.57
-     },
-     "playup": {
-      "Chicago Bulls": 2.5,
-      "Cleveland Cavaliers": 1.5
-     },
-     "sportsbet": {
-      "Chicago Bulls": 2.55,
-      "Cleveland Cavaliers": 1.54
-     }
-    },
-    "home": "Chicago Bulls",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Chicago Bulls",
-        4.0,
-        2.0
-       ],
-       [
-        "Cleveland Cavaliers",
-        -4.0,
-        1.91
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        235.5,
-        1.91
-       ],
-       [
-        "Under",
-        235.5,
-        1.98
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Chicago Bulls",
-        4.5,
-        1.9
-       ],
-       [
-        "Cleveland Cavaliers",
-        -4.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        235.5,
-        1.9
-       ],
-       [
-        "Under",
-        235.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Chicago Bulls",
-        4.5,
-        1.88
-       ],
-       [
-        "Cleveland Cavaliers",
-        -4.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        236.5,
-        1.95
-       ],
-       [
-        "Under",
-        236.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T01:10:00Z"
-   },
    {
     "away": "Utah Jazz",
     "books": {
@@ -277,7 +66,7 @@
        [
         "Over",
         225.5,
-        1.9
+        1.83
        ],
        [
         "Under",
@@ -316,7 +105,7 @@
     "start": "2026-12-04T03:10:00Z"
    }
   ],
-  "ts": "2026-12-04T01:01:16.999487+00:00"
+  "ts": "2026-12-04T01:30:45.409995+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -373,51 +162,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Idaho State Bengals",
-    "books": {
-     "pinnacle": {
-      "Idaho State Bengals": 2.23,
-      "Southern Utah Thunderbirds": 1.69
-     },
-     "sportsbet": {
-      "Idaho State Bengals": 2.18,
-      "Southern Utah Thunderbirds": 1.63
-     }
-    },
-    "home": "Southern Utah Thunderbirds",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        149.5,
-        1.9
-       ],
-       [
-        "Under",
-        149.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        149.5,
-        1.83
-       ],
-       [
-        "Under",
-        149.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T01:30:00Z"
-   },
    {
     "away": "Weber State Wildcats",
     "books": {
@@ -985,169 +729,10 @@
  "icehockey_nhl": {
   "events": [
    {
-    "away": "Buffalo Sabres",
-    "books": {
-     "betfair_ex_au": {
-      "Buffalo Sabres": 1.72,
-      "Calgary Flames": 2.36
-     },
-     "pinnacle": {
-      "Buffalo Sabres": 1.67,
-      "Calgary Flames": 2.35
-     },
-     "playup": {
-      "Buffalo Sabres": 1.65,
-      "Calgary Flames": 2.25
-     },
-     "sportsbet": {
-      "Buffalo Sabres": 1.64,
-      "Calgary Flames": 2.26
-     }
-    },
-    "home": "Calgary Flames",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.06
-       ],
-       [
-        "Under",
-        6.5,
-        1.84
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.02
-       ],
-       [
-        "Under",
-        6.5,
-        1.8
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T01:10:00Z"
-   },
-   {
-    "away": "Chicago Blackhawks",
-    "books": {
-     "betfair_ex_au": {
-      "Chicago Blackhawks": 2.74,
-      "Nashville Predators": 1.56
-     },
-     "pinnacle": {
-      "Chicago Blackhawks": 2.66,
-      "Nashville Predators": 1.54
-     },
-     "playup": {
-      "Chicago Blackhawks": 2.55,
-      "Nashville Predators": 1.52
-     },
-     "sportsbet": {
-      "Chicago Blackhawks": 2.7,
-      "Nashville Predators": 1.47
-     }
-    },
-    "home": "Nashville Predators",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        2.0
-       ],
-       [
-        "Under",
-        6.0,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        1.78
-       ],
-       [
-        "Under",
-        5.5,
-        2.05
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T01:10:00Z"
-   },
-   {
-    "away": "Washington Capitals",
-    "books": {
-     "betfair_ex_au": {
-      "Edmonton Oilers": 1.9,
-      "Washington Capitals": 2.08
-     },
-     "pinnacle": {
-      "Edmonton Oilers": 1.88,
-      "Washington Capitals": 2.03
-     },
-     "playup": {
-      "Edmonton Oilers": 1.85,
-      "Washington Capitals": 1.95
-     },
-     "sportsbet": {
-      "Edmonton Oilers": 1.8,
-      "Washington Capitals": 2.01
-     }
-    },
-    "home": "Edmonton Oilers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.93
-       ],
-       [
-        "Under",
-        6.5,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.91
-       ],
-       [
-        "Under",
-        6.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-04T01:10:00Z"
-   },
-   {
     "away": "Dallas Stars",
     "books": {
      "betfair_ex_au": {
-      "Dallas Stars": 1.49,
+      "Dallas Stars": 1.48,
       "Seattle Kraken": 2.98
      },
      "pinnacle": {
@@ -1156,11 +741,11 @@
      },
      "playup": {
       "Dallas Stars": 1.45,
-      "Seattle Kraken": 2.75
+      "Seattle Kraken": 2.8
      },
      "sportsbet": {
-      "Dallas Stars": 1.46,
-      "Seattle Kraken": 2.72
+      "Dallas Stars": 1.45,
+      "Seattle Kraken": 2.79
      }
     },
     "home": "Seattle Kraken",
@@ -1200,8 +785,8 @@
     "away": "Minnesota Wild",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Kings": 2.32,
-      "Minnesota Wild": 1.71
+      "Los Angeles Kings": 2.34,
+      "Minnesota Wild": 1.72
      },
      "pinnacle": {
       "Los Angeles Kings": 2.28,
@@ -1212,8 +797,8 @@
       "Minnesota Wild": 1.68
      },
      "sportsbet": {
-      "Los Angeles Kings": 2.23,
-      "Minnesota Wild": 1.66
+      "Los Angeles Kings": 2.22,
+      "Minnesota Wild": 1.67
      }
     },
     "home": "Los Angeles Kings",
@@ -1237,12 +822,12 @@
        [
         "Over",
         6.5,
-        2.14
+        2.13
        ],
        [
         "Under",
         6.5,
-        1.71
+        1.72
        ]
       ]
      }
@@ -1253,7 +838,7 @@
     "away": "Utah Mammoth",
     "books": {
      "betfair_ex_au": {
-      "Utah Mammoth": 2.64,
+      "Utah Mammoth": 2.66,
       "Vegas Golden Knights": 1.59
      },
      "pinnacle": {
@@ -1303,6 +888,6 @@
     "start": "2026-12-04T03:10:00Z"
    }
   ],
-  "ts": "2026-12-04T00:30:53.783900+00:00"
+  "ts": "2026-12-04T01:30:45.409995+00:00"
  }
 }
