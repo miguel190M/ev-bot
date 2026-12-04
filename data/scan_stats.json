@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-02T13:30:46.366294+00:00",
-  "markets": 1,
-  "markets_sharp": 0,
-  "outcomes": 3,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.401,
-   "ev_pct": -1.78,
-   "threshold_pct": 1.62,
-   "price": 1.31,
-   "outcome": "Kai Watanabe",
-   "book": "SportsBet",
-   "matchup": "Riku Kitani @ Kai Watanabe",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-02T20:00:53.314081+00:00",
   "markets": 178,
   "markets_sharp": 113,
@@ -1296,6 +1277,25 @@
   "markets": 10,
   "markets_sharp": 9,
   "outcomes": 60,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 3.15,
+   "ev_pct": 5.29,
+   "threshold_pct": 2.14,
+   "price": 2.14,
+   "outcome": "Jack Massey",
+   "book": "Betfair",
+   "matchup": "Andrew Tabiti @ Jack Massey",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-04T13:30:53.190056+00:00",
+  "markets": 7,
+  "markets_sharp": 6,
+  "outcomes": 42,
   "capped": 1,
   "flagged": 0,
   "best": {
