@@ -5,12 +5,12 @@
     "away": "UCLA Bruins",
     "books": {
      "betfair_ex_au": {
-      "Indiana Hoosiers": 1.15,
+      "Indiana Hoosiers": 1.16,
       "UCLA Bruins": 6.8
      },
      "pinnacle": {
       "Indiana Hoosiers": 1.14,
-      "UCLA Bruins": 6.32
+      "UCLA Bruins": 6.4
      },
      "playup": {
       "Indiana Hoosiers": 1.14,
@@ -29,11 +29,11 @@
     "away": "North Texas Mean Green",
     "books": {
      "betfair_ex_au": {
-      "North Texas Mean Green": 2.8,
-      "UTSA Roadrunners": 1.53
+      "North Texas Mean Green": 2.78,
+      "UTSA Roadrunners": 1.54
      },
      "pinnacle": {
-      "North Texas Mean Green": 2.71,
+      "North Texas Mean Green": 2.73,
       "UTSA Roadrunners": 1.52
      },
      "playup": {
@@ -41,7 +41,7 @@
       "UTSA Roadrunners": 1.48
      },
      "sportsbet": {
-      "North Texas Mean Green": 2.61,
+      "North Texas Mean Green": 2.64,
       "UTSA Roadrunners": 1.45
      }
     },
@@ -50,7 +50,7 @@
     "start": "2026-12-06T01:00:00Z"
    }
   ],
-  "ts": "2026-12-05T20:00:50.495691+00:00"
+  "ts": "2026-12-05T21:30:42.415428+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -310,145 +310,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "New Hampshire Wildcats",
-    "books": {
-     "pinnacle": {
-      "Boston Univ. Terriers": 1.23,
-      "New Hampshire Wildcats": 4.43
-     },
-     "sportsbet": {
-      "Boston Univ. Terriers": 1.22,
-      "New Hampshire Wildcats": 4.0
-     }
-    },
-    "home": "Boston Univ. Terriers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        137.0,
-        1.88
-       ],
-       [
-        "Under",
-        137.0,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        137.5,
-        1.83
-       ],
-       [
-        "Under",
-        137.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T21:30:00Z"
-   },
-   {
-    "away": "UNLV Rebels",
-    "books": {
-     "pinnacle": {
-      "San Diego St Aztecs": 1.25,
-      "UNLV Rebels": 4.23
-     },
-     "sportsbet": {
-      "San Diego St Aztecs": 1.22,
-      "UNLV Rebels": 4.0
-     }
-    },
-    "home": "San Diego St Aztecs",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        156.5,
-        1.89
-       ],
-       [
-        "Under",
-        156.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        157.5,
-        1.8
-       ],
-       [
-        "Under",
-        157.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T21:30:00Z"
-   },
-   {
-    "away": "Virginia Tech Hokies",
-    "books": {
-     "betfair_ex_au": {
-      "Virginia Tech Hokies": 4.2,
-      "West Virginia Mountaineers": 1.29
-     },
-     "pinnacle": {
-      "Virginia Tech Hokies": 3.95,
-      "West Virginia Mountaineers": 1.27
-     },
-     "sportsbet": {
-      "Virginia Tech Hokies": 3.5,
-      "West Virginia Mountaineers": 1.28
-     }
-    },
-    "home": "West Virginia Mountaineers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        144.0,
-        1.98
-       ],
-       [
-        "Under",
-        144.0,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        143.5,
-        1.83
-       ],
-       [
-        "Under",
-        143.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T21:30:00Z"
-   },
    {
     "away": "Temple Owls",
     "books": {
@@ -2427,38 +2288,16 @@
  "boxing_boxing": {
   "events": [
    {
-    "away": "Alexis Rocha",
-    "books": {
-     "betfair_ex_au": {
-      "Alexis Rocha": 1.48,
-      "Conah Walker": 3.3,
-      "Draw": 15.5
-     },
-     "pinnacle": {
-      "Alexis Rocha": 1.36,
-      "Conah Walker": 3.23
-     },
-     "sportsbet": {
-      "Alexis Rocha": 1.45,
-      "Conah Walker": 3.0,
-      "Draw": 17.0
-     }
-    },
-    "home": "Conah Walker",
-    "lines": {},
-    "start": "2026-12-05T22:00:00Z"
-   },
-   {
     "away": "Toshiki Shimomachi",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.35,
+      "Draw": 3.25,
       "Luis Nunez": 1.02,
-      "Toshiki Shimomachi": 3.75
+      "Toshiki Shimomachi": 3.6
      },
      "pinnacle": {
-      "Luis Nunez": 1.36,
-      "Toshiki Shimomachi": 3.24
+      "Luis Nunez": 1.37,
+      "Toshiki Shimomachi": 3.18
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -2596,7 +2435,7 @@
      "betfair_ex_au": {
       "David Benavidez": 1.06,
       "Draw": 85.0,
-      "Michal Cieslak": 15.0
+      "Michal Cieslak": 14.5
      },
      "sportsbet": {
       "David Benavidez": 1.06,
@@ -2625,8 +2464,8 @@
     "away": "George Crotty",
     "books": {
      "pinnacle": {
-      "George Crotty": 1.43,
-      "James Osborne": 2.91
+      "George Crotty": 1.4,
+      "James Osborne": 3.03
      },
      "sportsbet": {
       "Draw": 16.0,
@@ -2639,7 +2478,7 @@
     "start": "2026-12-06T19:10:00Z"
    }
   ],
-  "ts": "2026-12-05T21:00:48.096312+00:00"
+  "ts": "2026-12-05T21:30:42.415428+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -3142,14 +2981,14 @@
     "away": "Columbus Crew SC",
     "books": {
      "betfair_ex_au": {
-      "Columbus Crew SC": 2.92,
+      "Columbus Crew SC": 2.96,
       "Draw": 3.4,
-      "New England Revolution": 2.66
+      "New England Revolution": 2.64
      },
      "pinnacle": {
-      "Columbus Crew SC": 2.92,
-      "Draw": 3.28,
-      "New England Revolution": 2.61
+      "Columbus Crew SC": 2.89,
+      "Draw": 3.29,
+      "New England Revolution": 2.63
      },
      "playup": {
       "Columbus Crew SC": 2.75,
@@ -3169,12 +3008,12 @@
        [
         "Over",
         2.5,
-        1.96
+        1.94
        ],
        [
         "Under",
         2.5,
-        1.93
+        1.94
        ]
       ]
      },
@@ -3196,6 +3035,6 @@
     "start": "2026-12-06T00:30:00Z"
    }
   ],
-  "ts": "2026-12-05T20:00:50.495691+00:00"
+  "ts": "2026-12-05T21:30:42.415428+00:00"
  }
 }
