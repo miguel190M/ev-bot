@@ -335,55 +335,6 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Saint Mary's Gaels",
-    "books": {
-     "betfair_ex_au": {
-      "Oklahoma St Cowboys": 1.35,
-      "Saint Mary's Gaels": 3.8
-     },
-     "pinnacle": {
-      "Oklahoma St Cowboys": 1.32,
-      "Saint Mary's Gaels": 3.57
-     },
-     "sportsbet": {
-      "Oklahoma St Cowboys": 1.3,
-      "Saint Mary's Gaels": 3.32
-     }
-    },
-    "home": "Oklahoma St Cowboys",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        158.5,
-        1.88
-       ],
-       [
-        "Under",
-        158.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        158.5,
-        1.83
-       ],
-       [
-        "Under",
-        158.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T20:15:00Z"
-   },
-   {
     "away": "Oral Roberts Golden Eagles",
     "books": {
      "sportsbet": {
@@ -2900,25 +2851,12 @@
  "boxing_boxing": {
   "events": [
    {
-    "away": "Eduardo Ajito",
-    "books": {
-     "sportsbet": {
-      "Draw": 46.0,
-      "Eduardo Ajito": 18.0,
-      "Galal Yafai": 1.03
-     }
-    },
-    "home": "Galal Yafai",
-    "lines": {},
-    "start": "2026-12-05T21:00:00Z"
-   },
-   {
     "away": "Alexis Rocha",
     "books": {
      "betfair_ex_au": {
-      "Alexis Rocha": 1.5,
-      "Conah Walker": 3.3,
-      "Draw": 15.5
+      "Alexis Rocha": 1.47,
+      "Conah Walker": 3.4,
+      "Draw": 16.5
      },
      "pinnacle": {
       "Alexis Rocha": 1.36,
@@ -2943,8 +2881,8 @@
       "Toshiki Shimomachi": 3.75
      },
      "pinnacle": {
-      "Luis Nunez": 1.3,
-      "Toshiki Shimomachi": 3.61
+      "Luis Nunez": 1.36,
+      "Toshiki Shimomachi": 3.24
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -3085,9 +3023,9 @@
       "Michal Cieslak": 14.5
      },
      "sportsbet": {
-      "David Benavidez": 1.05,
+      "David Benavidez": 1.06,
       "Draw": 34.0,
-      "Michal Cieslak": 12.5
+      "Michal Cieslak": 11.5
      }
     },
     "home": "David Benavidez",
@@ -3111,8 +3049,8 @@
     "away": "George Crotty",
     "books": {
      "pinnacle": {
-      "George Crotty": 1.34,
-      "James Osborne": 3.39
+      "George Crotty": 1.43,
+      "James Osborne": 2.91
      },
      "sportsbet": {
       "Draw": 16.0,
@@ -3125,63 +3063,10 @@
     "start": "2026-12-06T19:10:00Z"
    }
   ],
-  "ts": "2026-12-05T20:00:50.495691+00:00"
+  "ts": "2026-12-05T20:30:42.161866+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "New Jersey Devils",
-    "books": {
-     "betfair_ex_au": {
-      "New Jersey Devils": 1.9,
-      "Pittsburgh Penguins": 2.06
-     },
-     "pinnacle": {
-      "New Jersey Devils": 1.83,
-      "Pittsburgh Penguins": 2.08
-     },
-     "playup": {
-      "New Jersey Devils": 1.8,
-      "Pittsburgh Penguins": 2.02
-     },
-     "sportsbet": {
-      "New Jersey Devils": 1.76,
-      "Pittsburgh Penguins": 2.07
-     }
-    },
-    "home": "Pittsburgh Penguins",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.8
-       ],
-       [
-        "Under",
-        6.5,
-        2.11
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.72
-       ],
-       [
-        "Under",
-        6.5,
-        2.13
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T20:10:00Z"
-   },
    {
     "away": "Washington Capitals",
     "books": {
@@ -3612,35 +3497,15 @@
  "mma_mixed_martial_arts": {
   "events": [
    {
-    "away": "Yaroslav Amosov",
-    "books": {
-     "betfair_ex_au": {
-      "Ian Garry": 1.72,
-      "Yaroslav Amosov": 2.28
-     },
-     "pinnacle": {
-      "Ian Garry": 1.74,
-      "Yaroslav Amosov": 2.21
-     },
-     "sportsbet": {
-      "Ian Garry": 1.65,
-      "Yaroslav Amosov": 2.25
-     }
-    },
-    "home": "Ian Garry",
-    "lines": {},
-    "start": "2026-12-05T20:15:00Z"
-   },
-   {
     "away": "Israel Adesanya",
     "books": {
      "betfair_ex_au": {
-      "Israel Adesanya": 1.67,
-      "Roman Kopylov": 2.46
+      "Israel Adesanya": 1.66,
+      "Roman Kopylov": 2.44
      },
      "pinnacle": {
-      "Israel Adesanya": 1.65,
-      "Roman Kopylov": 2.36
+      "Israel Adesanya": 1.66,
+      "Roman Kopylov": 2.35
      }
     },
     "home": "Roman Kopylov",
@@ -3648,7 +3513,7 @@
     "start": "2026-12-05T20:45:00Z"
    }
   ],
-  "ts": "2026-12-05T20:00:50.495691+00:00"
+  "ts": "2026-12-05T20:30:42.161866+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
