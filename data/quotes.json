@@ -1,20 +1,73 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "Toledo Rockets",
+    "books": {
+     "betfair_ex_au": {
+      "Buffalo Bulls": 3.6,
+      "Toledo Rockets": 1.36
+     },
+     "pinnacle": {
+      "Buffalo Bulls": 3.62,
+      "Toledo Rockets": 1.32
+     },
+     "playup": {
+      "Buffalo Bulls": 3.3,
+      "Toledo Rockets": 1.32
+     },
+     "sportsbet": {
+      "Buffalo Bulls": 3.45,
+      "Toledo Rockets": 1.28
+     }
+    },
+    "home": "Buffalo Bulls",
+    "lines": {},
+    "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Wake Forest Demon Deacons",
+    "books": {
+     "betfair_ex_au": {
+      "Miami Hurricanes": 1.7,
+      "Wake Forest Demon Deacons": 2.36
+     },
+     "pinnacle": {
+      "Miami Hurricanes": 1.65,
+      "Wake Forest Demon Deacons": 2.36
+     },
+     "playup": {
+      "Miami Hurricanes": 1.62,
+      "Wake Forest Demon Deacons": 2.3
+     },
+     "sportsbet": {
+      "Miami Hurricanes": 1.59,
+      "Wake Forest Demon Deacons": 2.25
+     }
+    },
+    "home": "Miami Hurricanes",
+    "lines": {},
+    "start": "2026-12-05T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-05T05:00:50.969336+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 1.73,
-      "S.E. Melbourne Phoenix": 2.32
+      "Cairns Taipans": 1.72,
+      "S.E. Melbourne Phoenix": 2.34
      },
      "pinnacle": {
-      "Cairns Taipans": 1.61,
-      "S.E. Melbourne Phoenix": 2.34
+      "Cairns Taipans": 1.71,
+      "S.E. Melbourne Phoenix": 2.15
      },
      "playup": {
       "Cairns Taipans": 1.63,
-      "S.E. Melbourne Phoenix": 2.3
+      "S.E. Melbourne Phoenix": 2.25
      },
      "sportsbet": {
       "Cairns Taipans": 1.66,
@@ -50,7 +103,282 @@
     "start": "2026-12-05T08:30:00Z"
    }
   ],
-  "ts": "2026-12-05T04:30:41.108460+00:00"
+  "ts": "2026-12-05T05:00:50.969336+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Arizona St Sun Devils",
+    "books": {
+     "pinnacle": {
+      "Arizona St Sun Devils": 1.79,
+      "Oklahoma Sooners": 2.08
+     },
+     "sportsbet": {
+      "Arizona St Sun Devils": 1.74,
+      "Oklahoma Sooners": 2.01
+     }
+    },
+    "home": "Oklahoma Sooners",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        141.5,
+        1.88
+       ],
+       [
+        "Under",
+        141.5,
+        1.94
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        141.5,
+        1.8
+       ],
+       [
+        "Under",
+        141.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Arizona Wildcats",
+    "books": {
+     "pinnacle": {
+      "Arizona Wildcats": 2.36,
+      "St. John's Red Storm": 1.63
+     },
+     "sportsbet": {
+      "Arizona Wildcats": 2.21,
+      "St. John's Red Storm": 1.61
+     }
+    },
+    "home": "St. John's Red Storm",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        168.0,
+        1.96
+       ],
+       [
+        "Under",
+        168.0,
+        1.86
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        167.5,
+        1.8
+       ],
+       [
+        "Under",
+        167.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Memphis Tigers",
+    "books": {
+     "pinnacle": {
+      "Baylor Bears": 1.18,
+      "Memphis Tigers": 5.28
+     },
+     "sportsbet": {
+      "Baylor Bears": 1.14,
+      "Memphis Tigers": 5.2
+     }
+    },
+    "home": "Baylor Bears",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        158.5,
+        1.91
+       ],
+       [
+        "Under",
+        158.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        158.5,
+        1.83
+       ],
+       [
+        "Under",
+        158.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Dayton Flyers",
+    "books": {
+     "pinnacle": {
+      "Dayton Flyers": 5.09,
+      "Florida St Seminoles": 1.19
+     },
+     "sportsbet": {
+      "Dayton Flyers": 5.2,
+      "Florida St Seminoles": 1.14
+     }
+    },
+    "home": "Florida St Seminoles",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        153.5,
+        1.92
+       ],
+       [
+        "Under",
+        153.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        152.5,
+        1.8
+       ],
+       [
+        "Under",
+        152.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Louisville Cardinals",
+    "books": {
+     "pinnacle": {
+      "Louisville Cardinals": 1.45,
+      "Michigan Wolverines": 2.88
+     },
+     "sportsbet": {
+      "Louisville Cardinals": 1.38,
+      "Michigan Wolverines": 2.87
+     }
+    },
+    "home": "Michigan Wolverines",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        165.0,
+        1.97
+       ],
+       [
+        "Under",
+        165.0,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        164.5,
+        1.83
+       ],
+       [
+        "Under",
+        164.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Providence Friars",
+    "books": {
+     "pinnacle": {
+      "Providence Friars": 1.42,
+      "Rhode Island Rams": 2.98
+     },
+     "sportsbet": {
+      "Providence Friars": 1.38,
+      "Rhode Island Rams": 2.87
+     }
+    },
+    "home": "Rhode Island Rams",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        141.0,
+        1.94
+       ],
+       [
+        "Under",
+        141.0,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        140.5,
+        1.83
+       ],
+       [
+        "Under",
+        140.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-05T05:00:50.969336+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -389,8 +717,8 @@
       "Pavel Andrusca": 1.79
      },
      "pinnacle": {
-      "Mehemmedeli Osmanli": 2.11,
-      "Pavel Andrusca": 1.8
+      "Mehemmedeli Osmanli": 2.1,
+      "Pavel Andrusca": 1.81
      }
     },
     "home": "Mehemmedeli Osmanli",
@@ -405,8 +733,8 @@
       "Jafel Filho": 1.78
      },
      "pinnacle": {
-      "Bruno Silva": 2.22,
-      "Jafel Filho": 1.72
+      "Bruno Silva": 2.21,
+      "Jafel Filho": 1.74
      }
     },
     "home": "Jafel Filho",
@@ -421,8 +749,8 @@
       "Modestino Rodrigues": 2.14
      },
      "pinnacle": {
-      "Matthieu Duclos": 1.88,
-      "Modestino Rodrigues": 2.01
+      "Matthieu Duclos": 1.87,
+      "Modestino Rodrigues": 2.02
      }
     },
     "home": "Matthieu Duclos",
@@ -437,7 +765,7 @@
       "Mateusz Rebecki": 1.76
      },
      "pinnacle": {
-      "Elves Brenner": 2.23,
+      "Elves Brenner": 2.22,
       "Mateusz Rebecki": 1.72
      }
     },
@@ -486,15 +814,15 @@
     "books": {
      "betfair_ex_au": {
       "Ion Cutelaba": 2.62,
-      "Magomed Tuchalov": 1.59
+      "Magomed Tuchalov": 1.58
      },
      "pinnacle": {
-      "Ion Cutelaba": 2.55,
+      "Ion Cutelaba": 2.56,
       "Magomed Tuchalov": 1.56
      },
      "sportsbet": {
-      "Ion Cutelaba": 2.44,
-      "Magomed Tuchalov": 1.56
+      "Ion Cutelaba": 2.48,
+      "Magomed Tuchalov": 1.54
      }
     },
     "home": "Ion Cutelaba",
@@ -509,8 +837,8 @@
       "Mairon Santos": 3.6
      },
      "pinnacle": {
-      "Akbar Abdullaev": 1.32,
-      "Mairon Santos": 3.59
+      "Akbar Abdullaev": 1.33,
+      "Mairon Santos": 3.61
      },
      "sportsbet": {
       "Akbar Abdullaev": 1.3,
@@ -586,7 +914,7 @@
     "books": {
      "betfair_ex_au": {
       "Israel Adesanya": 1.63,
-      "Roman Kopylov": 2.52
+      "Roman Kopylov": 2.56
      },
      "pinnacle": {
       "Israel Adesanya": 1.58,
@@ -598,7 +926,7 @@
     "start": "2026-12-05T20:45:00Z"
    }
   ],
-  "ts": "2026-12-05T04:00:45.343281+00:00"
+  "ts": "2026-12-05T05:00:50.969336+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -606,18 +934,18 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.1,
-      "Perth Glory": 5.7,
-      "Western Sydney Wanderers": 1.56
+      "Draw": 5.0,
+      "Perth Glory": 5.8,
+      "Western Sydney Wanderers": 1.57
      },
      "pinnacle": {
-      "Draw": 5.02,
-      "Perth Glory": 5.57,
+      "Draw": 5.03,
+      "Perth Glory": 5.59,
       "Western Sydney Wanderers": 1.52
      },
      "playup": {
-      "Draw": 4.6,
-      "Perth Glory": 5.5,
+      "Draw": 4.75,
+      "Perth Glory": 5.25,
       "Western Sydney Wanderers": 1.5
      },
      "sportsbet": {
@@ -647,12 +975,12 @@
        [
         "Over",
         3.5,
-        2.05
+        2.02
        ],
        [
         "Under",
         3.5,
-        1.75
+        1.77
        ]
       ]
      }
@@ -660,7 +988,7 @@
     "start": "2026-12-05T08:40:00Z"
    }
   ],
-  "ts": "2026-12-05T01:00:48.867337+00:00"
+  "ts": "2026-12-05T05:00:50.969336+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2071,24 +2399,24 @@
     "away": "Deportivo La Coru\u00f1a",
     "books": {
      "betfair_ex_au": {
-      "Deportivo La Coru\u00f1a": 2.96,
-      "Draw": 3.9,
-      "Real Racing Club de Santander": 2.44
+      "Deportivo La Coru\u00f1a": 3.0,
+      "Draw": 3.85,
+      "Real Racing Club de Santander": 2.42
      },
      "pinnacle": {
-      "Deportivo La Coru\u00f1a": 2.88,
-      "Draw": 3.76,
-      "Real Racing Club de Santander": 2.4
-     },
-     "playup": {
-      "Deportivo La Coru\u00f1a": 2.75,
-      "Draw": 3.55,
+      "Deportivo La Coru\u00f1a": 3.02,
+      "Draw": 3.77,
       "Real Racing Club de Santander": 2.3
      },
-     "sportsbet": {
+     "playup": {
       "Deportivo La Coru\u00f1a": 2.8,
-      "Draw": 3.75,
-      "Real Racing Club de Santander": 2.35
+      "Draw": 3.55,
+      "Real Racing Club de Santander": 2.25
+     },
+     "sportsbet": {
+      "Deportivo La Coru\u00f1a": 2.85,
+      "Draw": 3.7,
+      "Real Racing Club de Santander": 2.3
      }
     },
     "home": "Real Racing Club de Santander",
@@ -2098,12 +2426,12 @@
        [
         "Over",
         3.25,
-        2.11
+        2.1
        ],
        [
         "Under",
         3.25,
-        1.8
+        1.81
        ]
       ]
      },
@@ -2123,8 +2451,65 @@
      }
     },
     "start": "2026-12-05T13:00:00Z"
+   },
+   {
+    "away": "Levante",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.0,
+      "Levante": 4.6,
+      "Rayo Vallecano": 1.87
+     },
+     "pinnacle": {
+      "Draw": 3.88,
+      "Levante": 4.45,
+      "Rayo Vallecano": 1.82
+     },
+     "playup": {
+      "Draw": 3.65,
+      "Levante": 4.1,
+      "Rayo Vallecano": 1.77
+     },
+     "sportsbet": {
+      "Draw": 3.8,
+      "Levante": 4.4,
+      "Rayo Vallecano": 1.78
+     }
+    },
+    "home": "Rayo Vallecano",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.02
+       ],
+       [
+        "Under",
+        2.75,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.75
+       ],
+       [
+        "Under",
+        2.5,
+        2.02
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T15:15:00Z"
    }
   ],
-  "ts": "2026-12-05T01:00:48.867337+00:00"
+  "ts": "2026-12-05T05:00:50.969336+00:00"
  }
 }
