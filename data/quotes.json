@@ -79,113 +79,10 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "Philadelphia 76ers",
-    "books": {
-     "betfair_ex_au": {
-      "Atlanta Hawks": 2.06,
-      "Philadelphia 76ers": 1.93
-     },
-     "pinnacle": {
-      "Atlanta Hawks": 2.02,
-      "Philadelphia 76ers": 1.91
-     },
-     "playup": {
-      "Atlanta Hawks": 1.98,
-      "Philadelphia 76ers": 1.88
-     },
-     "sportsbet": {
-      "Atlanta Hawks": 1.93,
-      "Philadelphia 76ers": 1.91
-     }
-    },
-    "home": "Atlanta Hawks",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Atlanta Hawks",
-        1.0,
-        1.97
-       ],
-       [
-        "Philadelphia 76ers",
-        -1.0,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        226.0,
-        1.98
-       ],
-       [
-        "Under",
-        226.0,
-        1.91
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Atlanta Hawks",
-        1.5,
-        1.88
-       ],
-       [
-        "Philadelphia 76ers",
-        -1.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        225.5,
-        1.91
-       ],
-       [
-        "Under",
-        225.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Atlanta Hawks",
-        1.5,
-        1.83
-       ],
-       [
-        "Philadelphia 76ers",
-        -1.5,
-        1.97
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        225.5,
-        1.86
-       ],
-       [
-        "Under",
-        225.5,
-        1.94
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T00:10:00Z"
-   },
-   {
     "away": "San Antonio Spurs",
     "books": {
      "betfair_ex_au": {
-      "Dallas Mavericks": 3.85,
+      "Dallas Mavericks": 3.9,
       "San Antonio Spurs": 1.34
      },
      "pinnacle": {
@@ -208,7 +105,7 @@
        [
         "Dallas Mavericks",
         8.5,
-        2.01
+        2.0
        ],
        [
         "San Antonio Spurs",
@@ -285,7 +182,7 @@
     "start": "2026-12-05T02:40:00Z"
    }
   ],
-  "ts": "2026-12-05T00:00:49.550271+00:00"
+  "ts": "2026-12-05T00:30:43.279509+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -342,55 +239,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "UConn Huskies",
-    "books": {
-     "betfair_ex_au": {
-      "Illinois Fighting Illini": 1.03,
-      "UConn Huskies": 1.03
-     },
-     "pinnacle": {
-      "Illinois Fighting Illini": 1.53,
-      "UConn Huskies": 2.7
-     },
-     "sportsbet": {
-      "Illinois Fighting Illini": 1.44,
-      "UConn Huskies": 2.66
-     }
-    },
-    "home": "Illinois Fighting Illini",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        162.0,
-        1.98
-       ],
-       [
-        "Under",
-        162.0,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        161.5,
-        1.8
-       ],
-       [
-        "Under",
-        161.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T00:05:00Z"
-   },
    {
     "away": "Bradley Braves",
     "books": {
@@ -705,70 +553,68 @@
     "home": "Eric Priest",
     "lines": {},
     "start": "2026-12-05T22:20:00Z"
+   },
+   {
+    "away": "Thomas O'Toole",
+    "books": {
+     "pinnacle": {
+      "Elijah Garcia": 1.32,
+      "Thomas O'Toole": 3.54
+     },
+     "sportsbet": {
+      "Draw": 18.0,
+      "Elijah Garcia": 1.33,
+      "Thomas O'Toole": 3.8
+     }
+    },
+    "home": "Elijah Garcia",
+    "lines": {},
+    "start": "2026-12-06T00:00:00Z"
+   },
+   {
+    "away": "Orlando Gonzalez",
+    "books": {
+     "pinnacle": {
+      "Joshua James Pagan": 1.09,
+      "Orlando Gonzalez": 7.79
+     }
+    },
+    "home": "Joshua James Pagan",
+    "lines": {},
+    "start": "2026-12-06T00:00:00Z"
+   },
+   {
+    "away": "Toshiki Shimomachi",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 1.02,
+      "Luis Nunez": 1.14,
+      "Toshiki Shimomachi": 1.01
+     },
+     "pinnacle": {
+      "Luis Nunez": 1.29,
+      "Toshiki Shimomachi": 3.7
+     },
+     "sportsbet": {
+      "Draw": 18.0,
+      "Luis Nunez": 1.41,
+      "Toshiki Shimomachi": 3.25
+     }
+    },
+    "home": "Luis Nunez",
+    "lines": {},
+    "start": "2026-12-06T00:00:00Z"
    }
   ],
-  "ts": "2026-12-04T23:30:38.030878+00:00"
+  "ts": "2026-12-05T00:30:43.279509+00:00"
  },
  "icehockey_nhl": {
   "events": [
    {
-    "away": "San Jose Sharks",
-    "books": {
-     "betfair_ex_au": {
-      "New York Islanders": 1.69,
-      "San Jose Sharks": 2.42
-     },
-     "pinnacle": {
-      "New York Islanders": 1.65,
-      "San Jose Sharks": 2.38
-     },
-     "playup": {
-      "New York Islanders": 1.63,
-      "San Jose Sharks": 2.3
-     },
-     "sportsbet": {
-      "New York Islanders": 1.61,
-      "San Jose Sharks": 2.34
-     }
-    },
-    "home": "New York Islanders",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.94
-       ],
-       [
-        "Under",
-        6.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.83
-       ],
-       [
-        "Under",
-        6.5,
-        1.98
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T00:10:00Z"
-   },
-   {
     "away": "Chicago Blackhawks",
     "books": {
      "betfair_ex_au": {
-      "Chicago Blackhawks": 3.5,
+      "Chicago Blackhawks": 3.55,
       "St Louis Blues": 1.38
      },
      "pinnacle": {
@@ -821,12 +667,12 @@
     "away": "Buffalo Sabres",
     "books": {
      "betfair_ex_au": {
-      "Buffalo Sabres": 1.56,
-      "Vancouver Canucks": 2.72
+      "Buffalo Sabres": 1.57,
+      "Vancouver Canucks": 2.68
      },
      "pinnacle": {
-      "Buffalo Sabres": 1.53,
-      "Vancouver Canucks": 2.68
+      "Buffalo Sabres": 1.55,
+      "Vancouver Canucks": 2.64
      },
      "playup": {
       "Buffalo Sabres": 1.52,
@@ -844,7 +690,7 @@
        [
         "Over",
         6.5,
-        1.83
+        1.82
        ],
        [
         "Under",
@@ -874,12 +720,12 @@
     "away": "Seattle Kraken",
     "books": {
      "betfair_ex_au": {
-      "Anaheim Ducks": 1.52,
-      "Seattle Kraken": 2.88
+      "Anaheim Ducks": 1.51,
+      "Seattle Kraken": 2.9
      },
      "pinnacle": {
-      "Anaheim Ducks": 1.51,
-      "Seattle Kraken": 2.75
+      "Anaheim Ducks": 1.52,
+      "Seattle Kraken": 2.72
      },
      "playup": {
       "Anaheim Ducks": 1.5,
@@ -924,7 +770,7 @@
     "start": "2026-12-05T03:10:00Z"
    }
   ],
-  "ts": "2026-12-04T23:30:38.030878+00:00"
+  "ts": "2026-12-05T00:30:43.279509+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
@@ -1240,5 +1086,300 @@
    }
   ],
   "ts": "2026-12-04T21:00:56.268479+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Blackburn Rovers",
+    "books": {
+     "betfair_ex_au": {
+      "Blackburn Rovers": 3.05,
+      "Bolton Wanderers": 2.4,
+      "Draw": 3.75
+     },
+     "pinnacle": {
+      "Blackburn Rovers": 3.0,
+      "Bolton Wanderers": 2.37,
+      "Draw": 3.55
+     },
+     "playup": {
+      "Blackburn Rovers": 2.8,
+      "Bolton Wanderers": 2.28,
+      "Draw": 3.5
+     },
+     "sportsbet": {
+      "Blackburn Rovers": 2.9,
+      "Bolton Wanderers": 2.3,
+      "Draw": 3.6
+     }
+    },
+    "home": "Bolton Wanderers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.96
+       ],
+       [
+        "Under",
+        2.75,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.7
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T12:30:00Z"
+   },
+   {
+    "away": "Swansea City",
+    "books": {
+     "betfair_ex_au": {
+      "Bristol City": 2.74,
+      "Draw": 3.6,
+      "Swansea City": 2.74
+     },
+     "pinnacle": {
+      "Bristol City": 2.6,
+      "Draw": 3.59,
+      "Swansea City": 2.68
+     },
+     "playup": {
+      "Bristol City": 2.6,
+      "Draw": 3.4,
+      "Swansea City": 2.5
+     },
+     "sportsbet": {
+      "Bristol City": 2.6,
+      "Draw": 3.5,
+      "Swansea City": 2.6
+     }
+    },
+    "home": "Bristol City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        2.03
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T12:30:00Z"
+   },
+   {
+    "away": "Derby County",
+    "books": {
+     "betfair_ex_au": {
+      "Derby County": 15.0,
+      "Draw": 7.4,
+      "Middlesbrough": 1.24
+     },
+     "pinnacle": {
+      "Derby County": 11.41,
+      "Draw": 6.81,
+      "Middlesbrough": 1.23
+     },
+     "playup": {
+      "Derby County": 11.0,
+      "Draw": 6.5,
+      "Middlesbrough": 1.2
+     },
+     "sportsbet": {
+      "Derby County": 13.0,
+      "Draw": 7.0,
+      "Middlesbrough": 1.21
+     }
+    },
+    "home": "Middlesbrough",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.9
+       ],
+       [
+        "Under",
+        3.25,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.12
+       ],
+       [
+        "Under",
+        3.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T12:30:00Z"
+   },
+   {
+    "away": "Millwall",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.55,
+      "Millwall": 2.32,
+      "Watford": 3.3
+     },
+     "pinnacle": {
+      "Draw": 3.49,
+      "Millwall": 2.31,
+      "Watford": 3.15
+     },
+     "playup": {
+      "Draw": 3.35,
+      "Millwall": 2.28,
+      "Watford": 2.9
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Millwall": 2.35,
+      "Watford": 2.95
+     }
+    },
+    "home": "Watford",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        2.02
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.82
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T12:30:00Z"
+   }
+  ],
+  "ts": "2026-12-05T00:30:43.279509+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Liverpool",
+    "books": {
+     "betfair_ex_au": {
+      "Chelsea": 3.55,
+      "Draw": 4.0,
+      "Liverpool": 2.12
+     },
+     "pinnacle": {
+      "Chelsea": 3.48,
+      "Draw": 3.82,
+      "Liverpool": 2.07
+     },
+     "playup": {
+      "Chelsea": 3.25,
+      "Draw": 3.65,
+      "Liverpool": 2.05
+     },
+     "sportsbet": {
+      "Chelsea": 3.35,
+      "Draw": 3.75,
+      "Liverpool": 2.05
+     }
+    },
+    "home": "Chelsea",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.84
+       ],
+       [
+        "Under",
+        3.0,
+        2.06
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.25
+       ],
+       [
+        "Under",
+        3.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T12:30:00Z"
+   }
+  ],
+  "ts": "2026-12-05T00:30:43.279509+00:00"
  }
 }
