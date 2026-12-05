@@ -58,8 +58,8 @@
     "away": "Tasmania JackJumpers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.66,
-      "Tasmania JackJumpers": 2.46
+      "Adelaide 36ers": 1.68,
+      "Tasmania JackJumpers": 2.42
      },
      "pinnacle": {
       "Adelaide 36ers": 1.63,
@@ -79,7 +79,7 @@
     "start": "2026-12-05T08:30:00Z"
    }
   ],
-  "ts": "2026-12-05T07:00:49.438559+00:00"
+  "ts": "2026-12-05T07:30:36.943498+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -562,7 +562,7 @@
      },
      "pinnacle": {
       "Nikita Tszyu": 1.13,
-      "Roberto Valenzuela Jr": 6.34
+      "Roberto Valenzuela Jr": 6.38
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -578,7 +578,7 @@
     "away": "Stephanie Pineiro Aquino",
     "books": {
      "pinnacle": {
-      "Litzy Adilene Vazquez Ochoa": 5.33,
+      "Litzy Adilene Vazquez Ochoa": 5.37,
       "Stephanie Pineiro Aquino": 1.17
      },
      "sportsbet": {
@@ -636,7 +636,7 @@
      "betfair_ex_au": {
       "David Benavidez": 1.06,
       "Draw": 30.0,
-      "Michal Cieslak": 14.5
+      "Michal Cieslak": 15.0
      },
      "sportsbet": {
       "David Benavidez": 1.04,
@@ -649,7 +649,7 @@
     "start": "2026-12-06T04:30:00Z"
    }
   ],
-  "ts": "2026-12-05T06:30:40.165753+00:00"
+  "ts": "2026-12-05T07:30:36.943498+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1021,14 +1021,14 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.8,
-      "Perth Glory": 5.5,
-      "Western Sydney Wanderers": 1.6
+      "Draw": 4.9,
+      "Perth Glory": 5.7,
+      "Western Sydney Wanderers": 1.58
      },
      "pinnacle": {
-      "Draw": 4.71,
-      "Perth Glory": 5.17,
-      "Western Sydney Wanderers": 1.59
+      "Draw": 4.78,
+      "Perth Glory": 5.27,
+      "Western Sydney Wanderers": 1.57
      },
      "playup": {
       "Draw": 4.6,
@@ -1062,12 +1062,12 @@
        [
         "Over",
         3.5,
-        2.12
+        2.08
        ],
        [
         "Under",
         3.5,
-        1.7
+        1.72
        ]
       ]
      }
@@ -1075,7 +1075,7 @@
     "start": "2026-12-05T08:40:00Z"
    }
   ],
-  "ts": "2026-12-05T07:00:49.438559+00:00"
+  "ts": "2026-12-05T07:30:36.943498+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2538,24 +2538,24 @@
     "away": "Feyenoord",
     "books": {
      "betfair_ex_au": {
-      "Draw": 7.4,
-      "Feyenoord": 1.26,
-      "Willem II": 12.0
+      "Draw": 7.8,
+      "Feyenoord": 1.23,
+      "Willem II": 13.0
      },
      "pinnacle": {
-      "Draw": 7.35,
-      "Feyenoord": 1.22,
-      "Willem II": 11.18
+      "Draw": 7.79,
+      "Feyenoord": 1.2,
+      "Willem II": 12.27
      },
      "playup": {
-      "Draw": 6.25,
-      "Feyenoord": 1.22,
-      "Willem II": 10.0
+      "Draw": 6.75,
+      "Feyenoord": 1.19,
+      "Willem II": 12.0
      },
      "sportsbet": {
-      "Draw": 7.0,
-      "Feyenoord": 1.2,
-      "Willem II": 10.5
+      "Draw": 7.25,
+      "Feyenoord": 1.18,
+      "Willem II": 11.0
      }
     },
     "home": "Willem II",
@@ -2565,12 +2565,12 @@
        [
         "Over",
         3.5,
-        2.02
+        2.01
        ],
        [
         "Under",
         3.5,
-        1.84
+        1.86
        ]
       ]
      },
@@ -2579,7 +2579,7 @@
        [
         "Over",
         3.5,
-        1.95
+        1.98
        ],
        [
         "Under",
@@ -2590,9 +2590,123 @@
      }
     },
     "start": "2026-12-05T15:30:00Z"
+   },
+   {
+    "away": "NEC Nijmegen",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.2,
+      "NEC Nijmegen": 2.34,
+      "Sparta Rotterdam": 2.9
+     },
+     "pinnacle": {
+      "Draw": 4.08,
+      "NEC Nijmegen": 2.32,
+      "Sparta Rotterdam": 2.81
+     },
+     "playup": {
+      "Draw": 3.75,
+      "NEC Nijmegen": 2.25,
+      "Sparta Rotterdam": 2.7
+     },
+     "sportsbet": {
+      "Draw": 4.0,
+      "NEC Nijmegen": 2.2,
+      "Sparta Rotterdam": 2.75
+     }
+    },
+    "home": "Sparta Rotterdam",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.05
+       ],
+       [
+        "Under",
+        3.5,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.98
+       ],
+       [
+        "Under",
+        3.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T17:45:00Z"
+   },
+   {
+    "away": "PSV Eindhoven",
+    "books": {
+     "betfair_ex_au": {
+      "AZ Alkmaar": 3.0,
+      "Draw": 4.1,
+      "PSV Eindhoven": 2.32
+     },
+     "pinnacle": {
+      "AZ Alkmaar": 2.94,
+      "Draw": 3.98,
+      "PSV Eindhoven": 2.28
+     },
+     "playup": {
+      "AZ Alkmaar": 2.85,
+      "Draw": 3.75,
+      "PSV Eindhoven": 2.15
+     },
+     "sportsbet": {
+      "AZ Alkmaar": 2.85,
+      "Draw": 3.9,
+      "PSV Eindhoven": 2.2
+     }
+    },
+    "home": "AZ Alkmaar",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.0
+       ],
+       [
+        "Under",
+        3.5,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.93
+       ],
+       [
+        "Under",
+        3.5,
+        1.82
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T19:00:00Z"
    }
   ],
-  "ts": "2026-12-05T03:30:44.927097+00:00"
+  "ts": "2026-12-05T07:30:36.943498+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
