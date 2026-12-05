@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-03T23:00:54.257783+00:00",
-  "markets": 62,
-  "markets_sharp": 45,
-  "outcomes": 275,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 7.696,
-   "ev_pct": 10.2,
-   "threshold_pct": 2.5,
-   "price": 2.5,
-   "outcome": "Jesse Hart",
-   "book": "SportsBet",
-   "matchup": "Jesse Hart @ Zak Chelli",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-03T23:30:41.926142+00:00",
-  "markets": 36,
-  "markets_sharp": 27,
-  "outcomes": 196,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.188,
-   "ev_pct": -0.48,
-   "threshold_pct": 1.71,
-   "price": 1.71,
-   "outcome": "Buffalo Sabres",
-   "book": "Betfair",
-   "matchup": "Buffalo Sabres @ Calgary Flames",
-   "sport_key": "icehockey_nhl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T00:00:49.153442+00:00",
   "markets": 56,
   "markets_sharp": 43,
@@ -1411,6 +1373,25 @@
   "markets_sharp": 55,
   "outcomes": 411,
   "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 11.917,
+   "ev_pct": 15.45,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T23:30:43.227016+00:00",
+  "markets": 82,
+  "markets_sharp": 49,
+  "outcomes": 369,
+  "capped": 1,
   "flagged": 0,
   "best": {
    "gap": 11.917,
