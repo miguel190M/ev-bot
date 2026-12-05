@@ -3148,7 +3148,7 @@
     "away": "Mateusz Rebecki",
     "books": {
      "betfair_ex_au": {
-      "Elves Brenner": 2.28,
+      "Elves Brenner": 2.26,
       "Mateusz Rebecki": 1.77
      },
      "pinnacle": {
@@ -3221,7 +3221,7 @@
     "books": {
      "betfair_ex_au": {
       "Akbar Abdullaev": 1.36,
-      "Mairon Santos": 3.65
+      "Mairon Santos": 3.7
      },
      "pinnacle": {
       "Akbar Abdullaev": 1.33,
@@ -3260,8 +3260,8 @@
     "away": "Luke Riley",
     "books": {
      "betfair_ex_au": {
-      "Gabriel Santos": 2.08,
-      "Luke Riley": 1.87
+      "Gabriel Santos": 2.1,
+      "Luke Riley": 1.86
      },
      "pinnacle": {
       "Gabriel Santos": 2.04,
@@ -3280,12 +3280,12 @@
     "away": "Yaroslav Amosov",
     "books": {
      "betfair_ex_au": {
-      "Ian Garry": 1.67,
-      "Yaroslav Amosov": 2.46
+      "Ian Garry": 1.69,
+      "Yaroslav Amosov": 2.4
      },
      "pinnacle": {
-      "Ian Garry": 1.67,
-      "Yaroslav Amosov": 2.33
+      "Ian Garry": 1.68,
+      "Yaroslav Amosov": 2.32
      },
      "sportsbet": {
       "Ian Garry": 1.63,
@@ -3313,7 +3313,7 @@
     "start": "2026-12-05T20:45:00Z"
    }
   ],
-  "ts": "2026-12-05T09:00:53.588139+00:00"
+  "ts": "2026-12-05T10:00:47.387495+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -4999,24 +4999,24 @@
     "away": "Como",
     "books": {
      "betfair_ex_au": {
-      "Como": 1.5,
+      "Como": 1.48,
       "Draw": 5.0,
-      "Monza": 7.4
+      "Monza": 7.6
      },
      "pinnacle": {
-      "Como": 1.46,
-      "Draw": 4.8,
-      "Monza": 7.03
+      "Como": 1.45,
+      "Draw": 4.83,
+      "Monza": 7.27
      },
      "playup": {
       "Como": 1.45,
-      "Draw": 4.5,
+      "Draw": 4.4,
       "Monza": 6.0
      },
      "sportsbet": {
-      "Como": 1.45,
+      "Como": 1.43,
       "Draw": 4.75,
-      "Monza": 6.75
+      "Monza": 7.0
      }
     },
     "home": "Monza",
@@ -5026,12 +5026,12 @@
        [
         "Over",
         3.0,
-        1.83
+        1.89
        ],
        [
         "Under",
         3.0,
-        2.06
+        2.02
        ]
       ]
      },
@@ -5040,12 +5040,12 @@
        [
         "Over",
         3.5,
-        2.28
+        2.3
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.58
        ]
       ]
      }
@@ -5056,24 +5056,24 @@
     "away": "Inter Milan",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.6,
-      "Frosinone": 6.0,
-      "Inter Milan": 1.51
+      "Draw": 5.5,
+      "Frosinone": 5.9,
+      "Inter Milan": 1.53
      },
      "pinnacle": {
-      "Draw": 5.36,
-      "Frosinone": 5.93,
-      "Inter Milan": 1.47
+      "Draw": 5.24,
+      "Frosinone": 5.78,
+      "Inter Milan": 1.5
      },
      "playup": {
-      "Draw": 5.0,
-      "Frosinone": 5.25,
-      "Inter Milan": 1.45
+      "Draw": 4.85,
+      "Frosinone": 5.0,
+      "Inter Milan": 1.48
      },
      "sportsbet": {
-      "Draw": 5.3,
-      "Frosinone": 5.3,
-      "Inter Milan": 1.48
+      "Draw": 5.2,
+      "Frosinone": 5.7,
+      "Inter Milan": 1.47
      }
     },
     "home": "Frosinone",
@@ -5083,12 +5083,12 @@
        [
         "Over",
         4.0,
-        1.97
+        2.09
        ],
        [
         "Under",
         4.0,
-        1.92
+        1.83
        ]
       ]
      },
@@ -5097,20 +5097,77 @@
        [
         "Over",
         3.5,
-        1.63
+        1.68
        ],
        [
         "Under",
         3.5,
-        2.2
+        2.15
        ]
       ]
      }
     },
     "start": "2026-12-05T17:00:00Z"
+   },
+   {
+    "away": "Lecce",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 5.9,
+      "Lecce": 9.6,
+      "Napoli": 1.37
+     },
+     "pinnacle": {
+      "Draw": 5.65,
+      "Lecce": 8.56,
+      "Napoli": 1.35
+     },
+     "playup": {
+      "Draw": 5.0,
+      "Lecce": 7.5,
+      "Napoli": 1.33
+     },
+     "sportsbet": {
+      "Draw": 5.5,
+      "Lecce": 8.5,
+      "Napoli": 1.33
+     }
+    },
+    "home": "Napoli",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.07
+       ],
+       [
+        "Under",
+        3.25,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T19:45:00Z"
    }
   ],
-  "ts": "2026-12-05T06:00:46.991277+00:00"
+  "ts": "2026-12-05T10:00:47.387495+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
@@ -5294,18 +5351,18 @@
     "away": "Deportivo La Coru\u00f1a",
     "books": {
      "betfair_ex_au": {
-      "Deportivo La Coru\u00f1a": 3.0,
+      "Deportivo La Coru\u00f1a": 3.05,
       "Draw": 3.85,
-      "Real Racing Club de Santander": 2.42
+      "Real Racing Club de Santander": 2.38
      },
      "pinnacle": {
       "Deportivo La Coru\u00f1a": 2.99,
-      "Draw": 3.85,
-      "Real Racing Club de Santander": 2.32
+      "Draw": 3.81,
+      "Real Racing Club de Santander": 2.33
      },
      "playup": {
       "Deportivo La Coru\u00f1a": 2.75,
-      "Draw": 3.6,
+      "Draw": 3.55,
       "Real Racing Club de Santander": 2.28
      },
      "sportsbet": {
@@ -5321,12 +5378,12 @@
        [
         "Over",
         3.25,
-        2.06
+        2.11
        ],
        [
         "Under",
         3.25,
-        1.85
+        1.82
        ]
       ]
      },
@@ -5335,12 +5392,12 @@
        [
         "Over",
         3.5,
-        2.2
+        2.25
        ],
        [
         "Under",
         3.5,
-        1.63
+        1.6
        ]
       ]
      }
@@ -5351,18 +5408,18 @@
     "away": "Levante",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.1,
+      "Draw": 4.0,
       "Levante": 4.6,
       "Rayo Vallecano": 1.85
      },
      "pinnacle": {
-      "Draw": 3.94,
+      "Draw": 3.93,
       "Levante": 4.53,
       "Rayo Vallecano": 1.8
      },
      "playup": {
-      "Draw": 3.75,
-      "Levante": 4.1,
+      "Draw": 3.7,
+      "Levante": 4.2,
       "Rayo Vallecano": 1.75
      },
      "sportsbet": {
@@ -5378,12 +5435,12 @@
        [
         "Over",
         2.75,
-        1.86
+        1.88
        ],
        [
         "Under",
         2.75,
-        2.05
+        2.03
        ]
       ]
      },
@@ -5392,7 +5449,7 @@
        [
         "Over",
         2.5,
-        1.63
+        1.65
        ],
        [
         "Under",
@@ -5467,7 +5524,7 @@
      "betfair_ex_au": {
       "Barcelona": 1.19,
       "Celta Vigo": 17.5,
-      "Draw": 9.2
+      "Draw": 9.4
      },
      "pinnacle": {
       "Barcelona": 1.19,
@@ -5475,9 +5532,9 @@
       "Draw": 8.44
      },
      "playup": {
-      "Barcelona": 1.16,
+      "Barcelona": 1.15,
       "Celta Vigo": 13.0,
-      "Draw": 7.5
+      "Draw": 7.75
      },
      "sportsbet": {
       "Barcelona": 1.15,
@@ -5519,6 +5576,6 @@
     "start": "2026-12-05T20:00:00Z"
    }
   ],
-  "ts": "2026-12-05T09:00:53.588139+00:00"
+  "ts": "2026-12-05T10:00:47.387495+00:00"
  }
 }
