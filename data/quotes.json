@@ -1,33 +1,4 @@
 {
- "americanfootball_ncaaf": {
-  "events": [
-   {
-    "away": "North Dakota State Bison",
-    "books": {
-     "betfair_ex_au": {
-      "New Mexico Lobos": 1.32,
-      "North Dakota State Bison": 4.0
-     },
-     "pinnacle": {
-      "New Mexico Lobos": 1.28,
-      "North Dakota State Bison": 4.01
-     },
-     "playup": {
-      "New Mexico Lobos": 1.27,
-      "North Dakota State Bison": 3.8
-     },
-     "sportsbet": {
-      "New Mexico Lobos": 1.22,
-      "North Dakota State Bison": 4.1
-     }
-    },
-    "home": "New Mexico Lobos",
-    "lines": {},
-    "start": "2026-12-05T02:10:00Z"
-   }
-  ],
-  "ts": "2026-12-05T02:00:50.898917+00:00"
- },
  "basketball_nba": {
   "events": [
    {
@@ -38,7 +9,7 @@
       "San Antonio Spurs": 1.34
      },
      "pinnacle": {
-      "Dallas Mavericks": 3.86,
+      "Dallas Mavericks": 3.85,
       "San Antonio Spurs": 1.31
      },
      "playup": {
@@ -57,7 +28,7 @@
        [
         "Dallas Mavericks",
         9.0,
-        1.98
+        1.97
        ],
        [
         "San Antonio Spurs",
@@ -69,12 +40,12 @@
        [
         "Over",
         225.0,
-        1.97
+        1.92
        ],
        [
         "Under",
         225.0,
-        1.91
+        1.97
        ]
       ]
      },
@@ -94,13 +65,13 @@
       "totals": [
        [
         "Over",
-        224.5,
+        225.5,
         1.92
        ],
        [
         "Under",
-        224.5,
-        1.92
+        225.5,
+        1.88
        ]
       ]
      },
@@ -134,7 +105,7 @@
     "start": "2026-12-05T02:40:00Z"
    }
   ],
-  "ts": "2026-12-05T02:00:50.898917+00:00"
+  "ts": "2026-12-05T02:30:42.143624+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -434,83 +405,91 @@
     "home": "Marco Romero",
     "lines": {},
     "start": "2026-12-06T01:05:00Z"
+   },
+   {
+    "away": "Roberto Valenzuela Jr",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 2.2,
+      "Nikita Tszyu": 1.14,
+      "Roberto Valenzuela Jr": 1.06
+     },
+     "pinnacle": {
+      "Nikita Tszyu": 1.13,
+      "Roberto Valenzuela Jr": 6.34
+     },
+     "sportsbet": {
+      "Draw": 18.0,
+      "Nikita Tszyu": 1.21,
+      "Roberto Valenzuela Jr": 5.4
+     }
+    },
+    "home": "Nikita Tszyu",
+    "lines": {},
+    "start": "2026-12-06T01:45:00Z"
+   },
+   {
+    "away": "Stephanie Pineiro Aquino",
+    "books": {
+     "pinnacle": {
+      "Litzy Adilene Vazquez Ochoa": 5.33,
+      "Stephanie Pineiro Aquino": 1.17
+     },
+     "sportsbet": {
+      "Draw": 21.0,
+      "Litzy Adilene Vazquez Ochoa": 6.5,
+      "Stephanie Pineiro Aquino": 1.15
+     }
+    },
+    "home": "Litzy Adilene Vazquez Ochoa",
+    "lines": {},
+    "start": "2026-12-06T02:00:00Z"
+   },
+   {
+    "away": "Omar Juarez",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 7.6,
+      "Emiliano Vargas": 1.07,
+      "Omar Juarez": 11.0
+     },
+     "pinnacle": {
+      "Emiliano Vargas": 1.06,
+      "Omar Juarez": 9.85
+     },
+     "sportsbet": {
+      "Draw": 21.0,
+      "Emiliano Vargas": 1.11,
+      "Omar Juarez": 8.25
+     }
+    },
+    "home": "Emiliano Vargas",
+    "lines": {},
+    "start": "2026-12-06T02:30:00Z"
    }
   ],
-  "ts": "2026-12-05T01:30:44.871836+00:00"
+  "ts": "2026-12-05T02:30:42.143624+00:00"
  },
  "icehockey_nhl": {
   "events": [
    {
-    "away": "Buffalo Sabres",
-    "books": {
-     "betfair_ex_au": {
-      "Buffalo Sabres": 1.59,
-      "Vancouver Canucks": 2.64
-     },
-     "pinnacle": {
-      "Buffalo Sabres": 1.54,
-      "Vancouver Canucks": 2.66
-     },
-     "playup": {
-      "Buffalo Sabres": 1.52,
-      "Vancouver Canucks": 2.55
-     },
-     "sportsbet": {
-      "Buffalo Sabres": 1.52,
-      "Vancouver Canucks": 2.55
-     }
-    },
-    "home": "Vancouver Canucks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.84
-       ],
-       [
-        "Under",
-        6.5,
-        2.06
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.83
-       ],
-       [
-        "Under",
-        6.5,
-        1.98
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T02:10:00Z"
-   },
-   {
     "away": "Seattle Kraken",
     "books": {
      "betfair_ex_au": {
-      "Anaheim Ducks": 1.51,
-      "Seattle Kraken": 2.9
+      "Anaheim Ducks": 1.5,
+      "Seattle Kraken": 2.92
      },
      "pinnacle": {
-      "Anaheim Ducks": 1.51,
-      "Seattle Kraken": 2.75
+      "Anaheim Ducks": 1.5,
+      "Seattle Kraken": 2.78
      },
      "playup": {
       "Anaheim Ducks": 1.48,
       "Seattle Kraken": 2.65
      },
      "sportsbet": {
-      "Anaheim Ducks": 1.47,
-      "Seattle Kraken": 2.68
+      "Anaheim Ducks": 1.46,
+      "Seattle Kraken": 2.75
      }
     },
     "home": "Anaheim Ducks",
@@ -525,7 +504,7 @@
        [
         "Under",
         6.5,
-        2.09
+        2.1
        ]
       ]
      },
@@ -534,12 +513,12 @@
        [
         "Over",
         6.5,
-        1.77
+        1.79
        ],
        [
         "Under",
         6.5,
-        2.07
+        2.03
        ]
       ]
      }
@@ -547,7 +526,7 @@
     "start": "2026-12-05T03:10:00Z"
    }
   ],
-  "ts": "2026-12-05T01:30:44.871836+00:00"
+  "ts": "2026-12-05T02:30:42.143624+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
@@ -1158,6 +1137,296 @@
    }
   ],
   "ts": "2026-12-05T00:30:43.279509+00:00"
+ },
+ "soccer_germany_bundesliga": {
+  "events": [
+   {
+    "away": "1. FC K\u00f6ln",
+    "books": {
+     "betfair_ex_au": {
+      "1. FC K\u00f6ln": 3.55,
+      "Augsburg": 2.04,
+      "Draw": 4.1
+     },
+     "pinnacle": {
+      "1. FC K\u00f6ln": 3.47,
+      "Augsburg": 2.02,
+      "Draw": 4.04
+     },
+     "playup": {
+      "1. FC K\u00f6ln": 3.3,
+      "Augsburg": 1.95,
+      "Draw": 3.75
+     },
+     "sportsbet": {
+      "1. FC K\u00f6ln": 3.4,
+      "Augsburg": 1.97,
+      "Draw": 3.9
+     }
+    },
+    "home": "Augsburg",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.88
+       ],
+       [
+        "Under",
+        3.25,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.05
+       ],
+       [
+        "Under",
+        3.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T14:30:00Z"
+   },
+   {
+    "away": "Borussia Monchengladbach",
+    "books": {
+     "betfair_ex_au": {
+      "Bayer Leverkusen": 1.33,
+      "Borussia Monchengladbach": 9.4,
+      "Draw": 6.6
+     },
+     "pinnacle": {
+      "Bayer Leverkusen": 1.3,
+      "Borussia Monchengladbach": 8.51,
+      "Draw": 6.51
+     },
+     "playup": {
+      "Bayer Leverkusen": 1.25,
+      "Borussia Monchengladbach": 8.5,
+      "Draw": 6.0
+     },
+     "sportsbet": {
+      "Bayer Leverkusen": 1.29,
+      "Borussia Monchengladbach": 8.5,
+      "Draw": 6.0
+     }
+    },
+    "home": "Bayer Leverkusen",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        1.93
+       ],
+       [
+        "Under",
+        3.75,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.72
+       ],
+       [
+        "Under",
+        3.5,
+        2.08
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T14:30:00Z"
+   },
+   {
+    "away": "FSV Mainz 05",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 5.0,
+      "FSV Mainz 05": 5.5,
+      "RB Leipzig": 1.61
+     },
+     "pinnacle": {
+      "Draw": 4.86,
+      "FSV Mainz 05": 5.17,
+      "RB Leipzig": 1.57
+     },
+     "playup": {
+      "Draw": 4.6,
+      "FSV Mainz 05": 4.85,
+      "RB Leipzig": 1.52
+     },
+     "sportsbet": {
+      "Draw": 4.6,
+      "FSV Mainz 05": 5.1,
+      "RB Leipzig": 1.55
+     }
+    },
+    "home": "RB Leipzig",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.87
+       ],
+       [
+        "Under",
+        3.5,
+        2.02
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.8
+       ],
+       [
+        "Under",
+        3.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T14:30:00Z"
+   },
+   {
+    "away": "Hamburger SV",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.55,
+      "Hamburger SV": 3.0,
+      "Union Berlin": 2.52
+     },
+     "pinnacle": {
+      "Draw": 3.45,
+      "Hamburger SV": 3.03,
+      "Union Berlin": 2.43
+     },
+     "playup": {
+      "Draw": 3.3,
+      "Hamburger SV": 2.9,
+      "Union Berlin": 2.3
+     },
+     "sportsbet": {
+      "Draw": 3.4,
+      "Hamburger SV": 2.85,
+      "Union Berlin": 2.4
+     }
+    },
+    "home": "Union Berlin",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.13
+       ],
+       [
+        "Under",
+        2.75,
+        1.79
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.83
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T14:30:00Z"
+   },
+   {
+    "away": "TSG Hoffenheim",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.2,
+      "SC Freiburg": 1.89,
+      "TSG Hoffenheim": 4.1
+     },
+     "pinnacle": {
+      "Draw": 4.15,
+      "SC Freiburg": 1.85,
+      "TSG Hoffenheim": 4.0
+     },
+     "playup": {
+      "Draw": 3.85,
+      "SC Freiburg": 1.8,
+      "TSG Hoffenheim": 3.75
+     },
+     "sportsbet": {
+      "Draw": 4.0,
+      "SC Freiburg": 1.82,
+      "TSG Hoffenheim": 4.0
+     }
+    },
+    "home": "SC Freiburg",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.09
+       ],
+       [
+        "Under",
+        3.25,
+        1.82
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.28
+       ],
+       [
+        "Under",
+        3.5,
+        1.6
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T14:30:00Z"
+   }
+  ],
+  "ts": "2026-12-05T02:30:42.143624+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
