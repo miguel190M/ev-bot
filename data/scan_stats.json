@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-03T08:00:54.296440+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 22,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.166,
-   "ev_pct": -1.41,
-   "threshold_pct": 1.76,
-   "price": 1.76,
-   "outcome": "Brisbane Bullets",
-   "book": "Betfair",
-   "matchup": "Perth Wildcats @ Brisbane Bullets",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T08:30:44.475781+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1364,6 +1345,25 @@
    "book": "Betfair",
    "matchup": "Modestino Rodrigues @ Matthieu Duclos",
    "sport_key": "mma_mixed_martial_arts",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T08:07:23.967400+00:00",
+  "markets": 3,
+  "markets_sharp": 2,
+  "outcomes": 22,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.035,
+   "ev_pct": -0.36,
+   "threshold_pct": 1.68,
+   "price": 1.68,
+   "outcome": "Adelaide 36ers",
+   "book": "SportsBet",
+   "matchup": "Tasmania JackJumpers @ Adelaide 36ers",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
