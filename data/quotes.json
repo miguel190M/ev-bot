@@ -2718,9 +2718,9 @@
       "William Crolla": 1.69
      },
      "sportsbet": {
-      "Billy Stanbury": 2.6,
+      "Billy Stanbury": 2.4,
       "Draw": 18.0,
-      "William Crolla": 1.59
+      "William Crolla": 1.67
      }
     },
     "home": "William Crolla",
@@ -2758,7 +2758,7 @@
     "books": {
      "betfair_ex_au": {
       "Alexis Rocha": 1.51,
-      "Conah Walker": 3.15,
+      "Conah Walker": 3.2,
       "Draw": 15.5
      },
      "pinnacle": {
@@ -2858,7 +2858,7 @@
      "betfair_ex_au": {
       "Draw": 2.2,
       "Nikita Tszyu": 1.14,
-      "Roberto Valenzuela Jr": 1.07
+      "Roberto Valenzuela Jr": 1.08
      },
      "pinnacle": {
       "Nikita Tszyu": 1.13,
@@ -2935,8 +2935,8 @@
     "books": {
      "betfair_ex_au": {
       "David Benavidez": 1.06,
-      "Draw": 30.0,
-      "Michal Cieslak": 16.0
+      "Draw": 85.0,
+      "Michal Cieslak": 16.5
      },
      "sportsbet": {
       "David Benavidez": 1.04,
@@ -2949,7 +2949,7 @@
     "start": "2026-12-06T04:30:00Z"
    }
   ],
-  "ts": "2026-12-05T09:30:41.512970+00:00"
+  "ts": "2026-12-05T10:30:38.877763+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -2957,12 +2957,12 @@
     "away": "Detroit Red Wings",
     "books": {
      "betfair_ex_au": {
-      "Boston Bruins": 1.64,
-      "Detroit Red Wings": 2.46
+      "Boston Bruins": 1.63,
+      "Detroit Red Wings": 2.5
      },
      "pinnacle": {
-      "Boston Bruins": 1.62,
-      "Detroit Red Wings": 2.45
+      "Boston Bruins": 1.61,
+      "Detroit Red Wings": 2.48
      },
      "playup": {
       "Boston Bruins": 1.6,
@@ -3010,16 +3010,16 @@
     "away": "Florida Panthers",
     "books": {
      "betfair_ex_au": {
-      "Florida Panthers": 1.98,
-      "Montr\u00e9al Canadiens": 1.96
+      "Florida Panthers": 1.97,
+      "Montr\u00e9al Canadiens": 1.97
      },
      "pinnacle": {
-      "Florida Panthers": 1.98,
-      "Montr\u00e9al Canadiens": 1.93
+      "Florida Panthers": 1.96,
+      "Montr\u00e9al Canadiens": 1.94
      },
      "playup": {
-      "Florida Panthers": 1.92,
-      "Montr\u00e9al Canadiens": 1.88
+      "Florida Panthers": 1.91,
+      "Montr\u00e9al Canadiens": 1.9
      },
      "sportsbet": {
       "Florida Panthers": 1.89,
@@ -3058,9 +3058,168 @@
      }
     },
     "start": "2026-12-05T18:10:00Z"
+   },
+   {
+    "away": "Columbus Blue Jackets",
+    "books": {
+     "betfair_ex_au": {
+      "Columbus Blue Jackets": 2.18,
+      "Nashville Predators": 1.8
+     },
+     "pinnacle": {
+      "Columbus Blue Jackets": 2.14,
+      "Nashville Predators": 1.8
+     },
+     "playup": {
+      "Columbus Blue Jackets": 2.08,
+      "Nashville Predators": 1.75
+     },
+     "sportsbet": {
+      "Columbus Blue Jackets": 2.08,
+      "Nashville Predators": 1.75
+     }
+    },
+    "home": "Nashville Predators",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.88
+       ],
+       [
+        "Under",
+        6.0,
+        2.01
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.11
+       ],
+       [
+        "Under",
+        6.5,
+        1.73
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T19:10:00Z"
+   },
+   {
+    "away": "New Jersey Devils",
+    "books": {
+     "betfair_ex_au": {
+      "New Jersey Devils": 1.71,
+      "Pittsburgh Penguins": 2.34
+     },
+     "pinnacle": {
+      "New Jersey Devils": 1.68,
+      "Pittsburgh Penguins": 2.34
+     },
+     "playup": {
+      "New Jersey Devils": 1.68,
+      "Pittsburgh Penguins": 2.2
+     },
+     "sportsbet": {
+      "New Jersey Devils": 1.68,
+      "Pittsburgh Penguins": 2.19
+     }
+    },
+    "home": "Pittsburgh Penguins",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.9
+       ],
+       [
+        "Under",
+        6.5,
+        1.99
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.85
+       ],
+       [
+        "Under",
+        6.5,
+        1.96
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T20:10:00Z"
+   },
+   {
+    "away": "Washington Capitals",
+    "books": {
+     "betfair_ex_au": {
+      "Calgary Flames": 2.5,
+      "Washington Capitals": 1.64
+     },
+     "pinnacle": {
+      "Calgary Flames": 2.48,
+      "Washington Capitals": 1.61
+     },
+     "playup": {
+      "Calgary Flames": 2.35,
+      "Washington Capitals": 1.6
+     },
+     "sportsbet": {
+      "Calgary Flames": 2.34,
+      "Washington Capitals": 1.61
+     }
+    },
+    "home": "Calgary Flames",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.04
+       ],
+       [
+        "Under",
+        6.5,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.99
+       ],
+       [
+        "Under",
+        6.5,
+        1.82
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T20:40:00Z"
    }
   ],
-  "ts": "2026-12-05T06:30:40.165753+00:00"
+  "ts": "2026-12-05T10:30:38.877763+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
@@ -3959,13 +4118,13 @@
     "books": {
      "betfair_ex_au": {
       "Chelsea": 3.55,
-      "Draw": 4.0,
-      "Liverpool": 2.12
+      "Draw": 3.9,
+      "Liverpool": 2.14
      },
      "pinnacle": {
-      "Chelsea": 3.5,
-      "Draw": 3.84,
-      "Liverpool": 2.09
+      "Chelsea": 3.48,
+      "Draw": 3.79,
+      "Liverpool": 2.11
      },
      "playup": {
       "Chelsea": 3.3,
@@ -3974,8 +4133,8 @@
      },
      "sportsbet": {
       "Chelsea": 3.4,
-      "Draw": 3.8,
-      "Liverpool": 2.03
+      "Draw": 3.7,
+      "Liverpool": 2.05
      }
     },
     "home": "Chelsea",
@@ -3984,13 +4143,13 @@
       "totals": [
        [
         "Over",
-        3.25,
-        2.08
+        3.0,
+        1.91
        ],
        [
         "Under",
-        3.25,
-        1.84
+        3.0,
+        2.0
        ]
       ]
      },
@@ -3999,12 +4158,12 @@
        [
         "Over",
         3.5,
-        2.2
+        2.35
        ],
        [
         "Under",
         3.5,
-        1.65
+        1.58
        ]
       ]
      }
@@ -4015,18 +4174,18 @@
     "away": "Crystal Palace",
     "books": {
      "betfair_ex_au": {
-      "Aston Villa": 1.73,
+      "Aston Villa": 1.72,
       "Crystal Palace": 5.3,
-      "Draw": 4.2
+      "Draw": 4.3
      },
      "pinnacle": {
-      "Aston Villa": 1.7,
-      "Crystal Palace": 5.07,
-      "Draw": 4.09
+      "Aston Villa": 1.68,
+      "Crystal Palace": 5.19,
+      "Draw": 4.1
      },
      "playup": {
-      "Aston Villa": 1.65,
-      "Crystal Palace": 4.75,
+      "Aston Villa": 1.63,
+      "Crystal Palace": 4.85,
       "Draw": 4.0
      },
      "sportsbet": {
@@ -4061,7 +4220,7 @@
        [
         "Under",
         2.5,
-        2.28
+        2.3
        ]
       ]
      }
@@ -4072,14 +4231,14 @@
     "away": "Hull City",
     "books": {
      "betfair_ex_au": {
-      "Bournemouth": 1.39,
+      "Bournemouth": 1.4,
       "Draw": 5.4,
-      "Hull City": 9.8
+      "Hull City": 9.6
      },
      "pinnacle": {
       "Bournemouth": 1.38,
-      "Draw": 5.1,
-      "Hull City": 8.93
+      "Draw": 5.08,
+      "Hull City": 8.86
      },
      "playup": {
       "Bournemouth": 1.36,
@@ -4099,7 +4258,7 @@
        [
         "Over",
         2.75,
-        1.9
+        1.91
        ],
        [
         "Under",
@@ -4129,19 +4288,19 @@
     "away": "Coventry City",
     "books": {
      "betfair_ex_au": {
-      "Coventry City": 5.8,
-      "Draw": 4.7,
-      "Manchester United": 1.6
+      "Coventry City": 5.7,
+      "Draw": 4.8,
+      "Manchester United": 1.61
      },
      "pinnacle": {
-      "Coventry City": 5.51,
-      "Draw": 4.63,
-      "Manchester United": 1.58
+      "Coventry City": 5.26,
+      "Draw": 4.56,
+      "Manchester United": 1.61
      },
      "playup": {
-      "Coventry City": 5.0,
-      "Draw": 4.5,
-      "Manchester United": 1.55
+      "Coventry City": 4.85,
+      "Draw": 4.35,
+      "Manchester United": 1.58
      },
      "sportsbet": {
       "Coventry City": 5.4,
@@ -4156,12 +4315,12 @@
        [
         "Over",
         3.25,
-        1.98
+        1.99
        ],
        [
         "Under",
         3.25,
-        1.93
+        1.92
        ]
       ]
      },
@@ -4170,12 +4329,12 @@
        [
         "Over",
         3.5,
-        2.12
+        2.15
        ],
        [
         "Under",
         3.5,
-        1.7
+        1.68
        ]
       ]
      }
@@ -4188,7 +4347,7 @@
      "betfair_ex_au": {
       "Draw": 5.0,
       "Ipswich Town": 8.0,
-      "Leeds United": 1.46
+      "Leeds United": 1.47
      },
      "pinnacle": {
       "Draw": 4.85,
@@ -4250,7 +4409,7 @@
      "pinnacle": {
       "Brighton and Hove Albion": 2.34,
       "Draw": 3.35,
-      "Nottingham Forest": 3.35
+      "Nottingham Forest": 3.34
      },
      "playup": {
       "Brighton and Hove Albion": 2.25,
@@ -4258,9 +4417,9 @@
       "Nottingham Forest": 3.15
      },
      "sportsbet": {
-      "Brighton and Hove Albion": 2.3,
+      "Brighton and Hove Albion": 2.25,
       "Draw": 3.35,
-      "Nottingham Forest": 3.15
+      "Nottingham Forest": 3.2
      }
     },
     "home": "Nottingham Forest",
@@ -4284,12 +4443,12 @@
        [
         "Over",
         2.5,
-        1.93
+        1.98
        ],
        [
         "Under",
         2.5,
-        1.85
+        1.8
        ]
       ]
      }
@@ -4300,24 +4459,24 @@
     "away": "Manchester City",
     "books": {
      "betfair_ex_au": {
-      "Brentford": 3.5,
+      "Brentford": 3.6,
       "Draw": 4.0,
-      "Manchester City": 2.12
+      "Manchester City": 2.1
      },
      "pinnacle": {
-      "Brentford": 3.49,
-      "Draw": 3.86,
-      "Manchester City": 2.08
+      "Brentford": 3.46,
+      "Draw": 3.95,
+      "Manchester City": 2.07
      },
      "playup": {
-      "Brentford": 3.2,
+      "Brentford": 3.3,
       "Draw": 3.75,
-      "Manchester City": 2.05
+      "Manchester City": 2.0
      },
      "sportsbet": {
-      "Brentford": 3.3,
+      "Brentford": 3.45,
       "Draw": 3.8,
-      "Manchester City": 2.03
+      "Manchester City": 2.02
      }
     },
     "home": "Brentford",
@@ -4326,13 +4485,13 @@
       "totals": [
        [
         "Over",
-        3.0,
-        1.88
+        3.25,
+        2.02
        ],
        [
         "Under",
-        3.0,
-        2.03
+        3.25,
+        1.89
        ]
       ]
      },
@@ -4341,12 +4500,12 @@
        [
         "Over",
         3.5,
-        2.3
+        2.2
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.65
        ]
       ]
      }
@@ -4354,7 +4513,7 @@
     "start": "2026-12-05T20:00:00Z"
    }
   ],
-  "ts": "2026-12-05T09:30:41.512970+00:00"
+  "ts": "2026-12-05T10:30:38.877763+00:00"
  },
  "soccer_france_ligue_one": {
   "events": [
@@ -4657,19 +4816,19 @@
       "Draw": 4.2
      },
      "pinnacle": {
-      "1. FC K\u00f6ln": 3.56,
-      "Augsburg": 1.98,
-      "Draw": 4.08
+      "1. FC K\u00f6ln": 3.57,
+      "Augsburg": 2.0,
+      "Draw": 4.07
      },
      "playup": {
-      "1. FC K\u00f6ln": 3.3,
+      "1. FC K\u00f6ln": 3.35,
       "Augsburg": 1.93,
-      "Draw": 3.85
+      "Draw": 3.75
      },
      "sportsbet": {
-      "1. FC K\u00f6ln": 3.4,
-      "Augsburg": 1.97,
-      "Draw": 3.9
+      "1. FC K\u00f6ln": 3.45,
+      "Augsburg": 1.96,
+      "Draw": 4.0
      }
     },
     "home": "Augsburg",
@@ -4679,7 +4838,7 @@
        [
         "Over",
         3.25,
-        1.86
+        1.87
        ],
        [
         "Under",
@@ -4693,12 +4852,12 @@
        [
         "Over",
         3.5,
-        2.02
+        2.05
        ],
        [
         "Under",
         3.5,
-        1.75
+        1.72
        ]
       ]
      }
@@ -4709,23 +4868,23 @@
     "away": "Borussia Monchengladbach",
     "books": {
      "betfair_ex_au": {
-      "Bayer Leverkusen": 1.34,
+      "Bayer Leverkusen": 1.35,
       "Borussia Monchengladbach": 9.4,
-      "Draw": 6.4
+      "Draw": 6.2
      },
      "pinnacle": {
-      "Bayer Leverkusen": 1.31,
-      "Borussia Monchengladbach": 8.45,
-      "Draw": 6.25
+      "Bayer Leverkusen": 1.34,
+      "Borussia Monchengladbach": 8.14,
+      "Draw": 6.03
      },
      "playup": {
-      "Bayer Leverkusen": 1.28,
-      "Borussia Monchengladbach": 8.0,
-      "Draw": 5.75
+      "Bayer Leverkusen": 1.3,
+      "Borussia Monchengladbach": 7.5,
+      "Draw": 5.5
      },
      "sportsbet": {
-      "Bayer Leverkusen": 1.29,
-      "Borussia Monchengladbach": 8.5,
+      "Bayer Leverkusen": 1.31,
+      "Borussia Monchengladbach": 8.25,
       "Draw": 6.0
      }
     },
@@ -4736,12 +4895,12 @@
        [
         "Over",
         3.75,
-        1.91
+        1.93
        ],
        [
         "Under",
         3.75,
-        1.96
+        1.95
        ]
       ]
      },
@@ -4750,12 +4909,12 @@
        [
         "Over",
         3.5,
-        1.7
+        1.72
        ],
        [
         "Under",
         3.5,
-        2.1
+        2.08
        ]
       ]
      }
@@ -4766,23 +4925,23 @@
     "away": "FSV Mainz 05",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.0,
-      "FSV Mainz 05": 5.4,
-      "RB Leipzig": 1.61
+      "Draw": 4.9,
+      "FSV Mainz 05": 5.7,
+      "RB Leipzig": 1.6
      },
      "pinnacle": {
-      "Draw": 4.84,
-      "FSV Mainz 05": 5.3,
+      "Draw": 4.81,
+      "FSV Mainz 05": 5.55,
       "RB Leipzig": 1.56
      },
      "playup": {
-      "Draw": 4.5,
+      "Draw": 4.6,
       "FSV Mainz 05": 5.0,
-      "RB Leipzig": 1.52
+      "RB Leipzig": 1.5
      },
      "sportsbet": {
-      "Draw": 4.75,
-      "FSV Mainz 05": 5.0,
+      "Draw": 4.6,
+      "FSV Mainz 05": 5.3,
       "RB Leipzig": 1.55
      }
     },
@@ -4793,12 +4952,12 @@
        [
         "Over",
         3.5,
-        1.89
+        2.04
        ],
        [
         "Under",
         3.5,
-        2.0
+        1.87
        ]
       ]
      },
@@ -4807,12 +4966,12 @@
        [
         "Over",
         3.5,
-        1.83
+        1.95
        ],
        [
         "Under",
         3.5,
-        1.93
+        1.8
        ]
       ]
      }
@@ -4823,24 +4982,24 @@
     "away": "Hamburger SV",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.55,
-      "Hamburger SV": 3.05,
-      "Union Berlin": 2.5
+      "Draw": 3.5,
+      "Hamburger SV": 3.0,
+      "Union Berlin": 2.56
      },
      "pinnacle": {
-      "Draw": 3.47,
-      "Hamburger SV": 3.06,
-      "Union Berlin": 2.41
+      "Draw": 3.5,
+      "Hamburger SV": 2.91,
+      "Union Berlin": 2.53
      },
      "playup": {
       "Draw": 3.3,
-      "Hamburger SV": 2.85,
-      "Union Berlin": 2.35
+      "Hamburger SV": 2.75,
+      "Union Berlin": 2.4
      },
      "sportsbet": {
-      "Draw": 3.4,
-      "Hamburger SV": 2.85,
-      "Union Berlin": 2.4
+      "Draw": 3.35,
+      "Hamburger SV": 2.9,
+      "Union Berlin": 2.45
      }
     },
     "home": "Union Berlin",
@@ -4850,12 +5009,12 @@
        [
         "Over",
         2.75,
-        2.13
+        2.11
        ],
        [
         "Under",
         2.75,
-        1.79
+        1.82
        ]
       ]
      },
@@ -4880,24 +5039,24 @@
     "away": "TSG Hoffenheim",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.2,
-      "SC Freiburg": 1.89,
-      "TSG Hoffenheim": 4.1
+      "Draw": 4.1,
+      "SC Freiburg": 1.88,
+      "TSG Hoffenheim": 4.3
      },
      "pinnacle": {
-      "Draw": 4.11,
-      "SC Freiburg": 1.83,
-      "TSG Hoffenheim": 4.08
+      "Draw": 4.06,
+      "SC Freiburg": 1.84,
+      "TSG Hoffenheim": 4.23
      },
      "playup": {
       "Draw": 3.85,
-      "SC Freiburg": 1.8,
-      "TSG Hoffenheim": 3.75
+      "SC Freiburg": 1.77,
+      "TSG Hoffenheim": 3.85
      },
      "sportsbet": {
-      "Draw": 4.0,
-      "SC Freiburg": 1.85,
-      "TSG Hoffenheim": 3.9
+      "Draw": 3.9,
+      "SC Freiburg": 1.8,
+      "TSG Hoffenheim": 4.1
      }
     },
     "home": "SC Freiburg",
@@ -4907,12 +5066,12 @@
        [
         "Over",
         3.25,
-        2.1
+        2.14
        ],
        [
         "Under",
         3.25,
-        1.81
+        1.79
        ]
       ]
      },
@@ -4921,12 +5080,12 @@
        [
         "Over",
         3.5,
-        2.28
+        2.3
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.58
        ]
       ]
      }
@@ -4937,24 +5096,24 @@
     "away": "Werder Bremen",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.1,
-      "Eintracht Frankfurt": 2.06,
-      "Werder Bremen": 3.55
+      "Draw": 4.2,
+      "Eintracht Frankfurt": 2.12,
+      "Werder Bremen": 3.4
      },
      "pinnacle": {
-      "Draw": 3.99,
-      "Eintracht Frankfurt": 2.05,
-      "Werder Bremen": 3.4
+      "Draw": 4.1,
+      "Eintracht Frankfurt": 2.08,
+      "Werder Bremen": 3.31
      },
      "playup": {
       "Draw": 3.75,
-      "Eintracht Frankfurt": 2.02,
-      "Werder Bremen": 3.1
+      "Eintracht Frankfurt": 1.98,
+      "Werder Bremen": 3.2
      },
      "sportsbet": {
-      "Draw": 3.9,
-      "Eintracht Frankfurt": 2.0,
-      "Werder Bremen": 3.4
+      "Draw": 4.0,
+      "Eintracht Frankfurt": 2.03,
+      "Werder Bremen": 3.25
      }
     },
     "home": "Eintracht Frankfurt",
@@ -4964,12 +5123,12 @@
        [
         "Over",
         3.25,
-        1.93
+        1.88
        ],
        [
         "Under",
         3.25,
-        1.95
+        2.03
        ]
       ]
      },
@@ -4978,12 +5137,12 @@
        [
         "Over",
         3.5,
-        2.05
+        2.1
        ],
        [
         "Under",
         3.5,
-        1.72
+        1.7
        ]
       ]
      }
@@ -4991,7 +5150,7 @@
     "start": "2026-12-05T17:30:00Z"
    }
   ],
-  "ts": "2026-12-05T06:30:40.165753+00:00"
+  "ts": "2026-12-05T10:30:38.877763+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
