@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-03T08:30:44.475781+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.544,
-   "ev_pct": -1.81,
-   "threshold_pct": 1.73,
-   "price": 1.73,
-   "outcome": "Brisbane Bullets",
-   "book": "SportsBet",
-   "matchup": "Perth Wildcats @ Brisbane Bullets",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-03T09:00:52.376557+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.655,
-   "ev_pct": -0.43,
-   "threshold_pct": 2.22,
-   "price": 2.22,
-   "outcome": "Perth Wildcats",
-   "book": "SportsBet",
-   "matchup": "Perth Wildcats @ Brisbane Bullets",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T09:30:41.811346+00:00",
   "markets": 7,
   "markets_sharp": 7,
@@ -1383,6 +1345,25 @@
    "book": "SportsBet",
    "matchup": "Billy Stanbury @ William Crolla",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T09:00:53.593119+00:00",
+  "markets": 155,
+  "markets_sharp": 71,
+  "outcomes": 513,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -0.384,
+   "ev_pct": 12.97,
+   "threshold_pct": 13.36,
+   "price": 17.5,
+   "outcome": "Celta Vigo",
+   "book": "Betfair",
+   "matchup": "Celta Vigo @ Barcelona",
+   "sport_key": "soccer_spain_la_liga",
    "anchor": "pinnacle"
   }
  }
