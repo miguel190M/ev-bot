@@ -34,19 +34,19 @@
     "away": "San Antonio Spurs",
     "books": {
      "betfair_ex_au": {
-      "Dallas Mavericks": 3.85,
+      "Dallas Mavericks": 3.9,
       "San Antonio Spurs": 1.34
      },
      "pinnacle": {
-      "Dallas Mavericks": 3.75,
-      "San Antonio Spurs": 1.32
+      "Dallas Mavericks": 3.83,
+      "San Antonio Spurs": 1.31
      },
      "playup": {
       "Dallas Mavericks": 3.7,
       "San Antonio Spurs": 1.28
      },
      "sportsbet": {
-      "Dallas Mavericks": 3.75,
+      "Dallas Mavericks": 3.8,
       "San Antonio Spurs": 1.29
      }
     },
@@ -56,25 +56,25 @@
       "spreads": [
        [
         "Dallas Mavericks",
-        8.5,
-        2.01
+        9.0,
+        1.96
        ],
        [
         "San Antonio Spurs",
-        -8.5,
-        1.9
+        -9.0,
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
         225.0,
-        1.93
+        1.94
        ],
        [
         "Under",
         225.0,
-        1.95
+        1.94
        ]
       ]
      },
@@ -100,7 +100,7 @@
        [
         "Under",
         224.5,
-        1.88
+        1.92
        ]
       ]
      },
@@ -109,12 +109,12 @@
        [
         "Dallas Mavericks",
         8.5,
-        1.92
+        1.95
        ],
        [
         "San Antonio Spurs",
         -8.5,
-        1.88
+        1.85
        ]
       ],
       "totals": [
@@ -134,7 +134,7 @@
     "start": "2026-12-05T02:40:00Z"
    }
   ],
-  "ts": "2026-12-05T01:00:48.867337+00:00"
+  "ts": "2026-12-05T01:30:44.871836+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -191,51 +191,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Florida A&M Rattlers",
-    "books": {
-     "pinnacle": {
-      "Florida A&M Rattlers": 3.92,
-      "Norfolk St Spartans": 1.28
-     },
-     "sportsbet": {
-      "Florida A&M Rattlers": 4.0,
-      "Norfolk St Spartans": 1.22
-     }
-    },
-    "home": "Norfolk St Spartans",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        138.5,
-        1.87
-       ],
-       [
-        "Under",
-        138.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        137.5,
-        1.8
-       ],
-       [
-        "Under",
-        137.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T01:30:00Z"
-   },
    {
     "away": "Hawai'i Rainbow Warriors",
     "books": {
@@ -385,7 +340,7 @@
     "away": "Alexis Rocha",
     "books": {
      "betfair_ex_au": {
-      "Alexis Rocha": 1.52,
+      "Alexis Rocha": 1.53,
       "Conah Walker": 3.1,
       "Draw": 15.5
      },
@@ -449,9 +404,9 @@
     "away": "Toshiki Shimomachi",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.02,
+      "Draw": 1.03,
       "Luis Nunez": 1.14,
-      "Toshiki Shimomachi": 1.01
+      "Toshiki Shimomachi": 1.02
      },
      "pinnacle": {
       "Luis Nunez": 1.29,
@@ -466,83 +421,43 @@
     "home": "Luis Nunez",
     "lines": {},
     "start": "2026-12-06T00:00:00Z"
+   },
+   {
+    "away": "Cruse Stewart",
+    "books": {
+     "sportsbet": {
+      "Cruse Stewart": 18.0,
+      "Draw": 46.0,
+      "Marco Romero": 1.03
+     }
+    },
+    "home": "Marco Romero",
+    "lines": {},
+    "start": "2026-12-06T01:05:00Z"
    }
   ],
-  "ts": "2026-12-05T00:30:43.279509+00:00"
+  "ts": "2026-12-05T01:30:44.871836+00:00"
  },
  "icehockey_nhl": {
   "events": [
    {
-    "away": "Chicago Blackhawks",
-    "books": {
-     "betfair_ex_au": {
-      "Chicago Blackhawks": 3.55,
-      "St Louis Blues": 1.38
-     },
-     "pinnacle": {
-      "Chicago Blackhawks": 3.47,
-      "St Louis Blues": 1.35
-     },
-     "playup": {
-      "Chicago Blackhawks": 3.2,
-      "St Louis Blues": 1.36
-     },
-     "sportsbet": {
-      "Chicago Blackhawks": 3.3,
-      "St Louis Blues": 1.34
-     }
-    },
-    "home": "St Louis Blues",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.94
-       ],
-       [
-        "Under",
-        6.0,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.08
-       ],
-       [
-        "Under",
-        6.5,
-        1.75
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T01:10:00Z"
-   },
-   {
     "away": "Buffalo Sabres",
     "books": {
      "betfair_ex_au": {
-      "Buffalo Sabres": 1.57,
-      "Vancouver Canucks": 2.68
+      "Buffalo Sabres": 1.59,
+      "Vancouver Canucks": 2.64
      },
      "pinnacle": {
-      "Buffalo Sabres": 1.55,
-      "Vancouver Canucks": 2.64
+      "Buffalo Sabres": 1.54,
+      "Vancouver Canucks": 2.66
      },
      "playup": {
       "Buffalo Sabres": 1.52,
       "Vancouver Canucks": 2.55
      },
      "sportsbet": {
-      "Buffalo Sabres": 1.51,
-      "Vancouver Canucks": 2.58
+      "Buffalo Sabres": 1.52,
+      "Vancouver Canucks": 2.55
      }
     },
     "home": "Vancouver Canucks",
@@ -552,12 +467,12 @@
        [
         "Over",
         6.5,
-        1.82
+        1.84
        ],
        [
         "Under",
         6.5,
-        2.08
+        2.06
        ]
       ]
      },
@@ -566,12 +481,12 @@
        [
         "Over",
         6.5,
-        1.82
+        1.83
        ],
        [
         "Under",
         6.5,
-        1.99
+        1.98
        ]
       ]
      }
@@ -586,16 +501,16 @@
       "Seattle Kraken": 2.9
      },
      "pinnacle": {
-      "Anaheim Ducks": 1.52,
-      "Seattle Kraken": 2.72
+      "Anaheim Ducks": 1.51,
+      "Seattle Kraken": 2.75
      },
      "playup": {
-      "Anaheim Ducks": 1.5,
-      "Seattle Kraken": 2.6
+      "Anaheim Ducks": 1.48,
+      "Seattle Kraken": 2.65
      },
      "sportsbet": {
-      "Anaheim Ducks": 1.49,
-      "Seattle Kraken": 2.63
+      "Anaheim Ducks": 1.47,
+      "Seattle Kraken": 2.68
      }
     },
     "home": "Anaheim Ducks",
@@ -605,7 +520,7 @@
        [
         "Over",
         6.5,
-        1.82
+        1.81
        ],
        [
         "Under",
@@ -619,12 +534,12 @@
        [
         "Over",
         6.5,
-        1.78
+        1.77
        ],
        [
         "Under",
         6.5,
-        2.05
+        2.07
        ]
       ]
      }
@@ -632,7 +547,7 @@
     "start": "2026-12-05T03:10:00Z"
    }
   ],
-  "ts": "2026-12-05T00:30:43.279509+00:00"
+  "ts": "2026-12-05T01:30:44.871836+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
