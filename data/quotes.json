@@ -2,54 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "San Diego State Aztecs",
-    "books": {
-     "betfair_ex_au": {
-      "Boise State Broncos": 1.15,
-      "San Diego State Aztecs": 7.4
-     },
-     "pinnacle": {
-      "Boise State Broncos": 1.14,
-      "San Diego State Aztecs": 6.47
-     },
-     "playup": {
-      "Boise State Broncos": 1.11,
-      "San Diego State Aztecs": 6.5
-     },
-     "sportsbet": {
-      "Boise State Broncos": 1.11,
-      "San Diego State Aztecs": 6.0
-     }
-    },
-    "home": "Boise State Broncos",
-    "lines": {},
-    "start": "2026-12-05T01:00:00Z"
-   },
-   {
-    "away": "Texas Tech Red Raiders",
-    "books": {
-     "betfair_ex_au": {
-      "Texas Tech Red Raiders": 2.04,
-      "Utah Utes": 1.95
-     },
-     "pinnacle": {
-      "Texas Tech Red Raiders": 1.98,
-      "Utah Utes": 1.93
-     },
-     "playup": {
-      "Texas Tech Red Raiders": 1.95,
-      "Utah Utes": 1.86
-     },
-     "sportsbet": {
-      "Texas Tech Red Raiders": 1.93,
-      "Utah Utes": 1.81
-     }
-    },
-    "home": "Utah Utes",
-    "lines": {},
-    "start": "2026-12-05T01:00:00Z"
-   },
-   {
     "away": "North Dakota State Bison",
     "books": {
      "betfair_ex_au": {
@@ -82,7 +34,7 @@
     "away": "San Antonio Spurs",
     "books": {
      "betfair_ex_au": {
-      "Dallas Mavericks": 3.9,
+      "Dallas Mavericks": 3.85,
       "San Antonio Spurs": 1.34
      },
      "pinnacle": {
@@ -105,7 +57,7 @@
        [
         "Dallas Mavericks",
         8.5,
-        2.0
+        2.01
        ],
        [
         "San Antonio Spurs",
@@ -117,12 +69,12 @@
        [
         "Over",
         225.0,
-        1.95
+        1.93
        ],
        [
         "Under",
         225.0,
-        1.93
+        1.95
        ]
       ]
      },
@@ -131,7 +83,7 @@
        [
         "Dallas Mavericks",
         8.5,
-        1.88
+        1.93
        ],
        [
         "San Antonio Spurs",
@@ -182,7 +134,7 @@
     "start": "2026-12-05T02:40:00Z"
    }
   ],
-  "ts": "2026-12-05T00:30:43.279509+00:00"
+  "ts": "2026-12-05T01:00:48.867337+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -240,105 +192,15 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Bradley Braves",
-    "books": {
-     "pinnacle": {
-      "Bradley Braves": 4.22,
-      "North Texas Mean Green": 1.25
-     },
-     "sportsbet": {
-      "Bradley Braves": 3.75,
-      "North Texas Mean Green": 1.25
-     }
-    },
-    "home": "North Texas Mean Green",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        132.0,
-        1.94
-       ],
-       [
-        "Under",
-        132.0,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        131.5,
-        1.8
-       ],
-       [
-        "Under",
-        131.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T01:00:00Z"
-   },
-   {
-    "away": "Sam Houston St Bearkats",
-    "books": {
-     "pinnacle": {
-      "Rice Owls": 1.96,
-      "Sam Houston St Bearkats": 1.89
-     },
-     "sportsbet": {
-      "Rice Owls": 1.95,
-      "Sam Houston St Bearkats": 1.79
-     }
-    },
-    "home": "Rice Owls",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        156.5,
-        1.86
-       ],
-       [
-        "Under",
-        156.5,
-        1.96
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        156.5,
-        1.83
-       ],
-       [
-        "Under",
-        156.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-05T01:00:00Z"
-   },
-   {
     "away": "Florida A&M Rattlers",
     "books": {
      "pinnacle": {
-      "Florida A&M Rattlers": 3.76,
-      "Norfolk St Spartans": 1.29
+      "Florida A&M Rattlers": 3.92,
+      "Norfolk St Spartans": 1.28
      },
      "sportsbet": {
-      "Florida A&M Rattlers": 3.45,
-      "Norfolk St Spartans": 1.28
+      "Florida A&M Rattlers": 4.0,
+      "Norfolk St Spartans": 1.22
      }
     },
     "home": "Norfolk St Spartans",
@@ -347,13 +209,13 @@
       "totals": [
        [
         "Over",
-        137.5,
-        1.85
+        138.5,
+        1.87
        ],
        [
         "Under",
-        137.5,
-        1.97
+        138.5,
+        1.94
        ]
       ]
      },
@@ -378,8 +240,8 @@
     "away": "Hawai'i Rainbow Warriors",
     "books": {
      "pinnacle": {
-      "Hawai'i Rainbow Warriors": 2.26,
-      "Loyola Marymount Lions": 1.68
+      "Hawai'i Rainbow Warriors": 2.29,
+      "Loyola Marymount Lions": 1.66
      },
      "sportsbet": {
       "Hawai'i Rainbow Warriors": 2.26,
@@ -393,12 +255,12 @@
        [
         "Over",
         145.0,
-        1.88
+        1.86
        ],
        [
         "Under",
         145.0,
-        1.94
+        1.95
        ]
       ]
      },
@@ -420,7 +282,7 @@
     "start": "2026-12-05T03:00:00Z"
    }
   ],
-  "ts": "2026-12-05T00:00:49.550271+00:00"
+  "ts": "2026-12-05T01:00:48.867337+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -826,7 +688,7 @@
     "away": "Bruno Silva",
     "books": {
      "betfair_ex_au": {
-      "Bruno Silva": 2.22,
+      "Bruno Silva": 2.24,
       "Jafel Filho": 1.8
      },
      "pinnacle": {
@@ -874,7 +736,7 @@
     "away": "Abdul Hussein",
     "books": {
      "betfair_ex_au": {
-      "Abdul Hussein": 1.53,
+      "Abdul Hussein": 1.54,
       "Enrique Hecher Sosa": 2.78
      },
      "pinnacle": {
@@ -890,7 +752,7 @@
     "away": "Uran Satybaldiev",
     "books": {
      "betfair_ex_au": {
-      "Ivan Gnizditskiy": 2.36,
+      "Ivan Gnizditskiy": 2.38,
       "Uran Satybaldiev": 1.71
      },
      "pinnacle": {
@@ -898,8 +760,8 @@
       "Uran Satybaldiev": 1.67
      },
      "sportsbet": {
-      "Ivan Gnizditskiy": 2.21,
-      "Uran Satybaldiev": 1.67
+      "Ivan Gnizditskiy": 2.25,
+      "Uran Satybaldiev": 1.65
      }
     },
     "home": "Ivan Gnizditskiy",
@@ -970,7 +832,7 @@
     "away": "Luke Riley",
     "books": {
      "betfair_ex_au": {
-      "Gabriel Santos": 2.1,
+      "Gabriel Santos": 2.08,
       "Luke Riley": 1.86
      },
      "pinnacle": {
@@ -995,7 +857,7 @@
      },
      "pinnacle": {
       "Ian Garry": 1.66,
-      "Yaroslav Amosov": 2.31
+      "Yaroslav Amosov": 2.32
      },
      "sportsbet": {
       "Ian Garry": 1.58,
@@ -1010,7 +872,7 @@
     "away": "Israel Adesanya",
     "books": {
      "betfair_ex_au": {
-      "Israel Adesanya": 1.6,
+      "Israel Adesanya": 1.61,
       "Roman Kopylov": 2.6
      },
      "pinnacle": {
@@ -1023,7 +885,7 @@
     "start": "2026-12-05T20:45:00Z"
    }
   ],
-  "ts": "2026-12-05T00:00:49.550271+00:00"
+  "ts": "2026-12-05T01:00:48.867337+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -1031,24 +893,24 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.9,
+      "Draw": 5.1,
       "Perth Glory": 5.7,
       "Western Sydney Wanderers": 1.56
      },
      "pinnacle": {
-      "Draw": 4.95,
-      "Perth Glory": 5.58,
-      "Western Sydney Wanderers": 1.53
+      "Draw": 5.02,
+      "Perth Glory": 5.57,
+      "Western Sydney Wanderers": 1.52
      },
      "playup": {
       "Draw": 4.6,
-      "Perth Glory": 5.25,
-      "Western Sydney Wanderers": 1.52
+      "Perth Glory": 5.5,
+      "Western Sydney Wanderers": 1.5
      },
      "sportsbet": {
-      "Draw": 4.8,
-      "Perth Glory": 5.3,
-      "Western Sydney Wanderers": 1.53
+      "Draw": 4.9,
+      "Perth Glory": 5.4,
+      "Western Sydney Wanderers": 1.51
      }
     },
     "home": "Western Sydney Wanderers",
@@ -1058,12 +920,12 @@
        [
         "Over",
         3.25,
-        1.92
+        1.85
        ],
        [
         "Under",
         3.25,
-        1.97
+        2.04
        ]
       ]
      },
@@ -1072,12 +934,12 @@
        [
         "Over",
         3.5,
-        2.08
+        2.05
        ],
        [
         "Under",
         3.5,
-        1.72
+        1.75
        ]
       ]
      }
@@ -1085,7 +947,7 @@
     "start": "2026-12-05T08:40:00Z"
    }
   ],
-  "ts": "2026-12-04T21:00:56.268479+00:00"
+  "ts": "2026-12-05T01:00:48.867337+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1381,5 +1243,67 @@
    }
   ],
   "ts": "2026-12-05T00:30:43.279509+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Deportivo La Coru\u00f1a",
+    "books": {
+     "betfair_ex_au": {
+      "Deportivo La Coru\u00f1a": 2.96,
+      "Draw": 3.9,
+      "Real Racing Club de Santander": 2.44
+     },
+     "pinnacle": {
+      "Deportivo La Coru\u00f1a": 2.88,
+      "Draw": 3.76,
+      "Real Racing Club de Santander": 2.4
+     },
+     "playup": {
+      "Deportivo La Coru\u00f1a": 2.75,
+      "Draw": 3.55,
+      "Real Racing Club de Santander": 2.3
+     },
+     "sportsbet": {
+      "Deportivo La Coru\u00f1a": 2.8,
+      "Draw": 3.75,
+      "Real Racing Club de Santander": 2.35
+     }
+    },
+    "home": "Real Racing Club de Santander",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.11
+       ],
+       [
+        "Under",
+        3.25,
+        1.8
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.28
+       ],
+       [
+        "Under",
+        3.5,
+        1.6
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-05T13:00:00Z"
+   }
+  ],
+  "ts": "2026-12-05T01:00:48.867337+00:00"
  }
 }

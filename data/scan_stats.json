@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-03T00:30:46.543761+00:00",
-  "markets": 27,
-  "markets_sharp": 18,
-  "outcomes": 176,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.959,
-   "ev_pct": 1.04,
-   "threshold_pct": 2.0,
-   "price": 2.0,
-   "outcome": "Dallas Mavericks",
-   "book": "TAB",
-   "matchup": "Orlando Magic @ Dallas Mavericks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T01:00:50.142456+00:00",
   "markets": 55,
   "markets_sharp": 36,
@@ -1364,6 +1345,25 @@
    "book": "SportsBet",
    "matchup": "Billy Stanbury @ William Crolla",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T01:00:48.868383+00:00",
+  "markets": 25,
+  "markets_sharp": 21,
+  "outcomes": 111,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.553,
+   "ev_pct": 0.25,
+   "threshold_pct": 1.8,
+   "price": 1.8,
+   "outcome": "Jafel Filho",
+   "book": "Betfair",
+   "matchup": "Bruno Silva @ Jafel Filho",
+   "sport_key": "mma_mixed_martial_arts",
    "anchor": "pinnacle"
   }
  }
