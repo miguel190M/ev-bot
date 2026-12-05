@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-03T21:30:53.263673+00:00",
-  "markets": 24,
-  "markets_sharp": 18,
-  "outcomes": 120,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.915,
-   "ev_pct": -0.25,
-   "threshold_pct": 1.66,
-   "price": 1.66,
-   "outcome": "New York Rangers",
-   "book": "Betfair",
-   "matchup": "San Jose Sharks @ New York Rangers",
-   "sport_key": "icehockey_nhl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T22:01:06.267416+00:00",
   "markets": 66,
   "markets_sharp": 48,
@@ -1411,6 +1392,25 @@
   "markets_sharp": 11,
   "outcomes": 72,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 11.917,
+   "ev_pct": 15.45,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T22:00:47.083198+00:00",
+  "markets": 106,
+  "markets_sharp": 66,
+  "outcomes": 456,
+  "capped": 3,
   "flagged": 0,
   "best": {
    "gap": 11.917,
