@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-12-03T02:30:50.491195+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 20,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -4.276,
-   "ev_pct": -2.62,
-   "threshold_pct": 1.66,
-   "price": 1.66,
-   "outcome": "Minnesota Timberwolves",
-   "book": "Betfair",
-   "matchup": "Minnesota Timberwolves @ Los Angeles Clippers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-03T02:44:49.848180+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 20,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -4.398,
-   "ev_pct": -2.78,
-   "threshold_pct": 1.62,
-   "price": 1.62,
-   "outcome": "Minnesota Timberwolves",
-   "book": "TAB",
-   "matchup": "Minnesota Timberwolves @ Los Angeles Clippers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-03T03:00:51.191289+00:00",
-  "markets": 6,
-  "markets_sharp": 3,
-  "outcomes": 33,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.288,
-   "ev_pct": 1.21,
-   "threshold_pct": 1.5,
-   "price": 1.12,
-   "outcome": "USC Trojans",
-   "book": "Betfair",
-   "matchup": "Washington Huskies @ USC Trojans",
-   "sport_key": "basketball_ncaab",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T03:30:42.111197+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1364,6 +1307,25 @@
    "book": "SportsBet",
    "matchup": "Billy Stanbury @ William Crolla",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T03:00:55.361534+00:00",
+  "markets": 16,
+  "markets_sharp": 15,
+  "outcomes": 64,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.008,
+   "ev_pct": 0.49,
+   "threshold_pct": 1.5,
+   "price": 1.37,
+   "outcome": "Akbar Abdullaev",
+   "book": "Betfair",
+   "matchup": "Mairon Santos @ Akbar Abdullaev",
+   "sport_key": "mma_mixed_martial_arts",
    "anchor": "pinnacle"
   }
  }
