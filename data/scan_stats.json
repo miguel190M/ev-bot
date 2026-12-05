@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-03T12:00:54.286213+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 17,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.826,
-   "ev_pct": -0.33,
-   "threshold_pct": 1.5,
-   "price": 1.11,
-   "outcome": "Max McIntyre",
-   "book": "SportsBet",
-   "matchup": "Francis Waitai @ Max McIntyre",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T12:30:44.661240+00:00",
   "markets": 11,
   "markets_sharp": 8,
@@ -1402,6 +1383,25 @@
    "book": "Betfair",
    "matchup": "Pavel Andrusca @ Mehemmedeli Osmanli",
    "sport_key": "mma_mixed_martial_arts",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T12:30:39.278570+00:00",
+  "markets": 74,
+  "markets_sharp": 52,
+  "outcomes": 409,
+  "capped": 4,
+  "flagged": 0,
+  "best": {
+   "gap": 3.057,
+   "ev_pct": 4.56,
+   "threshold_pct": 1.5,
+   "price": 1.21,
+   "outcome": "Nikita Tszyu",
+   "book": "SportsBet",
+   "matchup": "Roberto Valenzuela Jr @ Nikita Tszyu",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
