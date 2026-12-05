@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-03T05:30:38.856456+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 17,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.029,
-   "ev_pct": 0.77,
-   "threshold_pct": 1.8,
-   "price": 1.8,
-   "outcome": "Brisbane Bullets",
-   "book": "SportsBet",
-   "matchup": "Perth Wildcats @ Brisbane Bullets",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-03T06:00:50.484085+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1345,6 +1326,25 @@
    "book": "Betfair",
    "matchup": "Tasmania JackJumpers @ Adelaide 36ers",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-05T05:30:38.976674+00:00",
+  "markets": 18,
+  "markets_sharp": 10,
+  "outcomes": 79,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 9.035,
+   "ev_pct": 11.64,
+   "threshold_pct": 2.6,
+   "price": 2.6,
+   "outcome": "Billy Stanbury",
+   "book": "SportsBet",
+   "matchup": "Billy Stanbury @ William Crolla",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
