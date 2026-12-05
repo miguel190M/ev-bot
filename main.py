@@ -24,7 +24,7 @@ import json
 from pathlib import Path
 
 from src import (
-    config, odds_fetcher, ev_calculator, state, telegram_alerts,
+    closing_lines, config, odds_fetcher, ev_calculator, state, telegram_alerts,
     scheduling, bets, scores, telegram_commands, daily_digest, breakdown, clv, health, scan_stats, coverage, quotes, book_quality,
 )
 
@@ -140,6 +140,10 @@ def run_scan(candidates: dict, bet_ledger: dict, odds_cache: dict) -> int:
               f"pulled odds (region={regions_used}, markets={markets_used}, {len(events)} events returned, "
               f"{len(near_term)} within window, {used} credits used, {remaining} remaining)")
         coverage_input[sport_key] = near_term
+        try:
+            closing_lines.update(odds_cache["closing_lines"], events, sport_key)   # free: data already pulled
+        except Exception as e:
+            print(f"Could not record closing lines for {sport_key}: {e}")
         for event in near_term:
             for bm in event.get("bookmakers", []):
                 seen_bookmakers[bm["key"]] = bm.get("title", bm["key"])
@@ -472,6 +476,19 @@ def main():
     # the scan decides what to alert on, or the pick you just logged alerts again.
     process_commands(candidates, bet_ledger)
 
+    # Closing prices for bets logged late (after the last pre-kickoff scan): fill from
+    # the snapshots stored by earlier runs, so CLV isn't lost.
+    closing_store = closing_lines.load()
+    def _redo_clv(b):
+        b["clv_pct"] = bets.compute_clv_pct(b)
+        b["net_clv_pct"] = bets.compute_net_clv_pct(b)
+    try:
+        filled = closing_lines.fill_missing(bet_ledger, closing_store, _redo_clv)
+        if filled:
+            print(f"Filled closing price from stored snapshots for {len(filled)} bet(s): {', '.join(filled)}")
+    except Exception as e:
+        print(f"Closing-line fill failed: {e}")
+
     archived = bets.archive_before(bet_ledger, config.PINNACLE_ERA_START)
     if archived:
         telegram_commands.send_message(
@@ -491,7 +508,7 @@ def main():
                          f"-> LOST ${b['stake']:g}")
         telegram_commands.send_message("\n".join(lines))
 
-    odds_cache = {"events": {}, "remaining": None, "credits_used": 0}
+    odds_cache = {"events": {}, "remaining": None, "credits_used": 0, "closing_lines": closing_store}
     credits_used = run_scan(candidates, bet_ledger, odds_cache)
 
     # Surface silent odds-pull failures (e.g. out of credits) and low credits.
@@ -503,6 +520,12 @@ def main():
 
     # After commands, so a bet logged this run gets a snapshot straight away.
     clv.capture_closing(bet_ledger, odds_cache)
+    try:
+        closing_lines.prune(closing_store)
+        closing_lines.fill_missing(bet_ledger, closing_store, _redo_clv)
+        closing_lines.save(closing_store)
+    except Exception as e:
+        print(f"Closing-line save failed: {e}")
 
     now_iso = datetime.now(timezone.utc).isoformat()
     bets.prune_candidates(candidates, now_iso)
