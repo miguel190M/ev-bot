@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-04T01:01:17.000781+00:00",
-  "markets": 33,
-  "markets_sharp": 28,
-  "outcomes": 161,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 10.313,
-   "ev_pct": 12.81,
-   "threshold_pct": 2.5,
-   "price": 2.5,
-   "outcome": "Jesse Hart",
-   "book": "SportsBet",
-   "matchup": "Jesse Hart @ Zak Chelli",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T01:30:45.410927+00:00",
   "markets": 9,
   "markets_sharp": 7,
@@ -1429,6 +1410,25 @@
   "markets": 22,
   "markets_sharp": 12,
   "outcomes": 125,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 11.917,
+   "ev_pct": 15.45,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T01:30:41.488828+00:00",
+  "markets": 30,
+  "markets_sharp": 17,
+  "outcomes": 147,
   "capped": 1,
   "flagged": 0,
   "best": {
