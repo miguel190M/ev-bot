@@ -902,6 +902,64 @@
   ],
   "ts": "2026-12-06T08:00:45.461272+00:00"
  },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "San Jose Sharks",
+    "books": {
+     "betfair_ex_au": {
+      "Pittsburgh Penguins": 1.79,
+      "San Jose Sharks": 2.2
+     },
+     "pinnacle": {
+      "Pittsburgh Penguins": 1.78,
+      "San Jose Sharks": 2.16
+     },
+     "playup": {
+      "Pittsburgh Penguins": 1.72,
+      "San Jose Sharks": 2.12
+     },
+     "sportsbet": {
+      "Pittsburgh Penguins": 1.71,
+      "San Jose Sharks": 2.14
+     }
+    },
+    "home": "Pittsburgh Penguins",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.84
+       ],
+       [
+        "Under",
+        6.5,
+        2.04
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.76
+       ],
+       [
+        "Under",
+        6.5,
+        2.07
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T20:10:00Z"
+   }
+  ],
+  "ts": "2026-12-06T08:30:40.907181+00:00"
+ },
  "soccer_efl_champ": {
   "events": [
    {
@@ -1390,13 +1448,13 @@
      },
      "pinnacle": {
       "Draw": 3.09,
-      "Genoa": 2.36,
-      "Torino": 3.53
+      "Genoa": 2.32,
+      "Torino": 3.62
      },
      "playup": {
-      "Draw": 2.9,
-      "Genoa": 2.3,
-      "Torino": 3.3
+      "Draw": 3.0,
+      "Genoa": 2.2,
+      "Torino": 3.35
      },
      "sportsbet": {
       "Draw": 3.05,
@@ -1411,12 +1469,12 @@
        [
         "Over",
         2.25,
-        2.12
+        2.11
        ],
        [
         "Under",
         2.25,
-        1.79
+        1.81
        ]
       ]
      },
@@ -1425,12 +1483,12 @@
        [
         "Over",
         2.5,
-        2.35
+        2.3
        ],
        [
         "Under",
         2.5,
-        1.55
+        1.58
        ]
       ]
      }
@@ -1443,12 +1501,12 @@
      "betfair_ex_au": {
       "Atalanta BC": 4.0,
       "Draw": 4.0,
-      "Lazio": 1.98
+      "Lazio": 1.99
      },
      "pinnacle": {
-      "Atalanta BC": 3.81,
-      "Draw": 4.02,
-      "Lazio": 1.92
+      "Atalanta BC": 3.86,
+      "Draw": 3.93,
+      "Lazio": 1.93
      },
      "playup": {
       "Atalanta BC": 3.55,
@@ -1504,8 +1562,8 @@
      },
      "pinnacle": {
       "Draw": 4.22,
-      "Juventus": 1.52,
-      "Udinese": 7.27
+      "Juventus": 1.51,
+      "Udinese": 7.31
      },
      "playup": {
       "Draw": 4.1,
@@ -1525,12 +1583,12 @@
        [
         "Over",
         2.5,
-        2.09
+        2.1
        ],
        [
         "Under",
         2.5,
-        1.82
+        1.81
        ]
       ]
      },
@@ -1550,9 +1608,66 @@
      }
     },
     "start": "2026-12-06T17:00:00Z"
+   },
+   {
+    "away": "Parma",
+    "books": {
+     "betfair_ex_au": {
+      "AC Milan": 1.27,
+      "Draw": 6.8,
+      "Parma": 14.0
+     },
+     "pinnacle": {
+      "AC Milan": 1.25,
+      "Draw": 6.42,
+      "Parma": 12.21
+     },
+     "playup": {
+      "AC Milan": 1.22,
+      "Draw": 6.0,
+      "Parma": 11.0
+     },
+     "sportsbet": {
+      "AC Milan": 1.22,
+      "Draw": 6.25,
+      "Parma": 13.0
+     }
+    },
+    "home": "AC Milan",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.95
+       ],
+       [
+        "Under",
+        3.0,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.55
+       ],
+       [
+        "Under",
+        2.5,
+        2.4
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T19:45:00Z"
    }
   ],
-  "ts": "2026-12-06T07:30:37.160157+00:00"
+  "ts": "2026-12-06T08:30:40.907181+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
@@ -1561,18 +1676,18 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.7,
-      "Heerenveen": 1.65,
+      "Heerenveen": 1.66,
       "SC Cambuur": 5.0
      },
      "pinnacle": {
-      "Draw": 4.53,
-      "Heerenveen": 1.64,
-      "SC Cambuur": 4.9
+      "Draw": 4.52,
+      "Heerenveen": 1.65,
+      "SC Cambuur": 4.89
      },
      "playup": {
-      "Draw": 4.3,
+      "Draw": 4.4,
       "Heerenveen": 1.58,
-      "SC Cambuur": 4.6
+      "SC Cambuur": 4.5
      },
      "sportsbet": {
       "Draw": 4.5,
@@ -1587,12 +1702,12 @@
        [
         "Over",
         3.5,
-        1.94
+        1.95
        ],
        [
         "Under",
         3.5,
-        1.94
+        1.93
        ]
       ]
      },
@@ -1601,12 +1716,12 @@
        [
         "Over",
         3.5,
-        1.88
+        1.9
        ],
        [
         "Under",
         3.5,
-        1.87
+        1.85
        ]
       ]
      }
@@ -1623,12 +1738,12 @@
      },
      "pinnacle": {
       "Ajax": 1.3,
-      "Draw": 6.44,
-      "FC Utrecht": 8.38
+      "Draw": 6.47,
+      "FC Utrecht": 8.48
      },
      "playup": {
       "Ajax": 1.28,
-      "Draw": 5.75,
+      "Draw": 6.0,
       "FC Utrecht": 8.0
      },
      "sportsbet": {
@@ -1644,12 +1759,12 @@
        [
         "Over",
         3.75,
-        1.98
+        1.97
        ],
        [
         "Under",
         3.75,
-        1.88
+        1.9
        ]
       ]
      },
@@ -1674,14 +1789,14 @@
     "away": "FC Twente Enschede",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.8,
+      "Draw": 4.9,
       "FC Twente Enschede": 1.57,
-      "Go Ahead Eagles": 5.8
+      "Go Ahead Eagles": 5.9
      },
      "pinnacle": {
-      "Draw": 4.63,
+      "Draw": 4.59,
       "FC Twente Enschede": 1.54,
-      "Go Ahead Eagles": 5.95
+      "Go Ahead Eagles": 5.9
      },
      "playup": {
       "Draw": 4.5,
@@ -1715,12 +1830,12 @@
        [
         "Over",
         3.5,
-        1.95
+        2.0
        ],
        [
         "Under",
         3.5,
-        1.8
+        1.77
        ]
       ]
      }
@@ -1737,8 +1852,8 @@
      },
      "pinnacle": {
       "ADO Den Haag": 2.48,
-      "Draw": 3.59,
-      "Excelsior": 2.87
+      "Draw": 3.58,
+      "Excelsior": 2.88
      },
      "playup": {
       "ADO Den Haag": 2.4,
@@ -1746,8 +1861,8 @@
       "Excelsior": 2.7
      },
      "sportsbet": {
-      "ADO Den Haag": 2.35,
-      "Draw": 3.5,
+      "ADO Den Haag": 2.4,
+      "Draw": 3.45,
       "Excelsior": 2.75
      }
     },
@@ -1758,12 +1873,12 @@
        [
         "Over",
         2.75,
-        1.92
+        1.93
        ],
        [
         "Under",
         2.75,
-        1.97
+        1.95
        ]
       ]
      },
@@ -1772,12 +1887,12 @@
        [
         "Over",
         2.5,
-        1.68
+        1.7
        ],
        [
         "Under",
         2.5,
-        2.12
+        2.1
        ]
       ]
      }
@@ -1785,7 +1900,7 @@
     "start": "2026-12-06T15:45:00Z"
    }
   ],
-  "ts": "2026-12-06T07:30:37.160157+00:00"
+  "ts": "2026-12-06T08:30:40.907181+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
