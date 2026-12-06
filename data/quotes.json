@@ -58,8 +58,8 @@
     "away": "Boston Celtics",
     "books": {
      "betfair_ex_au": {
-      "Boston Celtics": 1.55,
-      "Detroit Pistons": 2.78
+      "Boston Celtics": 1.56,
+      "Detroit Pistons": 2.72
      },
      "pinnacle": {
       "Boston Celtics": 1.54,
@@ -70,8 +70,8 @@
       "Detroit Pistons": 2.7
      },
      "sportsbet": {
-      "Boston Celtics": 1.46,
-      "Detroit Pistons": 2.81
+      "Boston Celtics": 1.45,
+      "Detroit Pistons": 2.87
      }
     },
     "home": "Detroit Pistons",
@@ -107,7 +107,7 @@
        [
         "Boston Celtics",
         -5.5,
-        1.9
+        1.95
        ],
        [
         "Detroit Pistons",
@@ -161,7 +161,7 @@
     "away": "Memphis Grizzlies",
     "books": {
      "betfair_ex_au": {
-      "Memphis Grizzlies": 2.5,
+      "Memphis Grizzlies": 2.52,
       "Portland Trail Blazers": 1.65
      },
      "pinnacle": {
@@ -261,7 +261,7 @@
     "start": "2026-12-06T03:10:00Z"
    }
   ],
-  "ts": "2026-12-06T00:18:55.996931+00:00"
+  "ts": "2026-12-06T00:30:38.869330+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -318,51 +318,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Villanova Wildcats",
-    "books": {
-     "pinnacle": {
-      "Saint Joseph's Hawks": 4.61,
-      "Villanova Wildcats": 1.22
-     },
-     "sportsbet": {
-      "Saint Joseph's Hawks": 4.25,
-      "Villanova Wildcats": 1.2
-     }
-    },
-    "home": "Saint Joseph's Hawks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        147.0,
-        1.98
-       ],
-       [
-        "Under",
-        147.0,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.83
-       ],
-       [
-        "Under",
-        146.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T00:30:00Z"
-   },
    {
     "away": "Middle Tennessee Blue Raiders",
     "books": {
@@ -849,12 +804,12 @@
       "totals": [
        [
         "Over",
-        143.5,
-        1.8
+        142.5,
+        1.83
        ],
        [
         "Under",
-        143.5,
+        142.5,
         1.83
        ]
       ]
@@ -1133,7 +1088,7 @@
     "start": "2026-12-06T04:30:00Z"
    }
   ],
-  "ts": "2026-12-06T00:18:55.996931+00:00"
+  "ts": "2026-12-06T00:30:38.869330+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -1156,7 +1111,7 @@
      "betfair_ex_au": {
       "Draw": 16.0,
       "Nikita Tszyu": 1.14,
-      "Roberto Valenzuela Jr": 5.6
+      "Roberto Valenzuela Jr": 5.0
      },
      "pinnacle": {
       "Nikita Tszyu": 1.13,
@@ -1282,7 +1237,7 @@
     "start": "2026-12-06T19:10:00Z"
    }
   ],
-  "ts": "2026-12-06T00:18:55.996931+00:00"
+  "ts": "2026-12-06T00:30:38.869330+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1454,17 +1409,17 @@
     "away": "Adelaide United",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 3.7,
+      "Adelaide United": 3.75,
       "Draw": 4.3,
-      "Wellington Phoenix FC": 1.97
+      "Wellington Phoenix FC": 1.96
      },
      "pinnacle": {
-      "Adelaide United": 3.56,
-      "Draw": 4.26,
+      "Adelaide United": 3.57,
+      "Draw": 4.27,
       "Wellington Phoenix FC": 1.93
      },
      "playup": {
-      "Adelaide United": 3.5,
+      "Adelaide United": 3.55,
       "Draw": 3.85,
       "Wellington Phoenix FC": 1.9
      },
@@ -1495,12 +1450,12 @@
        [
         "Over",
         3.5,
-        2.25
+        2.3
        ],
        [
         "Under",
         3.5,
-        1.63
+        1.6
        ]
       ]
      }
@@ -1565,7 +1520,7 @@
     "start": "2026-12-06T06:00:00Z"
    }
   ],
-  "ts": "2026-12-06T00:18:55.996931+00:00"
+  "ts": "2026-12-06T00:30:38.869330+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1749,68 +1704,6 @@
      }
     },
     "start": "2026-12-06T11:15:00Z"
-   }
-  ],
-  "ts": "2026-12-05T23:30:43.223829+00:00"
- },
- "soccer_usa_mls": {
-  "events": [
-   {
-    "away": "Columbus Crew SC",
-    "books": {
-     "betfair_ex_au": {
-      "Columbus Crew SC": 2.92,
-      "Draw": 3.45,
-      "New England Revolution": 2.62
-     },
-     "pinnacle": {
-      "Columbus Crew SC": 2.88,
-      "Draw": 3.32,
-      "New England Revolution": 2.62
-     },
-     "playup": {
-      "Columbus Crew SC": 2.75,
-      "Draw": 3.15,
-      "New England Revolution": 2.5
-     },
-     "sportsbet": {
-      "Columbus Crew SC": 2.75,
-      "Draw": 3.35,
-      "New England Revolution": 2.55
-     }
-    },
-    "home": "New England Revolution",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.95
-       ],
-       [
-        "Under",
-        2.5,
-        1.93
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.88
-       ],
-       [
-        "Under",
-        2.5,
-        1.87
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T00:30:00Z"
    }
   ],
   "ts": "2026-12-05T23:30:43.223829+00:00"

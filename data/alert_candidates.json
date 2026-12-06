@@ -408,5 +408,29 @@
     "suggested_stake": 17.0,
     "source": "daily_digest",
     "alerted_at": "2026-12-05T22:00:47.090549+00:00"
+  },
+  "6a56": {
+    "event_id": "660e53501179ad96e6e960f9b259529e",
+    "sport_key": "basketball_nba",
+    "commence_time": "2026-12-06T00:40:00Z",
+    "home_team": "Detroit Pistons",
+    "away_team": "Boston Celtics",
+    "market_key": "h2h",
+    "bookmaker_key": "sportsbet",
+    "bookmaker_title": "SportsBet",
+    "outcome": "Detroit Pistons",
+    "price": 2.87,
+    "commission": 0.0,
+    "fair_probability": 0.3619,
+    "fair_odds": 2.763,
+    "ev_pct": 3.86,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.3619,
+    "consensus_probability": 0.3534,
+    "large_edge": false,
+    "suggested_stake": 6.0,
+    "alerted_at": "2026-12-06T00:30:38.873480+00:00"
   }
 }
