@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-04T11:30:46.081544+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 14,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.562,
-   "ev_pct": -0.06,
-   "threshold_pct": 1.5,
-   "price": 1.18,
-   "outcome": "Bayern Munich",
-   "book": "Betfair",
-   "matchup": "SC Paderborn @ Bayern Munich",
-   "sport_key": "soccer_germany_bundesliga",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T12:00:54.476447+00:00",
   "markets": 15,
   "markets_sharp": 12,
@@ -1440,6 +1421,25 @@
    "book": "Betfair",
    "matchup": "Bangladesh @ South Africa",
    "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T12:00:44.974084+00:00",
+  "markets": 18,
+  "markets_sharp": 13,
+  "outcomes": 109,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -0.285,
+   "ev_pct": 1.38,
+   "threshold_pct": 1.66,
+   "price": 1.66,
+   "outcome": "Liam Dillon",
+   "book": "SportsBet",
+   "matchup": "Dean Gardner @ Liam Dillon",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
