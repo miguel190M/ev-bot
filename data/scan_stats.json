@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-04T22:30:40.344247+00:00",
-  "markets": 22,
-  "markets_sharp": 12,
-  "outcomes": 107,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 9.035,
-   "ev_pct": 11.64,
-   "threshold_pct": 2.6,
-   "price": 2.6,
-   "outcome": "Billy Stanbury",
-   "book": "SportsBet",
-   "matchup": "Billy Stanbury @ William Crolla",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-04T22:38:16.802019+00:00",
-  "markets": 6,
-  "markets_sharp": 3,
-  "outcomes": 40,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.465,
-   "ev_pct": -0.96,
-   "threshold_pct": 1.5,
-   "price": 1.34,
-   "outcome": "San Antonio Spurs",
-   "book": "Betfair",
-   "matchup": "San Antonio Spurs @ Dallas Mavericks",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T23:00:50.117894+00:00",
   "markets": 50,
   "markets_sharp": 39,
@@ -1440,6 +1402,25 @@
    "book": "SportsBet",
    "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T23:00:43.720093+00:00",
+  "markets": 30,
+  "markets_sharp": 20,
+  "outcomes": 170,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.859,
+   "ev_pct": 3.36,
+   "threshold_pct": 1.5,
+   "price": 1.2,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
    "anchor": "pinnacle"
   }
  }
