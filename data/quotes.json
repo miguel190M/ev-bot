@@ -2489,6 +2489,35 @@
   ],
   "ts": "2026-12-06T11:00:47.026428+00:00"
  },
+ "cricket_odi": {
+  "events": [
+   {
+    "away": "Bangladesh",
+    "books": {
+     "betfair_ex_au": {
+      "Bangladesh": 6.4,
+      "South Africa": 1.17
+     },
+     "pinnacle": {
+      "Bangladesh": 6.19,
+      "South Africa": 1.12
+     },
+     "playup": {
+      "Bangladesh": 6.25,
+      "South Africa": 1.12
+     },
+     "sportsbet": {
+      "Bangladesh": 5.75,
+      "South Africa": 1.13
+     }
+    },
+    "home": "South Africa",
+    "lines": {},
+    "start": "2026-12-07T11:30:00Z"
+   }
+  ],
+  "ts": "2026-12-06T11:30:39.723289+00:00"
+ },
  "icehockey_nhl": {
   "events": [
    {
@@ -2967,14 +2996,14 @@
     "away": "Borussia Dortmund",
     "books": {
      "betfair_ex_au": {
-      "Borussia Dortmund": 1.69,
+      "Borussia Dortmund": 1.68,
       "Draw": 4.3,
-      "FC Schalke 04": 5.5
+      "FC Schalke 04": 5.6
      },
      "pinnacle": {
-      "Borussia Dortmund": 1.67,
-      "Draw": 4.24,
-      "FC Schalke 04": 5.12
+      "Borussia Dortmund": 1.68,
+      "Draw": 4.22,
+      "FC Schalke 04": 5.08
      },
      "playup": {
       "Borussia Dortmund": 1.6,
@@ -2982,9 +3011,9 @@
       "FC Schalke 04": 4.85
      },
      "sportsbet": {
-      "Borussia Dortmund": 1.64,
+      "Borussia Dortmund": 1.61,
       "Draw": 4.1,
-      "FC Schalke 04": 5.2
+      "FC Schalke 04": 5.3
      }
     },
     "home": "FC Schalke 04",
@@ -2993,13 +3022,13 @@
       "totals": [
        [
         "Over",
-        3.0,
-        2.14
+        2.75,
+        1.88
        ],
        [
         "Under",
-        3.0,
-        1.79
+        2.75,
+        2.03
        ]
       ]
      },
@@ -3025,23 +3054,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.3,
-      "Elversberg": 3.6,
-      "VfB Stuttgart": 2.0
+      "Elversberg": 3.5,
+      "VfB Stuttgart": 2.06
      },
      "pinnacle": {
-      "Draw": 4.25,
-      "Elversberg": 3.52,
-      "VfB Stuttgart": 1.97
+      "Draw": 4.19,
+      "Elversberg": 3.41,
+      "VfB Stuttgart": 2.02
      },
      "playup": {
       "Draw": 3.85,
-      "Elversberg": 3.3,
-      "VfB Stuttgart": 1.93
+      "Elversberg": 3.25,
+      "VfB Stuttgart": 1.95
      },
      "sportsbet": {
       "Draw": 4.1,
-      "Elversberg": 3.45,
-      "VfB Stuttgart": 1.95
+      "Elversberg": 3.35,
+      "VfB Stuttgart": 1.99
      }
     },
     "home": "Elversberg",
@@ -3051,12 +3080,12 @@
        [
         "Over",
         3.5,
-        1.95
+        1.99
        ],
        [
         "Under",
         3.5,
-        1.95
+        1.92
        ]
       ]
      },
@@ -3078,84 +3107,27 @@
     "start": "2026-12-06T16:30:00Z"
    }
   ],
-  "ts": "2026-12-06T10:30:40.212177+00:00"
+  "ts": "2026-12-06T11:30:39.723289+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
    {
-    "away": "Torino",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 3.15,
-      "Genoa": 2.4,
-      "Torino": 3.7
-     },
-     "pinnacle": {
-      "Draw": 3.09,
-      "Genoa": 2.35,
-      "Torino": 3.61
-     },
-     "playup": {
-      "Draw": 2.9,
-      "Genoa": 2.28,
-      "Torino": 3.35
-     },
-     "sportsbet": {
-      "Draw": 3.0,
-      "Genoa": 2.3,
-      "Torino": 3.5
-     }
-    },
-    "home": "Genoa",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.0,
-        1.8
-       ],
-       [
-        "Under",
-        2.0,
-        2.13
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        2.4
-       ],
-       [
-        "Under",
-        2.5,
-        1.55
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T11:30:00Z"
-   },
-   {
     "away": "Atalanta BC",
     "books": {
      "betfair_ex_au": {
-      "Atalanta BC": 3.95,
+      "Atalanta BC": 4.0,
       "Draw": 4.0,
-      "Lazio": 1.99
+      "Lazio": 1.98
      },
      "pinnacle": {
       "Atalanta BC": 3.95,
-      "Draw": 3.83,
-      "Lazio": 1.95
+      "Draw": 3.89,
+      "Lazio": 1.94
      },
      "playup": {
-      "Atalanta BC": 3.5,
-      "Draw": 3.65,
-      "Lazio": 1.92
+      "Atalanta BC": 3.55,
+      "Draw": 3.75,
+      "Lazio": 1.88
      },
      "sportsbet": {
       "Atalanta BC": 3.75,
@@ -3170,12 +3142,12 @@
        [
         "Over",
         3.25,
-        1.97
+        1.91
        ],
        [
         "Under",
         3.25,
-        1.93
+        2.0
        ]
       ]
      },
@@ -3205,13 +3177,13 @@
       "Udinese": 8.0
      },
      "pinnacle": {
-      "Draw": 4.16,
-      "Juventus": 1.54,
-      "Udinese": 7.13
+      "Draw": 4.18,
+      "Juventus": 1.53,
+      "Udinese": 7.21
      },
      "playup": {
-      "Draw": 3.85,
-      "Juventus": 1.5,
+      "Draw": 4.0,
+      "Juventus": 1.48,
       "Udinese": 6.5
      },
      "sportsbet": {
@@ -3257,19 +3229,19 @@
     "away": "Parma",
     "books": {
      "betfair_ex_au": {
-      "AC Milan": 1.27,
-      "Draw": 6.8,
+      "AC Milan": 1.28,
+      "Draw": 6.6,
       "Parma": 13.5
      },
      "pinnacle": {
-      "AC Milan": 1.26,
-      "Draw": 6.29,
-      "Parma": 11.9
+      "AC Milan": 1.27,
+      "Draw": 6.23,
+      "Parma": 11.77
      },
      "playup": {
-      "AC Milan": 1.22,
-      "Draw": 6.0,
-      "Parma": 11.0
+      "AC Milan": 1.25,
+      "Draw": 5.75,
+      "Parma": 10.0
      },
      "sportsbet": {
       "AC Milan": 1.23,
@@ -3284,12 +3256,12 @@
        [
         "Over",
         3.0,
-        1.98
+        2.01
        ],
        [
         "Under",
         3.0,
-        1.91
+        1.88
        ]
       ]
      },
@@ -3298,12 +3270,12 @@
        [
         "Over",
         2.5,
-        1.55
+        1.58
        ],
        [
         "Under",
         2.5,
-        2.35
+        2.3
        ]
       ]
      }
@@ -3311,67 +3283,10 @@
     "start": "2026-12-06T19:45:00Z"
    }
   ],
-  "ts": "2026-12-06T10:30:40.212177+00:00"
+  "ts": "2026-12-06T11:30:39.723289+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
-   {
-    "away": "SC Cambuur",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.6,
-      "Heerenveen": 1.69,
-      "SC Cambuur": 5.1
-     },
-     "pinnacle": {
-      "Draw": 4.43,
-      "Heerenveen": 1.68,
-      "SC Cambuur": 4.74
-     },
-     "playup": {
-      "Draw": 4.2,
-      "Heerenveen": 1.63,
-      "SC Cambuur": 4.35
-     },
-     "sportsbet": {
-      "Draw": 4.3,
-      "Heerenveen": 1.62,
-      "SC Cambuur": 4.7
-     }
-    },
-    "home": "Heerenveen",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.03
-       ],
-       [
-        "Under",
-        3.5,
-        1.86
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.0
-       ],
-       [
-        "Under",
-        3.5,
-        1.77
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T11:15:00Z"
-   },
    {
     "away": "FC Utrecht",
     "books": {
