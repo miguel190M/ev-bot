@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-04T02:30:41.973948+00:00",
-  "markets": 9,
-  "markets_sharp": 7,
-  "outcomes": 48,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.499,
-   "ev_pct": -1.0,
-   "threshold_pct": 1.5,
-   "price": 1.26,
-   "outcome": "Portland Trail Blazers",
-   "book": "Betfair",
-   "matchup": "Utah Jazz @ Portland Trail Blazers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T03:01:00.803450+00:00",
   "markets": 14,
   "markets_sharp": 12,
@@ -1430,6 +1411,25 @@
   "markets_sharp": 9,
   "outcomes": 96,
   "capped": 3,
+  "flagged": 0,
+  "best": {
+   "gap": 11.917,
+   "ev_pct": 15.45,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T03:00:52.100808+00:00",
+  "markets": 15,
+  "markets_sharp": 8,
+  "outcomes": 88,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 11.917,
