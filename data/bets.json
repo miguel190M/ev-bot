@@ -4349,8 +4349,8 @@
     "large_edge": false,
     "arb_hedge": false,
     "stake": 40.0,
-    "status": "open",
-    "profit": null,
+    "status": "won",
+    "profit": 16.4,
     "source": "live",
     "bookmaker_key": "sportsbet",
     "alerted_at": "2026-12-05T00:30:43.282989+00:00",
@@ -4358,7 +4358,11 @@
     "logged_at": "2026-12-05T01:00:43.059670+00:00",
     "closing_fair_odds": 1.376,
     "closing_captured_at": "2026-12-05T23:00:48.892305+00:00",
-    "settle_reminded_at": "2026-12-06T06:00:44.024326+00:00"
+    "settle_reminded_at": "2026-12-06T06:00:44.024326+00:00",
+    "settled_manually": true,
+    "clv_pct": 2.47,
+    "net_clv_pct": 2.47,
+    "resolved_at": "2026-12-06T06:30:44.066507+00:00"
   },
   "c3a4": {
     "event_id": "9841c39a8e2ad46da8b9419fb39335f5",

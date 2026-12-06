@@ -725,35 +725,6 @@
   ],
   "ts": "2026-12-06T06:00:44.014386+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Perth Wildcats",
-    "books": {
-     "betfair_ex_au": {
-      "Perth Wildcats": 2.58,
-      "Sydney Kings": 1.62
-     },
-     "pinnacle": {
-      "Perth Wildcats": 2.37,
-      "Sydney Kings": 1.6
-     },
-     "playup": {
-      "Perth Wildcats": 2.6,
-      "Sydney Kings": 1.5
-     },
-     "sportsbet": {
-      "Perth Wildcats": 2.66,
-      "Sydney Kings": 1.49
-     }
-    },
-    "home": "Sydney Kings",
-    "lines": {},
-    "start": "2026-12-06T06:06:00Z"
-   }
-  ],
-  "ts": "2026-12-06T06:00:44.014386+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -1296,12 +1267,12 @@
      "betfair_ex_au": {
       "Borussia Dortmund": 1.65,
       "Draw": 4.4,
-      "FC Schalke 04": 5.7
+      "FC Schalke 04": 5.8
      },
      "pinnacle": {
-      "Borussia Dortmund": 1.6,
-      "Draw": 4.48,
-      "FC Schalke 04": 5.35
+      "Borussia Dortmund": 1.61,
+      "Draw": 4.41,
+      "FC Schalke 04": 5.36
      },
      "playup": {
       "Borussia Dortmund": 1.55,
@@ -1321,12 +1292,12 @@
        [
         "Over",
         3.0,
-        1.98
+        2.01
        ],
        [
         "Under",
         3.0,
-        1.9
+        1.88
        ]
       ]
      },
@@ -1335,20 +1306,77 @@
        [
         "Over",
         2.5,
-        1.55
+        1.58
        ],
        [
         "Under",
         2.5,
-        2.35
+        2.3
        ]
       ]
      }
     },
     "start": "2026-12-06T14:30:00Z"
+   },
+   {
+    "away": "VfB Stuttgart",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.3,
+      "Elversberg": 3.45,
+      "VfB Stuttgart": 2.04
+     },
+     "pinnacle": {
+      "Draw": 4.39,
+      "Elversberg": 3.55,
+      "VfB Stuttgart": 1.91
+     },
+     "playup": {
+      "Draw": 3.85,
+      "Elversberg": 3.3,
+      "VfB Stuttgart": 1.93
+     },
+     "sportsbet": {
+      "Draw": 4.1,
+      "Elversberg": 3.3,
+      "VfB Stuttgart": 1.98
+     }
+    },
+    "home": "Elversberg",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.95
+       ],
+       [
+        "Under",
+        3.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.88
+       ],
+       [
+        "Under",
+        3.5,
+        1.88
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T16:30:00Z"
    }
   ],
-  "ts": "2026-12-06T02:30:38.414586+00:00"
+  "ts": "2026-12-06T06:30:45.761918+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
