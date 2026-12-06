@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-04T07:00:56.389329+00:00",
-  "markets": 12,
-  "markets_sharp": 10,
-  "outcomes": 72,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.789,
-   "ev_pct": 8.29,
-   "threshold_pct": 2.5,
-   "price": 2.5,
-   "outcome": "Jesse Hart",
-   "book": "SportsBet",
-   "matchup": "Jesse Hart @ Zak Chelli",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T07:30:51.055775+00:00",
   "markets": 11,
   "markets_sharp": 9,
@@ -1440,6 +1421,25 @@
    "book": "SportsBet",
    "matchup": "George Crotty @ James Osborne",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T07:30:37.162349+00:00",
+  "markets": 14,
+  "markets_sharp": 10,
+  "outcomes": 86,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.478,
+   "ev_pct": -0.98,
+   "threshold_pct": 1.5,
+   "price": 1.33,
+   "outcome": "Ajax",
+   "book": "Betfair",
+   "matchup": "FC Utrecht @ Ajax",
+   "sport_key": "soccer_netherlands_eredivisie",
    "anchor": "pinnacle"
   }
  }
