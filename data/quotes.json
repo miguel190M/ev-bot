@@ -2,34 +2,10 @@
  "basketball_nbl": {
   "events": [
    {
-    "away": "Brisbane Bullets",
-    "books": {
-     "betfair_ex_au": {
-      "Brisbane Bullets": 5.3,
-      "Melbourne United": 1.22
-     },
-     "pinnacle": {
-      "Brisbane Bullets": 5.24,
-      "Melbourne United": 1.17
-     },
-     "playup": {
-      "Brisbane Bullets": 4.75,
-      "Melbourne United": 1.18
-     },
-     "sportsbet": {
-      "Brisbane Bullets": 4.75,
-      "Melbourne United": 1.19
-     }
-    },
-    "home": "Melbourne United",
-    "lines": {},
-    "start": "2026-12-06T04:06:00Z"
-   },
-   {
     "away": "Perth Wildcats",
     "books": {
      "betfair_ex_au": {
-      "Perth Wildcats": 2.96,
+      "Perth Wildcats": 2.94,
       "Sydney Kings": 1.5
      },
      "pinnacle": {
@@ -50,17 +26,13 @@
     "start": "2026-12-06T06:06:00Z"
    }
   ],
-  "ts": "2026-12-06T04:00:46.514551+00:00"
+  "ts": "2026-12-06T04:30:49.581906+00:00"
  },
  "basketball_ncaab": {
   "events": [
    {
     "away": "Gonzaga Bulldogs",
     "books": {
-     "pinnacle": {
-      "Gonzaga Bulldogs": 2.1,
-      "UCLA Bruins": 1.78
-     },
      "sportsbet": {
       "Gonzaga Bulldogs": 2.04,
       "UCLA Bruins": 1.72
@@ -68,20 +40,6 @@
     },
     "home": "UCLA Bruins",
     "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        151.0,
-        1.88
-       ],
-       [
-        "Under",
-        151.0,
-        1.93
-       ]
-      ]
-     },
      "sportsbet": {
       "totals": [
        [
@@ -97,10 +55,10 @@
       ]
      }
     },
-    "start": "2026-12-06T04:30:00Z"
+    "start": "2026-12-06T04:40:00Z"
    }
   ],
-  "ts": "2026-12-06T03:30:41.035103+00:00"
+  "ts": "2026-12-06T04:30:49.581906+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -108,9 +66,9 @@
     "away": "Michal Cieslak",
     "books": {
      "betfair_ex_au": {
-      "David Benavidez": 1.06,
+      "David Benavidez": 1.05,
       "Draw": 90.0,
-      "Michal Cieslak": 16.5
+      "Michal Cieslak": 14.5
      },
      "sportsbet": {
       "David Benavidez": 1.06,
@@ -120,7 +78,7 @@
     },
     "home": "David Benavidez",
     "lines": {},
-    "start": "2026-12-06T04:30:00Z"
+    "start": "2026-12-06T04:35:00Z"
    },
    {
     "away": "Lauryne Brankaer",
@@ -139,8 +97,8 @@
     "away": "George Crotty",
     "books": {
      "pinnacle": {
-      "George Crotty": 1.4,
-      "James Osborne": 3.03
+      "George Crotty": 1.43,
+      "James Osborne": 2.89
      },
      "sportsbet": {
       "Draw": 16.0,
@@ -153,7 +111,7 @@
     "start": "2026-12-06T19:10:00Z"
    }
   ],
-  "ts": "2026-12-06T04:00:46.514551+00:00"
+  "ts": "2026-12-06T04:30:49.581906+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -161,14 +119,14 @@
     "away": "Melbourne Victory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.65,
-      "Melbourne Victory": 3.1,
+      "Draw": 3.6,
+      "Melbourne Victory": 3.2,
       "Sydney FC": 2.38
      },
      "pinnacle": {
-      "Draw": 3.5,
+      "Draw": 3.52,
       "Melbourne Victory": 3.1,
-      "Sydney FC": 2.37
+      "Sydney FC": 2.36
      },
      "playup": {
       "Draw": 3.5,
@@ -188,12 +146,12 @@
        [
         "Over",
         2.75,
-        2.03
+        2.0
        ],
        [
         "Under",
         2.75,
-        1.87
+        1.88
        ]
       ]
      },
@@ -215,7 +173,7 @@
     "start": "2026-12-06T06:00:00Z"
    }
   ],
-  "ts": "2026-12-06T04:00:46.514551+00:00"
+  "ts": "2026-12-06T04:30:49.581906+00:00"
  },
  "soccer_efl_champ": {
   "events": [
