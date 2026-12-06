@@ -58,12 +58,12 @@
     "away": "Boston Celtics",
     "books": {
      "betfair_ex_au": {
-      "Boston Celtics": 1.54,
-      "Detroit Pistons": 2.8
+      "Boston Celtics": 1.55,
+      "Detroit Pistons": 2.78
      },
      "pinnacle": {
-      "Boston Celtics": 1.53,
-      "Detroit Pistons": 2.71
+      "Boston Celtics": 1.54,
+      "Detroit Pistons": 2.68
      },
      "playup": {
       "Boston Celtics": 1.45,
@@ -81,24 +81,24 @@
        [
         "Boston Celtics",
         -5.5,
-        2.0
+        2.02
        ],
        [
         "Detroit Pistons",
         5.5,
-        1.9
+        1.89
        ]
       ],
       "totals": [
        [
         "Over",
         206.0,
-        2.0
+        1.98
        ],
        [
         "Under",
         206.0,
-        1.89
+        1.91
        ]
       ]
      },
@@ -196,12 +196,12 @@
        [
         "Over",
         223.0,
-        1.91
+        1.98
        ],
        [
         "Under",
         223.0,
-        1.98
+        1.91
        ]
       ]
      },
@@ -227,7 +227,7 @@
        [
         "Under",
         223.5,
-        1.92
+        1.88
        ]
       ]
      },
@@ -261,7 +261,7 @@
     "start": "2026-12-06T03:10:00Z"
    }
   ],
-  "ts": "2026-12-06T00:00:48.283666+00:00"
+  "ts": "2026-12-06T00:18:55.996931+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -552,7 +552,7 @@
     "books": {
      "pinnacle": {
       "Grand Canyon Antelopes": 1.29,
-      "Santa Clara Broncos": 3.79
+      "Santa Clara Broncos": 3.81
      },
      "sportsbet": {
       "Grand Canyon Antelopes": 1.25,
@@ -1133,7 +1133,7 @@
     "start": "2026-12-06T04:30:00Z"
    }
   ],
-  "ts": "2026-12-06T00:00:48.283666+00:00"
+  "ts": "2026-12-06T00:18:55.996931+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -1154,13 +1154,13 @@
     "away": "Roberto Valenzuela Jr",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.1,
-      "Nikita Tszyu": 1.12,
-      "Roberto Valenzuela Jr": 5.1
+      "Draw": 16.0,
+      "Nikita Tszyu": 1.14,
+      "Roberto Valenzuela Jr": 5.6
      },
      "pinnacle": {
       "Nikita Tszyu": 1.13,
-      "Roberto Valenzuela Jr": 6.23
+      "Roberto Valenzuela Jr": 6.4
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -1198,8 +1198,8 @@
       "Omar Juarez": 13.0
      },
      "pinnacle": {
-      "Emiliano Vargas": 1.08,
-      "Omar Juarez": 8.71
+      "Emiliano Vargas": 1.09,
+      "Omar Juarez": 7.79
      },
      "sportsbet": {
       "Draw": 21.0,
@@ -1216,17 +1216,17 @@
     "books": {
      "betfair_ex_au": {
       "Brian Mendoza": 1.01,
-      "Draw": 1.01,
-      "Vergil Ortiz Jr": 1.07
+      "Draw": 1.08,
+      "Vergil Ortiz Jr": 1.09
      },
      "pinnacle": {
-      "Brian Mendoza": 9.68,
+      "Brian Mendoza": 9.89,
       "Vergil Ortiz Jr": 1.06
      },
      "sportsbet": {
-      "Brian Mendoza": 10.0,
+      "Brian Mendoza": 9.0,
       "Draw": 34.0,
-      "Vergil Ortiz Jr": 1.07
+      "Vergil Ortiz Jr": 1.08
      }
     },
     "home": "Vergil Ortiz Jr",
@@ -1282,222 +1282,10 @@
     "start": "2026-12-06T19:10:00Z"
    }
   ],
-  "ts": "2026-12-06T00:00:48.283666+00:00"
+  "ts": "2026-12-06T00:18:55.996931+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Tampa Bay Lightning",
-    "books": {
-     "betfair_ex_au": {
-      "Ottawa Senators": 1.61,
-      "Tampa Bay Lightning": 2.54
-     },
-     "pinnacle": {
-      "Ottawa Senators": 1.61,
-      "Tampa Bay Lightning": 2.47
-     },
-     "playup": {
-      "Ottawa Senators": 1.6,
-      "Tampa Bay Lightning": 2.35
-     },
-     "sportsbet": {
-      "Ottawa Senators": 1.58,
-      "Tampa Bay Lightning": 2.39
-     }
-    },
-    "home": "Ottawa Senators",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        2.04
-       ],
-       [
-        "Under",
-        5.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        2.04
-       ],
-       [
-        "Under",
-        5.5,
-        1.78
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T00:04:00Z"
-   },
-   {
-    "away": "Toronto Maple Leafs",
-    "books": {
-     "betfair_ex_au": {
-      "Carolina Hurricanes": 1.42,
-      "Toronto Maple Leafs": 3.25
-     },
-     "pinnacle": {
-      "Carolina Hurricanes": 1.4,
-      "Toronto Maple Leafs": 3.17
-     },
-     "playup": {
-      "Carolina Hurricanes": 1.4,
-      "Toronto Maple Leafs": 3.0
-     },
-     "sportsbet": {
-      "Carolina Hurricanes": 1.35,
-      "Toronto Maple Leafs": 3.21
-     }
-    },
-    "home": "Carolina Hurricanes",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.95
-       ],
-       [
-        "Under",
-        6.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.94
-       ],
-       [
-        "Under",
-        6.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T00:10:00Z"
-   },
-   {
-    "away": "Colorado Avalanche",
-    "books": {
-     "betfair_ex_au": {
-      "Colorado Avalanche": 1.62,
-      "New York Rangers": 2.56
-     },
-     "pinnacle": {
-      "Colorado Avalanche": 1.59,
-      "New York Rangers": 2.53
-     },
-     "playup": {
-      "Colorado Avalanche": 1.6,
-      "New York Rangers": 2.35
-     },
-     "sportsbet": {
-      "Colorado Avalanche": 1.58,
-      "New York Rangers": 2.39
-     }
-    },
-    "home": "New York Rangers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.9
-       ],
-       [
-        "Under",
-        6.0,
-        1.98
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.13
-       ],
-       [
-        "Under",
-        6.5,
-        1.72
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T00:10:00Z"
-   },
-   {
-    "away": "Winnipeg Jets",
-    "books": {
-     "betfair_ex_au": {
-      "Vegas Golden Knights": 1.66,
-      "Winnipeg Jets": 2.46
-     },
-     "pinnacle": {
-      "Vegas Golden Knights": 1.62,
-      "Winnipeg Jets": 2.45
-     },
-     "playup": {
-      "Vegas Golden Knights": 1.63,
-      "Winnipeg Jets": 2.3
-     },
-     "sportsbet": {
-      "Vegas Golden Knights": 1.58,
-      "Winnipeg Jets": 2.39
-     }
-    },
-    "home": "Vegas Golden Knights",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.95
-       ],
-       [
-        "Under",
-        6.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.94
-       ],
-       [
-        "Under",
-        6.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-06T00:10:00Z"
-   },
    {
     "away": "Philadelphia Flyers",
     "books": {
@@ -1668,12 +1456,12 @@
      "betfair_ex_au": {
       "Adelaide United": 3.7,
       "Draw": 4.3,
-      "Wellington Phoenix FC": 1.99
+      "Wellington Phoenix FC": 1.97
      },
      "pinnacle": {
-      "Adelaide United": 3.5,
-      "Draw": 4.24,
-      "Wellington Phoenix FC": 1.96
+      "Adelaide United": 3.56,
+      "Draw": 4.26,
+      "Wellington Phoenix FC": 1.93
      },
      "playup": {
       "Adelaide United": 3.5,
@@ -1693,7 +1481,7 @@
        [
         "Over",
         3.25,
-        2.08
+        2.07
        ],
        [
         "Under",
@@ -1724,7 +1512,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.65,
-      "Melbourne Victory": 3.05,
+      "Melbourne Victory": 3.1,
       "Sydney FC": 2.38
      },
      "pinnacle": {
@@ -1777,7 +1565,7 @@
     "start": "2026-12-06T06:00:00Z"
    }
   ],
-  "ts": "2026-12-06T00:00:48.283666+00:00"
+  "ts": "2026-12-06T00:18:55.996931+00:00"
  },
  "soccer_efl_champ": {
   "events": [
