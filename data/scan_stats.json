@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-04T00:30:53.785272+00:00",
-  "markets": 26,
-  "markets_sharp": 17,
-  "outcomes": 144,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.086,
-   "ev_pct": -0.37,
-   "threshold_pct": 1.72,
-   "price": 1.72,
-   "outcome": "Buffalo Sabres",
-   "book": "Betfair",
-   "matchup": "Buffalo Sabres @ Calgary Flames",
-   "sport_key": "icehockey_nhl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T01:01:17.000781+00:00",
   "markets": 33,
   "markets_sharp": 28,
@@ -1429,6 +1410,25 @@
   "markets": 51,
   "markets_sharp": 30,
   "outcomes": 229,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 11.917,
+   "ev_pct": 15.45,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T01:00:49.043027+00:00",
+  "markets": 22,
+  "markets_sharp": 12,
+  "outcomes": 125,
   "capped": 1,
   "flagged": 0,
   "best": {
