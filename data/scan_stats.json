@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-04T09:30:39.743123+00:00",
-  "markets": 9,
-  "markets_sharp": 8,
-  "outcomes": 53,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 8.716,
-   "ev_pct": 10.97,
-   "threshold_pct": 2.25,
-   "price": 2.25,
-   "outcome": "Jack Massey",
-   "book": "SportsBet",
-   "matchup": "Andrew Tabiti @ Jack Massey",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T10:00:58.746499+00:00",
   "markets": 8,
   "markets_sharp": 7,
@@ -1440,6 +1421,25 @@
    "book": "Betfair",
    "matchup": "Atalanta BC @ Lazio",
    "sport_key": "soccer_italy_serie_a",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T10:00:46.919061+00:00",
+  "markets": 57,
+  "markets_sharp": 42,
+  "outcomes": 367,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.56,
+   "ev_pct": 4.1,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
