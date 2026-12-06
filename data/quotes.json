@@ -26,60 +26,122 @@
     "start": "2026-12-06T06:06:00Z"
    }
   ],
-  "ts": "2026-12-06T04:30:49.581906+00:00"
+  "ts": "2026-12-06T05:00:45.292478+00:00"
  },
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Gonzaga Bulldogs",
+    "away": "Vermont Catamounts",
     "books": {
+     "betfair_ex_au": {
+      "Florida Gators": 1.01,
+      "Vermont Catamounts": 1.01
+     },
      "sportsbet": {
-      "Gonzaga Bulldogs": 2.04,
-      "UCLA Bruins": 1.72
+      "Florida Gators": 1.0,
+      "Vermont Catamounts": 126.0
      }
     },
-    "home": "UCLA Bruins",
+    "home": "Florida Gators",
     "lines": {
      "sportsbet": {
       "totals": [
        [
         "Over",
-        151.5,
-        1.83
+        139.5,
+        1.8
        ],
        [
         "Under",
-        151.5,
+        139.5,
         1.83
        ]
       ]
      }
     },
-    "start": "2026-12-06T04:40:00Z"
+    "start": "2026-12-06T17:00:00Z"
+   },
+   {
+    "away": "Maryland Terrapins",
+    "books": {
+     "betfair_ex_au": {
+      "Maryland Terrapins": 3.9,
+      "Ohio State Buckeyes": 1.31
+     },
+     "pinnacle": {
+      "Maryland Terrapins": 3.72,
+      "Ohio State Buckeyes": 1.29
+     },
+     "sportsbet": {
+      "Maryland Terrapins": 3.7,
+      "Ohio State Buckeyes": 1.25
+     }
+    },
+    "home": "Ohio State Buckeyes",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        155.0,
+        1.91
+       ],
+       [
+        "Under",
+        155.0,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        153.5,
+        1.83
+       ],
+       [
+        "Under",
+        153.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T17:00:00Z"
+   },
+   {
+    "away": "Tenn-Martin Skyhawks",
+    "books": {
+     "sportsbet": {
+      "South Carolina Gamecocks": 1.06,
+      "Tenn-Martin Skyhawks": 8.0
+     }
+    },
+    "home": "South Carolina Gamecocks",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        138.5,
+        1.83
+       ],
+       [
+        "Under",
+        138.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T17:00:00Z"
    }
   ],
-  "ts": "2026-12-06T04:30:49.581906+00:00"
+  "ts": "2026-12-06T05:00:45.292478+00:00"
  },
  "boxing_boxing": {
   "events": [
-   {
-    "away": "Michal Cieslak",
-    "books": {
-     "betfair_ex_au": {
-      "David Benavidez": 1.05,
-      "Draw": 90.0,
-      "Michal Cieslak": 14.5
-     },
-     "sportsbet": {
-      "David Benavidez": 1.06,
-      "Draw": 34.0,
-      "Michal Cieslak": 11.5
-     }
-    },
-    "home": "David Benavidez",
-    "lines": {},
-    "start": "2026-12-06T04:35:00Z"
-   },
    {
     "away": "Lauryne Brankaer",
     "books": {
@@ -92,6 +154,36 @@
     "home": "Megan Redstall",
     "lines": {},
     "start": "2026-12-06T17:00:00Z"
+   },
+   {
+    "away": "Angelika Oles",
+    "books": {
+     "sportsbet": {
+      "Angelika Oles": 18.0,
+      "Draw": 46.0,
+      "Shona Whitwell": 1.03
+     }
+    },
+    "home": "Shona Whitwell",
+    "lines": {},
+    "start": "2026-12-06T17:30:00Z"
+   },
+   {
+    "away": "Dean Gardner",
+    "books": {
+     "pinnacle": {
+      "Dean Gardner": 2.35,
+      "Liam Dillon": 1.62
+     },
+     "sportsbet": {
+      "Dean Gardner": 2.45,
+      "Draw": 16.0,
+      "Liam Dillon": 1.66
+     }
+    },
+    "home": "Liam Dillon",
+    "lines": {},
+    "start": "2026-12-06T18:20:00Z"
    },
    {
     "away": "George Crotty",
@@ -111,7 +203,7 @@
     "start": "2026-12-06T19:10:00Z"
    }
   ],
-  "ts": "2026-12-06T04:30:49.581906+00:00"
+  "ts": "2026-12-06T05:00:45.292478+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -119,14 +211,14 @@
     "away": "Melbourne Victory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.6,
-      "Melbourne Victory": 3.2,
+      "Draw": 3.55,
+      "Melbourne Victory": 3.15,
       "Sydney FC": 2.38
      },
      "pinnacle": {
-      "Draw": 3.52,
-      "Melbourne Victory": 3.1,
-      "Sydney FC": 2.36
+      "Draw": 3.48,
+      "Melbourne Victory": 3.11,
+      "Sydney FC": 2.37
      },
      "playup": {
       "Draw": 3.5,
@@ -134,8 +226,8 @@
       "Sydney FC": 2.3
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "Melbourne Victory": 2.95,
+      "Draw": 3.45,
+      "Melbourne Victory": 3.05,
       "Sydney FC": 2.3
      }
     },
@@ -145,13 +237,13 @@
       "totals": [
        [
         "Over",
-        2.75,
-        2.0
+        2.5,
+        1.85
        ],
        [
         "Under",
-        2.75,
-        1.88
+        2.5,
+        2.05
        ]
       ]
      },
@@ -160,12 +252,12 @@
        [
         "Over",
         2.5,
-        1.77
+        1.83
        ],
        [
         "Under",
         2.5,
-        2.02
+        1.95
        ]
       ]
      }
@@ -173,7 +265,7 @@
     "start": "2026-12-06T06:00:00Z"
    }
   ],
-  "ts": "2026-12-06T04:30:49.581906+00:00"
+  "ts": "2026-12-06T05:00:45.292478+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -781,19 +873,19 @@
     "away": "Elche CF",
     "books": {
      "betfair_ex_au": {
-      "CA Osasuna": 2.08,
+      "CA Osasuna": 2.06,
       "Draw": 3.55,
       "Elche CF": 4.1
      },
      "pinnacle": {
-      "CA Osasuna": 2.03,
-      "Draw": 3.55,
-      "Elche CF": 3.88
+      "CA Osasuna": 2.0,
+      "Draw": 3.57,
+      "Elche CF": 3.96
      },
      "playup": {
-      "CA Osasuna": 1.95,
+      "CA Osasuna": 1.93,
       "Draw": 3.35,
-      "Elche CF": 3.7
+      "Elche CF": 3.75
      },
      "sportsbet": {
       "CA Osasuna": 2.0,
@@ -808,12 +900,12 @@
        [
         "Over",
         2.25,
-        1.91
+        1.9
        ],
        [
         "Under",
         2.25,
-        1.98
+        1.99
        ]
       ]
      },
@@ -833,8 +925,127 @@
      }
     },
     "start": "2026-12-06T13:00:00Z"
+   },
+   {
+    "away": "Real Madrid",
+    "books": {
+     "betfair_ex_au": {
+      "Athletic Bilbao": 5.7,
+      "Draw": 5.0,
+      "Real Madrid": 1.59
+     },
+     "pinnacle": {
+      "Athletic Bilbao": 5.45,
+      "Draw": 4.74,
+      "Real Madrid": 1.56
+     },
+     "playup": {
+      "Athletic Bilbao": 5.0,
+      "Draw": 4.5,
+      "Real Madrid": 1.52
+     },
+     "sportsbet": {
+      "Athletic Bilbao": 5.3,
+      "Draw": 4.75,
+      "Real Madrid": 1.54
+     }
+    },
+    "home": "Athletic Bilbao",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.99
+       ],
+       [
+        "Under",
+        3.25,
+        1.89
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.15
+       ],
+       [
+        "Under",
+        3.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T15:15:00Z"
    }
   ],
-  "ts": "2026-12-06T01:00:49.041724+00:00"
+  "ts": "2026-12-06T05:00:45.292478+00:00"
+ },
+ "soccer_usa_mls": {
+  "events": [
+   {
+    "away": "FC Cincinnati",
+    "books": {
+     "betfair_ex_au": {
+      "Charlotte FC": 2.38,
+      "Draw": 3.85,
+      "FC Cincinnati": 2.94
+     },
+     "pinnacle": {
+      "Charlotte FC": 2.35,
+      "Draw": 3.77,
+      "FC Cincinnati": 2.9
+     },
+     "playup": {
+      "Charlotte FC": 2.3,
+      "Draw": 3.6,
+      "FC Cincinnati": 2.7
+     },
+     "sportsbet": {
+      "Charlotte FC": 2.3,
+      "Draw": 3.75,
+      "FC Cincinnati": 2.85
+     }
+    },
+    "home": "Charlotte FC",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.98
+       ],
+       [
+        "Under",
+        3.25,
+        1.89
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.15
+       ],
+       [
+        "Under",
+        3.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-06T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-06T05:00:45.292478+00:00"
  }
 }

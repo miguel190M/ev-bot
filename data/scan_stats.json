@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-04T04:30:53.164396+00:00",
-  "markets": 2,
-  "markets_sharp": 2,
-  "outcomes": 16,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.86,
-   "ev_pct": 0.88,
-   "threshold_pct": 2.74,
-   "price": 2.74,
-   "outcome": "New Zealand Breakers",
-   "book": "Betfair",
-   "matchup": "Melbourne United @ New Zealand Breakers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-04T04:36:59.726866+00:00",
-  "markets": 2,
-  "markets_sharp": 2,
-  "outcomes": 16,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.568,
-   "ev_pct": 0.15,
-   "threshold_pct": 2.72,
-   "price": 2.72,
-   "outcome": "New Zealand Breakers",
-   "book": "Betfair",
-   "matchup": "Melbourne United @ New Zealand Breakers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T05:00:54.123614+00:00",
   "markets": 12,
   "markets_sharp": 11,
@@ -1459,6 +1421,25 @@
    "book": "Betfair",
    "matchup": "Perth Wildcats @ Sydney Kings",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T05:00:45.293845+00:00",
+  "markets": 19,
+  "markets_sharp": 9,
+  "outcomes": 93,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 0.56,
+   "ev_pct": 4.1,
+   "threshold_pct": 3.54,
+   "price": 3.75,
+   "outcome": "James Osborne",
+   "book": "SportsBet",
+   "matchup": "George Crotty @ James Osborne",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }

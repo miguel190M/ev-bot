@@ -4468,7 +4468,7 @@
     "lead_hours": 10.1,
     "logged_at": "2026-12-05T21:30:38.399395+00:00",
     "closing_fair_odds": 1.46,
-    "closing_captured_at": "2026-12-06T04:30:49.584244+00:00"
+    "closing_captured_at": "2026-12-06T05:00:45.295979+00:00"
   },
   "0f24": {
     "event_id": "0a71c6047a55cf00d21d4e1efc361d28",
@@ -4514,15 +4514,18 @@
     "large_edge": false,
     "arb_hedge": false,
     "stake": 5.0,
-    "status": "open",
-    "profit": null,
+    "status": "lost",
+    "profit": -5.0,
     "source": "live",
     "bookmaker_key": "betfair_ex_au",
     "alerted_at": "2026-12-05T20:00:50.501439+00:00",
     "lead_hours": 5.0,
     "logged_at": "2026-12-05T21:30:39.331059+00:00",
     "closing_fair_odds": 2.61,
-    "closing_captured_at": "2026-12-06T00:30:39.356135+00:00"
+    "closing_captured_at": "2026-12-06T00:30:39.356135+00:00",
+    "clv_pct": 1.15,
+    "net_clv_pct": -0.74,
+    "resolved_at": "2026-12-06T05:00:45.301607+00:00"
   },
   "5fee": {
     "event_id": "15cadc4a2c2ed743ebc4697646ef80b9",
@@ -4549,7 +4552,7 @@
     "lead_hours": 21.7,
     "logged_at": "2026-12-05T22:00:43.394301+00:00",
     "closing_fair_odds": 3.093,
-    "closing_captured_at": "2026-12-06T04:30:49.584244+00:00"
+    "closing_captured_at": "2026-12-06T05:00:45.295979+00:00"
   },
   "a8c7": {
     "event_id": "b844ec87c470bca9d95415c4a378cde7",
