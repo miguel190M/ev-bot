@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-04T05:00:54.123614+00:00",
-  "markets": 12,
-  "markets_sharp": 11,
-  "outcomes": 75,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 10.313,
-   "ev_pct": 12.81,
-   "threshold_pct": 2.5,
-   "price": 2.5,
-   "outcome": "Jesse Hart",
-   "book": "SportsBet",
-   "matchup": "Jesse Hart @ Zak Chelli",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-04T05:30:38.886682+00:00",
-  "markets": 2,
-  "markets_sharp": 2,
-  "outcomes": 16,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.276,
-   "ev_pct": 1.3,
-   "threshold_pct": 1.58,
-   "price": 1.58,
-   "outcome": "Melbourne United",
-   "book": "Betfair",
-   "matchup": "Melbourne United @ New Zealand Breakers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-04T06:00:53.471437+00:00",
   "markets": 11,
   "markets_sharp": 10,
@@ -1440,6 +1402,25 @@
    "book": "SportsBet",
    "matchup": "George Crotty @ James Osborne",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-06T05:30:39.239013+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 22,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.184,
+   "ev_pct": 0.4,
+   "threshold_pct": 1.58,
+   "price": 1.58,
+   "outcome": "Sydney Kings",
+   "book": "Betfair",
+   "matchup": "Perth Wildcats @ Sydney Kings",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
