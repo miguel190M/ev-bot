@@ -1,112 +1,4 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Houston Texans",
-    "books": {
-     "betfair_ex_au": {
-      "Houston Texans": 1.86,
-      "Pittsburgh Steelers": 2.14
-     },
-     "pinnacle": {
-      "Houston Texans": 1.82,
-      "Pittsburgh Steelers": 2.11
-     },
-     "playup": {
-      "Houston Texans": 1.73,
-      "Pittsburgh Steelers": 2.05
-     },
-     "sportsbet": {
-      "Houston Texans": 1.77,
-      "Pittsburgh Steelers": 2.1
-     }
-    },
-    "home": "Pittsburgh Steelers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Houston Texans",
-        -2.5,
-        2.05
-       ],
-       [
-        "Pittsburgh Steelers",
-        2.5,
-        1.86
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        36.5,
-        1.98
-       ],
-       [
-        "Under",
-        36.5,
-        1.91
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Houston Texans",
-        -1.5,
-        1.88
-       ],
-       [
-        "Pittsburgh Steelers",
-        1.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        36.5,
-        1.88
-       ],
-       [
-        "Under",
-        36.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Houston Texans",
-        -1.5,
-        1.86
-       ],
-       [
-        "Pittsburgh Steelers",
-        1.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        36.5,
-        1.91
-       ],
-       [
-        "Under",
-        36.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-07T01:20:00Z"
-   }
-  ],
-  "ts": "2026-12-07T00:25:55.399580+00:00"
- },
  "basketball_nba": {
   "events": [
    {
@@ -114,19 +6,19 @@
     "books": {
      "betfair_ex_au": {
       "Denver Nuggets": 1.13,
-      "Sacramento Kings": 8.2
+      "Sacramento Kings": 8.4
      },
      "pinnacle": {
       "Denver Nuggets": 1.11,
-      "Sacramento Kings": 7.66
+      "Sacramento Kings": 7.67
      },
      "playup": {
       "Denver Nuggets": 1.1,
       "Sacramento Kings": 7.0
      },
      "sportsbet": {
-      "Denver Nuggets": 1.11,
-      "Sacramento Kings": 7.0
+      "Denver Nuggets": 1.1,
+      "Sacramento Kings": 7.5
      }
     },
     "home": "Denver Nuggets",
@@ -136,24 +28,24 @@
        [
         "Denver Nuggets",
         -15.0,
-        1.97
+        1.96
        ],
        [
         "Sacramento Kings",
         15.0,
-        1.93
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
         231.0,
-        1.98
+        1.91
        ],
        [
         "Under",
         231.0,
-        1.9
+        1.98
        ]
       ]
      },
@@ -162,7 +54,7 @@
        [
         "Denver Nuggets",
         -14.5,
-        1.92
+        1.88
        ],
        [
         "Sacramento Kings",
@@ -174,7 +66,7 @@
        [
         "Over",
         230.5,
-        1.92
+        1.88
        ],
        [
         "Under",
@@ -200,12 +92,12 @@
        [
         "Over",
         230.5,
-        1.84
+        1.89
        ],
        [
         "Under",
         230.5,
-        1.97
+        1.91
        ]
       ]
      }
@@ -213,7 +105,7 @@
     "start": "2026-12-07T02:10:00Z"
    }
   ],
-  "ts": "2026-12-07T01:00:47.553144+00:00"
+  "ts": "2026-12-07T01:30:41.343329+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -240,117 +132,6 @@
     "home": "South Africa",
     "lines": {},
     "start": "2026-12-07T11:30:00Z"
-   }
-  ],
-  "ts": "2026-12-07T01:00:47.553144+00:00"
- },
- "icehockey_nhl": {
-  "events": [
-   {
-    "away": "Winnipeg Jets",
-    "books": {
-     "betfair_ex_au": {
-      "Anaheim Ducks": 1.72,
-      "Winnipeg Jets": 2.36
-     },
-     "pinnacle": {
-      "Anaheim Ducks": 1.68,
-      "Winnipeg Jets": 2.33
-     },
-     "playup": {
-      "Anaheim Ducks": 1.65,
-      "Winnipeg Jets": 2.25
-     },
-     "sportsbet": {
-      "Anaheim Ducks": 1.65,
-      "Winnipeg Jets": 2.25
-     }
-    },
-    "home": "Anaheim Ducks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.78
-       ],
-       [
-        "Under",
-        6.5,
-        2.14
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.78
-       ],
-       [
-        "Under",
-        6.5,
-        2.04
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-07T01:10:00Z"
-   },
-   {
-    "away": "Buffalo Sabres",
-    "books": {
-     "betfair_ex_au": {
-      "Buffalo Sabres": 1.66,
-      "Seattle Kraken": 2.48
-     },
-     "pinnacle": {
-      "Buffalo Sabres": 1.65,
-      "Seattle Kraken": 2.38
-     },
-     "playup": {
-      "Buffalo Sabres": 1.6,
-      "Seattle Kraken": 2.35
-     },
-     "sportsbet": {
-      "Buffalo Sabres": 1.57,
-      "Seattle Kraken": 2.41
-     }
-    },
-    "home": "Seattle Kraken",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.97
-       ],
-       [
-        "Under",
-        6.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.91
-       ],
-       [
-        "Under",
-        6.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-07T01:10:00Z"
    }
   ],
   "ts": "2026-12-07T01:00:47.553144+00:00"
