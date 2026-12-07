@@ -1309,5 +1309,24 @@
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-12-07T12:30:39.034642+00:00",
+  "markets": 3,
+  "markets_sharp": 2,
+  "outcomes": 12,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.076,
+   "ev_pct": -1.03,
+   "threshold_pct": 2.05,
+   "price": 2.05,
+   "outcome": "Miami Heat",
+   "book": "TAB",
+   "matchup": "Miami Heat @ Indiana Pacers",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
  }
 ]

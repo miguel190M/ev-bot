@@ -1,4 +1,70 @@
 {
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Miami Heat",
+    "books": {
+     "betfair_ex_au": {
+      "Indiana Pacers": 1.89,
+      "Miami Heat": 2.08
+     },
+     "pinnacle": {
+      "Indiana Pacers": 1.88,
+      "Miami Heat": 2.01
+     },
+     "playup": {
+      "Indiana Pacers": 1.86,
+      "Miami Heat": 1.94
+     }
+    },
+    "home": "Indiana Pacers",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Indiana Pacers",
+        -1.0,
+        1.93
+       ],
+       [
+        "Miami Heat",
+        1.0,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        236.5,
+        1.97
+       ],
+       [
+        "Under",
+        236.5,
+        1.9
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        236.5,
+        1.85
+       ],
+       [
+        "Under",
+        236.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-07T12:30:38.995731+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
