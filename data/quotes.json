@@ -28,6 +28,64 @@
   ],
   "ts": "2026-12-07T06:00:50.952402+00:00"
  },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Colorado Avalanche",
+    "books": {
+     "betfair_ex_au": {
+      "Colorado Avalanche": 1.68,
+      "New York Islanders": 2.4
+     },
+     "pinnacle": {
+      "Colorado Avalanche": 1.67,
+      "New York Islanders": 2.35
+     },
+     "playup": {
+      "Colorado Avalanche": 1.65,
+      "New York Islanders": 2.25
+     },
+     "sportsbet": {
+      "Colorado Avalanche": 1.66,
+      "New York Islanders": 2.23
+     }
+    },
+    "home": "New York Islanders",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.04
+       ],
+       [
+        "Under",
+        6.5,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.02
+       ],
+       [
+        "Under",
+        6.5,
+        1.79
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-07T18:10:00Z"
+   }
+  ],
+  "ts": "2026-12-07T06:30:43.784944+00:00"
+ },
  "soccer_italy_serie_a": {
   "events": [
    {
