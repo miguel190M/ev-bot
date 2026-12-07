@@ -42,8 +42,19 @@ SPORT_MARKET_OVERRIDES = {
 }
 
 
+# Tennis tournaments are discovered each run (one sport key per tournament), so they get
+# a prefix rule rather than an entry in SPORT_MARKET_OVERRIDES: head-to-head plus games
+# totals and games handicaps (added 2026-12-07; 6 credits a pull instead of 2).
+PREFIX_MARKET_OVERRIDES = {"tennis_": "h2h,totals,spreads"}
+
+
 def get_markets_for_sport(sport_key: str) -> str:
-    return SPORT_MARKET_OVERRIDES.get(sport_key, DEFAULT_MARKET)
+    if sport_key in SPORT_MARKET_OVERRIDES:
+        return SPORT_MARKET_OVERRIDES[sport_key]
+    for prefix, markets in PREFIX_MARKET_OVERRIDES.items():
+        if sport_key.startswith(prefix):
+            return markets
+    return DEFAULT_MARKET
 
 # Extra regions per sport on top of the default (cost = markets x regions credits per pull).
 SPORT_REGION_OVERRIDES = {
@@ -259,6 +270,8 @@ def get_far_interval_hours(sport_key: str) -> float:
 
 def get_near_interval_minutes(sport_key: str) -> float:
     """0 = pull on every run."""
+    if sport_key.startswith("tennis_"):
+        return FAST_THROTTLE_MINUTES   # three markets per pull now, so every 60 min rather than every run
     if sport_key in FAST_THROTTLED_SPORTS:
         return FAST_THROTTLE_MINUTES
     return THROTTLED_NEAR_INTERVAL_MINUTES if sport_key in THROTTLED_SPORTS else 0.0
@@ -366,6 +379,15 @@ DISCOVERED_GROUPS = ("Tennis", "Cricket", "Rugby Union")   # rugby union: Tests,
 # plain number). Bets on these stay "open" until settled by hand, and the bot
 # must not keep paying 2 credits per run to re-fetch scores that can't resolve.
 NO_AUTO_SCORE_PREFIXES = ("mma_", "boxing_", "cricket_")
+
+def needs_manual_settle(bet: dict) -> bool:
+    """Bets the bot can't score from the scores endpoint: combat sports and cricket, plus
+    tennis games totals/handicaps (the feed gives sets, not games)."""
+    sport = bet.get("sport_key", "")
+    if sport.startswith(NO_AUTO_SCORE_PREFIXES):
+        return True
+    return sport.startswith("tennis_") and bet.get("market_key", "h2h") in ("totals", "spreads")
+
 
 # How long after kickoff a still-open bet on a no-auto-score sport is listed in
 # the daily report as "awaiting settlement" (reply /settle <id> won|lost|void).
