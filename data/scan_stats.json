@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-05T10:00:47.393666+00:00",
-  "markets": 28,
-  "markets_sharp": 21,
-  "outcomes": 145,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.384,
-   "ev_pct": 12.97,
-   "threshold_pct": 13.36,
-   "price": 17.5,
-   "outcome": "Celta Vigo",
-   "book": "Betfair",
-   "matchup": "Celta Vigo @ Barcelona",
-   "sport_key": "soccer_spain_la_liga",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-05T10:30:38.884834+00:00",
   "markets": 52,
   "markets_sharp": 30,
@@ -1315,6 +1296,25 @@
   "markets": 5,
   "markets_sharp": 3,
   "outcomes": 36,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.195,
+   "ev_pct": 1.7,
+   "threshold_pct": 1.5,
+   "price": 1.21,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-07T10:01:02.908195+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
   "capped": 0,
   "flagged": 0,
   "best": {
