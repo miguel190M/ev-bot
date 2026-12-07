@@ -4565,8 +4565,8 @@
     "large_edge": false,
     "arb_hedge": false,
     "stake": 12.0,
-    "status": "open",
-    "profit": null,
+    "status": "lost",
+    "profit": -12.0,
     "source": "live",
     "bookmaker_key": "sportsbet",
     "alerted_at": "2026-12-05T21:30:42.420508+00:00",
@@ -4574,7 +4574,11 @@
     "logged_at": "2026-12-05T22:00:43.394301+00:00",
     "closing_fair_odds": 3.157,
     "closing_captured_at": "2026-12-06T19:00:40.867239+00:00",
-    "settle_reminded_at": "2026-12-07T01:30:42.183675+00:00"
+    "settle_reminded_at": "2026-12-07T01:30:42.183675+00:00",
+    "settled_manually": true,
+    "clv_pct": 18.78,
+    "net_clv_pct": 18.78,
+    "resolved_at": "2026-12-07T07:30:39.343733+00:00"
   },
   "a8c7": {
     "event_id": "b844ec87c470bca9d95415c4a378cde7",
@@ -4712,8 +4716,8 @@
     "large_edge": false,
     "arb_hedge": false,
     "stake": 15.0,
-    "status": "open",
-    "profit": null,
+    "status": "won",
+    "profit": 9.9,
     "source": "live",
     "bookmaker_key": "sportsbet",
     "alerted_at": "2026-12-06T13:00:48.160273+00:00",
@@ -4721,7 +4725,11 @@
     "logged_at": "2026-12-06T13:30:34.795271+00:00",
     "closing_fair_odds": 1.582,
     "closing_captured_at": "2026-12-06T18:01:23.294368+00:00",
-    "settle_reminded_at": "2026-12-07T00:25:55.947960+00:00"
+    "settle_reminded_at": "2026-12-07T00:25:55.947960+00:00",
+    "settled_manually": true,
+    "clv_pct": 4.93,
+    "net_clv_pct": 4.93,
+    "resolved_at": "2026-12-07T07:30:38.836370+00:00"
   },
   "87ec4": {
     "event_id": "4116dbff75ab7957b69c2152f204b74d",
