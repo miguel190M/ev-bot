@@ -378,7 +378,7 @@ def resolve_open_bets(bet_ledger: dict):
         if bet["status"] != "open":
             continue
         commence = datetime.fromisoformat(bet["commence_time"].replace("Z", "+00:00"))
-        if bet["sport_key"].startswith(config.NO_AUTO_SCORE_PREFIXES):
+        if config.needs_manual_settle(bet):
             continue  # can't be auto-resolved; don't burn credits retrying
         if now - commence > timedelta(days=4):
             continue  # scores endpoint only goes back 3 days; nothing left to fetch

@@ -389,6 +389,8 @@ def resolve_bet(bet: dict, final_scores: dict) -> bool:
     home, away = bet.get("home_team"), bet.get("away_team")
     if home not in final_scores or away not in final_scores:
         return False
+    if bet.get("sport_key", "").startswith("tennis_") and bet.get("market_key", "h2h") != "h2h":
+        return False   # the feed's tennis scores are sets, not games: settle totals/handicaps by hand
 
     home_score, away_score = final_scores[home], final_scores[away]
     if bet.get("market_key") == "totals":

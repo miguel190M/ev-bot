@@ -63,7 +63,7 @@ def awaiting_settlement(bet_ledger: dict, now: datetime) -> list:
     whose event should be over by now. Returns [(bet_id, bet)], oldest first."""
     out = []
     for bid, b in bet_ledger.items():
-        if b.get("status") != "open" or not b.get("sport_key", "").startswith(config.NO_AUTO_SCORE_PREFIXES):
+        if b.get("status") != "open" or not config.needs_manual_settle(b):
             continue
         try:
             start = datetime.fromisoformat(b["commence_time"].replace("Z", "+00:00"))
