@@ -5,8 +5,8 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 5.7,
-      "South Africa": 1.2
+      "Bangladesh": 5.6,
+      "South Africa": 1.21
      },
      "pinnacle": {
       "Bangladesh": 5.56,
@@ -26,7 +26,7 @@
     "start": "2026-12-07T11:30:00Z"
    }
   ],
-  "ts": "2026-12-07T09:00:47.877808+00:00"
+  "ts": "2026-12-07T09:30:42.573079+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -93,13 +93,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.45,
-      "Sassuolo": 3.4,
-      "Venezia": 2.36
+      "Sassuolo": 3.35,
+      "Venezia": 2.38
      },
      "pinnacle": {
-      "Draw": 3.44,
-      "Sassuolo": 3.22,
-      "Venezia": 2.33
+      "Draw": 3.39,
+      "Sassuolo": 3.25,
+      "Venezia": 2.34
      },
      "playup": {
       "Draw": 3.25,
@@ -107,8 +107,8 @@
       "Venezia": 2.2
      },
      "sportsbet": {
-      "Draw": 3.35,
-      "Sassuolo": 3.25,
+      "Draw": 3.3,
+      "Sassuolo": 3.2,
       "Venezia": 2.25
      }
     },
@@ -119,12 +119,12 @@
        [
         "Over",
         2.75,
-        2.12
+        2.14
        ],
        [
         "Under",
         2.75,
-        1.79
+        1.78
        ]
       ]
      },
@@ -144,9 +144,66 @@
      }
     },
     "start": "2026-12-07T17:30:00Z"
+   },
+   {
+    "away": "Cagliari",
+    "books": {
+     "betfair_ex_au": {
+      "Cagliari": 5.1,
+      "Draw": 4.0,
+      "Fiorentina": 1.79
+     },
+     "pinnacle": {
+      "Cagliari": 4.73,
+      "Draw": 3.9,
+      "Fiorentina": 1.77
+     },
+     "playup": {
+      "Cagliari": 4.4,
+      "Draw": 3.75,
+      "Fiorentina": 1.7
+     },
+     "sportsbet": {
+      "Cagliari": 4.9,
+      "Draw": 3.8,
+      "Fiorentina": 1.72
+     }
+    },
+    "home": "Fiorentina",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.02
+       ],
+       [
+        "Under",
+        2.75,
+        1.87
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.77
+       ],
+       [
+        "Under",
+        2.5,
+        2.0
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-07T19:45:00Z"
    }
   ],
-  "ts": "2026-12-07T05:30:36.549876+00:00"
+  "ts": "2026-12-07T09:30:42.573079+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
