@@ -31,7 +31,7 @@ def test_costs_per_pull():
 
 def test_niche_windows_and_intervals():
     for k in ("boxing_boxing", "mma_mixed_martial_arts", "cricket_odi", "tennis_atp_x", "cricket_big_bash"):
-        assert config.get_far_window_hours(k) == 24 and config.get_far_interval_hours(k) == 1
+        assert config.get_far_window_hours(k) == 24 and config.get_far_interval_hours(k) == 0.5
     assert config.get_far_window_hours("soccer_epl") == 12 and config.get_far_interval_hours("soccer_epl") == 4
     assert "cricket_big_bash" in config.FIXED_SPORTS
 
@@ -68,7 +68,7 @@ def _scan(sports, events_by_sport, ledger=None):
     return pulled
 
 
-def test_run_scan_throttles_popular_not_nba_and_niche_far_is_hourly():
+def test_run_scan_throttles_popular_not_nba_and_niche_far_every_scan():
     old = os.getcwd()
     with tempfile.TemporaryDirectory() as d:
         os.chdir(d)
@@ -77,13 +77,17 @@ def test_run_scan_throttles_popular_not_nba_and_niche_far_is_hourly():
                   "boxing_boxing": [_ev(20)], "soccer_spain_la_liga": [_ev(20)]}
             sports = list(ev)
             assert sorted(_scan(sports, ev)) == ["basketball_nba", "boxing_boxing", "soccer_epl"]   # la liga 20h: outside its 12h far window
-            # 30 minutes later (state carried in data/): EPL throttled, NBA still pulled, boxing (1h) not due
+            # 30 minutes later (state carried in data/): EPL throttled, NBA still pulled, boxing now due every scan (0.5h since 2026-12-08)
             import json
             st = json.load(open("data/far_scan_state.json"))
             for k in list(st):
                 st[k] = (NOW - timedelta(minutes=30)).isoformat()
             json.dump(st, open("data/far_scan_state.json", "w"))
-            assert _scan(sports, ev) == ["basketball_nba"]
+            assert sorted(_scan(sports, ev)) == ["basketball_nba", "boxing_boxing"]
+            for k in list(st):
+                st[k] = (NOW - timedelta(minutes=10)).isoformat()
+            json.dump(st, open("data/far_scan_state.json", "w"))
+            assert _scan(sports, ev) == ["basketball_nba"]                # a 10-minute-old boxing check is not due again
             # 65 minutes after the first run: boxing due again, and EPL too (60-min fast cadence since 2026-12-01)
             for k in list(st):
                 st[k] = (NOW - timedelta(minutes=65)).isoformat()
