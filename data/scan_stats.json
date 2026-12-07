@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-05T13:30:43.086422+00:00",
-  "markets": 76,
-  "markets_sharp": 51,
-  "outcomes": 435,
-  "capped": 4,
-  "flagged": 0,
-  "best": {
-   "gap": 4.189,
-   "ev_pct": 5.69,
-   "threshold_pct": 1.5,
-   "price": 1.23,
-   "outcome": "Nikita Tszyu",
-   "book": "Betfair",
-   "matchup": "Roberto Valenzuela Jr @ Nikita Tszyu",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-05T20:00:50.499964+00:00",
-  "markets": 165,
-  "markets_sharp": 108,
-  "outcomes": 729,
-  "capped": 3,
-  "flagged": 0,
-  "best": {
-   "gap": 9.232,
-   "ev_pct": 19.38,
-   "threshold_pct": 10.14,
-   "price": 13.0,
-   "outcome": "Omar Juarez",
-   "book": "Betfair",
-   "matchup": "Omar Juarez @ Emiliano Vargas",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-05T20:30:42.164844+00:00",
   "markets": 12,
   "markets_sharp": 9,
@@ -1307,6 +1269,25 @@
    "book": "Betfair",
    "matchup": "Dallas Cowboys @ Seattle Seahawks",
    "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-07T20:01:02.909216+00:00",
+  "markets": 49,
+  "markets_sharp": 28,
+  "outcomes": 218,
+  "capped": 4,
+  "flagged": 0,
+  "best": {
+   "gap": -1.932,
+   "ev_pct": -0.11,
+   "threshold_pct": 1.82,
+   "price": 1.82,
+   "outcome": "Indiana Pacers",
+   "book": "Betfair",
+   "matchup": "Miami Heat @ Indiana Pacers",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
