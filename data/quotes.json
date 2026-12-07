@@ -1,4 +1,82 @@
 {
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Dallas Cowboys",
+    "books": {
+     "betfair_ex_au": {
+      "Dallas Cowboys": 3.5,
+      "Seattle Seahawks": 1.39
+     },
+     "pinnacle": {
+      "Dallas Cowboys": 3.38,
+      "Seattle Seahawks": 1.36
+     },
+     "playup": {
+      "Dallas Cowboys": 3.3,
+      "Seattle Seahawks": 1.32
+     }
+    },
+    "home": "Seattle Seahawks",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Dallas Cowboys",
+        6.5,
+        1.96
+       ],
+       [
+        "Seattle Seahawks",
+        -6.5,
+        1.94
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        51.5,
+        1.95
+       ],
+       [
+        "Under",
+        51.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Dallas Cowboys",
+        6.5,
+        1.94
+       ],
+       [
+        "Seattle Seahawks",
+        -6.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        51.5,
+        1.88
+       ],
+       [
+        "Under",
+        51.5,
+        1.88
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T01:15:00Z"
+   }
+  ],
+  "ts": "2026-12-07T13:30:39.090447+00:00"
+ },
  "basketball_nba": {
   "events": [
    {
@@ -179,22 +257,17 @@
      "betfair_ex_au": {
       "Draw": 3.45,
       "Sassuolo": 3.35,
-      "Venezia": 2.38
+      "Venezia": 2.42
      },
      "pinnacle": {
-      "Draw": 3.39,
-      "Sassuolo": 3.25,
-      "Venezia": 2.34
+      "Draw": 3.37,
+      "Sassuolo": 3.26,
+      "Venezia": 2.37
      },
      "playup": {
-      "Draw": 3.25,
-      "Sassuolo": 3.1,
-      "Venezia": 2.2
-     },
-     "sportsbet": {
-      "Draw": 3.3,
-      "Sassuolo": 3.2,
-      "Venezia": 2.25
+      "Draw": 3.2,
+      "Sassuolo": 3.0,
+      "Venezia": 2.3
      }
     },
     "home": "Venezia",
@@ -203,13 +276,13 @@
       "totals": [
        [
         "Over",
-        2.75,
-        2.14
+        2.5,
+        1.95
        ],
        [
         "Under",
-        2.75,
-        1.78
+        2.5,
+        1.95
        ]
       ]
      },
@@ -218,12 +291,12 @@
        [
         "Over",
         2.5,
-        1.85
+        1.88
        ],
        [
         "Under",
         2.5,
-        1.91
+        1.87
        ]
       ]
      }
@@ -236,21 +309,16 @@
      "betfair_ex_au": {
       "Cagliari": 5.1,
       "Draw": 4.0,
-      "Fiorentina": 1.79
+      "Fiorentina": 1.8
      },
      "pinnacle": {
-      "Cagliari": 4.73,
-      "Draw": 3.9,
+      "Cagliari": 4.76,
+      "Draw": 3.92,
       "Fiorentina": 1.77
      },
      "playup": {
       "Cagliari": 4.4,
-      "Draw": 3.75,
-      "Fiorentina": 1.7
-     },
-     "sportsbet": {
-      "Cagliari": 4.9,
-      "Draw": 3.8,
+      "Draw": 3.65,
       "Fiorentina": 1.72
      }
     },
@@ -261,7 +329,7 @@
        [
         "Over",
         2.75,
-        2.02
+        2.05
        ],
        [
         "Under",
@@ -288,7 +356,7 @@
     "start": "2026-12-07T19:45:00Z"
    }
   ],
-  "ts": "2026-12-07T09:30:42.573079+00:00"
+  "ts": "2026-12-07T13:30:39.090447+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
