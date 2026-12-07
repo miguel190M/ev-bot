@@ -5,12 +5,12 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 5.7,
+      "Bangladesh": 5.8,
       "South Africa": 1.2
      },
      "pinnacle": {
-      "Bangladesh": 6.19,
-      "South Africa": 1.12
+      "Bangladesh": 5.56,
+      "South Africa": 1.15
      },
      "playup": {
       "Bangladesh": 5.0,
@@ -26,7 +26,7 @@
     "start": "2026-12-07T11:30:00Z"
    }
   ],
-  "ts": "2026-12-07T07:00:48.001278+00:00"
+  "ts": "2026-12-07T08:00:51.099904+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -147,5 +147,67 @@
    }
   ],
   "ts": "2026-12-07T05:30:36.549876+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "M\u00e1laga",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.8,
+      "M\u00e1laga": 8.2,
+      "Sevilla": 1.48
+     },
+     "pinnacle": {
+      "Draw": 4.51,
+      "M\u00e1laga": 7.31,
+      "Sevilla": 1.48
+     },
+     "playup": {
+      "Draw": 4.35,
+      "M\u00e1laga": 6.75,
+      "Sevilla": 1.42
+     },
+     "sportsbet": {
+      "Draw": 4.6,
+      "M\u00e1laga": 7.5,
+      "Sevilla": 1.43
+     }
+    },
+    "home": "Sevilla",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.83
+       ],
+       [
+        "Under",
+        2.5,
+        2.08
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.77
+       ],
+       [
+        "Under",
+        2.5,
+        2.0
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-07T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-07T08:00:51.099904+00:00"
  }
 }

@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-12-05T07:00:49.441718+00:00",
-  "markets": 19,
-  "markets_sharp": 17,
-  "outcomes": 86,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.031,
-   "ev_pct": 1.11,
-   "threshold_pct": 2.14,
-   "price": 2.14,
-   "outcome": "Modestino Rodrigues",
-   "book": "Betfair",
-   "matchup": "Modestino Rodrigues @ Matthieu Duclos",
-   "sport_key": "mma_mixed_martial_arts",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-05T07:30:36.946162+00:00",
-  "markets": 25,
-  "markets_sharp": 16,
-  "outcomes": 118,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 9.035,
-   "ev_pct": 11.64,
-   "threshold_pct": 2.6,
-   "price": 2.6,
-   "outcome": "Billy Stanbury",
-   "book": "SportsBet",
-   "matchup": "Billy Stanbury @ William Crolla",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-05T08:00:48.839938+00:00",
-  "markets": 17,
-  "markets_sharp": 16,
-  "outcomes": 72,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.732,
-   "ev_pct": 1.41,
-   "threshold_pct": 2.14,
-   "price": 2.14,
-   "outcome": "Modestino Rodrigues",
-   "book": "Betfair",
-   "matchup": "Modestino Rodrigues @ Matthieu Duclos",
-   "sport_key": "mma_mixed_martial_arts",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-05T08:07:23.967400+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1377,6 +1320,25 @@
   "best": {
    "gap": 1.859,
    "ev_pct": 3.36,
+   "threshold_pct": 1.5,
+   "price": 1.2,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-07T08:00:51.100245+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 22,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.624,
+   "ev_pct": 0.88,
    "threshold_pct": 1.5,
    "price": 1.2,
    "outcome": "South Africa",
