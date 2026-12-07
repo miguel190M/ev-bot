@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-05T23:00:48.890016+00:00",
-  "markets": 94,
-  "markets_sharp": 55,
-  "outcomes": 411,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 11.917,
-   "ev_pct": 15.45,
-   "threshold_pct": 3.54,
-   "price": 3.75,
-   "outcome": "James Osborne",
-   "book": "SportsBet",
-   "matchup": "George Crotty @ James Osborne",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-05T23:30:43.227016+00:00",
   "markets": 82,
   "markets_sharp": 49,
@@ -1289,6 +1270,25 @@
    "matchup": "Fairleigh Dickinson Knights @ Fordham Rams",
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-07T23:30:40.903713+00:00",
+  "markets": 21,
+  "markets_sharp": 14,
+  "outcomes": 76,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.283,
+   "ev_pct": 0.58,
+   "threshold_pct": 1.86,
+   "price": 1.86,
+   "outcome": "Chicago Bulls",
+   "book": "Betfair",
+   "matchup": "Brooklyn Nets @ Chicago Bulls",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]
