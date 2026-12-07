@@ -225,7 +225,9 @@ FAR_CHECK_INTERVAL_HOURS = float(os.environ.get("FAR_CHECK_INTERVAL_HOURS", "4")
 # those sports get a wider far window and much more frequent far checks.
 NICHE_PREFIXES = ("boxing_", "mma_", "cricket_", "tennis_")
 NICHE_FAR_WINDOW_HOURS = float(os.environ.get("NICHE_FAR_WINDOW_HOURS", "24"))
-NICHE_FAR_INTERVAL_HOURS = float(os.environ.get("NICHE_FAR_INTERVAL_HOURS", "1"))
+# 2026-12-08: 1h -> 0.5h (every scan). Boxing and cricket are where the edge is (boxing +17.6% ROI / +4.2%
+# net CLV, cricket +42% / +3.8%) and burn was ~450/day against ~690/day available.
+NICHE_FAR_INTERVAL_HOURS = float(os.environ.get("NICHE_FAR_INTERVAL_HOURS", "0.5"))
 
 # Big, efficient markets rarely show edges and they vanish within minutes, so
 # these sports are only re-pulled in the near zone every this-many minutes
