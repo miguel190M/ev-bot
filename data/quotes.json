@@ -27,5 +27,67 @@
    }
   ],
   "ts": "2026-12-07T05:00:50.067995+00:00"
+ },
+ "soccer_italy_serie_a": {
+  "events": [
+   {
+    "away": "Sassuolo",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.45,
+      "Sassuolo": 3.4,
+      "Venezia": 2.36
+     },
+     "pinnacle": {
+      "Draw": 3.44,
+      "Sassuolo": 3.22,
+      "Venezia": 2.33
+     },
+     "playup": {
+      "Draw": 3.25,
+      "Sassuolo": 3.1,
+      "Venezia": 2.2
+     },
+     "sportsbet": {
+      "Draw": 3.35,
+      "Sassuolo": 3.25,
+      "Venezia": 2.25
+     }
+    },
+    "home": "Venezia",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.12
+       ],
+       [
+        "Under",
+        2.75,
+        1.79
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-07T17:30:00Z"
+   }
+  ],
+  "ts": "2026-12-07T05:30:36.549876+00:00"
  }
 }

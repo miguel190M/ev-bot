@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-05T05:00:50.971819+00:00",
-  "markets": 36,
-  "markets_sharp": 29,
-  "outcomes": 157,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.5,
-   "ev_pct": 1.24,
-   "threshold_pct": 1.74,
-   "price": 1.74,
-   "outcome": "Adelaide 36ers",
-   "book": "Betfair",
-   "matchup": "Tasmania JackJumpers @ Adelaide 36ers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-05T05:30:38.976674+00:00",
   "markets": 18,
   "markets_sharp": 10,
@@ -1383,6 +1364,25 @@
    "book": "Betfair",
    "matchup": "Bangladesh @ South Africa",
    "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-07T05:30:36.550173+00:00",
+  "markets": 2,
+  "markets_sharp": 1,
+  "outcomes": 14,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.226,
+   "ev_pct": 0.06,
+   "threshold_pct": 3.29,
+   "price": 3.4,
+   "outcome": "Sassuolo",
+   "book": "Betfair",
+   "matchup": "Sassuolo @ Venezia",
+   "sport_key": "soccer_italy_serie_a",
    "anchor": "pinnacle"
   }
  }
