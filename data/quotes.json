@@ -114,19 +114,19 @@
     "books": {
      "betfair_ex_au": {
       "Denver Nuggets": 1.13,
-      "Sacramento Kings": 8.4
+      "Sacramento Kings": 8.2
      },
      "pinnacle": {
       "Denver Nuggets": 1.11,
-      "Sacramento Kings": 7.55
+      "Sacramento Kings": 7.66
      },
      "playup": {
-      "Denver Nuggets": 1.12,
+      "Denver Nuggets": 1.1,
       "Sacramento Kings": 7.0
      },
      "sportsbet": {
-      "Denver Nuggets": 1.1,
-      "Sacramento Kings": 7.5
+      "Denver Nuggets": 1.11,
+      "Sacramento Kings": 7.0
      }
     },
     "home": "Denver Nuggets",
@@ -136,24 +136,24 @@
        [
         "Denver Nuggets",
         -15.0,
-        1.99
+        1.97
        ],
        [
         "Sacramento Kings",
         15.0,
-        1.92
+        1.93
        ]
       ],
       "totals": [
        [
         "Over",
         231.0,
-        1.96
+        1.98
        ],
        [
         "Under",
         231.0,
-        1.93
+        1.9
        ]
       ]
      },
@@ -213,61 +213,7 @@
     "start": "2026-12-07T02:10:00Z"
    }
   ],
-  "ts": "2026-12-07T00:30:36.211221+00:00"
- },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "Vanderbilt Commodores",
-    "books": {
-     "betfair_ex_au": {
-      "California Golden Bears": 4.7,
-      "Vanderbilt Commodores": 1.25
-     },
-     "pinnacle": {
-      "California Golden Bears": 4.54,
-      "Vanderbilt Commodores": 1.22
-     },
-     "sportsbet": {
-      "California Golden Bears": 4.6,
-      "Vanderbilt Commodores": 1.17
-     }
-    },
-    "home": "California Golden Bears",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        151.0,
-        1.88
-       ],
-       [
-        "Under",
-        151.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.83
-       ],
-       [
-        "Under",
-        151.5,
-        1.8
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-07T01:00:00Z"
-   }
-  ],
-  "ts": "2026-12-07T00:00:49.839071+00:00"
+  "ts": "2026-12-07T01:00:47.553144+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -275,7 +221,7 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 5.7,
+      "Bangladesh": 5.8,
       "South Africa": 1.2
      },
      "pinnacle": {
@@ -283,8 +229,8 @@
       "South Africa": 1.12
      },
      "playup": {
-      "Bangladesh": 6.25,
-      "South Africa": 1.12
+      "Bangladesh": 5.0,
+      "South Africa": 1.17
      },
      "sportsbet": {
       "Bangladesh": 5.5,
@@ -296,7 +242,7 @@
     "start": "2026-12-07T11:30:00Z"
    }
   ],
-  "ts": "2026-12-07T00:00:49.839071+00:00"
+  "ts": "2026-12-07T01:00:47.553144+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -305,7 +251,7 @@
     "books": {
      "betfair_ex_au": {
       "Anaheim Ducks": 1.72,
-      "Winnipeg Jets": 2.34
+      "Winnipeg Jets": 2.36
      },
      "pinnacle": {
       "Anaheim Ducks": 1.68,
@@ -316,8 +262,8 @@
       "Winnipeg Jets": 2.25
      },
      "sportsbet": {
-      "Anaheim Ducks": 1.67,
-      "Winnipeg Jets": 2.22
+      "Anaheim Ducks": 1.65,
+      "Winnipeg Jets": 2.25
      }
     },
     "home": "Anaheim Ducks",
@@ -327,12 +273,12 @@
        [
         "Over",
         6.5,
-        1.83
+        1.78
        ],
        [
         "Under",
         6.5,
-        2.08
+        2.14
        ]
       ]
      },
@@ -341,12 +287,12 @@
        [
         "Over",
         6.5,
-        1.8
+        1.78
        ],
        [
         "Under",
         6.5,
-        2.02
+        2.04
        ]
       ]
      }
@@ -357,20 +303,20 @@
     "away": "Buffalo Sabres",
     "books": {
      "betfair_ex_au": {
-      "Buffalo Sabres": 1.62,
-      "Seattle Kraken": 2.58
+      "Buffalo Sabres": 1.66,
+      "Seattle Kraken": 2.48
      },
      "pinnacle": {
-      "Buffalo Sabres": 1.61,
-      "Seattle Kraken": 2.48
+      "Buffalo Sabres": 1.65,
+      "Seattle Kraken": 2.38
      },
      "playup": {
       "Buffalo Sabres": 1.6,
       "Seattle Kraken": 2.35
      },
      "sportsbet": {
-      "Buffalo Sabres": 1.59,
-      "Seattle Kraken": 2.36
+      "Buffalo Sabres": 1.57,
+      "Seattle Kraken": 2.41
      }
     },
     "home": "Seattle Kraken",
@@ -380,12 +326,12 @@
        [
         "Over",
         6.5,
-        1.9
+        1.97
        ],
        [
         "Under",
         6.5,
-        1.99
+        1.92
        ]
       ]
      },
@@ -394,12 +340,12 @@
        [
         "Over",
         6.5,
-        1.96
+        1.91
        ],
        [
         "Under",
         6.5,
-        1.85
+        1.89
        ]
       ]
      }
@@ -407,6 +353,6 @@
     "start": "2026-12-07T01:10:00Z"
    }
   ],
-  "ts": "2026-12-07T00:00:49.839071+00:00"
+  "ts": "2026-12-07T01:00:47.553144+00:00"
  }
 }
