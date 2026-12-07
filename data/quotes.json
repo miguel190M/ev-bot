@@ -1,32 +1,51 @@
 {
- "cricket_odi": {
+ "basketball_ncaab": {
   "events": [
    {
-    "away": "Bangladesh",
+    "away": "Alabama A&M Bulldogs",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 5.4,
-      "South Africa": 1.22
-     },
-     "pinnacle": {
-      "Bangladesh": 5.56,
-      "South Africa": 1.15
-     },
-     "playup": {
-      "Bangladesh": 5.0,
-      "South Africa": 1.18
-     },
-     "sportsbet": {
-      "Bangladesh": 5.5,
-      "South Africa": 1.14
+      "Alabama A&M Bulldogs": 1.05,
+      "Mississippi St Bulldogs": 1.01
      }
     },
-    "home": "South Africa",
+    "home": "Mississippi St Bulldogs",
     "lines": {},
-    "start": "2026-12-07T11:30:00Z"
+    "start": "2026-12-08T00:00:00Z"
+   },
+   {
+    "away": "Indiana Hoosiers",
+    "books": {
+     "betfair_ex_au": {
+      "Indiana Hoosiers": 2.22,
+      "Iowa Hawkeyes": 1.76
+     },
+     "pinnacle": {
+      "Indiana Hoosiers": 2.16,
+      "Iowa Hawkeyes": 1.74
+     }
+    },
+    "home": "Iowa Hawkeyes",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        140.0,
+        1.93
+       ],
+       [
+        "Under",
+        140.0,
+        1.89
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T00:00:00Z"
    }
   ],
-  "ts": "2026-12-07T11:00:51.129582+00:00"
+  "ts": "2026-12-07T12:00:50.340068+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -216,19 +235,14 @@
       "Sevilla": 1.48
      },
      "pinnacle": {
-      "Draw": 4.51,
+      "Draw": 4.59,
       "M\u00e1laga": 7.31,
-      "Sevilla": 1.48
+      "Sevilla": 1.47
      },
      "playup": {
       "Draw": 4.35,
       "M\u00e1laga": 6.75,
       "Sevilla": 1.42
-     },
-     "sportsbet": {
-      "Draw": 4.6,
-      "M\u00e1laga": 7.5,
-      "Sevilla": 1.43
      }
     },
     "home": "Sevilla",
@@ -238,12 +252,12 @@
        [
         "Over",
         2.5,
-        1.83
+        1.78
        ],
        [
         "Under",
         2.5,
-        2.08
+        2.14
        ]
       ]
      },
@@ -252,12 +266,12 @@
        [
         "Over",
         2.5,
-        1.77
+        1.75
        ],
        [
         "Under",
         2.5,
-        2.0
+        2.02
        ]
       ]
      }
@@ -265,6 +279,6 @@
     "start": "2026-12-07T20:00:00Z"
    }
   ],
-  "ts": "2026-12-07T08:00:51.099904+00:00"
+  "ts": "2026-12-07T12:00:50.340068+00:00"
  }
 }
