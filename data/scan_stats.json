@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T20:30:34.725370+00:00",
-  "markets": 21,
-  "markets_sharp": 15,
-  "outcomes": 140,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.798,
-   "ev_pct": 1.3,
-   "threshold_pct": 3.1,
-   "price": 2.05,
-   "outcome": "Cleveland Cavaliers -1.5",
-   "book": "NextBet",
-   "matchup": "Orlando Magic @ Cleveland Cavaliers",
-   "sport_key": "basketball_nba",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-06T21:00:57.636978+00:00",
   "markets": 52,
   "markets_sharp": 37,
@@ -1227,6 +1208,25 @@
    "ev_pct": 10.9,
    "threshold_pct": 3.61,
    "price": 3.85,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T20:30:44.793146+00:00",
+  "markets": 2,
+  "markets_sharp": 2,
+  "outcomes": 14,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 5.897,
+   "ev_pct": 9.47,
+   "threshold_pct": 3.57,
+   "price": 3.8,
    "outcome": "New Zealand",
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
