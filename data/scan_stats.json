@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T20:00:44.030640+00:00",
-  "markets": 79,
-  "markets_sharp": 54,
-  "outcomes": 428,
-  "capped": 3,
-  "flagged": 0,
-  "best": {
-   "gap": 2.924,
-   "ev_pct": 7.14,
-   "threshold_pct": 4.21,
-   "price": 4.7,
-   "outcome": "New England Patriots",
-   "book": "SportsBet",
-   "matchup": "Buffalo Bills @ New England Patriots",
-   "sport_key": "americanfootball_nfl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T20:30:34.725370+00:00",
   "markets": 21,
   "markets_sharp": 15,
@@ -1227,6 +1208,25 @@
    "ev_pct": 2.32,
    "threshold_pct": 3.39,
    "price": 3.55,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T20:01:07.752104+00:00",
+  "markets": 116,
+  "markets_sharp": 74,
+  "outcomes": 512,
+  "capped": 8,
+  "flagged": 0,
+  "best": {
+   "gap": 7.29,
+   "ev_pct": 10.9,
+   "threshold_pct": 3.61,
+   "price": 3.85,
    "outcome": "New Zealand",
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
