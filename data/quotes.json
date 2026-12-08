@@ -1,291 +1,4 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Dallas Cowboys",
-    "books": {
-     "betfair_ex_au": {
-      "Dallas Cowboys": 3.35,
-      "Seattle Seahawks": 1.42
-     },
-     "pinnacle": {
-      "Dallas Cowboys": 3.32,
-      "Seattle Seahawks": 1.37
-     },
-     "playup": {
-      "Dallas Cowboys": 3.1,
-      "Seattle Seahawks": 1.36
-     },
-     "sportsbet": {
-      "Dallas Cowboys": 3.16,
-      "Seattle Seahawks": 1.36
-     }
-    },
-    "home": "Seattle Seahawks",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Dallas Cowboys",
-        6.0,
-        1.97
-       ],
-       [
-        "Seattle Seahawks",
-        -6.0,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        2.02
-       ],
-       [
-        "Under",
-        51.5,
-        1.87
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Dallas Cowboys",
-        6.5,
-        1.86
-       ],
-       [
-        "Seattle Seahawks",
-        -6.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        1.92
-       ],
-       [
-        "Under",
-        51.5,
-        1.83
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Dallas Cowboys",
-        5.5,
-        1.97
-       ],
-       [
-        "Seattle Seahawks",
-        -5.5,
-        1.84
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        1.95
-       ],
-       [
-        "Under",
-        51.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-08T01:15:00Z"
-   }
-  ],
-  "ts": "2026-12-08T00:30:52.942650+00:00"
- },
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Brooklyn Nets",
-    "books": {
-     "betfair_ex_au": {
-      "Brooklyn Nets": 2.08,
-      "Chicago Bulls": 1.91
-     },
-     "pinnacle": {
-      "Brooklyn Nets": 2.03,
-      "Chicago Bulls": 1.89
-     },
-     "sportsbet": {
-      "Brooklyn Nets": 2.0,
-      "Chicago Bulls": 1.85
-     }
-    },
-    "home": "Chicago Bulls",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        1.0,
-        1.96
-       ],
-       [
-        "Chicago Bulls",
-        -1.0,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        227.0,
-        2.01
-       ],
-       [
-        "Under",
-        227.0,
-        1.88
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        226.5,
-        1.9
-       ],
-       [
-        "Under",
-        226.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        1.5,
-        1.9
-       ],
-       [
-        "Chicago Bulls",
-        -1.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        226.5,
-        1.91
-       ],
-       [
-        "Under",
-        226.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-08T01:10:00Z"
-   },
-   {
-    "away": "Golden State Warriors",
-    "books": {
-     "betfair_ex_au": {
-      "Golden State Warriors": 1.73,
-      "New Orleans Pelicans": 2.34
-     },
-     "pinnacle": {
-      "Golden State Warriors": 1.71,
-      "New Orleans Pelicans": 2.29
-     },
-     "sportsbet": {
-      "Golden State Warriors": 1.68,
-      "New Orleans Pelicans": 2.25
-     }
-    },
-    "home": "New Orleans Pelicans",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Golden State Warriors",
-        -3.0,
-        1.95
-       ],
-       [
-        "New Orleans Pelicans",
-        3.0,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        235.0,
-        2.03
-       ],
-       [
-        "Under",
-        235.0,
-        1.86
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        234.5,
-        1.92
-       ],
-       [
-        "Under",
-        234.5,
-        1.86
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Golden State Warriors",
-        -2.5,
-        1.86
-       ],
-       [
-        "New Orleans Pelicans",
-        2.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        233.5,
-        1.9
-       ],
-       [
-        "Under",
-        233.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-08T01:10:00Z"
-   }
-  ],
-  "ts": "2026-12-08T01:00:50.227971+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -342,20 +55,20 @@
     "away": "Washington Capitals",
     "books": {
      "betfair_ex_au": {
-      "Vancouver Canucks": 3.6,
-      "Washington Capitals": 1.37
+      "Vancouver Canucks": 3.55,
+      "Washington Capitals": 1.38
      },
      "pinnacle": {
-      "Vancouver Canucks": 3.5,
-      "Washington Capitals": 1.35
+      "Vancouver Canucks": 3.53,
+      "Washington Capitals": 1.34
      },
      "playup": {
-      "Vancouver Canucks": 3.25,
-      "Washington Capitals": 1.35
+      "Vancouver Canucks": 3.4,
+      "Washington Capitals": 1.33
      },
      "sportsbet": {
-      "Vancouver Canucks": 3.37,
-      "Washington Capitals": 1.33
+      "Vancouver Canucks": 3.42,
+      "Washington Capitals": 1.32
      }
     },
     "home": "Vancouver Canucks",
@@ -365,12 +78,12 @@
        [
         "Over",
         6.5,
-        1.83
+        1.84
        ],
        [
         "Under",
         6.5,
-        2.07
+        2.06
        ]
       ]
      },
@@ -379,12 +92,12 @@
        [
         "Over",
         6.5,
-        1.8
+        1.81
        ],
        [
         "Under",
         6.5,
-        2.01
+        2.0
        ]
       ]
      }
@@ -392,6 +105,6 @@
     "start": "2026-12-08T02:10:00Z"
    }
   ],
-  "ts": "2026-12-08T00:30:52.942650+00:00"
+  "ts": "2026-12-08T01:30:41.836533+00:00"
  }
 }
