@@ -5,9 +5,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.7,
-      "Draw": 7.6,
-      "New Zealand": 3.4
+      "Australia": 1.72,
+      "Draw": 7.8,
+      "New Zealand": 3.35
      }
     },
     "home": "Australia",
@@ -15,6 +15,125 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-08T05:30:44.255796+00:00"
+  "ts": "2026-12-08T06:00:49.034359+00:00"
+ },
+ "soccer_uefa_champs_league": {
+  "events": [
+   {
+    "away": "Feyenoord",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.2,
+      "Feyenoord": 3.1,
+      "Viking FK": 2.24
+     },
+     "pinnacle": {
+      "Draw": 4.15,
+      "Feyenoord": 2.99,
+      "Viking FK": 2.19
+     },
+     "playup": {
+      "Draw": 3.85,
+      "Feyenoord": 2.9,
+      "Viking FK": 2.15
+     },
+     "sportsbet": {
+      "Draw": 4.0,
+      "Feyenoord": 2.95,
+      "Viking FK": 2.15
+     }
+    },
+    "home": "Viking FK",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.81
+       ],
+       [
+        "Under",
+        3.5,
+        2.1
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.8
+       ],
+       [
+        "Under",
+        3.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T17:45:00Z"
+   },
+   {
+    "away": "Sabah FK",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 9.2,
+      "Sabah FK": 16.5,
+      "Villarreal": 1.19
+     },
+     "pinnacle": {
+      "Draw": 8.49,
+      "Sabah FK": 14.75,
+      "Villarreal": 1.17
+     },
+     "playup": {
+      "Draw": 8.0,
+      "Sabah FK": 14.0,
+      "Villarreal": 1.16
+     },
+     "sportsbet": {
+      "Draw": 8.5,
+      "Sabah FK": 12.5,
+      "Villarreal": 1.17
+     }
+    },
+    "home": "Villarreal",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        4.0,
+        2.0
+       ],
+       [
+        "Under",
+        4.0,
+        1.87
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.6
+       ],
+       [
+        "Under",
+        3.5,
+        2.28
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T17:45:00Z"
+   }
+  ],
+  "ts": "2026-12-08T06:00:49.034359+00:00"
  }
 }

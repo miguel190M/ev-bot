@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T06:00:44.016543+00:00",
-  "markets": 36,
-  "markets_sharp": 29,
-  "outcomes": 223,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.333,
-   "ev_pct": 5.99,
-   "threshold_pct": 2.66,
-   "price": 2.66,
-   "outcome": "Perth Wildcats",
-   "book": "SportsBet",
-   "matchup": "Perth Wildcats @ Sydney Kings",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T06:30:45.763304+00:00",
   "markets": 4,
   "markets_sharp": 3,
@@ -1232,6 +1213,25 @@
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-08T06:00:49.034657+00:00",
+  "markets": 5,
+  "markets_sharp": 3,
+  "outcomes": 25,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.461,
+   "ev_pct": -0.96,
+   "threshold_pct": 1.5,
+   "price": 1.19,
+   "outcome": "Villarreal",
+   "book": "Betfair",
+   "matchup": "Sabah FK @ Villarreal",
+   "sport_key": "soccer_uefa_champs_league",
+   "anchor": "pinnacle"
   }
  }
 ]
