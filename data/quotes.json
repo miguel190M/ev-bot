@@ -1,4 +1,112 @@
 {
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Boston Celtics",
+    "books": {
+     "betfair_ex_au": {
+      "Atlanta Hawks": 2.78,
+      "Boston Celtics": 1.56
+     },
+     "pinnacle": {
+      "Atlanta Hawks": 2.68,
+      "Boston Celtics": 1.52
+     },
+     "playup": {
+      "Atlanta Hawks": 2.65,
+      "Boston Celtics": 1.48
+     },
+     "sportsbet": {
+      "Atlanta Hawks": 2.7,
+      "Boston Celtics": 1.49
+     }
+    },
+    "home": "Atlanta Hawks",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Atlanta Hawks",
+        5.5,
+        1.93
+       ],
+       [
+        "Boston Celtics",
+        -5.5,
+        1.96
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        216.0,
+        1.95
+       ],
+       [
+        "Under",
+        216.0,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Atlanta Hawks",
+        5.5,
+        1.86
+       ],
+       [
+        "Boston Celtics",
+        -5.5,
+        1.94
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        216.5,
+        1.9
+       ],
+       [
+        "Under",
+        216.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Atlanta Hawks",
+        5.5,
+        1.9
+       ],
+       [
+        "Boston Celtics",
+        -5.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        216.5,
+        1.91
+       ],
+       [
+        "Under",
+        216.5,
+        1.89
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-08T12:30:44.107584+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -52,7 +160,259 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-08T12:00:57.347049+00:00"
+  "ts": "2026-12-08T12:30:44.107584+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "New York Rangers",
+    "books": {
+     "betfair_ex_au": {
+      "Carolina Hurricanes": 1.31,
+      "New York Rangers": 4.0
+     },
+     "playup": {
+      "Carolina Hurricanes": 1.33,
+      "New York Rangers": 3.4
+     },
+     "sportsbet": {
+      "Carolina Hurricanes": 1.28,
+      "New York Rangers": 3.7
+     }
+    },
+    "home": "Carolina Hurricanes",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.04
+       ],
+       [
+        "Under",
+        6.5,
+        1.78
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T00:07:00Z"
+   },
+   {
+    "away": "Boston Bruins",
+    "books": {
+     "betfair_ex_au": {
+      "Boston Bruins": 2.36,
+      "Florida Panthers": 1.72
+     },
+     "pinnacle": {
+      "Boston Bruins": 2.34,
+      "Florida Panthers": 1.68
+     },
+     "playup": {
+      "Boston Bruins": 2.25,
+      "Florida Panthers": 1.65
+     },
+     "sportsbet": {
+      "Boston Bruins": 2.25,
+      "Florida Panthers": 1.65
+     }
+    },
+    "home": "Florida Panthers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.92
+       ],
+       [
+        "Under",
+        6.0,
+        1.95
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.78
+       ],
+       [
+        "Under",
+        5.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T00:08:00Z"
+   },
+   {
+    "away": "Vegas Golden Knights",
+    "books": {
+     "betfair_ex_au": {
+      "Montr\u00e9al Canadiens": 2.0,
+      "Vegas Golden Knights": 1.98
+     },
+     "pinnacle": {
+      "Montr\u00e9al Canadiens": 1.97,
+      "Vegas Golden Knights": 1.93
+     },
+     "playup": {
+      "Montr\u00e9al Canadiens": 1.93,
+      "Vegas Golden Knights": 1.88
+     },
+     "sportsbet": {
+      "Montr\u00e9al Canadiens": 1.9,
+      "Vegas Golden Knights": 1.89
+     }
+    },
+    "home": "Montr\u00e9al Canadiens",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.88
+       ],
+       [
+        "Under",
+        6.0,
+        1.99
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.13
+       ],
+       [
+        "Under",
+        6.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T00:09:00Z"
+   },
+   {
+    "away": "Anaheim Ducks",
+    "books": {
+     "betfair_ex_au": {
+      "Anaheim Ducks": 2.7,
+      "Ottawa Senators": 1.57
+     },
+     "pinnacle": {
+      "Anaheim Ducks": 2.58,
+      "Ottawa Senators": 1.57
+     },
+     "playup": {
+      "Anaheim Ducks": 2.45,
+      "Ottawa Senators": 1.55
+     },
+     "sportsbet": {
+      "Anaheim Ducks": 2.59,
+      "Ottawa Senators": 1.5
+     }
+    },
+    "home": "Ottawa Senators",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.92
+       ],
+       [
+        "Under",
+        6.5,
+        1.95
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.0
+       ],
+       [
+        "Under",
+        6.5,
+        1.81
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T00:10:00Z"
+   },
+   {
+    "away": "Philadelphia Flyers",
+    "books": {
+     "betfair_ex_au": {
+      "Philadelphia Flyers": 2.22,
+      "Winnipeg Jets": 1.79
+     },
+     "pinnacle": {
+      "Philadelphia Flyers": 2.17,
+      "Winnipeg Jets": 1.78
+     },
+     "playup": {
+      "Philadelphia Flyers": 2.12,
+      "Winnipeg Jets": 1.72
+     },
+     "sportsbet": {
+      "Philadelphia Flyers": 2.16,
+      "Winnipeg Jets": 1.7
+     }
+    },
+    "home": "Winnipeg Jets",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.96
+       ],
+       [
+        "Under",
+        6.0,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.77
+       ],
+       [
+        "Under",
+        5.5,
+        2.06
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-08T12:30:44.107584+00:00"
  },
  "soccer_efl_champ": {
   "events": [

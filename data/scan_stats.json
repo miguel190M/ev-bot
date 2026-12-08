@@ -1233,5 +1233,24 @@
    "sport_key": "cricket_test_match",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-08T12:30:44.108733+00:00",
+  "markets": 14,
+  "markets_sharp": 8,
+  "outcomes": 76,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.017,
+   "ev_pct": 2.54,
+   "threshold_pct": 2.56,
+   "price": 1.78,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "New York Rangers @ Carolina Hurricanes",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
  }
 ]
