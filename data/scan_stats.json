@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T22:30:37.405149+00:00",
-  "markets": 18,
-  "markets_sharp": 12,
-  "outcomes": 120,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.561,
-   "ev_pct": 0.94,
-   "threshold_pct": 1.5,
-   "price": 1.43,
-   "outcome": "Minnesota Timberwolves",
-   "book": "SportsBet",
-   "matchup": "Los Angeles Clippers @ Minnesota Timberwolves",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T23:00:43.720093+00:00",
   "markets": 30,
   "markets_sharp": 20,
@@ -1228,6 +1209,25 @@
    "threshold_pct": 3.43,
    "price": 3.6,
    "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T22:30:44.010972+00:00",
+  "markets": 27,
+  "markets_sharp": 20,
+  "outcomes": 140,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.93,
+   "ev_pct": 6.64,
+   "threshold_pct": 5.71,
+   "price": 6.8,
+   "outcome": "Draw",
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
