@@ -6,7 +6,7 @@
     "books": {
      "betfair_ex_au": {
       "Australia": 1.71,
-      "Draw": 7.8,
+      "Draw": 7.6,
       "New Zealand": 3.45
      }
     },
@@ -15,7 +15,468 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-08T07:30:41.187571+00:00"
+  "ts": "2026-12-08T08:00:50.282654+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Norwich City",
+    "books": {
+     "betfair_ex_au": {
+      "Blackburn Rovers": 3.5,
+      "Draw": 3.8,
+      "Norwich City": 2.16
+     },
+     "pinnacle": {
+      "Blackburn Rovers": 3.46,
+      "Draw": 3.69,
+      "Norwich City": 2.13
+     },
+     "playup": {
+      "Blackburn Rovers": 3.25,
+      "Draw": 3.4,
+      "Norwich City": 2.08
+     },
+     "sportsbet": {
+      "Blackburn Rovers": 3.35,
+      "Draw": 3.6,
+      "Norwich City": 2.1
+     }
+    },
+    "home": "Blackburn Rovers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.02
+       ],
+       [
+        "Under",
+        2.75,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T19:45:00Z"
+   },
+   {
+    "away": "Bolton Wanderers",
+    "books": {
+     "betfair_ex_au": {
+      "Bolton Wanderers": 5.5,
+      "Draw": 4.5,
+      "Swansea City": 1.65
+     },
+     "pinnacle": {
+      "Bolton Wanderers": 5.1,
+      "Draw": 4.49,
+      "Swansea City": 1.62
+     },
+     "playup": {
+      "Bolton Wanderers": 4.85,
+      "Draw": 4.1,
+      "Swansea City": 1.58
+     },
+     "sportsbet": {
+      "Bolton Wanderers": 5.2,
+      "Draw": 4.3,
+      "Swansea City": 1.6
+     }
+    },
+    "home": "Swansea City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.08
+       ],
+       [
+        "Under",
+        3.0,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.28
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T19:45:00Z"
+   },
+   {
+    "away": "Cardiff City",
+    "books": {
+     "betfair_ex_au": {
+      "Cardiff City": 5.4,
+      "Draw": 4.5,
+      "West Bromwich Albion": 1.66
+     },
+     "pinnacle": {
+      "Cardiff City": 4.83,
+      "Draw": 4.5,
+      "West Bromwich Albion": 1.65
+     },
+     "playup": {
+      "Cardiff City": 4.6,
+      "Draw": 4.25,
+      "West Bromwich Albion": 1.58
+     },
+     "sportsbet": {
+      "Cardiff City": 4.9,
+      "Draw": 4.3,
+      "West Bromwich Albion": 1.61
+     }
+    },
+    "home": "West Bromwich Albion",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.01
+       ],
+       [
+        "Under",
+        3.25,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.65
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T19:45:00Z"
+   },
+   {
+    "away": "Charlton Athletic",
+    "books": {
+     "betfair_ex_au": {
+      "Charlton Athletic": 5.1,
+      "Draw": 3.85,
+      "Wrexham AFC": 1.81
+     },
+     "pinnacle": {
+      "Charlton Athletic": 4.75,
+      "Draw": 3.81,
+      "Wrexham AFC": 1.79
+     },
+     "playup": {
+      "Charlton Athletic": 4.5,
+      "Draw": 3.6,
+      "Wrexham AFC": 1.72
+     },
+     "sportsbet": {
+      "Charlton Athletic": 4.8,
+      "Draw": 3.6,
+      "Wrexham AFC": 1.75
+     }
+    },
+    "home": "Wrexham AFC",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.05
+       ],
+       [
+        "Under",
+        2.5,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.95
+       ],
+       [
+        "Under",
+        2.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T19:45:00Z"
+   },
+   {
+    "away": "Sheffield United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.5,
+      "Millwall": 2.62,
+      "Sheffield United": 2.96
+     },
+     "pinnacle": {
+      "Draw": 3.43,
+      "Millwall": 2.58,
+      "Sheffield United": 2.85
+     },
+     "playup": {
+      "Draw": 3.3,
+      "Millwall": 2.45,
+      "Sheffield United": 2.7
+     },
+     "sportsbet": {
+      "Draw": 3.35,
+      "Millwall": 2.45,
+      "Sheffield United": 2.85
+     }
+    },
+    "home": "Millwall",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.97
+       ],
+       [
+        "Under",
+        2.5,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.93
+       ],
+       [
+        "Under",
+        2.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T19:45:00Z"
+   },
+   {
+    "away": "Wolverhampton Wanderers",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.6,
+      "Queens Park Rangers": 3.45,
+      "Wolverhampton Wanderers": 2.28
+     },
+     "pinnacle": {
+      "Draw": 3.51,
+      "Queens Park Rangers": 3.28,
+      "Wolverhampton Wanderers": 2.27
+     },
+     "playup": {
+      "Draw": 3.35,
+      "Queens Park Rangers": 3.15,
+      "Wolverhampton Wanderers": 2.15
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Queens Park Rangers": 3.3,
+      "Wolverhampton Wanderers": 2.2
+     }
+    },
+    "home": "Queens Park Rangers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.94
+       ],
+       [
+        "Under",
+        2.5,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T19:45:00Z"
+   },
+   {
+    "away": "Watford",
+    "books": {
+     "betfair_ex_au": {
+      "Birmingham City": 1.49,
+      "Draw": 4.8,
+      "Watford": 7.6
+     },
+     "pinnacle": {
+      "Birmingham City": 1.47,
+      "Draw": 4.66,
+      "Watford": 6.77
+     },
+     "playup": {
+      "Birmingham City": 1.42,
+      "Draw": 4.5,
+      "Watford": 6.5
+     },
+     "sportsbet": {
+      "Birmingham City": 1.45,
+      "Draw": 4.6,
+      "Watford": 6.75
+     }
+    },
+    "home": "Birmingham City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.87
+       ],
+       [
+        "Under",
+        2.75,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.68
+       ],
+       [
+        "Under",
+        2.5,
+        2.15
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "Middlesbrough",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Middlesbrough": 2.98,
+      "West Ham United": 2.5
+     },
+     "pinnacle": {
+      "Draw": 3.56,
+      "Middlesbrough": 2.87,
+      "West Ham United": 2.46
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Middlesbrough": 2.7,
+      "West Ham United": 2.35
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Middlesbrough": 2.85,
+      "West Ham United": 2.35
+     }
+    },
+    "home": "West Ham United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.87
+       ],
+       [
+        "Under",
+        2.75,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.65
+       ],
+       [
+        "Under",
+        2.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-08T08:00:50.282654+00:00"
  },
  "soccer_uefa_champs_league": {
   "events": [
