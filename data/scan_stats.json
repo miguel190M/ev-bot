@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T11:30:39.727281+00:00",
-  "markets": 11,
-  "markets_sharp": 8,
-  "outcomes": 78,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.66,
-   "ev_pct": 0.84,
-   "threshold_pct": 1.5,
-   "price": 1.17,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T12:00:44.974084+00:00",
   "markets": 18,
   "markets_sharp": 13,
@@ -1227,6 +1208,25 @@
    "ev_pct": 2.32,
    "threshold_pct": 3.39,
    "price": 3.55,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T11:30:44.195763+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 6,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.324,
+   "ev_pct": 3.75,
+   "threshold_pct": 3.43,
+   "price": 3.6,
    "outcome": "New Zealand",
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
