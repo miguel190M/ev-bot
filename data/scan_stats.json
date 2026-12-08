@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T06:30:45.763304+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 28,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.627,
-   "ev_pct": 2.67,
-   "threshold_pct": 2.04,
-   "price": 2.04,
-   "outcome": "VfB Stuttgart",
-   "book": "Betfair",
-   "matchup": "VfB Stuttgart @ Elversberg",
-   "sport_key": "soccer_germany_bundesliga",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T07:00:45.765711+00:00",
   "markets": 4,
   "markets_sharp": 2,
@@ -1236,6 +1217,25 @@
  },
  {
   "ts": "2026-12-08T06:30:40.328811+00:00",
+  "markets": 1,
+  "markets_sharp": 0,
+  "outcomes": 3,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.358,
+   "ev_pct": -1.94,
+   "threshold_pct": 2.42,
+   "price": 1.71,
+   "outcome": "Australia",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-08T07:00:45.311625+00:00",
   "markets": 1,
   "markets_sharp": 0,
   "outcomes": 3,
