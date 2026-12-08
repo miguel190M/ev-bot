@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-06T00:18:55.998749+00:00",
-  "markets": 53,
-  "markets_sharp": 31,
-  "outcomes": 239,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 11.917,
-   "ev_pct": 15.45,
-   "threshold_pct": 3.54,
-   "price": 3.75,
-   "outcome": "James Osborne",
-   "book": "SportsBet",
-   "matchup": "George Crotty @ James Osborne",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-06T00:30:38.871625+00:00",
-  "markets": 51,
-  "markets_sharp": 30,
-  "outcomes": 229,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 11.917,
-   "ev_pct": 15.45,
-   "threshold_pct": 3.54,
-   "price": 3.75,
-   "outcome": "James Osborne",
-   "book": "SportsBet",
-   "matchup": "George Crotty @ James Osborne",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T01:00:49.043027+00:00",
   "markets": 22,
   "markets_sharp": 12,
@@ -1269,6 +1231,25 @@
    "book": "Betfair",
    "matchup": "Brooklyn Nets @ Chicago Bulls",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T00:30:52.943243+00:00",
+  "markets": 14,
+  "markets_sharp": 9,
+  "outcomes": 52,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.961,
+   "ev_pct": 0.54,
+   "threshold_pct": 1.5,
+   "price": 1.42,
+   "outcome": "Seattle Seahawks",
+   "book": "Betfair",
+   "matchup": "Dallas Cowboys @ Seattle Seahawks",
+   "sport_key": "americanfootball_nfl",
    "anchor": "pinnacle"
   }
  }
