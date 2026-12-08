@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T10:00:46.919061+00:00",
-  "markets": 57,
-  "markets_sharp": 42,
-  "outcomes": 367,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.56,
-   "ev_pct": 4.1,
-   "threshold_pct": 3.54,
-   "price": 3.75,
-   "outcome": "James Osborne",
-   "book": "SportsBet",
-   "matchup": "George Crotty @ James Osborne",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T10:30:40.216405+00:00",
   "markets": 20,
   "markets_sharp": 13,
@@ -1231,6 +1212,25 @@
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T10:00:56.610544+00:00",
+  "markets": 19,
+  "markets_sharp": 12,
+  "outcomes": 105,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.079,
+   "ev_pct": -0.02,
+   "threshold_pct": 2.06,
+   "price": 2.06,
+   "outcome": "Paris Saint Germain",
+   "book": "Betfair",
+   "matchup": "Paris Saint Germain @ Aston Villa",
+   "sport_key": "soccer_uefa_champs_league",
    "anchor": "pinnacle"
   }
  }

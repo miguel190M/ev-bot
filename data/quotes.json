@@ -7,7 +7,7 @@
      "betfair_ex_au": {
       "Australia": 1.72,
       "Draw": 7.0,
-      "New Zealand": 3.5
+      "New Zealand": 3.45
      },
      "pinnacle": {
       "Australia": 1.65,
@@ -20,7 +20,7 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-08T09:30:39.172802+00:00"
+  "ts": "2026-12-08T10:00:56.609451+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -490,13 +490,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.2,
-      "Feyenoord": 3.1,
-      "Viking FK": 2.24
+      "Feyenoord": 3.15,
+      "Viking FK": 2.22
      },
      "pinnacle": {
-      "Draw": 4.15,
-      "Feyenoord": 2.99,
-      "Viking FK": 2.19
+      "Draw": 4.09,
+      "Feyenoord": 3.05,
+      "Viking FK": 2.18
      },
      "playup": {
       "Draw": 3.85,
@@ -516,12 +516,12 @@
        [
         "Over",
         3.5,
-        1.81
+        1.86
        ],
        [
         "Under",
         3.5,
-        2.1
+        2.03
        ]
       ]
      },
@@ -546,24 +546,24 @@
     "away": "Sabah FK",
     "books": {
      "betfair_ex_au": {
-      "Draw": 9.2,
-      "Sabah FK": 16.5,
+      "Draw": 9.4,
+      "Sabah FK": 18.0,
       "Villarreal": 1.19
      },
      "pinnacle": {
-      "Draw": 8.49,
-      "Sabah FK": 14.75,
+      "Draw": 8.67,
+      "Sabah FK": 15.38,
       "Villarreal": 1.17
      },
      "playup": {
       "Draw": 8.0,
-      "Sabah FK": 14.0,
-      "Villarreal": 1.16
+      "Sabah FK": 15.0,
+      "Villarreal": 1.15
      },
      "sportsbet": {
       "Draw": 8.5,
-      "Sabah FK": 12.5,
-      "Villarreal": 1.17
+      "Sabah FK": 14.0,
+      "Villarreal": 1.16
      }
     },
     "home": "Villarreal",
@@ -573,12 +573,297 @@
        [
         "Over",
         4.0,
-        2.0
+        2.05
        ],
        [
         "Under",
         4.0,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.65
+       ],
+       [
+        "Under",
+        3.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T17:45:00Z"
+   },
+   {
+    "away": "Galatasaray",
+    "books": {
+     "betfair_ex_au": {
+      "AEK Athens": 2.56,
+      "Draw": 3.7,
+      "Galatasaray": 2.9
+     },
+     "pinnacle": {
+      "AEK Athens": 2.51,
+      "Draw": 3.56,
+      "Galatasaray": 2.85
+     },
+     "playup": {
+      "AEK Athens": 2.45,
+      "Draw": 3.5,
+      "Galatasaray": 2.7
+     },
+     "sportsbet": {
+      "AEK Athens": 2.45,
+      "Draw": 3.5,
+      "Galatasaray": 2.75
+     }
+    },
+    "home": "AEK Athens",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.03
+       ],
+       [
+        "Under",
+        3.0,
         1.87
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.28
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "Sporting Lisbon",
+    "books": {
+     "betfair_ex_au": {
+      "AS Roma": 1.56,
+      "Draw": 4.9,
+      "Sporting Lisbon": 6.2
+     },
+     "pinnacle": {
+      "AS Roma": 1.54,
+      "Draw": 4.72,
+      "Sporting Lisbon": 5.71
+     },
+     "playup": {
+      "AS Roma": 1.52,
+      "Draw": 4.6,
+      "Sporting Lisbon": 5.25
+     },
+     "sportsbet": {
+      "AS Roma": 1.52,
+      "Draw": 4.6,
+      "Sporting Lisbon": 5.8
+     }
+    },
+    "home": "AS Roma",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.83
+       ],
+       [
+        "Under",
+        3.25,
+        2.07
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.02
+       ],
+       [
+        "Under",
+        3.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "Paris Saint Germain",
+    "books": {
+     "betfair_ex_au": {
+      "Aston Villa": 3.6,
+      "Draw": 4.0,
+      "Paris Saint Germain": 2.06
+     },
+     "pinnacle": {
+      "Aston Villa": 3.63,
+      "Draw": 3.97,
+      "Paris Saint Germain": 1.98
+     },
+     "playup": {
+      "Aston Villa": 3.35,
+      "Draw": 3.85,
+      "Paris Saint Germain": 1.95
+     },
+     "sportsbet": {
+      "Aston Villa": 3.4,
+      "Draw": 3.8,
+      "Paris Saint Germain": 2.0
+     }
+    },
+    "home": "Aston Villa",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.99
+       ],
+       [
+        "Under",
+        3.25,
+        1.9
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.15
+       ],
+       [
+        "Under",
+        3.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "Manchester City",
+    "books": {
+     "betfair_ex_au": {
+      "Barcelona": 2.08,
+      "Draw": 4.5,
+      "Manchester City": 3.35
+     },
+     "pinnacle": {
+      "Barcelona": 2.0,
+      "Draw": 4.34,
+      "Manchester City": 3.31
+     },
+     "playup": {
+      "Barcelona": 1.95,
+      "Draw": 4.1,
+      "Manchester City": 3.2
+     },
+     "sportsbet": {
+      "Barcelona": 2.0,
+      "Draw": 4.2,
+      "Manchester City": 3.15
+     }
+    },
+    "home": "Barcelona",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        1.97
+       ],
+       [
+        "Under",
+        3.75,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.77
+       ],
+       [
+        "Under",
+        3.5,
+        2.02
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "Slavia Praha",
+    "books": {
+     "betfair_ex_au": {
+      "Bayern Munich": 1.21,
+      "Draw": 8.8,
+      "Slavia Praha": 15.5
+     },
+     "pinnacle": {
+      "Bayern Munich": 1.19,
+      "Draw": 8.17,
+      "Slavia Praha": 12.78
+     },
+     "playup": {
+      "Bayern Munich": 1.18,
+      "Draw": 7.75,
+      "Slavia Praha": 12.0
+     },
+     "sportsbet": {
+      "Bayern Munich": 1.17,
+      "Draw": 8.25,
+      "Slavia Praha": 13.0
+     }
+    },
+    "home": "Bayern Munich",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        4.0,
+        1.94
+       ],
+       [
+        "Under",
+        4.0,
+        1.93
        ]
       ]
      },
@@ -592,14 +877,128 @@
        [
         "Under",
         3.5,
-        2.28
+        2.3
        ]
       ]
      }
     },
-    "start": "2026-12-08T17:45:00Z"
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "Club Brugge",
+    "books": {
+     "betfair_ex_au": {
+      "Club Brugge": 4.0,
+      "Draw": 4.4,
+      "Napoli": 1.87
+     },
+     "pinnacle": {
+      "Club Brugge": 3.86,
+      "Draw": 4.33,
+      "Napoli": 1.84
+     },
+     "playup": {
+      "Club Brugge": 3.7,
+      "Draw": 4.1,
+      "Napoli": 1.8
+     },
+     "sportsbet": {
+      "Club Brugge": 3.8,
+      "Draw": 4.25,
+      "Napoli": 1.81
+     }
+    },
+    "home": "Napoli",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.8
+       ],
+       [
+        "Under",
+        3.5,
+        2.11
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.75
+       ],
+       [
+        "Under",
+        3.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
+   },
+   {
+    "away": "RB Leipzig",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.3,
+      "Manchester United": 2.08,
+      "RB Leipzig": 3.4
+     },
+     "pinnacle": {
+      "Draw": 4.22,
+      "Manchester United": 2.07,
+      "RB Leipzig": 3.21
+     },
+     "playup": {
+      "Draw": 4.0,
+      "Manchester United": 2.0,
+      "RB Leipzig": 3.15
+     },
+     "sportsbet": {
+      "Draw": 4.1,
+      "Manchester United": 2.02,
+      "RB Leipzig": 3.15
+     }
+    },
+    "home": "Manchester United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        1.93
+       ],
+       [
+        "Under",
+        3.75,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.75
+       ],
+       [
+        "Under",
+        3.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T20:00:00Z"
    }
   ],
-  "ts": "2026-12-08T06:00:49.034359+00:00"
+  "ts": "2026-12-08T10:00:56.609451+00:00"
  }
 }
