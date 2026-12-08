@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T10:30:40.216405+00:00",
-  "markets": 20,
-  "markets_sharp": 13,
-  "outcomes": 128,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.69,
-   "ev_pct": -0.19,
-   "threshold_pct": 1.5,
-   "price": 1.34,
-   "outcome": "Ajax",
-   "book": "Betfair",
-   "matchup": "FC Utrecht @ Ajax",
-   "sport_key": "soccer_netherlands_eredivisie",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T11:00:47.030427+00:00",
   "markets": 26,
   "markets_sharp": 17,
@@ -1231,6 +1212,25 @@
    "book": "Betfair",
    "matchup": "Paris Saint Germain @ Aston Villa",
    "sport_key": "soccer_uefa_champs_league",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T10:30:48.407056+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 6,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.069,
+   "ev_pct": 2.32,
+   "threshold_pct": 3.39,
+   "price": 3.55,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
    "anchor": "pinnacle"
   }
  }
