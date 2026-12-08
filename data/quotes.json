@@ -39,7 +39,7 @@
      "betfair_ex_au": {
       "Australia": 1.71,
       "Draw": 7.2,
-      "New Zealand": 3.6
+      "New Zealand": 3.55
      },
      "pinnacle": {
       "Australia": 1.65,
@@ -52,7 +52,7 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-08T11:30:44.194467+00:00"
+  "ts": "2026-12-08T12:00:57.347049+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -60,24 +60,24 @@
     "away": "Norwich City",
     "books": {
      "betfair_ex_au": {
-      "Blackburn Rovers": 3.5,
-      "Draw": 3.8,
-      "Norwich City": 2.16
+      "Blackburn Rovers": 3.65,
+      "Draw": 3.85,
+      "Norwich City": 2.1
      },
      "pinnacle": {
-      "Blackburn Rovers": 3.46,
-      "Draw": 3.69,
-      "Norwich City": 2.13
+      "Blackburn Rovers": 3.49,
+      "Draw": 3.74,
+      "Norwich City": 2.09
      },
      "playup": {
-      "Blackburn Rovers": 3.25,
+      "Blackburn Rovers": 3.3,
       "Draw": 3.4,
-      "Norwich City": 2.08
+      "Norwich City": 2.05
      },
      "sportsbet": {
-      "Blackburn Rovers": 3.35,
+      "Blackburn Rovers": 3.45,
       "Draw": 3.6,
-      "Norwich City": 2.1
+      "Norwich City": 2.03
      }
     },
     "home": "Blackburn Rovers",
@@ -87,12 +87,12 @@
        [
         "Over",
         2.75,
-        2.02
+        1.87
        ],
        [
         "Under",
         2.75,
-        1.88
+        2.03
        ]
       ]
      },
@@ -101,12 +101,12 @@
        [
         "Over",
         2.5,
-        1.72
+        1.65
        ],
        [
         "Under",
         2.5,
-        2.05
+        2.2
        ]
       ]
      }
@@ -117,24 +117,24 @@
     "away": "Bolton Wanderers",
     "books": {
      "betfair_ex_au": {
-      "Bolton Wanderers": 5.5,
+      "Bolton Wanderers": 5.7,
       "Draw": 4.5,
       "Swansea City": 1.65
      },
      "pinnacle": {
-      "Bolton Wanderers": 5.1,
-      "Draw": 4.49,
-      "Swansea City": 1.62
+      "Bolton Wanderers": 5.37,
+      "Draw": 4.43,
+      "Swansea City": 1.61
      },
      "playup": {
-      "Bolton Wanderers": 4.85,
-      "Draw": 4.1,
-      "Swansea City": 1.58
+      "Bolton Wanderers": 5.0,
+      "Draw": 4.2,
+      "Swansea City": 1.55
      },
      "sportsbet": {
-      "Bolton Wanderers": 5.2,
+      "Bolton Wanderers": 5.4,
       "Draw": 4.3,
-      "Swansea City": 1.6
+      "Swansea City": 1.58
      }
     },
     "home": "Swansea City",
@@ -143,13 +143,13 @@
       "totals": [
        [
         "Over",
-        3.0,
-        2.08
+        2.75,
+        1.87
        ],
        [
         "Under",
-        3.0,
-        1.83
+        2.75,
+        2.02
        ]
       ]
      },
@@ -158,12 +158,12 @@
        [
         "Over",
         2.5,
-        1.6
+        1.63
        ],
        [
         "Under",
         2.5,
-        2.28
+        2.2
        ]
       ]
      }
@@ -175,23 +175,23 @@
     "books": {
      "betfair_ex_au": {
       "Cardiff City": 5.4,
-      "Draw": 4.5,
-      "West Bromwich Albion": 1.66
-     },
-     "pinnacle": {
-      "Cardiff City": 4.83,
-      "Draw": 4.5,
+      "Draw": 4.6,
       "West Bromwich Albion": 1.65
      },
+     "pinnacle": {
+      "Cardiff City": 5.09,
+      "Draw": 4.51,
+      "West Bromwich Albion": 1.62
+     },
      "playup": {
-      "Cardiff City": 4.6,
-      "Draw": 4.25,
+      "Cardiff City": 4.75,
+      "Draw": 4.2,
       "West Bromwich Albion": 1.58
      },
      "sportsbet": {
-      "Cardiff City": 4.9,
+      "Cardiff City": 5.25,
       "Draw": 4.3,
-      "West Bromwich Albion": 1.61
+      "West Bromwich Albion": 1.58
      }
     },
     "home": "West Bromwich Albion",
@@ -200,13 +200,13 @@
       "totals": [
        [
         "Over",
-        3.25,
-        2.01
+        3.0,
+        1.83
        ],
        [
         "Under",
-        3.25,
-        1.88
+        3.0,
+        2.07
        ]
       ]
      },
@@ -220,7 +220,7 @@
        [
         "Under",
         3.5,
-        1.65
+        1.63
        ]
       ]
      }
@@ -232,13 +232,13 @@
     "books": {
      "betfair_ex_au": {
       "Charlton Athletic": 5.1,
-      "Draw": 3.85,
+      "Draw": 3.8,
       "Wrexham AFC": 1.81
      },
      "pinnacle": {
-      "Charlton Athletic": 4.75,
-      "Draw": 3.81,
-      "Wrexham AFC": 1.79
+      "Charlton Athletic": 4.68,
+      "Draw": 3.79,
+      "Wrexham AFC": 1.8
      },
      "playup": {
       "Charlton Athletic": 4.5,
@@ -246,9 +246,9 @@
       "Wrexham AFC": 1.72
      },
      "sportsbet": {
-      "Charlton Athletic": 4.8,
-      "Draw": 3.6,
-      "Wrexham AFC": 1.75
+      "Charlton Athletic": 4.9,
+      "Draw": 3.7,
+      "Wrexham AFC": 1.73
      }
     },
     "home": "Wrexham AFC",
@@ -288,19 +288,19 @@
     "away": "Sheffield United",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.5,
-      "Millwall": 2.62,
-      "Sheffield United": 2.96
+      "Draw": 3.45,
+      "Millwall": 2.6,
+      "Sheffield United": 2.98
      },
      "pinnacle": {
-      "Draw": 3.43,
-      "Millwall": 2.58,
-      "Sheffield United": 2.85
+      "Draw": 3.42,
+      "Millwall": 2.56,
+      "Sheffield United": 2.88
      },
      "playup": {
-      "Draw": 3.3,
+      "Draw": 3.25,
       "Millwall": 2.45,
-      "Sheffield United": 2.7
+      "Sheffield United": 2.75
      },
      "sportsbet": {
       "Draw": 3.35,
@@ -347,17 +347,17 @@
      "betfair_ex_au": {
       "Draw": 3.6,
       "Queens Park Rangers": 3.45,
-      "Wolverhampton Wanderers": 2.28
+      "Wolverhampton Wanderers": 2.26
      },
      "pinnacle": {
-      "Draw": 3.51,
-      "Queens Park Rangers": 3.28,
-      "Wolverhampton Wanderers": 2.27
+      "Draw": 3.55,
+      "Queens Park Rangers": 3.43,
+      "Wolverhampton Wanderers": 2.18
      },
      "playup": {
       "Draw": 3.35,
-      "Queens Park Rangers": 3.15,
-      "Wolverhampton Wanderers": 2.15
+      "Queens Park Rangers": 3.2,
+      "Wolverhampton Wanderers": 2.12
      },
      "sportsbet": {
       "Draw": 3.45,
@@ -372,12 +372,12 @@
        [
         "Over",
         2.5,
-        1.94
+        1.85
        ],
        [
         "Under",
         2.5,
-        1.94
+        2.04
        ]
       ]
      },
@@ -386,12 +386,12 @@
        [
         "Over",
         2.5,
-        1.85
+        1.8
        ],
        [
         "Under",
         2.5,
-        1.91
+        1.98
        ]
       ]
      }
@@ -402,24 +402,24 @@
     "away": "Watford",
     "books": {
      "betfair_ex_au": {
-      "Birmingham City": 1.49,
-      "Draw": 4.8,
-      "Watford": 7.6
+      "Birmingham City": 1.47,
+      "Draw": 4.9,
+      "Watford": 8.0
      },
      "pinnacle": {
-      "Birmingham City": 1.47,
-      "Draw": 4.66,
-      "Watford": 6.77
+      "Birmingham City": 1.45,
+      "Draw": 4.79,
+      "Watford": 7.29
      },
      "playup": {
-      "Birmingham City": 1.42,
-      "Draw": 4.5,
-      "Watford": 6.5
-     },
-     "sportsbet": {
-      "Birmingham City": 1.45,
+      "Birmingham City": 1.4,
       "Draw": 4.6,
       "Watford": 6.75
+     },
+     "sportsbet": {
+      "Birmingham City": 1.44,
+      "Draw": 4.5,
+      "Watford": 7.25
      }
     },
     "home": "Birmingham City",
@@ -429,12 +429,12 @@
        [
         "Over",
         2.75,
-        1.87
+        1.91
        ],
        [
         "Under",
         2.75,
-        2.01
+        1.98
        ]
       ]
      },
@@ -459,24 +459,24 @@
     "away": "Middlesbrough",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.7,
-      "Middlesbrough": 2.98,
-      "West Ham United": 2.5
+      "Draw": 3.65,
+      "Middlesbrough": 3.25,
+      "West Ham United": 2.36
      },
      "pinnacle": {
-      "Draw": 3.56,
-      "Middlesbrough": 2.87,
-      "West Ham United": 2.46
+      "Draw": 3.55,
+      "Middlesbrough": 3.13,
+      "West Ham United": 2.33
      },
      "playup": {
-      "Draw": 3.5,
-      "Middlesbrough": 2.7,
-      "West Ham United": 2.35
+      "Draw": 3.4,
+      "Middlesbrough": 2.9,
+      "West Ham United": 2.25
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "Middlesbrough": 2.85,
-      "West Ham United": 2.35
+      "Draw": 3.45,
+      "Middlesbrough": 3.1,
+      "West Ham United": 2.25
      }
     },
     "home": "West Ham United",
@@ -486,12 +486,12 @@
        [
         "Over",
         2.75,
-        1.87
+        1.96
        ],
        [
         "Under",
         2.75,
-        2.0
+        1.93
        ]
       ]
      },
@@ -500,12 +500,12 @@
        [
         "Over",
         2.5,
-        1.65
+        1.68
        ],
        [
         "Under",
         2.5,
-        2.2
+        2.12
        ]
       ]
      }
@@ -513,7 +513,7 @@
     "start": "2026-12-08T20:00:00Z"
    }
   ],
-  "ts": "2026-12-08T08:00:50.282654+00:00"
+  "ts": "2026-12-08T12:00:57.347049+00:00"
  },
  "soccer_uefa_champs_league": {
   "events": [
