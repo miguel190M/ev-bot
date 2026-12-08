@@ -1,4 +1,36 @@
 {
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Bucknell Bison",
+    "books": {
+     "sportsbet": {
+      "Bucknell Bison": 2.42,
+      "UMBC Retrievers": 1.52
+     }
+    },
+    "home": "UMBC Retrievers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        143.5,
+        1.83
+       ],
+       [
+        "Under",
+        143.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-08T23:00:00Z"
+   }
+  ],
+  "ts": "2026-12-08T11:00:56.039573+00:00"
+ },
  "cricket_test_match": {
   "events": [
    {
@@ -20,7 +52,7 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-08T10:30:48.406039+00:00"
+  "ts": "2026-12-08T11:00:56.039573+00:00"
  },
  "soccer_efl_champ": {
   "events": [

@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T11:00:47.030427+00:00",
-  "markets": 26,
-  "markets_sharp": 17,
-  "outcomes": 165,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 0.933,
-   "ev_pct": 6.0,
-   "threshold_pct": 5.07,
-   "price": 5.9,
-   "outcome": "Athletic Bilbao",
-   "book": "Betfair",
-   "matchup": "Real Madrid @ Athletic Bilbao",
-   "sport_key": "soccer_spain_la_liga",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T11:30:39.727281+00:00",
   "markets": 11,
   "markets_sharp": 8,
@@ -1220,6 +1201,25 @@
   "markets": 1,
   "markets_sharp": 1,
   "outcomes": 6,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.069,
+   "ev_pct": 2.32,
+   "threshold_pct": 3.39,
+   "price": 3.55,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T11:00:56.040474+00:00",
+  "markets": 3,
+  "markets_sharp": 1,
+  "outcomes": 12,
   "capped": 0,
   "flagged": 0,
   "best": {
