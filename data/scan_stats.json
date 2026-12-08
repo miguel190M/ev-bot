@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-06T09:30:37.560361+00:00",
-  "markets": 8,
-  "markets_sharp": 5,
-  "outcomes": 56,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.515,
-   "ev_pct": -0.52,
-   "threshold_pct": 1.99,
-   "price": 1.99,
-   "outcome": "Lazio",
-   "book": "Betfair",
-   "matchup": "Atalanta BC @ Lazio",
-   "sport_key": "soccer_italy_serie_a",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-06T10:00:46.919061+00:00",
   "markets": 57,
   "markets_sharp": 42,
@@ -1228,6 +1209,25 @@
    "threshold_pct": 1.72,
    "price": 1.72,
    "outcome": "Australia",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-08T09:30:39.173633+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 6,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.462,
+   "ev_pct": 0.9,
+   "threshold_pct": 3.36,
+   "price": 3.5,
+   "outcome": "New Zealand",
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
