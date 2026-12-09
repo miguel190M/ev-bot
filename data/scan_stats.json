@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-07T08:00:51.100245+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 22,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.624,
-   "ev_pct": 0.88,
-   "threshold_pct": 1.5,
-   "price": 1.2,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-07T08:30:41.120574+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.015,
-   "ev_pct": 2.51,
-   "threshold_pct": 1.5,
-   "price": 1.22,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T09:00:47.878240+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1267,6 +1229,25 @@
    "price": 1.66,
    "outcome": "Adelaide 36ers",
    "book": "SportsBet",
+   "matchup": "Adelaide 36ers @ Cairns Taipans",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T08:30:42.363153+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.467,
+   "ev_pct": 5.16,
+   "threshold_pct": 1.69,
+   "price": 1.69,
+   "outcome": "Adelaide 36ers",
+   "book": "Betfair",
    "matchup": "Adelaide 36ers @ Cairns Taipans",
    "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
