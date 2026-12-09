@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T21:30:39.564606+00:00",
-  "markets": 18,
-  "markets_sharp": 14,
-  "outcomes": 92,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.626,
-   "ev_pct": 0.09,
-   "threshold_pct": 1.72,
-   "price": 1.72,
-   "outcome": "Chicago Bulls",
-   "book": "Betfair",
-   "matchup": "Brooklyn Nets @ Chicago Bulls",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T22:00:56.605724+00:00",
   "markets": 40,
   "markets_sharp": 19,
@@ -1287,6 +1268,25 @@
    "outcome": "Sam Gilley",
    "book": "SportsBet",
    "matchup": "Brad Pauls @ Sam Gilley",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T22:00:49.972668+00:00",
+  "markets": 73,
+  "markets_sharp": 47,
+  "outcomes": 289,
+  "capped": 3,
+  "flagged": 0,
+  "best": {
+   "gap": 3.881,
+   "ev_pct": 8.02,
+   "threshold_pct": 4.14,
+   "price": 4.6,
+   "outcome": "Arnold Gonzalez",
+   "book": "SportsBet",
+   "matchup": "Arnold Gonzalez @ Kelvin Davis",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
