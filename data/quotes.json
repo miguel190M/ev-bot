@@ -5,20 +5,20 @@
     "away": "Adelaide 36ers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.65,
-      "Cairns Taipans": 2.5
+      "Adelaide 36ers": 1.66,
+      "Cairns Taipans": 2.44
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.58,
-      "Cairns Taipans": 2.41
+      "Adelaide 36ers": 1.54,
+      "Cairns Taipans": 2.5
      },
      "playup": {
       "Adelaide 36ers": 1.6,
       "Cairns Taipans": 2.3
      },
      "sportsbet": {
-      "Adelaide 36ers": 1.65,
-      "Cairns Taipans": 2.25
+      "Adelaide 36ers": 1.66,
+      "Cairns Taipans": 2.23
      }
     },
     "home": "Cairns Taipans",
@@ -26,7 +26,317 @@
     "start": "2026-12-09T08:30:00Z"
    }
   ],
-  "ts": "2026-12-09T07:30:41.317560+00:00"
+  "ts": "2026-12-09T08:00:50.710571+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "UMass Lowell River Hawks",
+    "books": {
+     "sportsbet": {
+      "Sacred Heart Pioneers": 2.12,
+      "UMass Lowell River Hawks": 1.67
+     }
+    },
+    "home": "Sacred Heart Pioneers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        148.5,
+        1.8
+       ],
+       [
+        "Under",
+        148.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T16:00:00Z"
+   },
+   {
+    "away": "Washington St Cougars",
+    "books": {
+     "pinnacle": {
+      "Washington St Cougars": 1.3,
+      "Weber State Wildcats": 3.68
+     },
+     "sportsbet": {
+      "Washington St Cougars": 1.28,
+      "Weber State Wildcats": 3.45
+     }
+    },
+    "home": "Weber State Wildcats",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        160.0,
+        1.93
+       ],
+       [
+        "Under",
+        160.0,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        158.5,
+        1.8
+       ],
+       [
+        "Under",
+        158.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T19:00:00Z"
+   }
+  ],
+  "ts": "2026-12-09T08:00:50.710571+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Bristol City",
+    "books": {
+     "betfair_ex_au": {
+      "Bristol City": 2.84,
+      "Derby County": 2.78,
+      "Draw": 3.45
+     },
+     "pinnacle": {
+      "Bristol City": 2.76,
+      "Derby County": 2.71,
+      "Draw": 3.35
+     },
+     "playup": {
+      "Bristol City": 2.6,
+      "Derby County": 2.6,
+      "Draw": 3.2
+     },
+     "sportsbet": {
+      "Bristol City": 2.7,
+      "Derby County": 2.65,
+      "Draw": 3.3
+     }
+    },
+    "home": "Derby County",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.83
+       ],
+       [
+        "Under",
+        2.25,
+        2.07
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.02
+       ],
+       [
+        "Under",
+        2.5,
+        1.75
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T19:45:00Z"
+   },
+   {
+    "away": "Stoke City",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.4,
+      "Lincoln City": 3.35,
+      "Stoke City": 2.4
+     },
+     "pinnacle": {
+      "Draw": 3.37,
+      "Lincoln City": 3.28,
+      "Stoke City": 2.33
+     },
+     "playup": {
+      "Draw": 3.2,
+      "Lincoln City": 3.15,
+      "Stoke City": 2.2
+     },
+     "sportsbet": {
+      "Draw": 3.25,
+      "Lincoln City": 3.25,
+      "Stoke City": 2.25
+     }
+    },
+    "home": "Lincoln City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.86
+       ],
+       [
+        "Under",
+        2.25,
+        2.03
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.05
+       ],
+       [
+        "Under",
+        2.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T19:45:00Z"
+   },
+   {
+    "away": "Portsmouth",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.25,
+      "Portsmouth": 2.74,
+      "Preston North End": 3.0
+     },
+     "pinnacle": {
+      "Draw": 3.29,
+      "Portsmouth": 2.61,
+      "Preston North End": 2.91
+     },
+     "playup": {
+      "Draw": 3.15,
+      "Portsmouth": 2.5,
+      "Preston North End": 2.75
+     },
+     "sportsbet": {
+      "Draw": 3.1,
+      "Portsmouth": 2.6,
+      "Preston North End": 2.9
+     }
+    },
+    "home": "Preston North End",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.97
+       ],
+       [
+        "Under",
+        2.25,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.15
+       ],
+       [
+        "Under",
+        2.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T19:45:00Z"
+   },
+   {
+    "away": "Burnley",
+    "books": {
+     "betfair_ex_au": {
+      "Burnley": 5.6,
+      "Draw": 4.5,
+      "Southampton": 1.65
+     },
+     "pinnacle": {
+      "Burnley": 5.04,
+      "Draw": 4.45,
+      "Southampton": 1.62
+     },
+     "playup": {
+      "Burnley": 4.85,
+      "Draw": 4.25,
+      "Southampton": 1.55
+     },
+     "sportsbet": {
+      "Burnley": 5.3,
+      "Draw": 4.3,
+      "Southampton": 1.59
+     }
+    },
+    "home": "Southampton",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.86
+       ],
+       [
+        "Under",
+        3.0,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.3
+       ],
+       [
+        "Under",
+        3.5,
+        1.58
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-09T08:00:50.710571+00:00"
  },
  "soccer_uefa_champs_league": {
   "events": [
