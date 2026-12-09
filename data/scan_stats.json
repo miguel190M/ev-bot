@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T12:00:50.340683+00:00",
-  "markets": 6,
-  "markets_sharp": 3,
-  "outcomes": 21,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.047,
-   "ev_pct": -1.93,
-   "threshold_pct": 1.12,
-   "price": 1.06,
-   "outcome": "Fordham Rams",
-   "book": "TAB",
-   "matchup": "Fairleigh Dickinson Knights @ Fordham Rams",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-07T12:30:39.034642+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1232,6 +1213,25 @@
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-09T12:00:52.054013+00:00",
+  "markets": 51,
+  "markets_sharp": 23,
+  "outcomes": 186,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -1.601,
+   "ev_pct": -0.1,
+   "threshold_pct": 1.5,
+   "price": 1.44,
+   "outcome": "Michigan Wolverines",
+   "book": "TAB",
+   "matchup": "Michigan Wolverines @ Rutgers Scarlet Knights",
+   "sport_key": "basketball_ncaab",
+   "anchor": "pinnacle"
   }
  }
 ]
