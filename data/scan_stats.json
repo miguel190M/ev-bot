@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T03:00:53.370580+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.699,
-   "ev_pct": 4.2,
-   "threshold_pct": 1.5,
-   "price": 1.21,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T04:00:46.907517+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1232,6 +1213,25 @@
    "matchup": "San Antonio Spurs @ Memphis Grizzlies",
    "sport_key": "basketball_nba",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T04:00:46.879616+00:00",
+  "markets": 1,
+  "markets_sharp": 0,
+  "outcomes": 2,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -6.394,
+   "ev_pct": -3.19,
+   "threshold_pct": 3.2,
+   "price": 2.1,
+   "outcome": "Sacred Heart Pioneers",
+   "book": "TAB",
+   "matchup": "UMass Lowell River Hawks @ Sacred Heart Pioneers",
+   "sport_key": "basketball_ncaab",
+   "anchor": "retail_consensus"
   }
  }
 ]
