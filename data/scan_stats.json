@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T06:00:50.952595+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.859,
-   "ev_pct": 3.36,
-   "threshold_pct": 1.5,
-   "price": 1.2,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T06:30:43.785242+00:00",
   "markets": 2,
   "markets_sharp": 2,
@@ -1220,6 +1201,25 @@
   "markets": 5,
   "markets_sharp": 3,
   "outcomes": 36,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.145,
+   "ev_pct": 1.83,
+   "threshold_pct": 1.68,
+   "price": 1.68,
+   "outcome": "Adelaide 36ers",
+   "book": "Betfair",
+   "matchup": "Adelaide 36ers @ Cairns Taipans",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T06:01:00.443877+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
   "capped": 0,
   "flagged": 0,
   "best": {
