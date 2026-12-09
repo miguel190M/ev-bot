@@ -31,137 +31,6 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Eastern Illinois Panthers",
-    "books": {
-     "pinnacle": {
-      "Eastern Illinois Panthers": 5.44,
-      "UMKC Kangaroos": 1.17
-     },
-     "sportsbet": {
-      "Eastern Illinois Panthers": 5.2,
-      "UMKC Kangaroos": 1.14
-     }
-    },
-    "home": "UMKC Kangaroos",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        138.5,
-        1.86
-       ],
-       [
-        "Under",
-        138.5,
-        1.96
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        138.5,
-        1.8
-       ],
-       [
-        "Under",
-        138.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T23:30:00Z"
-   },
-   {
-    "away": "Rider Broncs",
-    "books": {
-     "sportsbet": {
-      "Georgetown Hoyas": 1.0,
-      "Rider Broncs": 81.0
-     }
-    },
-    "home": "Georgetown Hoyas",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.93
-       ],
-       [
-        "Under",
-        146.5,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.83
-       ],
-       [
-        "Under",
-        146.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T23:30:00Z"
-   },
-   {
-    "away": "Michigan Wolverines",
-    "books": {
-     "pinnacle": {
-      "Michigan Wolverines": 1.37,
-      "Rutgers Scarlet Knights": 3.25
-     },
-     "sportsbet": {
-      "Michigan Wolverines": 1.34,
-      "Rutgers Scarlet Knights": 3.06
-     }
-    },
-    "home": "Rutgers Scarlet Knights",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        163.0,
-        1.89
-       ],
-       [
-        "Under",
-        163.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        163.5,
-        1.83
-       ],
-       [
-        "Under",
-        163.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T23:30:00Z"
-   },
-   {
     "away": "American Eagles",
     "books": {
      "pinnacle": {
@@ -1522,7 +1391,7 @@
     "start": "2026-12-10T23:00:00Z"
    }
   ],
-  "ts": "2026-12-09T23:00:56.373895+00:00"
+  "ts": "2026-12-09T23:30:39.209954+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1530,8 +1399,8 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 4.3,
-      "South Africa": 1.29
+      "Bangladesh": 4.2,
+      "South Africa": 1.3
      },
      "pinnacle": {
       "Bangladesh": 3.87,
@@ -1551,7 +1420,7 @@
     "start": "2026-12-10T16:00:00Z"
    }
   ],
-  "ts": "2026-12-09T23:00:56.373895+00:00"
+  "ts": "2026-12-09T23:30:39.209954+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1559,9 +1428,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.65,
+      "Australia": 1.64,
       "Draw": 4.8,
-      "New Zealand": 5.2
+      "New Zealand": 5.3
      }
     },
     "home": "Australia",
@@ -1569,7 +1438,7 @@
     "start": "2026-12-10T02:20:00Z"
    }
   ],
-  "ts": "2026-12-09T23:00:56.373895+00:00"
+  "ts": "2026-12-09T23:30:39.209954+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1577,16 +1446,16 @@
     "away": "Detroit Red Wings",
     "books": {
      "betfair_ex_au": {
-      "Detroit Red Wings": 2.72,
-      "New Jersey Devils": 1.57
+      "Detroit Red Wings": 2.66,
+      "New Jersey Devils": 1.58
      },
      "pinnacle": {
-      "Detroit Red Wings": 2.58,
-      "New Jersey Devils": 1.57
+      "Detroit Red Wings": 2.62,
+      "New Jersey Devils": 1.55
      },
      "playup": {
-      "Detroit Red Wings": 2.5,
-      "New Jersey Devils": 1.55
+      "Detroit Red Wings": 2.55,
+      "New Jersey Devils": 1.52
      },
      "sportsbet": {
       "Detroit Red Wings": 2.51,
@@ -1599,13 +1468,13 @@
       "totals": [
        [
         "Over",
-        6.0,
-        2.05
+        5.5,
+        1.85
        ],
        [
         "Under",
-        6.0,
-        1.85
+        5.5,
+        2.05
        ]
       ]
      },
@@ -1614,12 +1483,12 @@
        [
         "Over",
         5.5,
-        1.77
+        1.82
        ],
        [
         "Under",
         5.5,
-        2.06
+        1.99
        ]
       ]
      }
@@ -1630,8 +1499,8 @@
     "away": "Toronto Maple Leafs",
     "books": {
      "betfair_ex_au": {
-      "Dallas Stars": 1.57,
-      "Toronto Maple Leafs": 2.74
+      "Dallas Stars": 1.58,
+      "Toronto Maple Leafs": 2.66
      },
      "pinnacle": {
       "Dallas Stars": 1.56,
@@ -1639,7 +1508,7 @@
      },
      "playup": {
       "Dallas Stars": 1.55,
-      "Toronto Maple Leafs": 2.5
+      "Toronto Maple Leafs": 2.45
      },
      "sportsbet": {
       "Dallas Stars": 1.52,
@@ -1684,19 +1553,19 @@
     "books": {
      "betfair_ex_au": {
       "Los Angeles Kings": 1.51,
-      "San Jose Sharks": 2.92
+      "San Jose Sharks": 2.88
      },
      "pinnacle": {
       "Los Angeles Kings": 1.47,
-      "San Jose Sharks": 2.88
+      "San Jose Sharks": 2.87
      },
      "playup": {
       "Los Angeles Kings": 1.45,
-      "San Jose Sharks": 2.8
+      "San Jose Sharks": 2.75
      },
      "sportsbet": {
       "Los Angeles Kings": 1.45,
-      "San Jose Sharks": 2.76
+      "San Jose Sharks": 2.78
      }
     },
     "home": "Los Angeles Kings",
@@ -1706,12 +1575,12 @@
        [
         "Over",
         6.5,
-        1.91
+        1.9
        ],
        [
         "Under",
         6.5,
-        1.98
+        1.99
        ]
       ]
      },
@@ -1720,12 +1589,12 @@
        [
         "Over",
         6.5,
-        1.9
+        1.89
        ],
        [
         "Under",
         6.5,
-        1.89
+        1.91
        ]
       ]
      }
@@ -1733,6 +1602,6 @@
     "start": "2026-12-10T02:40:00Z"
    }
   ],
-  "ts": "2026-12-09T22:30:38.387913+00:00"
+  "ts": "2026-12-09T23:30:39.209954+00:00"
  }
 }
