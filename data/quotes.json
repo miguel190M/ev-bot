@@ -5,12 +5,12 @@
     "away": "Adelaide 36ers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.66,
-      "Cairns Taipans": 2.5
+      "Adelaide 36ers": 1.68,
+      "Cairns Taipans": 2.42
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.58,
-      "Cairns Taipans": 2.4
+      "Adelaide 36ers": 1.57,
+      "Cairns Taipans": 2.44
      },
      "playup": {
       "Adelaide 36ers": 1.6,
@@ -26,6 +26,125 @@
     "start": "2026-12-09T08:30:00Z"
    }
   ],
-  "ts": "2026-12-09T05:30:39.069455+00:00"
+  "ts": "2026-12-09T05:56:48.328264+00:00"
+ },
+ "soccer_uefa_champs_league": {
+  "events": [
+   {
+    "away": "Como",
+    "books": {
+     "betfair_ex_au": {
+      "Como": 2.7,
+      "Draw": 3.95,
+      "Real Betis": 2.64
+     },
+     "pinnacle": {
+      "Como": 2.63,
+      "Draw": 3.88,
+      "Real Betis": 2.55
+     },
+     "playup": {
+      "Como": 2.55,
+      "Draw": 3.7,
+      "Real Betis": 2.45
+     },
+     "sportsbet": {
+      "Como": 2.55,
+      "Draw": 3.75,
+      "Real Betis": 2.5
+     }
+    },
+    "home": "Real Betis",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.83
+       ],
+       [
+        "Under",
+        3.0,
+        2.07
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.25
+       ],
+       [
+        "Under",
+        3.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T17:45:00Z"
+   },
+   {
+    "away": "Shakhtar Donetsk",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.2,
+      "Shakhtar Donetsk": 1.7,
+      "\u0160K Slovan Bratislava": 5.4
+     },
+     "pinnacle": {
+      "Draw": 4.11,
+      "Shakhtar Donetsk": 1.69,
+      "\u0160K Slovan Bratislava": 5.04
+     },
+     "playup": {
+      "Draw": 3.85,
+      "Shakhtar Donetsk": 1.65,
+      "\u0160K Slovan Bratislava": 4.85
+     },
+     "sportsbet": {
+      "Draw": 4.0,
+      "Shakhtar Donetsk": 1.66,
+      "\u0160K Slovan Bratislava": 5.1
+     }
+    },
+    "home": "\u0160K Slovan Bratislava",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.9
+       ],
+       [
+        "Under",
+        2.75,
+        1.99
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.7
+       ],
+       [
+        "Under",
+        2.5,
+        2.12
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-09T17:45:00Z"
+   }
+  ],
+  "ts": "2026-12-09T05:56:48.328264+00:00"
  }
 }
