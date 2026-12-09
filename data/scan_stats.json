@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T04:00:46.907517+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.859,
-   "ev_pct": 3.36,
-   "threshold_pct": 1.5,
-   "price": 1.2,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_odi",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T05:00:50.068184+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1232,6 +1213,25 @@
    "matchup": "UMass Lowell River Hawks @ Sacred Heart Pioneers",
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-09T04:30:39.728858+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.908,
+   "ev_pct": -0.27,
+   "threshold_pct": 1.64,
+   "price": 1.64,
+   "outcome": "Adelaide 36ers",
+   "book": "SportsBet",
+   "matchup": "Adelaide 36ers @ Cairns Taipans",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
   }
  }
 ]
