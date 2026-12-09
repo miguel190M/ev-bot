@@ -296,6 +296,8 @@ def process_commands(candidates: dict, bet_ledger: dict, offer_store: dict | Non
                 bkey, btitle = config.PLACEABLE_BOOKS[raw_book]
                 book = (bkey, btitle, config.get_commission_rate(bkey, opp["sport_key"]))
             bet_id, bet = bets.place_bet(sid, stake, opp, bet_ledger, price=taken, book=book)
+            if offer_store is not None and offer_store.pop(sid, None) is not None:
+                print(f"    -> Logged bet; stopped watching offer {sid}")   # no more "still unmatched" reminders
             matchup = f"{bet.get('away_team')} @ {bet.get('home_team')}" if bet.get("away_team") else bet.get("home_team", "")
             price_note = ""
             if "alert_bookmaker_title" in bet:

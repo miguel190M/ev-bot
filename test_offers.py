@@ -97,6 +97,20 @@ def _reminders():
     assert offers.remind(m, NOW + timedelta(hours=4, minutes=45)) == []        # matched: no reminder
 
 
+def test_logging_the_bet_stops_the_watch():
+    import main
+    store = {}; out = []
+    offers.add(store, "a1", 20, 1.60, OPP, NOW)
+    cands = {"a1": {**OPP, "bookmaker_key": "betfair_ex_au", "bookmaker_title": "Betfair", "price": 1.6,
+                    "fair_odds": 1.5, "ev_pct": 5.0, "anchor": "pinnacle", "fair_probability": 0.66, "commission": 0.03, "suggested_stake": 20}}
+    with mock.patch.object(main.telegram_commands, "get_new_messages", return_value=["/bet a1 20 @1.60 on betfair"]), \
+         mock.patch.object(main.telegram_commands, "send_message", side_effect=out.append), \
+         mock.patch.object(main.bets, "save_bets", create=True):
+        ledger = {}
+        main.process_commands(cands, ledger, store)
+    assert len(ledger) == 1 and "a1" not in store
+
+
 def test_roundtrip_and_list():
     store = {}
     offers.add(store, "a1", 20, 1.60, OPP, NOW)
