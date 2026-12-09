@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T22:00:56.605724+00:00",
-  "markets": 40,
-  "markets_sharp": 19,
-  "outcomes": 168,
-  "capped": 5,
-  "flagged": 0,
-  "best": {
-   "gap": -2.081,
-   "ev_pct": -0.98,
-   "threshold_pct": 1.1,
-   "price": 1.05,
-   "outcome": "Fordham Rams",
-   "book": "TAB",
-   "matchup": "Fairleigh Dickinson Knights @ Fordham Rams",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-07T22:30:42.170967+00:00",
   "markets": 21,
   "markets_sharp": 17,
@@ -1278,6 +1259,25 @@
   "markets_sharp": 47,
   "outcomes": 289,
   "capped": 3,
+  "flagged": 0,
+  "best": {
+   "gap": 3.881,
+   "ev_pct": 8.02,
+   "threshold_pct": 4.14,
+   "price": 4.6,
+   "outcome": "Arnold Gonzalez",
+   "book": "SportsBet",
+   "matchup": "Arnold Gonzalez @ Kelvin Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T22:30:38.390072+00:00",
+  "markets": 11,
+  "markets_sharp": 8,
+  "outcomes": 59,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 3.881,
