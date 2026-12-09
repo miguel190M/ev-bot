@@ -6,7 +6,7 @@
     "books": {
      "betfair_ex_au": {
       "Memphis Grizzlies": 4.7,
-      "San Antonio Spurs": 1.25
+      "San Antonio Spurs": 1.26
      },
      "pinnacle": {
       "Memphis Grizzlies": 4.2,
@@ -28,24 +28,24 @@
        [
         "Memphis Grizzlies",
         9.5,
-        1.96
+        1.95
        ],
        [
         "San Antonio Spurs",
         -9.5,
-        1.94
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
         217.0,
-        1.94
+        1.99
        ],
        [
         "Under",
         217.0,
-        1.94
+        1.9
        ]
       ]
      },
@@ -105,7 +105,7 @@
     "start": "2026-12-09T02:40:00Z"
    }
   ],
-  "ts": "2026-12-09T01:00:50.389791+00:00"
+  "ts": "2026-12-09T01:30:38.719150+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -725,8 +725,8 @@
     "books": {
      "betfair_ex_au": {
       "Australia": 1.74,
-      "Draw": 7.2,
-      "New Zealand": 3.4
+      "Draw": 6.8,
+      "New Zealand": 3.5
      },
      "pinnacle": {
       "Australia": 1.73,
@@ -739,169 +739,10 @@
     "start": "2026-12-09T02:20:00Z"
    }
   ],
-  "ts": "2026-12-09T01:00:50.389791+00:00"
+  "ts": "2026-12-09T01:30:38.719150+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Edmonton Oilers",
-    "books": {
-     "betfair_ex_au": {
-      "Edmonton Oilers": 2.46,
-      "Minnesota Wild": 1.66
-     },
-     "pinnacle": {
-      "Edmonton Oilers": 2.39,
-      "Minnesota Wild": 1.65
-     },
-     "playup": {
-      "Edmonton Oilers": 2.3,
-      "Minnesota Wild": 1.63
-     },
-     "sportsbet": {
-      "Edmonton Oilers": 2.34,
-      "Minnesota Wild": 1.6
-     }
-    },
-    "home": "Minnesota Wild",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.93
-       ],
-       [
-        "Under",
-        6.0,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.1
-       ],
-       [
-        "Under",
-        6.5,
-        1.74
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T01:08:00Z"
-   },
-   {
-    "away": "Colorado Avalanche",
-    "books": {
-     "betfair_ex_au": {
-      "Colorado Avalanche": 1.96,
-      "St Louis Blues": 2.0
-     },
-     "pinnacle": {
-      "Colorado Avalanche": 1.93,
-      "St Louis Blues": 1.98
-     },
-     "playup": {
-      "Colorado Avalanche": 1.88,
-      "St Louis Blues": 1.93
-     },
-     "sportsbet": {
-      "Colorado Avalanche": 1.84,
-      "St Louis Blues": 1.97
-     }
-    },
-    "home": "St Louis Blues",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.06
-       ],
-       [
-        "Under",
-        6.5,
-        1.84
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.03
-       ],
-       [
-        "Under",
-        6.5,
-        1.79
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T01:09:00Z"
-   },
-   {
-    "away": "Nashville Predators",
-    "books": {
-     "betfair_ex_au": {
-      "Calgary Flames": 2.36,
-      "Nashville Predators": 1.71
-     },
-     "pinnacle": {
-      "Calgary Flames": 2.3,
-      "Nashville Predators": 1.69
-     },
-     "playup": {
-      "Calgary Flames": 2.2,
-      "Nashville Predators": 1.68
-     },
-     "sportsbet": {
-      "Calgary Flames": 2.23,
-      "Nashville Predators": 1.66
-     }
-    },
-    "home": "Calgary Flames",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.85
-       ],
-       [
-        "Under",
-        6.0,
-        2.04
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.08
-       ],
-       [
-        "Under",
-        6.5,
-        1.75
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T01:10:00Z"
-   },
    {
     "away": "Seattle Kraken",
     "books": {
@@ -910,8 +751,8 @@
       "Seattle Kraken": 2.3
      },
      "pinnacle": {
-      "San Jose Sharks": 1.72,
-      "Seattle Kraken": 2.25
+      "San Jose Sharks": 1.71,
+      "Seattle Kraken": 2.27
      },
      "playup": {
       "San Jose Sharks": 1.7,
@@ -934,7 +775,7 @@
        [
         "Under",
         6.5,
-        2.02
+        2.01
        ]
       ]
      },
@@ -956,6 +797,6 @@
     "start": "2026-12-09T03:10:00Z"
    }
   ],
-  "ts": "2026-12-09T00:30:50.005609+00:00"
+  "ts": "2026-12-09T01:30:38.719150+00:00"
  }
 }
