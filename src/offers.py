@@ -10,7 +10,8 @@ Commands (see telegram_commands.parse_offer_command):
     /offer <alert id> cancel             stop watching it
     /offers                              list what is being watched
 
-When the offer looks matched you get a message with the /bet command to log it, and if the
+If it's still unmatched ~90 and ~30 minutes before the start you get a reminder to reprice (re-send /offer with the new
+price; that replaces the watch). When the offer looks matched you get a message with the /bet command to log it, and if the
 event starts first you get a "never saw it reach your price" message. Matching is checked on
 every scan that prices the event, so a spike between two scans can be missed.
 """
@@ -118,6 +119,29 @@ def check_event(store: dict, event: dict, now: datetime | None = None) -> list:
                 f"🔔 Betfair offer probably matched: ${o['stake']:g} on {o['outcome']} @ {o['price']:g} "
                 f"({_matchup(o)}). Betfair's best back price is now {price:g}.\n"
                 f"Log it: /bet {sid} {o['stake']:g} @{o['price']:g} on betfair")))
+    return notices
+
+
+def remind(store: dict, now: datetime | None = None) -> list:
+    """Offers still waiting shortly before the start: nudge once per threshold in
+    config.OFFER_REMIND_MINUTES so you can decide whether to move the price. If a scan jumps
+    past several thresholds at once, only one reminder goes out."""
+    now = now or datetime.now(timezone.utc)
+    thresholds = sorted(config.OFFER_REMIND_MINUTES)
+    notices = []
+    for sid, o in waiting(store).items():
+        mins = (datetime.fromisoformat(o["commence_time"].replace("Z", "+00:00")) - now).total_seconds() / 60
+        if mins <= 0:
+            continue
+        due = [t for t in thresholds if mins <= t and t not in o.get("reminded", [])]
+        if not due:
+            continue
+        o["reminded"] = sorted(set(o.get("reminded", [])) | {t for t in thresholds if mins <= t})
+        gap = f"Betfair best back is {o['last_seen']:g} vs your {o['price']:g}." if o.get("last_seen") else "I haven't seen a Betfair price for it yet."
+        notices.append((sid, (
+            f"⏰ Betfair offer still unmatched, starts in ~{mins:.0f} min: ${o['stake']:g} on {o['outcome']} @ {o['price']:g} "
+            f"({_matchup(o)}). {gap}\n"
+            f"Reprice on Betfair, then tell me the new price: /offer {sid} {o['stake']:g} @<new price>  (or /offer {sid} cancel)")))
     return notices
 
 
