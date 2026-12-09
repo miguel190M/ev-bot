@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T20:01:02.909216+00:00",
-  "markets": 49,
-  "markets_sharp": 28,
-  "outcomes": 218,
-  "capped": 4,
-  "flagged": 0,
-  "best": {
-   "gap": -1.932,
-   "ev_pct": -0.11,
-   "threshold_pct": 1.82,
-   "price": 1.82,
-   "outcome": "Indiana Pacers",
-   "book": "Betfair",
-   "matchup": "Miami Heat @ Indiana Pacers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T21:00:52.122110+00:00",
   "markets": 28,
   "markets_sharp": 10,
@@ -1269,6 +1250,25 @@
    "book": "SportsBet",
    "matchup": "Brad Pauls @ Sam Gilley",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T20:30:38.568376+00:00",
+  "markets": 5,
+  "markets_sharp": 4,
+  "outcomes": 34,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.651,
+   "ev_pct": 5.9,
+   "threshold_pct": 2.25,
+   "price": 2.25,
+   "outcome": "Illawarra Hawks",
+   "book": "SportsBet",
+   "matchup": "Tasmania JackJumpers @ Illawarra Hawks",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }

@@ -1,4 +1,33 @@
 {
+ "basketball_nbl": {
+  "events": [
+   {
+    "away": "Tasmania JackJumpers",
+    "books": {
+     "betfair_ex_au": {
+      "Illawarra Hawks": 2.1,
+      "Tasmania JackJumpers": 1.81
+     },
+     "pinnacle": {
+      "Illawarra Hawks": 2.0,
+      "Tasmania JackJumpers": 1.79
+     },
+     "playup": {
+      "Illawarra Hawks": 2.1,
+      "Tasmania JackJumpers": 1.72
+     },
+     "sportsbet": {
+      "Illawarra Hawks": 2.25,
+      "Tasmania JackJumpers": 1.65
+     }
+    },
+    "home": "Illawarra Hawks",
+    "lines": {},
+    "start": "2026-12-10T08:30:00Z"
+   }
+  ],
+  "ts": "2026-12-09T20:30:38.566337+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -1630,7 +1659,7 @@
      "betfair_ex_au": {
       "Brad Pauls": 3.3,
       "Draw": 15.0,
-      "Sam Gilley": 1.47
+      "Sam Gilley": 1.45
      },
      "pinnacle": {
       "Brad Pauls": 3.17,
@@ -1647,7 +1676,7 @@
     "start": "2026-12-10T21:00:00Z"
    }
   ],
-  "ts": "2026-12-09T20:00:48.971916+00:00"
+  "ts": "2026-12-09T20:30:38.566337+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1676,7 +1705,7 @@
     "start": "2026-12-10T16:00:00Z"
    }
   ],
-  "ts": "2026-12-09T20:00:48.971916+00:00"
+  "ts": "2026-12-09T20:30:38.566337+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1685,7 +1714,7 @@
     "books": {
      "betfair_ex_au": {
       "Australia": 1.63,
-      "Draw": 4.7,
+      "Draw": 4.6,
       "New Zealand": 5.4
      }
     },
@@ -1694,7 +1723,7 @@
     "start": "2026-12-10T02:20:00Z"
    }
   ],
-  "ts": "2026-12-09T20:00:48.971916+00:00"
+  "ts": "2026-12-09T20:30:38.566337+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1856,472 +1885,6 @@
      }
     },
     "start": "2026-12-10T02:40:00Z"
-   }
-  ],
-  "ts": "2026-12-09T20:00:48.971916+00:00"
- },
- "soccer_efl_champ": {
-  "events": [
-   {
-    "away": "Burnley",
-    "books": {
-     "betfair_ex_au": {
-      "Burnley": 4.5,
-      "Draw": 4.4,
-      "Southampton": 1.78
-     },
-     "pinnacle": {
-      "Burnley": 4.29,
-      "Draw": 4.3,
-      "Southampton": 1.76
-     },
-     "playup": {
-      "Burnley": 4.25,
-      "Draw": 3.85,
-      "Southampton": 1.7
-     },
-     "sportsbet": {
-      "Burnley": 4.3,
-      "Draw": 4.2,
-      "Southampton": 1.73
-     }
-    },
-    "home": "Southampton",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.0,
-        1.93
-       ],
-       [
-        "Under",
-        3.0,
-        1.95
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.55
-       ],
-       [
-        "Under",
-        2.5,
-        2.4
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   }
-  ],
-  "ts": "2026-12-09T20:00:48.971916+00:00"
- },
- "soccer_uefa_champs_league": {
-  "events": [
-   {
-    "away": "Real Madrid",
-    "books": {
-     "betfair_ex_au": {
-      "Arsenal": 2.3,
-      "Draw": 4.2,
-      "Real Madrid": 3.0
-     },
-     "pinnacle": {
-      "Arsenal": 2.22,
-      "Draw": 4.07,
-      "Real Madrid": 3.02
-     },
-     "playup": {
-      "Arsenal": 2.2,
-      "Draw": 3.7,
-      "Real Madrid": 2.9
-     },
-     "sportsbet": {
-      "Arsenal": 2.2,
-      "Draw": 3.9,
-      "Real Madrid": 2.85
-     }
-    },
-    "home": "Arsenal",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.0,
-        2.0
-       ],
-       [
-        "Under",
-        3.0,
-        1.91
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.58
-       ],
-       [
-        "Under",
-        2.5,
-        2.35
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   },
-   {
-    "away": "Atl\u00e9tico Madrid",
-    "books": {
-     "betfair_ex_au": {
-      "Atl\u00e9tico Madrid": 1.92,
-      "Draw": 4.0,
-      "PSV Eindhoven": 4.2
-     },
-     "pinnacle": {
-      "Atl\u00e9tico Madrid": 1.92,
-      "Draw": 3.86,
-      "PSV Eindhoven": 4.06
-     },
-     "playup": {
-      "Atl\u00e9tico Madrid": 1.9,
-      "Draw": 3.7,
-      "PSV Eindhoven": 3.7
-     },
-     "sportsbet": {
-      "Atl\u00e9tico Madrid": 1.86,
-      "Draw": 3.8,
-      "PSV Eindhoven": 4.0
-     }
-    },
-    "home": "PSV Eindhoven",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.0,
-        1.83
-       ],
-       [
-        "Under",
-        3.0,
-        2.1
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.25
-       ],
-       [
-        "Under",
-        3.5,
-        1.63
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   },
-   {
-    "away": "Bod\u00f8/Glimt",
-    "books": {
-     "betfair_ex_au": {
-      "Bod\u00f8/Glimt": 2.96,
-      "Draw": 3.9,
-      "RC Lens": 2.42
-     },
-     "pinnacle": {
-      "Bod\u00f8/Glimt": 2.88,
-      "Draw": 3.8,
-      "RC Lens": 2.39
-     },
-     "playup": {
-      "Bod\u00f8/Glimt": 2.75,
-      "Draw": 3.75,
-      "RC Lens": 2.3
-     },
-     "sportsbet": {
-      "Bod\u00f8/Glimt": 2.85,
-      "Draw": 3.8,
-      "RC Lens": 2.25
-     }
-    },
-    "home": "RC Lens",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        1.94
-       ],
-       [
-        "Under",
-        3.25,
-        1.96
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.12
-       ],
-       [
-        "Under",
-        3.5,
-        1.7
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   },
-   {
-    "away": "Inter Milan",
-    "books": {
-     "betfair_ex_au": {
-      "Borussia Dortmund": 3.05,
-      "Draw": 3.85,
-      "Inter Milan": 2.4
-     },
-     "pinnacle": {
-      "Borussia Dortmund": 3.03,
-      "Draw": 3.83,
-      "Inter Milan": 2.31
-     },
-     "playup": {
-      "Borussia Dortmund": 2.85,
-      "Draw": 3.65,
-      "Inter Milan": 2.25
-     },
-     "sportsbet": {
-      "Borussia Dortmund": 2.95,
-      "Draw": 3.7,
-      "Inter Milan": 2.25
-     }
-    },
-    "home": "Borussia Dortmund",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        1.9
-       ],
-       [
-        "Under",
-        3.25,
-        2.01
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.05
-       ],
-       [
-        "Under",
-        3.5,
-        1.75
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   },
-   {
-    "away": "Fenerbahce",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 3.85,
-      "Fenerbahce": 2.26,
-      "LASK": 3.3
-     },
-     "pinnacle": {
-      "Draw": 3.71,
-      "Fenerbahce": 2.24,
-      "LASK": 3.23
-     },
-     "playup": {
-      "Draw": 3.7,
-      "Fenerbahce": 2.15,
-      "LASK": 3.0
-     },
-     "sportsbet": {
-      "Draw": 3.6,
-      "Fenerbahce": 2.2,
-      "LASK": 3.15
-     }
-    },
-    "home": "LASK",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        2.08
-       ],
-       [
-        "Under",
-        3.25,
-        1.84
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.15
-       ],
-       [
-        "Under",
-        3.5,
-        1.68
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   },
-   {
-    "away": "Lille",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.0,
-      "Lille": 3.9,
-      "VfB Stuttgart": 2.0
-     },
-     "pinnacle": {
-      "Draw": 3.9,
-      "Lille": 3.73,
-      "VfB Stuttgart": 1.99
-     },
-     "playup": {
-      "Draw": 3.7,
-      "Lille": 3.5,
-      "VfB Stuttgart": 1.95
-     },
-     "sportsbet": {
-      "Draw": 3.8,
-      "Lille": 3.6,
-      "VfB Stuttgart": 1.93
-     }
-    },
-    "home": "VfB Stuttgart",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        2.1
-       ],
-       [
-        "Under",
-        3.25,
-        1.83
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.28
-       ],
-       [
-        "Under",
-        3.5,
-        1.6
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
-   },
-   {
-    "away": "Porto",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.3,
-      "Liverpool": 1.73,
-      "Porto": 5.2
-     },
-     "pinnacle": {
-      "Draw": 4.14,
-      "Liverpool": 1.69,
-      "Porto": 5.07
-     },
-     "playup": {
-      "Draw": 4.0,
-      "Liverpool": 1.65,
-      "Porto": 4.75
-     },
-     "sportsbet": {
-      "Draw": 4.1,
-      "Liverpool": 1.64,
-      "Porto": 5.0
-     }
-    },
-    "home": "Liverpool",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.0,
-        2.0
-       ],
-       [
-        "Under",
-        3.0,
-        1.91
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.58
-       ],
-       [
-        "Under",
-        2.5,
-        2.35
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-09T20:05:00Z"
    }
   ],
   "ts": "2026-12-09T20:00:48.971916+00:00"
