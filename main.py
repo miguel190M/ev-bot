@@ -24,7 +24,7 @@ import json
 from pathlib import Path
 
 from src import (
-    closing_lines, config, odds_fetcher, ev_calculator, state, telegram_alerts,
+    closing_lines, config, offers, odds_fetcher, ev_calculator, state, telegram_alerts,
     scheduling, bets, scores, telegram_commands, daily_digest, breakdown, clv, health, scan_stats, coverage, quotes, book_quality,
 )
 
@@ -87,6 +87,10 @@ def run_scan(candidates: dict, bet_ledger: dict, odds_cache: dict) -> int:
             if 0 <= (start - datetime.now(timezone.utc)).total_seconds() / 3600 <= config.SCAN_WINDOW_HOURS:
                 sports_with_bet_soon.add(bet["sport_key"])
 
+    offer_store = odds_cache.get("offers")
+    if offer_store:
+        sports_with_bet_soon |= offers.sports_to_keep_fresh(offer_store, datetime.now(timezone.utc), config.SCAN_WINDOW_HOURS)
+
     for sport_key in sports_to_scan:
         try:
             events_meta = odds_fetcher.get_events(sport_key)  # free
@@ -145,6 +149,13 @@ def run_scan(candidates: dict, bet_ledger: dict, odds_cache: dict) -> int:
         except Exception as e:
             print(f"Could not record closing lines for {sport_key}: {e}")
         for event in near_term:
+            if offer_store:
+                try:
+                    for _sid, msg in offers.check_event(offer_store, event):
+                        telegram_commands.send_message(msg)
+                        print(f"  Offer {_sid} looks matched")
+                except Exception as e:
+                    print(f"Offer check failed for {event.get('id')}: {e}")
             for bm in event.get("bookmakers", []):
                 seen_bookmakers[bm["key"]] = bm.get("title", bm["key"])
             for bet in open_bets_by_event.get(event["id"], []):
@@ -239,7 +250,7 @@ def _clv_line(s: dict) -> str:
     return line
 
 
-def process_commands(candidates: dict, bet_ledger: dict):
+def process_commands(candidates: dict, bet_ledger: dict, offer_store: dict | None = None):
     """Handle any /bet, /stats or /breakdown messages sent back since the last run."""
     try:
         messages = telegram_commands.get_new_messages()
@@ -331,6 +342,31 @@ def process_commands(candidates: dict, bet_ledger: dict):
                     f"✏️ [{bid}] {bet['outcome']}: price {old_price} → {new_price}; "
                     f"edge now {bet['ev_pct']:+.1f}%.{extra}")
                 print(f"    -> Corrected price on {bid}: {old_price} -> {new_price}")
+        elif offer_store is not None and (offer := offers.parse_offer_command(text)) is not None:
+            sid, stake, price = offer
+            if stake is None:   # /offer <id> cancel
+                if offer_store.pop(sid, None) is not None:
+                    telegram_commands.send_message(f"Stopped watching the Betfair offer [{sid}].")
+                else:
+                    telegram_commands.send_message(f"I'm not watching an offer with id '{sid}'.")
+                continue
+            opp = candidates.get(sid)
+            if not opp:
+                telegram_commands.send_message(
+                    f"Couldn't find an alert with id '{sid}' - it may have expired or been mistyped. Offer not watched.")
+                continue
+            err = offers.add(offer_store, sid, stake, price, opp)
+            if err:
+                telegram_commands.send_message(err)
+            else:
+                telegram_commands.send_message(
+                    f"👀 Watching your Betfair offer: ${stake:g} on {opp['outcome']} @ {price:g}. "
+                    f"I'll message you when Betfair's back price reaches it (checked each scan). "
+                    f"Stop with /offer {sid} cancel.")
+                print(f"    -> Watching offer {sid}: ${stake} @ {price}")
+        elif offer_store is not None and offers.is_offers_command(text):
+            telegram_commands.send_message(offers.list_text(offer_store))
+            print("    -> Replied with watched offers")
         elif telegram_commands.is_suppressed_command(text):
             telegram_commands.send_message(scan_stats.suppressed_report())
             print("    -> Replied with suppressed picks")
@@ -474,7 +510,8 @@ def main():
 
     # Commands first: a /bet sent since the last run must be in the ledger before
     # the scan decides what to alert on, or the pick you just logged alerts again.
-    process_commands(candidates, bet_ledger)
+    offer_store = offers.load()
+    process_commands(candidates, bet_ledger, offer_store)
 
     # Closing prices for bets logged late (after the last pre-kickoff scan): fill from
     # the snapshots stored by earlier runs, so CLV isn't lost.
@@ -508,7 +545,7 @@ def main():
                          f"-> LOST ${b['stake']:g}")
         telegram_commands.send_message("\n".join(lines))
 
-    odds_cache = {"events": {}, "remaining": None, "credits_used": 0, "closing_lines": closing_store}
+    odds_cache = {"events": {}, "remaining": None, "credits_used": 0, "closing_lines": closing_store, "offers": offer_store}
     credits_used = run_scan(candidates, bet_ledger, odds_cache)
 
     # Surface silent odds-pull failures (e.g. out of credits) and low credits.
@@ -520,6 +557,13 @@ def main():
 
     # After commands, so a bet logged this run gets a snapshot straight away.
     clv.capture_closing(bet_ledger, odds_cache)
+    try:
+        for _sid, msg in offers.expire(offer_store):
+            telegram_commands.send_message(msg)
+        offers.prune(offer_store)
+        offers.save(offer_store)
+    except Exception as e:
+        print(f"Offer expiry/save failed: {e}")
     try:
         closing_lines.prune(closing_store)
         closing_lines.fill_missing(bet_ledger, closing_store, _redo_clv)
