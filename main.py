@@ -558,7 +558,7 @@ def main():
     # After commands, so a bet logged this run gets a snapshot straight away.
     clv.capture_closing(bet_ledger, odds_cache)
     try:
-        for _sid, msg in offers.expire(offer_store):
+        for _sid, msg in offers.remind(offer_store) + offers.expire(offer_store):
             telegram_commands.send_message(msg)
         offers.prune(offer_store)
         offers.save(offer_store)

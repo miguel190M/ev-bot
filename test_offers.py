@@ -63,6 +63,26 @@ def test_expiry_and_prune_and_freshness():
     assert store == {}
 
 
+def test_reminders():
+    store = {}
+    offers.add(store, "a1", 20, 1.60, OPP, NOW)                       # starts NOW+5h
+    offers.check_event(store, event(1.45), NOW)
+    assert offers.remind(store, NOW + timedelta(hours=3)) == []         # 120 min out: too early
+    (sid, msg), = offers.remind(store, NOW + timedelta(hours=3, minutes=40))   # 80 min out
+    assert "~80 min" in msg and "1.45 vs your 1.6" in msg and "/offer a1 20 @<new price>" in msg
+    assert offers.remind(store, NOW + timedelta(hours=3, minutes=50)) == []    # same threshold: once only
+    assert len(offers.remind(store, NOW + timedelta(hours=4, minutes=40))) == 1  # 20 min out: second reminder
+    assert offers.remind(store, NOW + timedelta(hours=4, minutes=50)) == []
+    assert offers.remind(store, NOW + timedelta(hours=6)) == []                # started: expire() handles it
+    s2 = {}; offers.add(s2, "b", 20, 1.6, OPP, NOW)
+    assert len(offers.remind(s2, NOW + timedelta(hours=4, minutes=45))) == 1   # jumped past both: one message
+    assert offers.remind(s2, NOW + timedelta(hours=4, minutes=50)) == []
+    offers.add(s2, "b", 20, 1.55, OPP, NOW)                            # repricing resets reminders
+    assert len(offers.remind(s2, NOW + timedelta(hours=4, minutes=45))) == 1
+    m = {}; offers.add(m, "c", 20, 1.6, OPP, NOW); offers.check_event(m, event(1.7), NOW)
+    assert offers.remind(m, NOW + timedelta(hours=4, minutes=45)) == []        # matched: no reminder
+
+
 def test_roundtrip_and_list():
     store = {}
     offers.add(store, "a1", 20, 1.60, OPP, NOW)

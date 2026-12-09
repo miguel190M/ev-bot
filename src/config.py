@@ -449,6 +449,8 @@ SCAN_STATS_FILE = os.environ.get("SCAN_STATS_FILE", "data/scan_stats.json")
 COVERAGE_FILE = os.environ.get("COVERAGE_FILE", "data/book_coverage.json")
 # Price quality of each AU bookmaker vs Pinnacle's fair line, cumulative (/bookquality)
 QUALITY_FILE = os.environ.get("QUALITY_FILE", "data/book_quality.json")
+# Minutes before start at which a still-unmatched Betfair offer gets a "reprice?" reminder (src/offers.py).
+OFFER_REMIND_MINUTES = [int(x) for x in os.environ.get("OFFER_REMIND_MINUTES", "90,30").split(",") if x.strip()]
 OFFERS_FILE = os.environ.get("OFFERS_FILE", "data/offers.json")   # Betfair offers waiting to match (src/offers.py)
 CLOSING_LINES_FILE = os.environ.get("CLOSING_LINES_FILE", "data/closing_lines.json")   # last pre-kickoff fair odds, for CLV on late-logged bets
 # Latest h2h prices for NextBet/SportsBet/Betfair/Pinnacle, to compare with the real apps (/quotes)
