@@ -64,6 +64,20 @@ def test_expiry_and_prune_and_freshness():
 
 
 def test_reminders():
+    with mock.patch.object(config, "OFFER_REMIND_MINUTES", [90, 30]):
+        _reminders()
+
+
+def test_single_reminder_default():
+    assert config.OFFER_REMIND_MINUTES == [40]
+    store = {}; offers.add(store, "a1", 20, 1.60, OPP, NOW)            # starts NOW+5h
+    assert offers.remind(store, NOW + timedelta(hours=4, minutes=10)) == []    # 50 min out
+    (sid, msg), = offers.remind(store, NOW + timedelta(hours=4, minutes=25))  # 35 min out
+    assert "~35 min" in msg
+    assert offers.remind(store, NOW + timedelta(hours=4, minutes=45)) == []    # once only
+
+
+def _reminders():
     store = {}
     offers.add(store, "a1", 20, 1.60, OPP, NOW)                       # starts NOW+5h
     offers.check_event(store, event(1.45), NOW)
