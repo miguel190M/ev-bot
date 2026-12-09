@@ -17,6 +17,8 @@ def format_message(opp: dict, bet_id: str | None = None) -> str:
                   f"bankroll ${config.current_bankroll():,.0f})") if stake else ""
     stake_arg = f"{stake:g}" if stake else "<stake>"
     bet_footer = f"\n\nPlaced it? Log it: /bet {bet_id} {stake_arg}  (different price? add @<price>; placed elsewhere? add: on nextbet / on tab)" if bet_id else ""
+    if bet_id and opp.get("bookmaker_key") == "betfair_ex_au" and opp.get("market_key", "h2h") == "h2h":
+        bet_footer += f"\nOffer not matched yet? Watch it: /offer {bet_id} {stake_arg} @<price>"
     commission = opp.get("commission", 0.0)
     commission_note = f"\n(edge is net of {commission * 100:.0f}% {opp['bookmaker_title']} commission)" if commission > 0 else ""
     market_key = opp.get("market_key", "h2h")
