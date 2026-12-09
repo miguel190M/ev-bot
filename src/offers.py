@@ -10,7 +10,7 @@ Commands (see telegram_commands.parse_offer_command):
     /offer <alert id> cancel             stop watching it
     /offers                              list what is being watched
 
-If it's still unmatched ~90 and ~30 minutes before the start you get a reminder to reprice (re-send /offer with the new
+If it's still unmatched ~40 minutes before the start you get a reminder to reprice (re-send /offer with the new
 price; that replaces the watch). When the offer looks matched you get a message with the /bet command to log it, and if the
 event starts first you get a "never saw it reach your price" message. Matching is checked on
 every scan that prices the event, so a spike between two scans can be missed.
