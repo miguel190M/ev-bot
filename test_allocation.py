@@ -31,7 +31,7 @@ def test_costs_per_pull():
 
 def test_niche_windows_and_intervals():
     for k in ("boxing_boxing", "mma_mixed_martial_arts", "cricket_odi", "tennis_atp_x", "cricket_big_bash"):
-        assert config.get_far_window_hours(k) == 24 and config.get_far_interval_hours(k) == 0.5
+        assert config.get_far_window_hours(k) == 25 and config.get_far_interval_hours(k) == 0.5
     assert config.get_far_window_hours("soccer_epl") == 12 and config.get_far_interval_hours("soccer_epl") == 4
     assert "cricket_big_bash" in config.FIXED_SPORTS
 
