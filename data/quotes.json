@@ -861,8 +861,8 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 1.65,
-      "Draw": 4.4,
+      "Australia": 1.64,
+      "Draw": 4.5,
       "New Zealand": 5.9
      }
     },
@@ -871,7 +871,65 @@
     "start": "2026-12-10T02:20:00Z"
    }
   ],
-  "ts": "2026-12-09T12:00:52.052021+00:00"
+  "ts": "2026-12-09T12:30:40.670772+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Detroit Red Wings",
+    "books": {
+     "betfair_ex_au": {
+      "Detroit Red Wings": 2.94,
+      "New Jersey Devils": 1.49
+     },
+     "pinnacle": {
+      "Detroit Red Wings": 2.92,
+      "New Jersey Devils": 1.46
+     },
+     "playup": {
+      "Detroit Red Wings": 2.8,
+      "New Jersey Devils": 1.45
+     },
+     "sportsbet": {
+      "Detroit Red Wings": 2.84,
+      "New Jersey Devils": 1.43
+     }
+    },
+    "home": "New Jersey Devils",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.89
+       ],
+       [
+        "Under",
+        6.0,
+        2.0
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.71
+       ],
+       [
+        "Under",
+        5.5,
+        2.14
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-09T12:30:40.670772+00:00"
  },
  "soccer_efl_champ": {
   "events": [

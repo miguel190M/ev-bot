@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-07T12:30:39.034642+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 12,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.076,
-   "ev_pct": -1.03,
-   "threshold_pct": 2.05,
-   "price": 2.05,
-   "outcome": "Miami Heat",
-   "book": "TAB",
-   "matchup": "Miami Heat @ Indiana Pacers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-07T13:30:39.091043+00:00",
   "markets": 7,
   "markets_sharp": 6,
@@ -1232,6 +1213,25 @@
    "matchup": "Michigan Wolverines @ Rutgers Scarlet Knights",
    "sport_key": "basketball_ncaab",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-09T12:30:40.672705+00:00",
+  "markets": 3,
+  "markets_sharp": 1,
+  "outcomes": 16,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.401,
+   "ev_pct": 3.6,
+   "threshold_pct": 8.0,
+   "price": 4.5,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]
