@@ -44,34 +44,37 @@
   ],
   "ts": "2026-12-10T06:00:51.813865+00:00"
  },
- "basketball_nbl": {
+ "basketball_ncaab": {
   "events": [
    {
-    "away": "Tasmania JackJumpers",
+    "away": "Lamar Cardinals",
     "books": {
-     "betfair_ex_au": {
-      "Illawarra Hawks": 2.32,
-      "Tasmania JackJumpers": 1.73
-     },
-     "pinnacle": {
-      "Illawarra Hawks": 2.19,
-      "Tasmania JackJumpers": 1.69
-     },
-     "playup": {
-      "Illawarra Hawks": 2.2,
-      "Tasmania JackJumpers": 1.65
-     },
      "sportsbet": {
-      "Illawarra Hawks": 2.29,
-      "Tasmania JackJumpers": 1.63
+      "Lamar Cardinals": 1.86,
+      "Portland Pilots": 1.87
      }
     },
-    "home": "Illawarra Hawks",
-    "lines": {},
-    "start": "2026-12-10T08:36:00Z"
+    "home": "Portland Pilots",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        161.5,
+        1.83
+       ],
+       [
+        "Under",
+        161.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T21:00:00Z"
    }
   ],
-  "ts": "2026-12-10T08:30:41.261159+00:00"
+  "ts": "2026-12-10T09:00:55.425350+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -171,7 +174,7 @@
     "start": "2026-12-11T03:00:00Z"
    }
   ],
-  "ts": "2026-12-10T08:30:41.261159+00:00"
+  "ts": "2026-12-10T09:00:55.425350+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -200,7 +203,7 @@
     "start": "2026-12-10T16:00:00Z"
    }
   ],
-  "ts": "2026-12-10T08:30:41.261159+00:00"
+  "ts": "2026-12-10T09:00:55.425350+00:00"
  },
  "soccer_england_league1": {
   "events": [
