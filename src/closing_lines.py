@@ -40,6 +40,18 @@ def save(store: dict) -> None:
     p.write_text(json.dumps(store, separators=(",", ":"), sort_keys=True))
 
 
+def betfair_fair_odds(event: dict, outcome: str, market_key: str = "h2h") -> float | None:
+    """Betfair exchange's own closing view of an outcome: its best back prices with the
+    (small) overround normalised away. Stored next to Pinnacle's price so, once there are
+    enough games, we can see which of the two predicts results better (e.g. in NBL)."""
+    book_prices, _ = ev_calculator._extract_book_prices(event, market_key)
+    bf = book_prices.get("betfair_ex_au")
+    if not bf or outcome not in bf or len(bf) < 2:
+        return None
+    total = sum(1 / p for p in bf.values())
+    return round(total * bf[outcome], 3)      # 1 / ((1/price) / total)
+
+
 def _key(event_id: str, market_key: str, outcome: str) -> str:
     return f"{event_id}|{market_key}|{outcome}"
 
@@ -66,11 +78,14 @@ def update(store: dict, events: list, sport_key: str, now: datetime | None = Non
             for outcome, entry in ev_calculator._fair_probabilities(book_prices).items():
                 if not entry or not entry.get("ref_prob"):
                     continue
-                store[_key(event["id"], market_key, outcome)] = {
+                snap = {
                     "f": round(1 / entry["ref_prob"], 3),
                     "t": now.isoformat(timespec="seconds"),
                     "c": event["commence_time"],
                 }
+                if (bf := betfair_fair_odds(event, outcome, market_key)):
+                    snap["b"] = bf
+                store[_key(event["id"], market_key, outcome)] = snap
                 written += 1
     return written
 
@@ -84,17 +99,22 @@ def prune(store: dict, now: datetime | None = None) -> None:
 
 def fill_missing(ledger: dict, store: dict, recompute) -> list:
     """Give bets that have no closing price the last stored snapshot taken before
-    kickoff. `recompute(bet)` redoes CLV for settled bets. Returns the bet ids filled."""
+    kickoff. `recompute(bet)` redoes CLV for settled bets. Also keeps each bet's
+    `closing_betfair_odds` (Betfair's own closing view) up to date from the same snapshot.
+    Returns the bet ids whose Pinnacle closing price was filled."""
     filled = []
     for bid, b in ledger.items():
-        if b.get("closing_fair_odds"):
-            continue
         snap = store.get(_key(b["event_id"], b.get("market_key", "h2h"), b["outcome"]))
         if not snap or snap["t"] >= b["commence_time"].replace("Z", "+00:00"):
             continue
-        b["closing_fair_odds"] = snap["f"]
-        b["closing_captured_at"] = snap["t"]
-        if b["status"] in ("won", "lost", "void"):
-            recompute(b)
-        filled.append(bid)
+        had_closing = bool(b.get("closing_fair_odds"))
+        if not had_closing:
+            b["closing_fair_odds"] = snap["f"]
+            b["closing_captured_at"] = snap["t"]
+        if snap.get("b"):
+            b["closing_betfair_odds"] = snap["b"]
+        if not had_closing:
+            if b["status"] in ("won", "lost", "void"):
+                recompute(b)
+            filled.append(bid)
     return filled
