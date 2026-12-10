@@ -17,7 +17,7 @@ log bets before the game starts.
 """
 from datetime import datetime, timezone
 
-from . import config, odds_fetcher, ev_calculator
+from . import closing_lines, config, odds_fetcher, ev_calculator
 
 
 def _start(bet):
@@ -60,6 +60,8 @@ def capture_closing(bet_ledger: dict, odds_cache: dict, now: datetime | None = N
         if fair:
             b["closing_fair_odds"] = fair
             b["closing_captured_at"] = now.isoformat()
+            if (bf := closing_lines.betfair_fair_odds(event, b["outcome"], b.get("market_key", "h2h"))):
+                b["closing_betfair_odds"] = bf
             captured += 1
     if captured:
         print(f"  CLV capture: refreshed closing snapshot on {captured} open bet(s)")

@@ -36,6 +36,23 @@ def test_update_stores_only_events_inside_window_and_fill_uses_last_pre_kickoff_
     assert cl.fill_missing({"b": bet}, store, lambda b: None) == []
 
 
+def test_betfair_closing_view_is_stored_normalised_and_kept_on_the_bet():
+    ev = event(NOW + timedelta(hours=2))
+    ev["bookmakers"].append({"key": "betfair_ex_au", "title": "Betfair", "markets": [{"key": "h2h", "outcomes": [
+        {"name": "Sirenko", "price": 1.25}, {"name": "Martin", "price": 4.2}]}]})
+    f = cl.betfair_fair_odds(ev, "Sirenko")
+    total = 1 / 1.25 + 1 / 4.2
+    assert abs(f - round(total * 1.25, 3)) < 1e-9 and 1.2 < f < 1.3
+    assert cl.betfair_fair_odds(event(NOW + timedelta(hours=2)), "Sirenko") is None       # no Betfair quote
+    store = {}
+    cl.update(store, [ev], "boxing_boxing", now=NOW)
+    assert store["e1|h2h|Sirenko"]["b"] == f
+    bet = {"event_id": "e1", "market_key": "h2h", "outcome": "Sirenko", "commence_time": ev["commence_time"],
+           "status": "open", "price": 1.3, "closing_fair_odds": 1.22}                       # already has Pinnacle closing
+    assert cl.fill_missing({"b": bet}, store, lambda b: None) == [] and bet["closing_betfair_odds"] == f
+    assert bet["closing_fair_odds"] == 1.22
+
+
 def test_snapshot_taken_after_kickoff_is_not_used():
     ev = event(NOW + timedelta(hours=1))
     store = {}
