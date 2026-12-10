@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-08T10:00:56.610544+00:00",
-  "markets": 19,
-  "markets_sharp": 12,
-  "outcomes": 105,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.079,
-   "ev_pct": -0.02,
-   "threshold_pct": 2.06,
-   "price": 2.06,
-   "outcome": "Paris Saint Germain",
-   "book": "Betfair",
-   "matchup": "Paris Saint Germain @ Aston Villa",
-   "sport_key": "soccer_uefa_champs_league",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-08T10:30:48.407056+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 6,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.069,
-   "ev_pct": 2.32,
-   "threshold_pct": 3.39,
-   "price": 3.55,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-08T11:00:56.040474+00:00",
   "markets": 3,
   "markets_sharp": 1,
@@ -1296,6 +1258,25 @@
   "markets": 49,
   "markets_sharp": 34,
   "outcomes": 269,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.164,
+   "ev_pct": 3.67,
+   "threshold_pct": 2.51,
+   "price": 1.52,
+   "outcome": "Alan Abel Chaves",
+   "book": "SportsBet",
+   "matchup": "Alan Abel Chaves @ Christopher Diaz-Velez",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T10:30:55.390577+00:00",
+  "markets": 7,
+  "markets_sharp": 6,
+  "outcomes": 32,
   "capped": 0,
   "flagged": 0,
   "best": {
