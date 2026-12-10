@@ -43,8 +43,8 @@ def test_thresholds_by_anchor():
 
 def test_sharp_edge_curve_by_price():
     t = lambda p: config.get_edge_threshold(p, "pinnacle") * 100
-    assert abs(t(1.2) - 1.5) < 1e-9 and abs(t(1.5) - 1.5) < 1e-9         # short prices: flat floor
-    assert abs(t(2.25) - 2.25) < 1e-9 and abs(t(3.0) - 3.0) < 1e-9
+    assert abs(t(1.2) - 2.5) < 1e-9 and abs(t(1.5) - 2.5) < 1e-9         # short prices: flat floor (raised 1.5 -> 2.5 on 10 Dec)
+    assert abs(t(2.25) - (2.5 + 0.5 * 0.75 / 1.5)) < 1e-9 and abs(t(3.0) - 3.0) < 1e-9
     assert abs(t(5.0) - (3 + 2 * 5 / 7)) < 1e-9 and abs(t(10.0) - 8.0) < 1e-9
     assert abs(t(14.0) - (8 + 4 * 5 / 7)) < 1e-9 and abs(t(100.0) - 15.0) < 1e-9   # keeps climbing, capped
     assert t(1.3) < t(2.0) < t(3.0) < t(6.0) < t(10.0)                  # monotonic
