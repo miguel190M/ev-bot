@@ -4913,7 +4913,7 @@
     "lead_hours": 19.0,
     "logged_at": "2026-12-10T08:30:38.343919+00:00",
     "closing_fair_odds": 1.64,
-    "closing_captured_at": "2026-12-10T22:00:54.786381+00:00"
+    "closing_captured_at": "2026-12-10T22:30:48.423801+00:00"
   },
   "d738": {
     "event_id": "d62405187df08a62c8248b1e99618f92",
@@ -4966,7 +4966,7 @@
     "alerted_at": "2026-12-10T20:00:54.610289+00:00",
     "lead_hours": 2.0,
     "logged_at": "2026-12-10T20:30:37.260609+00:00",
-    "closing_fair_odds": 4.764,
+    "closing_fair_odds": 4.698,
     "closing_captured_at": "2026-12-10T21:30:41.179203+00:00"
   },
   "4914": {
@@ -5019,6 +5019,34 @@
     "lead_hours": 21.5,
     "logged_at": "2026-12-10T21:00:47.883351+00:00",
     "closing_fair_odds": 1.199,
-    "closing_captured_at": "2026-12-10T22:00:54.786381+00:00"
+    "closing_captured_at": "2026-12-10T22:30:48.423801+00:00"
+  },
+  "9535": {
+    "event_id": "c5131f1a4e61b2edece6b7856fe6b436",
+    "sport_key": "basketball_ncaab",
+    "commence_time": "2026-12-11T00:00:00Z",
+    "home_team": "Iowa Hawkeyes",
+    "away_team": "Iowa State Cyclones",
+    "market_key": "h2h",
+    "bookmaker_title": "TAB",
+    "outcome": "Iowa Hawkeyes",
+    "price": 2.1,
+    "commission": 0.0,
+    "ev_pct": 4.15,
+    "anchor": "pinnacle",
+    "sharp_disagreement": false,
+    "large_edge": false,
+    "arb_hedge": false,
+    "stake": 10.0,
+    "status": "open",
+    "profit": null,
+    "source": "live",
+    "bookmaker_key": "tab",
+    "alerted_at": "2026-12-10T21:00:53.207369+00:00",
+    "lead_hours": 3.0,
+    "logged_at": "2026-12-10T22:30:41.679429+00:00",
+    "closing_fair_odds": 2.073,
+    "closing_captured_at": "2026-12-10T22:30:48.423801+00:00",
+    "closing_betfair_odds": 2.108
   }
 }
