@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-08T12:30:44.108733+00:00",
-  "markets": 14,
-  "markets_sharp": 8,
-  "outcomes": 76,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.017,
-   "ev_pct": 2.54,
-   "threshold_pct": 2.56,
-   "price": 1.78,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "New York Rangers @ Carolina Hurricanes",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-08T13:00:51.986619+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1297,6 +1278,25 @@
   "markets_sharp": 24,
   "outcomes": 191,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 7.9,
+   "ev_pct": 10.83,
+   "threshold_pct": 2.93,
+   "price": 2.8,
+   "outcome": "Christopher Diaz-Velez",
+   "book": "SportsBet",
+   "matchup": "Alan Abel Chaves @ Christopher Diaz-Velez",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T13:00:51.064181+00:00",
+  "markets": 33,
+  "markets_sharp": 12,
+  "outcomes": 103,
+  "capped": 1,
   "flagged": 0,
   "best": {
    "gap": 7.9,
