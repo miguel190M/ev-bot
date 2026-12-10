@@ -1,4 +1,112 @@
 {
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Minnesota Vikings",
+    "books": {
+     "betfair_ex_au": {
+      "Minnesota Vikings": 1.47,
+      "New England Patriots": 3.05
+     },
+     "pinnacle": {
+      "Minnesota Vikings": 1.44,
+      "New England Patriots": 3.01
+     },
+     "playup": {
+      "Minnesota Vikings": 1.42,
+      "New England Patriots": 2.85
+     },
+     "sportsbet": {
+      "Minnesota Vikings": 1.39,
+      "New England Patriots": 3.0
+     }
+    },
+    "home": "New England Patriots",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Minnesota Vikings",
+        -4.5,
+        1.95
+       ],
+       [
+        "New England Patriots",
+        4.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.89
+       ],
+       [
+        "Under",
+        39.5,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Minnesota Vikings",
+        -4.5,
+        1.87
+       ],
+       [
+        "New England Patriots",
+        4.5,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.87
+       ],
+       [
+        "Under",
+        39.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Minnesota Vikings",
+        -4.5,
+        1.86
+       ],
+       [
+        "New England Patriots",
+        4.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.87
+       ],
+       [
+        "Under",
+        39.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T01:15:00Z"
+   }
+  ],
+  "ts": "2026-12-10T13:30:48.068346+00:00"
+ },
  "basketball_euroleague": {
   "events": [
    {
@@ -1071,7 +1179,7 @@
     "start": "2026-12-11T03:00:00Z"
    }
   ],
-  "ts": "2026-12-10T13:00:51.062417+00:00"
+  "ts": "2026-12-10T13:30:48.068346+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1100,7 +1208,7 @@
     "start": "2026-12-10T16:00:00Z"
    }
   ],
-  "ts": "2026-12-10T13:00:51.062417+00:00"
+  "ts": "2026-12-10T13:30:48.068346+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1118,7 +1226,7 @@
     "start": "2026-12-11T02:20:00Z"
    }
   ],
-  "ts": "2026-12-10T13:00:51.062417+00:00"
+  "ts": "2026-12-10T13:30:48.068346+00:00"
  },
  "icehockey_nhl": {
   "events": [
