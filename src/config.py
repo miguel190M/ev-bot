@@ -440,7 +440,9 @@ SHARP_EV_SLOPE = float(os.environ.get("SHARP_EV_SLOPE", "0"))
 # smaller edge, longshots (where a small edge is mostly noise) need a bigger one.
 # Below the first point it is flat; above the last it keeps the last segment's
 # slope, capped at SHARP_EV_CURVE_MAX_PCT. "" = use the flat base/slope above.
-SHARP_EV_CURVE = os.environ.get("SHARP_EV_CURVE", "1.5:1.5,3:3,10:8").strip()
+# 2026-12-10: 1.5:1.5 -> 1.5:2.5. Under-2.0 bets alerted at <3% edge had net CLV +0.3% +/- 0.6 (n=29)
+# vs +3.2% +/- 0.8 (n=30) at 3-5%, so the bottom of the curve was only buying noise. Revisit at ~280 CLV bets.
+SHARP_EV_CURVE = os.environ.get("SHARP_EV_CURVE", "1.5:2.5,3:3,10:8").strip()
 SHARP_EV_CURVE_MAX_PCT = float(os.environ.get("SHARP_EV_CURVE_MAX_PCT", "15"))
 
 # Rolling per-run scan stats used for the daily digest's "closest call" line.
