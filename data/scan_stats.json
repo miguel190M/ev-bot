@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-08T02:30:39.706123+00:00",
-  "markets": 1,
-  "markets_sharp": 0,
-  "outcomes": 3,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.688,
-   "ev_pct": 2.31,
-   "threshold_pct": 6.0,
-   "price": 3.5,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-08T03:00:52.030806+00:00",
   "markets": 1,
   "markets_sharp": 0,
@@ -1277,6 +1258,25 @@
   "markets": 15,
   "markets_sharp": 8,
   "outcomes": 69,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.756,
+   "ev_pct": 3.26,
+   "threshold_pct": 1.5,
+   "price": 1.46,
+   "outcome": "Sam Gilley",
+   "book": "SportsBet",
+   "matchup": "Brad Pauls @ Sam Gilley",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T02:30:54.703262+00:00",
+  "markets": 8,
+  "markets_sharp": 8,
+  "outcomes": 39,
   "capped": 0,
   "flagged": 0,
   "best": {
