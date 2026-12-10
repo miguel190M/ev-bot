@@ -51,7 +51,7 @@
     "books": {
      "betfair_ex_au": {
       "Illawarra Hawks": 2.32,
-      "Tasmania JackJumpers": 1.72
+      "Tasmania JackJumpers": 1.74
      },
      "pinnacle": {
       "Illawarra Hawks": 2.25,
@@ -62,8 +62,8 @@
       "Tasmania JackJumpers": 1.65
      },
      "sportsbet": {
-      "Illawarra Hawks": 2.34,
-      "Tasmania JackJumpers": 1.61
+      "Illawarra Hawks": 2.31,
+      "Tasmania JackJumpers": 1.62
      }
     },
     "home": "Illawarra Hawks",
@@ -71,7 +71,7 @@
     "start": "2026-12-10T08:30:00Z"
    }
   ],
-  "ts": "2026-12-10T07:30:39.521544+00:00"
+  "ts": "2026-12-10T08:00:56.931510+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -161,8 +161,8 @@
       "Christopher Diaz-Velez": 2.94
      },
      "sportsbet": {
-      "Alan Abel Chaves": 1.45,
-      "Christopher Diaz-Velez": 3.1,
+      "Alan Abel Chaves": 1.52,
+      "Christopher Diaz-Velez": 2.8,
       "Draw": 18.0
      }
     },
@@ -171,7 +171,7 @@
     "start": "2026-12-11T03:00:00Z"
    }
   ],
-  "ts": "2026-12-10T07:30:39.521544+00:00"
+  "ts": "2026-12-10T08:00:56.931510+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -180,7 +180,7 @@
     "books": {
      "betfair_ex_au": {
       "Bangladesh": 4.3,
-      "South Africa": 1.28
+      "South Africa": 1.29
      },
      "pinnacle": {
       "Bangladesh": 3.87,
@@ -200,7 +200,69 @@
     "start": "2026-12-10T16:00:00Z"
    }
   ],
-  "ts": "2026-12-10T07:30:39.521544+00:00"
+  "ts": "2026-12-10T08:00:56.931510+00:00"
+ },
+ "soccer_england_league1": {
+  "events": [
+   {
+    "away": "Sheffield Wednesday",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.3,
+      "Leicester City": 1.74,
+      "Sheffield Wednesday": 4.8
+     },
+     "pinnacle": {
+      "Draw": 4.28,
+      "Leicester City": 1.68,
+      "Sheffield Wednesday": 4.58
+     },
+     "playup": {
+      "Draw": 4.1,
+      "Leicester City": 1.65,
+      "Sheffield Wednesday": 4.35
+     },
+     "sportsbet": {
+      "Draw": 4.0,
+      "Leicester City": 1.67,
+      "Sheffield Wednesday": 4.4
+     }
+    },
+    "home": "Leicester City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.88
+       ],
+       [
+        "Under",
+        3.0,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.35
+       ],
+       [
+        "Under",
+        3.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-10T08:00:56.931510+00:00"
  },
  "soccer_uefa_europa_league": {
   "events": [
