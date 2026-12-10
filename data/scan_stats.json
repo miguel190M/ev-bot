@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-08T09:30:39.173633+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 6,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.462,
-   "ev_pct": 0.9,
-   "threshold_pct": 3.36,
-   "price": 3.5,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-08T10:00:56.610544+00:00",
   "markets": 19,
   "markets_sharp": 12,
@@ -1277,6 +1258,25 @@
   "markets": 8,
   "markets_sharp": 6,
   "outcomes": 35,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.164,
+   "ev_pct": 3.67,
+   "threshold_pct": 2.51,
+   "price": 1.52,
+   "outcome": "Alan Abel Chaves",
+   "book": "SportsBet",
+   "matchup": "Alan Abel Chaves @ Christopher Diaz-Velez",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T09:30:42.714917+00:00",
+  "markets": 6,
+  "markets_sharp": 6,
+  "outcomes": 29,
   "capped": 0,
   "flagged": 0,
   "best": {
