@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-08T00:30:52.943243+00:00",
-  "markets": 14,
-  "markets_sharp": 9,
-  "outcomes": 52,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.961,
-   "ev_pct": 0.54,
-   "threshold_pct": 1.5,
-   "price": 1.42,
-   "outcome": "Seattle Seahawks",
-   "book": "Betfair",
-   "matchup": "Dallas Cowboys @ Seattle Seahawks",
-   "sport_key": "americanfootball_nfl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-08T01:00:50.228627+00:00",
-  "markets": 8,
-  "markets_sharp": 3,
-  "outcomes": 26,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": -3.191,
-   "ev_pct": -2.15,
-   "threshold_pct": 1.04,
-   "price": 1.02,
-   "outcome": "Oklahoma Sooners",
-   "book": "Betfair",
-   "matchup": "Alabama St Hornets @ Oklahoma Sooners",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-08T01:30:41.836845+00:00",
   "markets": 2,
   "markets_sharp": 2,
@@ -1278,6 +1240,25 @@
   "markets_sharp": 9,
   "outcomes": 60,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.881,
+   "ev_pct": 8.02,
+   "threshold_pct": 4.14,
+   "price": 4.6,
+   "outcome": "Arnold Gonzalez",
+   "book": "SportsBet",
+   "matchup": "Arnold Gonzalez @ Kelvin Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T01:00:51.743460+00:00",
+  "markets": 26,
+  "markets_sharp": 15,
+  "outcomes": 114,
+  "capped": 1,
   "flagged": 0,
   "best": {
    "gap": 3.881,
