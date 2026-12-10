@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-08T21:30:43.702212+00:00",
-  "markets": 27,
-  "markets_sharp": 20,
-  "outcomes": 142,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.718,
-   "ev_pct": 5.18,
-   "threshold_pct": 3.46,
-   "price": 3.65,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-08T22:00:56.484195+00:00",
   "markets": 91,
   "markets_sharp": 57,
@@ -1306,6 +1287,25 @@
    "outcome": "Christopher Diaz-Velez",
    "book": "SportsBet",
    "matchup": "Alan Abel Chaves @ Christopher Diaz-Velez",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T22:00:54.228794+00:00",
+  "markets": 78,
+  "markets_sharp": 49,
+  "outcomes": 332,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 0.709,
+   "ev_pct": 3.21,
+   "threshold_pct": 2.5,
+   "price": 1.08,
+   "outcome": "Damazion Vanhouter",
+   "book": "Betfair",
+   "matchup": "Michael Essomba @ Damazion Vanhouter",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
