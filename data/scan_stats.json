@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-08T23:00:50.199165+00:00",
-  "markets": 90,
-  "markets_sharp": 52,
-  "outcomes": 384,
-  "capped": 10,
-  "flagged": 0,
-  "best": {
-   "gap": 0.93,
-   "ev_pct": 6.64,
-   "threshold_pct": 5.71,
-   "price": 6.8,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-08T23:30:39.477524+00:00",
   "markets": 27,
   "markets_sharp": 20,
@@ -1287,6 +1268,25 @@
    "outcome": "Damazion Vanhouter",
    "book": "Betfair",
    "matchup": "Michael Essomba @ Damazion Vanhouter",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-10T23:01:04.300134+00:00",
+  "markets": 79,
+  "markets_sharp": 54,
+  "outcomes": 412,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 6.708,
+   "ev_pct": 9.57,
+   "threshold_pct": 2.87,
+   "price": 2.6,
+   "outcome": "Constantino Nanga",
+   "book": "Betfair",
+   "matchup": "Lerrone Richards @ Constantino Nanga",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
