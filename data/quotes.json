@@ -6,15 +6,15 @@
     "books": {
      "betfair_ex_au": {
       "Anadolu Efes": 3.95,
-      "Fenerbahce SK": 1.33
+      "Fenerbahce SK": 1.32
      },
      "pinnacle": {
       "Anadolu Efes": 3.83,
       "Fenerbahce SK": 1.29
      },
      "sportsbet": {
-      "Anadolu Efes": 4.05,
-      "Fenerbahce SK": 1.23
+      "Anadolu Efes": 4.15,
+      "Fenerbahce SK": 1.22
      }
     },
     "home": "Fenerbahce SK",
@@ -33,16 +33,96 @@
       "\u017dalgiris": 1.2
      },
      "sportsbet": {
-      "Saski Baskonia": 4.9,
-      "\u017dalgiris": 1.17
+      "Saski Baskonia": 5.5,
+      "\u017dalgiris": 1.14
      }
     },
     "home": "\u017dalgiris",
     "lines": {},
     "start": "2026-12-10T18:00:00Z"
+   },
+   {
+    "away": "ASVEL Lyon Villeurbanne",
+    "books": {
+     "betfair_ex_au": {
+      "ASVEL Lyon Villeurbanne": 5.0,
+      "Hapoel Tel Aviv": 1.23
+     },
+     "pinnacle": {
+      "ASVEL Lyon Villeurbanne": 4.72,
+      "Hapoel Tel Aviv": 1.21
+     },
+     "sportsbet": {
+      "ASVEL Lyon Villeurbanne": 4.9,
+      "Hapoel Tel Aviv": 1.17
+     }
+    },
+    "home": "Hapoel Tel Aviv",
+    "lines": {},
+    "start": "2026-12-10T18:45:00Z"
+   },
+   {
+    "away": "FC Bayern M\u00fcnchen",
+    "books": {
+     "betfair_ex_au": {
+      "FC Bayern M\u00fcnchen": 3.35,
+      "Pallacanestro Olimpia Milano": 1.41
+     },
+     "pinnacle": {
+      "FC Bayern M\u00fcnchen": 3.27,
+      "Pallacanestro Olimpia Milano": 1.36
+     },
+     "sportsbet": {
+      "FC Bayern M\u00fcnchen": 3.08,
+      "Pallacanestro Olimpia Milano": 1.36
+     }
+    },
+    "home": "Pallacanestro Olimpia Milano",
+    "lines": {},
+    "start": "2026-12-10T19:30:00Z"
+   },
+   {
+    "away": "KK Crvena zvezda",
+    "books": {
+     "betfair_ex_au": {
+      "KK Crvena zvezda": 3.95,
+      "Valencia Basket": 1.33
+     },
+     "pinnacle": {
+      "KK Crvena zvezda": 3.81,
+      "Valencia Basket": 1.29
+     },
+     "sportsbet": {
+      "KK Crvena zvezda": 3.75,
+      "Valencia Basket": 1.26
+     }
+    },
+    "home": "Valencia Basket",
+    "lines": {},
+    "start": "2026-12-10T19:30:00Z"
+   },
+   {
+    "away": "Real Madrid",
+    "books": {
+     "betfair_ex_au": {
+      "Paris Basketball": 2.36,
+      "Real Madrid": 1.68
+     },
+     "pinnacle": {
+      "Paris Basketball": 2.31,
+      "Real Madrid": 1.65
+     },
+     "sportsbet": {
+      "Paris Basketball": 2.15,
+      "Real Madrid": 1.68
+     }
+    },
+    "home": "Paris Basketball",
+    "lines": {},
+    "start": "2026-12-10T19:45:00Z"
    }
   ],
-  "ts": "2026-12-10T06:00:51.813865+00:00"
+  "ts": "2026-12-10T10:00:51.250055+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -174,7 +254,7 @@
     "start": "2026-12-11T03:00:00Z"
    }
   ],
-  "ts": "2026-12-10T09:30:42.713851+00:00"
+  "ts": "2026-12-10T10:00:51.250055+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -194,8 +274,8 @@
       "South Africa": 1.22
      },
      "sportsbet": {
-      "Bangladesh": 4.15,
-      "South Africa": 1.22
+      "Bangladesh": 4.05,
+      "South Africa": 1.23
      }
     },
     "home": "South Africa",
@@ -203,7 +283,25 @@
     "start": "2026-12-10T16:00:00Z"
    }
   ],
-  "ts": "2026-12-10T09:30:42.713851+00:00"
+  "ts": "2026-12-10T10:00:51.250055+00:00"
+ },
+ "cricket_test_match": {
+  "events": [
+   {
+    "away": "New Zealand",
+    "books": {
+     "betfair_ex_au": {
+      "Australia": 3.35,
+      "Draw": 2.0,
+      "New Zealand": 4.8
+     }
+    },
+    "home": "Australia",
+    "lines": {},
+    "start": "2026-12-11T02:20:00Z"
+   }
+  ],
+  "ts": "2026-12-10T10:00:51.250055+00:00"
  },
  "soccer_england_league1": {
   "events": [
@@ -274,23 +372,23 @@
     "books": {
      "betfair_ex_au": {
       "AZ Alkmaar": 1.46,
-      "Draw": 5.2,
+      "Draw": 5.4,
       "SK Sturm Graz": 7.4
      },
      "pinnacle": {
-      "AZ Alkmaar": 1.44,
-      "Draw": 5.1,
-      "SK Sturm Graz": 6.87
+      "AZ Alkmaar": 1.43,
+      "Draw": 5.26,
+      "SK Sturm Graz": 6.78
      },
      "playup": {
-      "AZ Alkmaar": 1.38,
+      "AZ Alkmaar": 1.4,
       "Draw": 4.85,
-      "SK Sturm Graz": 6.5
+      "SK Sturm Graz": 6.25
      },
      "sportsbet": {
-      "AZ Alkmaar": 1.41,
+      "AZ Alkmaar": 1.4,
       "Draw": 5.0,
-      "SK Sturm Graz": 6.75
+      "SK Sturm Graz": 7.0
      }
     },
     "home": "AZ Alkmaar",
@@ -300,12 +398,12 @@
        [
         "Over",
         3.25,
-        2.02
+        1.97
        ],
        [
         "Under",
         3.25,
-        1.87
+        1.91
        ]
       ]
      },
@@ -314,12 +412,12 @@
        [
         "Over",
         3.5,
-        2.2
+        2.12
        ],
        [
         "Under",
         3.5,
-        1.63
+        1.68
        ]
       ]
      }
@@ -330,24 +428,24 @@
     "away": "TSG Hoffenheim",
     "books": {
      "betfair_ex_au": {
-      "Anderlecht": 2.74,
-      "Draw": 3.9,
-      "TSG Hoffenheim": 2.6
+      "Anderlecht": 2.66,
+      "Draw": 3.85,
+      "TSG Hoffenheim": 2.7
      },
      "pinnacle": {
-      "Anderlecht": 2.66,
-      "Draw": 3.83,
-      "TSG Hoffenheim": 2.54
+      "Anderlecht": 2.6,
+      "Draw": 3.75,
+      "TSG Hoffenheim": 2.64
      },
      "playup": {
-      "Anderlecht": 2.55,
+      "Anderlecht": 2.5,
       "Draw": 3.55,
-      "TSG Hoffenheim": 2.45
+      "TSG Hoffenheim": 2.5
      },
      "sportsbet": {
-      "Anderlecht": 2.55,
-      "Draw": 3.7,
-      "TSG Hoffenheim": 2.45
+      "Anderlecht": 2.5,
+      "Draw": 3.6,
+      "TSG Hoffenheim": 2.55
      }
     },
     "home": "Anderlecht",
@@ -387,24 +485,24 @@
     "away": "Celta Vigo",
     "books": {
      "betfair_ex_au": {
-      "Celta Vigo": 3.15,
+      "Celta Vigo": 3.25,
       "Draw": 3.65,
-      "Marseille": 2.4
+      "Marseille": 2.34
      },
      "pinnacle": {
-      "Celta Vigo": 3.03,
-      "Draw": 3.61,
-      "Marseille": 2.36
+      "Celta Vigo": 3.17,
+      "Draw": 3.59,
+      "Marseille": 2.29
      },
      "playup": {
-      "Celta Vigo": 2.9,
+      "Celta Vigo": 3.0,
       "Draw": 3.4,
-      "Marseille": 2.25
+      "Marseille": 2.2
      },
      "sportsbet": {
-      "Celta Vigo": 3.0,
+      "Celta Vigo": 3.1,
       "Draw": 3.45,
-      "Marseille": 2.3
+      "Marseille": 2.2
      }
     },
     "home": "Marseille",
@@ -413,13 +511,13 @@
       "totals": [
        [
         "Over",
-        2.75,
-        2.06
+        2.5,
+        1.89
        ],
        [
         "Under",
-        2.75,
-        1.84
+        2.5,
+        1.99
        ]
       ]
      },
@@ -428,12 +526,12 @@
        [
         "Over",
         2.5,
-        1.8
+        1.85
        ],
        [
         "Under",
         2.5,
-        1.98
+        1.91
        ]
       ]
      }
@@ -446,22 +544,22 @@
      "betfair_ex_au": {
       "Celtic": 2.28,
       "Draw": 3.9,
-      "Omonoia FC": 3.2
+      "Omonoia FC": 3.25
      },
      "pinnacle": {
-      "Celtic": 2.22,
+      "Celtic": 2.2,
       "Draw": 3.76,
-      "Omonoia FC": 3.17
+      "Omonoia FC": 3.22
      },
      "playup": {
-      "Celtic": 2.15,
-      "Draw": 3.55,
+      "Celtic": 2.12,
+      "Draw": 3.6,
       "Omonoia FC": 3.0
      },
      "sportsbet": {
-      "Celtic": 2.2,
+      "Celtic": 2.15,
       "Draw": 3.6,
-      "Omonoia FC": 3.05
+      "Omonoia FC": 3.1
      }
     },
     "home": "Omonoia FC",
@@ -471,12 +569,12 @@
        [
         "Over",
         3.0,
-        1.96
+        1.95
        ],
        [
         "Under",
         3.0,
-        1.92
+        1.93
        ]
       ]
      },
@@ -485,12 +583,12 @@
        [
         "Over",
         2.5,
-        1.58
+        1.55
        ],
        [
         "Under",
         2.5,
-        2.3
+        2.35
        ]
       ]
      }
@@ -501,24 +599,24 @@
     "away": "Crystal Palace",
     "books": {
      "betfair_ex_au": {
-      "Crystal Palace": 1.74,
+      "Crystal Palace": 1.77,
       "Draw": 4.3,
-      "Jagiellonia Bia\u0142ystok": 4.9
+      "Jagiellonia Bia\u0142ystok": 4.8
      },
      "pinnacle": {
-      "Crystal Palace": 1.71,
-      "Draw": 4.26,
-      "Jagiellonia Bia\u0142ystok": 4.66
+      "Crystal Palace": 1.75,
+      "Draw": 4.16,
+      "Jagiellonia Bia\u0142ystok": 4.52
      },
      "playup": {
-      "Crystal Palace": 1.65,
-      "Draw": 4.0,
+      "Crystal Palace": 1.68,
+      "Draw": 3.85,
       "Jagiellonia Bia\u0142ystok": 4.4
      },
      "sportsbet": {
-      "Crystal Palace": 1.66,
-      "Draw": 4.0,
-      "Jagiellonia Bia\u0142ystok": 4.6
+      "Crystal Palace": 1.7,
+      "Draw": 3.9,
+      "Jagiellonia Bia\u0142ystok": 4.5
      }
     },
     "home": "Jagiellonia Bia\u0142ystok",
@@ -527,13 +625,13 @@
       "totals": [
        [
         "Over",
-        3.0,
-        1.94
+        2.75,
+        1.83
        ],
        [
         "Under",
-        3.0,
-        1.94
+        2.75,
+        2.07
        ]
       ]
      },
@@ -541,13 +639,13 @@
       "totals": [
        [
         "Over",
-        3.5,
-        2.4
+        2.5,
+        1.63
        ],
        [
         "Under",
-        3.5,
-        1.55
+        2.5,
+        2.2
        ]
       ]
      }
@@ -559,23 +657,23 @@
     "books": {
      "betfair_ex_au": {
       "Dinamo Zagreb": 4.5,
-      "Draw": 4.1,
-      "Rennes": 1.84
+      "Draw": 4.3,
+      "Rennes": 1.79
      },
      "pinnacle": {
-      "Dinamo Zagreb": 4.35,
-      "Draw": 4.05,
-      "Rennes": 1.8
+      "Dinamo Zagreb": 4.39,
+      "Draw": 4.17,
+      "Rennes": 1.77
      },
      "playup": {
       "Dinamo Zagreb": 4.1,
-      "Draw": 3.75,
-      "Rennes": 1.75
+      "Draw": 3.85,
+      "Rennes": 1.72
      },
      "sportsbet": {
-      "Dinamo Zagreb": 4.3,
-      "Draw": 3.9,
-      "Rennes": 1.77
+      "Dinamo Zagreb": 4.25,
+      "Draw": 4.1,
+      "Rennes": 1.73
      }
     },
     "home": "Rennes",
@@ -584,13 +682,13 @@
       "totals": [
        [
         "Over",
-        3.0,
-        2.03
+        3.25,
+        2.06
        ],
        [
         "Under",
-        3.0,
-        1.86
+        3.25,
+        1.84
        ]
       ]
      },
@@ -598,13 +696,13 @@
       "totals": [
        [
         "Over",
-        2.5,
-        1.58
+        3.5,
+        2.2
        ],
        [
         "Under",
-        2.5,
-        2.3
+        3.5,
+        1.63
        ]
       ]
      }
@@ -615,24 +713,24 @@
     "away": "NEC Nijmegen",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.5,
-      "FC Ararat-Armenia": 6.8,
-      "NEC Nijmegen": 1.47
+      "Draw": 5.4,
+      "FC Ararat-Armenia": 6.6,
+      "NEC Nijmegen": 1.49
      },
      "pinnacle": {
-      "Draw": 5.38,
-      "FC Ararat-Armenia": 6.27,
-      "NEC Nijmegen": 1.45
+      "Draw": 5.07,
+      "FC Ararat-Armenia": 6.18,
+      "NEC Nijmegen": 1.48
      },
      "playup": {
       "Draw": 4.85,
-      "FC Ararat-Armenia": 6.0,
+      "FC Ararat-Armenia": 5.75,
       "NEC Nijmegen": 1.42
      },
      "sportsbet": {
       "Draw": 5.1,
-      "FC Ararat-Armenia": 6.25,
-      "NEC Nijmegen": 1.41
+      "FC Ararat-Armenia": 6.0,
+      "NEC Nijmegen": 1.43
      }
     },
     "home": "FC Ararat-Armenia",
@@ -642,69 +740,12 @@
        [
         "Over",
         3.25,
-        1.88
+        1.97
        ],
        [
         "Under",
         3.25,
-        2.02
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.05
-       ],
-       [
-        "Under",
-        3.5,
-        1.72
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-10T17:45:00Z"
-   },
-   {
-    "away": "Juventus",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 7.2,
-      "Hapoel Be'er Sheva": 12.0,
-      "Juventus": 1.27
-     },
-     "pinnacle": {
-      "Draw": 6.95,
-      "Hapoel Be'er Sheva": 10.19,
-      "Juventus": 1.26
-     },
-     "playup": {
-      "Draw": 6.25,
-      "Hapoel Be'er Sheva": 10.0,
-      "Juventus": 1.22
-     },
-     "sportsbet": {
-      "Draw": 6.5,
-      "Hapoel Be'er Sheva": 10.0,
-      "Juventus": 1.23
-     }
-    },
-    "home": "Hapoel Be'er Sheva",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        1.93
-       ],
-       [
-        "Under",
-        3.25,
-        1.95
+        1.92
        ]
       ]
      },
@@ -726,22 +767,79 @@
     "start": "2026-12-10T17:45:00Z"
    },
    {
+    "away": "Juventus",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 7.0,
+      "Hapoel Be'er Sheva": 11.5,
+      "Juventus": 1.29
+     },
+     "pinnacle": {
+      "Draw": 6.67,
+      "Hapoel Be'er Sheva": 10.4,
+      "Juventus": 1.27
+     },
+     "playup": {
+      "Draw": 6.0,
+      "Hapoel Be'er Sheva": 10.0,
+      "Juventus": 1.22
+     },
+     "sportsbet": {
+      "Draw": 6.5,
+      "Hapoel Be'er Sheva": 10.5,
+      "Juventus": 1.23
+     }
+    },
+    "home": "Hapoel Be'er Sheva",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.92
+       ],
+       [
+        "Under",
+        3.25,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.1
+       ],
+       [
+        "Under",
+        3.5,
+        1.7
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T17:45:00Z"
+   },
+   {
     "away": "Olympiakos Piraeus",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.6,
+      "Draw": 4.7,
       "NK Celje": 6.8,
-      "Olympiakos Piraeus": 1.56
+      "Olympiakos Piraeus": 1.55
      },
      "pinnacle": {
-      "Draw": 4.46,
-      "NK Celje": 6.48,
-      "Olympiakos Piraeus": 1.52
+      "Draw": 4.57,
+      "NK Celje": 6.43,
+      "Olympiakos Piraeus": 1.51
      },
      "playup": {
       "Draw": 4.3,
-      "NK Celje": 5.5,
-      "Olympiakos Piraeus": 1.5
+      "NK Celje": 5.75,
+      "Olympiakos Piraeus": 1.48
      },
      "sportsbet": {
       "Draw": 4.4,
@@ -761,7 +859,7 @@
        [
         "Under",
         2.75,
-        2.01
+        2.02
        ]
       ]
      },
@@ -781,8 +879,521 @@
      }
     },
     "start": "2026-12-10T17:45:00Z"
+   },
+   {
+    "away": "Sunderland",
+    "books": {
+     "betfair_ex_au": {
+      "AC Milan": 1.93,
+      "Draw": 3.75,
+      "Sunderland": 4.5
+     },
+     "pinnacle": {
+      "AC Milan": 1.9,
+      "Draw": 3.62,
+      "Sunderland": 4.33
+     },
+     "playup": {
+      "AC Milan": 1.83,
+      "Draw": 3.4,
+      "Sunderland": 4.1
+     },
+     "sportsbet": {
+      "AC Milan": 1.87,
+      "Draw": 3.5,
+      "Sunderland": 4.1
+     }
+    },
+    "home": "AC Milan",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.83
+       ],
+       [
+        "Under",
+        2.25,
+        2.07
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.0
+       ],
+       [
+        "Under",
+        2.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Besiktas JK",
+    "books": {
+     "betfair_ex_au": {
+      "Bayer Leverkusen": 1.45,
+      "Besiktas JK": 7.4,
+      "Draw": 5.5
+     },
+     "pinnacle": {
+      "Bayer Leverkusen": 1.43,
+      "Besiktas JK": 6.64,
+      "Draw": 5.44
+     },
+     "playup": {
+      "Bayer Leverkusen": 1.38,
+      "Besiktas JK": 6.25,
+      "Draw": 5.0
+     },
+     "sportsbet": {
+      "Bayer Leverkusen": 1.39,
+      "Besiktas JK": 6.75,
+      "Draw": 5.1
+     }
+    },
+    "home": "Bayer Leverkusen",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.92
+       ],
+       [
+        "Under",
+        3.5,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.88
+       ],
+       [
+        "Under",
+        3.5,
+        1.88
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "OFI Crete",
+    "books": {
+     "betfair_ex_au": {
+      "Benfica": 1.13,
+      "Draw": 12.0,
+      "OFI Crete": 26.0
+     },
+     "pinnacle": {
+      "Benfica": 1.11,
+      "Draw": 11.92,
+      "OFI Crete": 25.08
+     },
+     "playup": {
+      "Benfica": 1.08,
+      "Draw": 11.0,
+      "OFI Crete": 23.0
+     },
+     "sportsbet": {
+      "Benfica": 1.09,
+      "Draw": 10.5,
+      "OFI Crete": 21.0
+     }
+    },
+    "home": "Benfica",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        4.0,
+        2.03
+       ],
+       [
+        "Under",
+        4.0,
+        1.87
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.63
+       ],
+       [
+        "Under",
+        3.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Viktoria Plze\u0148",
+    "books": {
+     "betfair_ex_au": {
+      "Bournemouth": 1.32,
+      "Draw": 6.4,
+      "Viktoria Plze\u0148": 11.0
+     },
+     "pinnacle": {
+      "Bournemouth": 1.28,
+      "Draw": 6.25,
+      "Viktoria Plze\u0148": 10.59
+     },
+     "playup": {
+      "Bournemouth": 1.22,
+      "Draw": 6.0,
+      "Viktoria Plze\u0148": 10.0
+     },
+     "sportsbet": {
+      "Bournemouth": 1.27,
+      "Draw": 5.9,
+      "Viktoria Plze\u0148": 10.0
+     }
+    },
+    "home": "Bournemouth",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.0
+       ],
+       [
+        "Under",
+        3.25,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.65
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Ferencv\u00e1ros TC",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "Ferencv\u00e1ros TC": 2.6,
+      "Lech Pozna\u0144": 2.88
+     },
+     "pinnacle": {
+      "Draw": 3.56,
+      "Ferencv\u00e1ros TC": 2.54,
+      "Lech Pozna\u0144": 2.81
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Ferencv\u00e1ros TC": 2.45,
+      "Lech Pozna\u0144": 2.65
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Ferencv\u00e1ros TC": 2.5,
+      "Lech Pozna\u0144": 2.75
+     }
+    },
+    "home": "Lech Pozna\u0144",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.94
+       ],
+       [
+        "Under",
+        2.75,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.7
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Lillestrom",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.9,
+      "Lillestrom": 5.0,
+      "PFC Levski Sofia": 1.8
+     },
+     "pinnacle": {
+      "Draw": 3.83,
+      "Lillestrom": 4.8,
+      "PFC Levski Sofia": 1.78
+     },
+     "playup": {
+      "Draw": 3.65,
+      "Lillestrom": 4.6,
+      "PFC Levski Sofia": 1.7
+     },
+     "sportsbet": {
+      "Draw": 3.7,
+      "Lillestrom": 4.6,
+      "PFC Levski Sofia": 1.74
+     }
+    },
+    "home": "PFC Levski Sofia",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.98
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.87
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Union Saint-Gilloise",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.55,
+      "Lyon": 2.48,
+      "Union Saint-Gilloise": 3.1
+     },
+     "pinnacle": {
+      "Draw": 3.49,
+      "Lyon": 2.45,
+      "Union Saint-Gilloise": 2.99
+     },
+     "playup": {
+      "Draw": 3.35,
+      "Lyon": 2.35,
+      "Union Saint-Gilloise": 2.8
+     },
+     "sportsbet": {
+      "Draw": 3.35,
+      "Lyon": 2.35,
+      "Union Saint-Gilloise": 2.9
+     }
+    },
+    "home": "Lyon",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.86
+       ],
+       [
+        "Under",
+        2.5,
+        2.03
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.82
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Torreense",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 10.0,
+      "Real Sociedad": 1.17,
+      "Torreense": 20.0
+     },
+     "pinnacle": {
+      "Draw": 9.4,
+      "Real Sociedad": 1.14,
+      "Torreense": 19.66
+     },
+     "playup": {
+      "Draw": 8.5,
+      "Real Sociedad": 1.12,
+      "Torreense": 17.0
+     },
+     "sportsbet": {
+      "Draw": 9.0,
+      "Real Sociedad": 1.13,
+      "Torreense": 16.0
+     }
+    },
+    "home": "Real Sociedad",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        2.04
+       ],
+       [
+        "Under",
+        3.75,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.77
+       ],
+       [
+        "Under",
+        3.5,
+        2.0
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
+   },
+   {
+    "away": "Sparta Prague",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.0,
+      "Salzburg": 2.08,
+      "Sparta Prague": 3.6
+     },
+     "pinnacle": {
+      "Draw": 3.97,
+      "Salzburg": 2.04,
+      "Sparta Prague": 3.44
+     },
+     "playup": {
+      "Draw": 3.75,
+      "Salzburg": 1.95,
+      "Sparta Prague": 3.3
+     },
+     "sportsbet": {
+      "Draw": 3.8,
+      "Salzburg": 2.0,
+      "Sparta Prague": 3.35
+     }
+    },
+    "home": "Salzburg",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.06
+       ],
+       [
+        "Under",
+        3.25,
+        1.84
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-10T20:00:00Z"
    }
   ],
-  "ts": "2026-12-10T06:00:51.813865+00:00"
+  "ts": "2026-12-10T10:00:51.250055+00:00"
  }
 }
