@@ -132,6 +132,25 @@
   "sharp_odds": null,
   "sport_key": "basketball_ncaab"
  },
+ "boxing_boxing|Martin Bakole @ Deontay Wilder|h2h|Draw|Betfair": {
+  "alerted": false,
+  "anchor": "retail_consensus",
+  "book": "Betfair",
+  "commence_time": "2026-12-12T01:00:00Z",
+  "consensus_odds": 29.125,
+  "ev_pct": 20.0,
+  "fair_odds": 29.125,
+  "first_seen": "2026-12-11T04:30:40.547184+00:00",
+  "last_seen": "2026-12-11T04:30:40.547184+00:00",
+  "market": "h2h",
+  "matchup": "Martin Bakole @ Deontay Wilder",
+  "max_ev_pct": 20.0,
+  "outcome": "Draw",
+  "price": 36.0,
+  "seen": 1,
+  "sharp_odds": null,
+  "sport_key": "boxing_boxing"
+ },
  "boxing_boxing|Muheeb Fazeldin @ Reito Tsutsumi|h2h|Muheeb Fazeldin|SportsBet": {
   "alerted": false,
   "anchor": "retail_consensus",
@@ -141,13 +160,13 @@
   "ev_pct": 47.6,
   "fair_odds": 23.035,
   "first_seen": "2026-12-10T20:00:54.592212+00:00",
-  "last_seen": "2026-12-11T04:00:52.720150+00:00",
+  "last_seen": "2026-12-11T04:30:40.547184+00:00",
   "market": "h2h",
   "matchup": "Muheeb Fazeldin @ Reito Tsutsumi",
   "max_ev_pct": 51.3,
   "outcome": "Muheeb Fazeldin",
   "price": 34.0,
-  "seen": 17,
+  "seen": 18,
   "sharp_odds": null,
   "sport_key": "boxing_boxing"
  }

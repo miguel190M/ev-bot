@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-09T04:30:39.728858+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.908,
-   "ev_pct": -0.27,
-   "threshold_pct": 1.64,
-   "price": 1.64,
-   "outcome": "Adelaide 36ers",
-   "book": "SportsBet",
-   "matchup": "Adelaide 36ers @ Cairns Taipans",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-09T05:30:39.069733+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1316,6 +1297,25 @@
   "markets_sharp": 9,
   "outcomes": 64,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 4.825,
+   "ev_pct": 7.7,
+   "threshold_pct": 2.87,
+   "price": 2.62,
+   "outcome": "Anthony Joshua",
+   "book": "Betfair",
+   "matchup": "Anthony Joshua @ Tyson Fury",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-11T04:30:40.554976+00:00",
+  "markets": 11,
+  "markets_sharp": 8,
+  "outcomes": 58,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 4.825,
