@@ -1,111 +1,28 @@
 {
- "basketball_nba": {
+ "basketball_euroleague": {
   "events": [
    {
-    "away": "Houston Rockets",
+    "away": "Be\u015fikta\u015f J.K.",
     "books": {
      "betfair_ex_au": {
-      "Houston Rockets": 1.28,
-      "Los Angeles Clippers": 4.5
+      "Be\u015fikta\u015f J.K.": 4.5,
+      "Dubai Basketball": 1.26
      },
      "pinnacle": {
-      "Houston Rockets": 1.26,
-      "Los Angeles Clippers": 4.22
-     },
-     "playup": {
-      "Houston Rockets": 1.22,
-      "Los Angeles Clippers": 4.0
+      "Be\u015fikta\u015f J.K.": 4.26,
+      "Dubai Basketball": 1.24
      },
      "sportsbet": {
-      "Houston Rockets": 1.23,
-      "Los Angeles Clippers": 4.35
+      "Be\u015fikta\u015f J.K.": 4.3,
+      "Dubai Basketball": 1.21
      }
     },
-    "home": "Los Angeles Clippers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Houston Rockets",
-        -9.0,
-        1.92
-       ],
-       [
-        "Los Angeles Clippers",
-        9.0,
-        1.99
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        221.0,
-        1.98
-       ],
-       [
-        "Under",
-        221.0,
-        1.91
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Houston Rockets",
-        -9.5,
-        1.95
-       ],
-       [
-        "Los Angeles Clippers",
-        9.5,
-        1.87
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.5,
-        1.9
-       ],
-       [
-        "Under",
-        220.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Houston Rockets",
-        -9.5,
-        1.92
-       ],
-       [
-        "Los Angeles Clippers",
-        9.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.5,
-        1.85
-       ],
-       [
-        "Under",
-        220.5,
-        1.96
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-11T03:40:00Z"
+    "home": "Dubai Basketball",
+    "lines": {},
+    "start": "2026-12-11T16:00:00Z"
    }
   ],
-  "ts": "2026-12-11T03:30:40.308774+00:00"
+  "ts": "2026-12-11T04:00:52.729680+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -113,11 +30,11 @@
     "away": "Sydney Kings",
     "books": {
      "betfair_ex_au": {
-      "New Zealand Breakers": 2.72,
+      "New Zealand Breakers": 2.76,
       "Sydney Kings": 1.56
      },
      "pinnacle": {
-      "New Zealand Breakers": 2.63,
+      "New Zealand Breakers": 2.64,
       "Sydney Kings": 1.5
      },
      "playup": {
@@ -134,27 +51,10 @@
     "start": "2026-12-11T06:30:00Z"
    }
   ],
-  "ts": "2026-12-11T03:30:40.308774+00:00"
+  "ts": "2026-12-11T04:00:52.729680+00:00"
  },
  "boxing_boxing": {
   "events": [
-   {
-    "away": "Alan Abel Chaves",
-    "books": {
-     "pinnacle": {
-      "Alan Abel Chaves": 1.48,
-      "Christopher Diaz-Velez": 2.71
-     },
-     "sportsbet": {
-      "Alan Abel Chaves": 1.58,
-      "Christopher Diaz-Velez": 2.6,
-      "Draw": 18.0
-     }
-    },
-    "home": "Christopher Diaz-Velez",
-    "lines": {},
-    "start": "2026-12-11T03:50:00Z"
-   },
    {
     "away": "Rogger Rivera",
     "books": {
@@ -348,7 +248,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T03:30:40.308774+00:00"
+  "ts": "2026-12-11T04:00:52.729680+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
