@@ -5,11 +5,11 @@
     "away": "Be\u015fikta\u015f J.K.",
     "books": {
      "betfair_ex_au": {
-      "Be\u015fikta\u015f J.K.": 4.4,
+      "Be\u015fikta\u015f J.K.": 4.5,
       "Dubai Basketball": 1.26
      },
      "pinnacle": {
-      "Be\u015fikta\u015f J.K.": 4.31,
+      "Be\u015fikta\u015f J.K.": 4.32,
       "Dubai Basketball": 1.24
      },
      "sportsbet": {
@@ -25,8 +25,8 @@
     "away": "Olympiacos",
     "books": {
      "betfair_ex_au": {
-      "Olympiacos": 2.4,
-      "Panathinaikos": 1.7
+      "Olympiacos": 2.42,
+      "Panathinaikos": 1.69
      },
      "pinnacle": {
       "Olympiacos": 2.34,
@@ -66,7 +66,7 @@
     "books": {
      "betfair_ex_au": {
       "FC Barcelona B\u00e0squet": 3.15,
-      "KK Partizan NIS": 1.44
+      "KK Partizan NIS": 1.45
      },
      "pinnacle": {
       "FC Barcelona B\u00e0squet": 3.09,
@@ -82,7 +82,115 @@
     "start": "2026-12-11T19:45:00Z"
    }
   ],
-  "ts": "2026-12-11T13:00:56.410005+00:00"
+  "ts": "2026-12-11T13:30:50.350461+00:00"
+ },
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "San Antonio Spurs",
+    "books": {
+     "betfair_ex_au": {
+      "Boston Celtics": 2.14,
+      "San Antonio Spurs": 1.86
+     },
+     "pinnacle": {
+      "Boston Celtics": 2.11,
+      "San Antonio Spurs": 1.82
+     },
+     "playup": {
+      "Boston Celtics": 2.1,
+      "San Antonio Spurs": 1.73
+     },
+     "sportsbet": {
+      "Boston Celtics": 2.15,
+      "San Antonio Spurs": 1.74
+     }
+    },
+    "home": "Boston Celtics",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Boston Celtics",
+        2.0,
+        1.95
+       ],
+       [
+        "San Antonio Spurs",
+        -2.0,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        214.5,
+        1.96
+       ],
+       [
+        "Under",
+        214.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Boston Celtics",
+        2.5,
+        1.83
+       ],
+       [
+        "San Antonio Spurs",
+        -2.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        213.5,
+        1.92
+       ],
+       [
+        "Under",
+        213.5,
+        1.95
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Boston Celtics",
+        2.5,
+        1.85
+       ],
+       [
+        "San Antonio Spurs",
+        -2.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        213.5,
+        1.87
+       ],
+       [
+        "Under",
+        213.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T01:10:00Z"
+   }
+  ],
+  "ts": "2026-12-11T13:30:50.350461+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -493,13 +601,13 @@
     "away": "Lerrone Richards",
     "books": {
      "betfair_ex_au": {
-      "Constantino Nanga": 2.72,
+      "Constantino Nanga": 2.62,
       "Draw": 13.0,
-      "Lerrone Richards": 1.62
+      "Lerrone Richards": 1.61
      },
      "pinnacle": {
-      "Constantino Nanga": 2.16,
-      "Lerrone Richards": 1.72
+      "Constantino Nanga": 2.23,
+      "Lerrone Richards": 1.68
      },
      "sportsbet": {
       "Constantino Nanga": 2.5,
@@ -551,7 +659,7 @@
     "books": {
      "betfair_ex_au": {
       "Damazion Vanhouter": 1.04,
-      "Draw": 24.0,
+      "Draw": 21.0,
       "Michael Essomba": 23.0
      },
      "pinnacle": {
@@ -595,12 +703,12 @@
     "books": {
      "betfair_ex_au": {
       "Deontay Wilder": 2.88,
-      "Draw": 32.0,
+      "Draw": 34.0,
       "Martin Bakole": 1.56
      },
      "pinnacle": {
-      "Deontay Wilder": 2.82,
-      "Martin Bakole": 1.45
+      "Deontay Wilder": 2.81,
+      "Martin Bakole": 1.46
      },
      "sportsbet": {
       "Deontay Wilder": 2.95,
@@ -621,8 +729,8 @@
       "Tyson Fury": 1.73
      },
      "pinnacle": {
-      "Anthony Joshua": 2.38,
-      "Tyson Fury": 1.64
+      "Anthony Joshua": 2.37,
+      "Tyson Fury": 1.65
      },
      "playup": {
       "Anthony Joshua": 2.35,
@@ -639,7 +747,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T13:00:56.410005+00:00"
+  "ts": "2026-12-11T13:30:50.350461+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -648,7 +756,7 @@
     "books": {
      "betfair_ex_au": {
       "Melbourne Renegades": 2.66,
-      "Perth Scorchers": 1.58
+      "Perth Scorchers": 1.53
      },
      "playup": {
       "Melbourne Renegades": 2.65,
@@ -664,7 +772,7 @@
     "start": "2026-12-12T09:10:00Z"
    }
   ],
-  "ts": "2026-12-11T13:00:56.410005+00:00"
+  "ts": "2026-12-11T13:30:50.350461+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -693,7 +801,7 @@
     "start": "2026-12-12T12:30:00Z"
    }
   ],
-  "ts": "2026-12-11T13:00:56.410005+00:00"
+  "ts": "2026-12-11T13:30:50.350461+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -701,9 +809,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 9.6,
-      "Draw": 1.39,
-      "New Zealand": 5.5
+      "Australia": 11.0,
+      "Draw": 1.4,
+      "New Zealand": 5.1
      }
     },
     "home": "Australia",
@@ -711,7 +819,7 @@
     "start": "2026-12-12T02:20:00Z"
    }
   ],
-  "ts": "2026-12-11T13:00:56.410005+00:00"
+  "ts": "2026-12-11T13:30:50.350461+00:00"
  },
  "icehockey_nhl": {
   "events": [
