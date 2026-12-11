@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-09T12:30:40.672705+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 16,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -4.401,
-   "ev_pct": 3.6,
-   "threshold_pct": 8.0,
-   "price": 4.5,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-09T13:00:54.874605+00:00",
   "markets": 56,
   "markets_sharp": 26,
@@ -1379,6 +1360,25 @@
    "ev_pct": 5.77,
    "threshold_pct": 2.89,
    "price": 2.66,
+   "outcome": "Anthony Joshua",
+   "book": "Betfair",
+   "matchup": "Anthony Joshua @ Tyson Fury",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-11T12:30:45.372638+00:00",
+  "markets": 19,
+  "markets_sharp": 12,
+  "outcomes": 96,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 2.101,
+   "ev_pct": 4.98,
+   "threshold_pct": 2.88,
+   "price": 2.64,
    "outcome": "Anthony Joshua",
    "book": "Betfair",
    "matchup": "Anthony Joshua @ Tyson Fury",
