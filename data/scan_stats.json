@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-09T20:00:48.974818+00:00",
-  "markets": 96,
-  "markets_sharp": 59,
-  "outcomes": 436,
-  "capped": 4,
-  "flagged": 0,
-  "best": {
-   "gap": 1.756,
-   "ev_pct": 3.26,
-   "threshold_pct": 1.5,
-   "price": 1.46,
-   "outcome": "Sam Gilley",
-   "book": "SportsBet",
-   "matchup": "Brad Pauls @ Sam Gilley",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-09T20:30:38.568376+00:00",
-  "markets": 5,
-  "markets_sharp": 4,
-  "outcomes": 34,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.651,
-   "ev_pct": 5.9,
-   "threshold_pct": 2.25,
-   "price": 2.25,
-   "outcome": "Illawarra Hawks",
-   "book": "SportsBet",
-   "matchup": "Tasmania JackJumpers @ Illawarra Hawks",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-09T21:00:59.168540+00:00",
   "markets": 72,
   "markets_sharp": 46,
@@ -1392,6 +1354,25 @@
   "markets_sharp": 38,
   "outcomes": 225,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 16.96,
+   "ev_pct": 19.74,
+   "threshold_pct": 2.78,
+   "price": 2.35,
+   "outcome": "Junaid Bostan",
+   "book": "SportsBet",
+   "matchup": "Junaid Bostan @ Ishmael Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-11T20:30:43.649153+00:00",
+  "markets": 13,
+  "markets_sharp": 10,
+  "outcomes": 74,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 16.96,
