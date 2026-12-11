@@ -5,20 +5,20 @@
     "away": "San Antonio Spurs",
     "books": {
      "betfair_ex_au": {
-      "Boston Celtics": 2.14,
-      "San Antonio Spurs": 1.86
+      "Boston Celtics": 2.22,
+      "San Antonio Spurs": 1.81
      },
      "pinnacle": {
-      "Boston Celtics": 2.07,
-      "San Antonio Spurs": 1.85
+      "Boston Celtics": 2.13,
+      "San Antonio Spurs": 1.81
      },
      "playup": {
       "Boston Celtics": 2.05,
       "San Antonio Spurs": 1.75
      },
      "sportsbet": {
-      "Boston Celtics": 2.1,
-      "San Antonio Spurs": 1.77
+      "Boston Celtics": 2.09,
+      "San Antonio Spurs": 1.78
      }
     },
     "home": "Boston Celtics",
@@ -28,24 +28,24 @@
        [
         "Boston Celtics",
         2.0,
-        1.91
+        1.94
        ],
        [
         "San Antonio Spurs",
         -2.0,
-        2.0
+        1.96
        ]
       ],
       "totals": [
        [
         "Over",
         213.5,
-        1.96
+        1.98
        ],
        [
         "Under",
         213.5,
-        1.92
+        1.91
        ]
       ]
      },
@@ -53,25 +53,25 @@
       "spreads": [
        [
         "Boston Celtics",
-        1.5,
-        1.91
+        2.5,
+        1.87
        ],
        [
         "San Antonio Spurs",
-        -1.5,
-        1.87
+        -2.5,
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
         213.5,
-        1.88
+        1.93
        ],
        [
         "Under",
         213.5,
-        1.92
+        1.88
        ]
       ]
      },
@@ -92,12 +92,12 @@
        [
         "Over",
         213.5,
-        1.9
+        1.93
        ],
        [
         "Under",
         213.5,
-        1.9
+        1.87
        ]
       ]
      }
@@ -105,7 +105,7 @@
     "start": "2026-12-12T01:10:00Z"
    }
   ],
-  "ts": "2026-12-11T20:00:48.334699+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -725,34 +725,12 @@
  "boxing_boxing": {
   "events": [
    {
-    "away": "Mauricio Lara",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 22.0,
-      "Joe Cordina": 1.33,
-      "Mauricio Lara": 4.1
-     },
-     "pinnacle": {
-      "Joe Cordina": 1.36,
-      "Mauricio Lara": 3.25
-     },
-     "sportsbet": {
-      "Draw": 18.0,
-      "Joe Cordina": 1.35,
-      "Mauricio Lara": 3.6
-     }
-    },
-    "home": "Joe Cordina",
-    "lines": {},
-    "start": "2026-12-11T23:00:00Z"
-   },
-   {
     "away": "Michael Essomba",
     "books": {
      "betfair_ex_au": {
       "Damazion Vanhouter": 1.06,
-      "Draw": 29.0,
-      "Michael Essomba": 15.5
+      "Draw": 34.0,
+      "Michael Essomba": 14.5
      },
      "pinnacle": {
       "Damazion Vanhouter": 1.02,
@@ -774,11 +752,11 @@
      "betfair_ex_au": {
       "Draw": 18.0,
       "Igor Macedo": 2.6,
-      "Moses Jolly": 1.74
+      "Moses Jolly": 1.71
      },
      "pinnacle": {
-      "Igor Macedo": 2.48,
-      "Moses Jolly": 1.56
+      "Igor Macedo": 2.43,
+      "Moses Jolly": 1.58
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -795,12 +773,12 @@
     "books": {
      "betfair_ex_au": {
       "Deontay Wilder": 2.84,
-      "Draw": 40.0,
-      "Martin Bakole": 1.56
+      "Draw": 70.0,
+      "Martin Bakole": 1.55
      },
      "pinnacle": {
-      "Deontay Wilder": 2.78,
-      "Martin Bakole": 1.47
+      "Deontay Wilder": 2.74,
+      "Martin Bakole": 1.48
      },
      "sportsbet": {
       "Deontay Wilder": 2.8,
@@ -847,8 +825,8 @@
       "Junaid Bostan": 2.12
      },
      "pinnacle": {
-      "Ishmael Davis": 1.89,
-      "Junaid Bostan": 1.94
+      "Ishmael Davis": 1.88,
+      "Junaid Bostan": 1.95
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -937,9 +915,31 @@
     "home": "Dmitry Bivol",
     "lines": {},
     "start": "2026-12-12T22:00:00Z"
+   },
+   {
+    "away": "Brock Jarvis",
+    "books": {
+     "betfair_ex_au": {
+      "Brock Jarvis": 1.01,
+      "Draw": 1.01,
+      "Jermell Charlo": 1.07
+     },
+     "pinnacle": {
+      "Brock Jarvis": 11.03,
+      "Jermell Charlo": 1.05
+     },
+     "sportsbet": {
+      "Brock Jarvis": 11.0,
+      "Draw": 29.0,
+      "Jermell Charlo": 1.07
+     }
+    },
+    "home": "Jermell Charlo",
+    "lines": {},
+    "start": "2026-12-12T23:30:00Z"
    }
   ],
-  "ts": "2026-12-11T22:00:51.584594+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -947,7 +947,7 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.66,
+      "Melbourne Renegades": 2.62,
       "Perth Scorchers": 1.59
      },
      "playup": {
@@ -961,10 +961,10 @@
     },
     "home": "Melbourne Renegades",
     "lines": {},
-    "start": "2026-12-12T09:10:00Z"
+    "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-11T22:00:51.584594+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -993,7 +993,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-11T22:00:51.584594+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1011,7 +1011,7 @@
     "start": "2026-12-12T02:20:00Z"
    }
   ],
-  "ts": "2026-12-11T22:00:51.584594+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1019,16 +1019,16 @@
     "away": "Calgary Flames",
     "books": {
      "betfair_ex_au": {
-      "Calgary Flames": 2.84,
-      "Philadelphia Flyers": 1.53
+      "Calgary Flames": 2.86,
+      "Philadelphia Flyers": 1.52
      },
      "pinnacle": {
-      "Calgary Flames": 2.74,
+      "Calgary Flames": 2.76,
       "Philadelphia Flyers": 1.51
      },
      "playup": {
-      "Calgary Flames": 2.6,
-      "Philadelphia Flyers": 1.5
+      "Calgary Flames": 2.65,
+      "Philadelphia Flyers": 1.48
      },
      "sportsbet": {
       "Calgary Flames": 2.67,
@@ -1073,19 +1073,19 @@
     "books": {
      "betfair_ex_au": {
       "Carolina Hurricanes": 1.26,
-      "New York Islanders": 4.6
+      "New York Islanders": 4.5
      },
      "pinnacle": {
-      "Carolina Hurricanes": 1.26,
-      "New York Islanders": 4.26
+      "Carolina Hurricanes": 1.25,
+      "New York Islanders": 4.36
      },
      "playup": {
       "Carolina Hurricanes": 1.25,
       "New York Islanders": 4.0
      },
      "sportsbet": {
-      "Carolina Hurricanes": 1.23,
-      "New York Islanders": 4.2
+      "Carolina Hurricanes": 1.22,
+      "New York Islanders": 4.3
      }
     },
     "home": "Carolina Hurricanes",
@@ -1095,12 +1095,12 @@
        [
         "Over",
         6.5,
-        2.02
+        2.04
        ],
        [
         "Under",
         6.5,
-        1.87
+        1.85
        ]
       ]
      },
@@ -1125,12 +1125,12 @@
     "away": "New York Rangers",
     "books": {
      "betfair_ex_au": {
-      "Detroit Red Wings": 1.84,
-      "New York Rangers": 2.16
+      "Detroit Red Wings": 1.86,
+      "New York Rangers": 2.14
      },
      "pinnacle": {
-      "Detroit Red Wings": 1.82,
-      "New York Rangers": 2.1
+      "Detroit Red Wings": 1.83,
+      "New York Rangers": 2.09
      },
      "playup": {
       "Detroit Red Wings": 1.77,
@@ -1153,7 +1153,7 @@
        [
         "Under",
         6.0,
-        1.96
+        1.95
        ]
       ]
      },
@@ -1201,12 +1201,12 @@
        [
         "Over",
         6.5,
-        1.95
+        1.94
        ],
        [
         "Under",
         6.5,
-        1.93
+        1.94
        ]
       ]
      },
@@ -1228,7 +1228,7 @@
     "start": "2026-12-12T03:10:00Z"
    }
   ],
-  "ts": "2026-12-11T21:30:51.059262+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
@@ -1263,9 +1263,25 @@
     "home": "Angela Hill",
     "lines": {},
     "start": "2026-12-12T22:45:00Z"
+   },
+   {
+    "away": "John Yannis",
+    "books": {
+     "betfair_ex_au": {
+      "John Yannis": 2.42,
+      "Malcolm Wellmaker": 1.66
+     },
+     "pinnacle": {
+      "John Yannis": 2.38,
+      "Malcolm Wellmaker": 1.63
+     }
+    },
+    "home": "Malcolm Wellmaker",
+    "lines": {},
+    "start": "2026-12-12T23:15:00Z"
    }
   ],
-  "ts": "2026-12-11T22:00:51.584594+00:00"
+  "ts": "2026-12-11T22:30:42.901516+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
