@@ -3,16 +3,16 @@
   "betfair_ex_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -117.1015871192985,
-     "outs": 2622
+     "ev": -117.60279823025408,
+     "outs": 2638
     },
     "mid (1.5-2.5)": {
-     "ev": -65.41363987169588,
-     "outs": 2511
+     "ev": -65.61159143908924,
+     "outs": 2519
     },
     "short (<1.5)": {
-     "ev": -14.031754192318788,
-     "outs": 886
+     "ev": -14.042119613449813,
+     "outs": 888
     }
    },
    "sports": {
@@ -33,12 +33,12 @@
      "pos": 8
     },
     "basketball_euroleague": {
-     "best": 46,
-     "ev": -1.7847098453971488,
-     "margin": 0.3661527916245708,
-     "mkts": 31,
-     "outs": 62,
-     "pos": 3
+     "best": 53,
+     "ev": -2.0236283685103187,
+     "margin": 0.40174457125164764,
+     "mkts": 35,
+     "outs": 70,
+     "pos": 4
     },
     "basketball_nba": {
      "best": 517,
@@ -105,20 +105,20 @@
      "pos": 41
     },
     "soccer_australia_aleague": {
-     "best": 87,
-     "ev": -4.884986643452351,
-     "margin": 0.6516398746500607,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 3
+     "best": 91,
+     "ev": -5.04102423877658,
+     "margin": 0.6709078904117651,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 4
     },
     "soccer_efl_champ": {
-     "best": 182,
-     "ev": -7.5706308500012325,
-     "margin": 0.7399531685908982,
-     "mkts": 87,
-     "outs": 261,
-     "pos": 20
+     "best": 184,
+     "ev": -7.636809493019057,
+     "margin": 0.7450061976319333,
+     "mkts": 88,
+     "outs": 264,
+     "pos": 21
     },
     "soccer_england_league1": {
      "best": 37,
@@ -137,11 +137,11 @@
      "pos": 4
     },
     "soccer_france_ligue_one": {
-     "best": 85,
-     "ev": -3.8474447260765428,
-     "margin": 0.28450652437395085,
-     "mkts": 42,
-     "outs": 126,
+     "best": 88,
+     "ev": -3.918869057755307,
+     "margin": 0.289022841390268,
+     "mkts": 43,
+     "outs": 129,
      "pos": 11
     },
     "soccer_germany_bundesliga": {
@@ -153,12 +153,12 @@
      "pos": 10
     },
     "soccer_italy_serie_a": {
-     "best": 133,
-     "ev": -6.327493441820073,
-     "margin": 0.43560903959328434,
-     "mkts": 71,
-     "outs": 213,
-     "pos": 16
+     "best": 136,
+     "ev": -6.414766201422123,
+     "margin": 0.44165875805415644,
+     "mkts": 72,
+     "outs": 216,
+     "pos": 17
     },
     "soccer_netherlands_eredivisie": {
      "best": 106,
@@ -169,11 +169,11 @@
      "pos": 5
     },
     "soccer_spain_la_liga": {
-     "best": 139,
-     "ev": -5.557401768677394,
-     "margin": 0.42597052585151896,
-     "mkts": 69,
-     "outs": 207,
+     "best": 142,
+     "ev": -5.647098015421335,
+     "margin": 0.43308787163697815,
+     "mkts": 70,
+     "outs": 210,
      "pos": 15
     },
     "soccer_uefa_champs_league": {
@@ -206,16 +206,16 @@
   "betr_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -431.56424667705426,
-     "outs": 3769
+     "ev": -433.38487337517734,
+     "outs": 3786
     },
     "mid (1.5-2.5)": {
-     "ev": -197.67662870644398,
-     "outs": 3864
+     "ev": -198.34598236159667,
+     "outs": 3875
     },
     "short (<1.5)": {
-     "ev": -75.87599608779806,
-     "outs": 2300
+     "ev": -75.99973213057748,
+     "outs": 2304
     }
    },
    "sports": {
@@ -260,12 +260,12 @@
      "pos": 6
     },
     "boxing_boxing": {
-     "best": 142,
-     "ev": -159.8501297562768,
-     "margin": 47.70711684577968,
-     "mkts": 685,
-     "outs": 1370,
-     "pos": 39
+     "best": 146,
+     "ev": -161.3481075631444,
+     "margin": 48.187989284045905,
+     "mkts": 692,
+     "outs": 1384,
+     "pos": 40
     },
     "cricket_international_t20": {
      "best": 12,
@@ -309,18 +309,18 @@
     },
     "soccer_australia_aleague": {
      "best": 0,
-     "ev": -12.164687928077234,
-     "margin": 4.019121721436041,
-     "mkts": 48,
-     "outs": 144,
+     "ev": -12.56422603031829,
+     "margin": 4.167462269776589,
+     "mkts": 50,
+     "outs": 150,
      "pos": 0
     },
     "soccer_efl_champ": {
      "best": 4,
-     "ev": -17.06587293186638,
-     "margin": 5.277828529506996,
-     "mkts": 87,
-     "outs": 261,
+     "ev": -17.236261999441183,
+     "margin": 5.340506592185059,
+     "mkts": 88,
+     "outs": 264,
      "pos": 0
     },
     "soccer_england_league1": {
@@ -341,10 +341,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 8,
-     "ev": -8.88847536272227,
-     "margin": 2.518190163830564,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -9.07146350893096,
+     "margin": 2.581813422575774,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -357,10 +357,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 15,
-     "ev": -15.71116218376673,
-     "margin": 4.181406013203046,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -15.897511530223404,
+     "margin": 4.242611286272726,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -373,10 +373,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 11,
-     "ev": -14.779573289073339,
-     "margin": 4.143804187248673,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -14.956047215779606,
+     "margin": 4.198749242193728,
+     "mkts": 70,
+     "outs": 210,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -409,16 +409,16 @@
   "betright": {
    "bands": {
     "long (2.5+)": {
-     "ev": -437.63170863637794,
-     "outs": 3676
+     "ev": -439.4462293066793,
+     "outs": 3693
     },
     "mid (1.5-2.5)": {
-     "ev": -194.26343909620584,
-     "outs": 3998
+     "ev": -194.90227799532653,
+     "outs": 4009
     },
     "short (<1.5)": {
-     "ev": -65.44004216701252,
-     "outs": 2242
+     "ev": -65.55778537572063,
+     "outs": 2246
     }
    },
    "sports": {
@@ -463,11 +463,11 @@
      "pos": 2
     },
     "boxing_boxing": {
-     "best": 1208,
-     "ev": -127.92791031763599,
-     "margin": 35.81300591614075,
-     "mkts": 685,
-     "outs": 1370,
+     "best": 1218,
+     "ev": -129.1749754870869,
+     "margin": 36.20181325734707,
+     "mkts": 692,
+     "outs": 1384,
      "pos": 80
     },
     "cricket_international_t20": {
@@ -504,18 +504,18 @@
     },
     "soccer_australia_aleague": {
      "best": 11,
-     "ev": -12.153828549120401,
-     "margin": 3.990571895076068,
-     "mkts": 48,
-     "outs": 144,
+     "ev": -12.635530995661089,
+     "margin": 4.1656585941507736,
+     "mkts": 50,
+     "outs": 150,
      "pos": 0
     },
     "soccer_efl_champ": {
      "best": 1,
-     "ev": -17.189380710963764,
-     "margin": 5.3023875330169705,
-     "mkts": 87,
-     "outs": 261,
+     "ev": -17.359769778538567,
+     "margin": 5.365065595695033,
+     "mkts": 88,
+     "outs": 264,
      "pos": 0
     },
     "soccer_england_league1": {
@@ -536,10 +536,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 1,
-     "ev": -10.82377053386309,
-     "margin": 3.1346467164589105,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -11.047551963528372,
+     "margin": 3.2111055070439405,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -552,10 +552,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 1,
-     "ev": -19.192798462574846,
-     "margin": 5.308357032215447,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -19.407572298481032,
+     "margin": 5.379319203711859,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -568,10 +568,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 1,
-     "ev": -18.225431965383834,
-     "margin": 5.240357911085962,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -18.45882279437617,
+     "margin": 5.316931087710656,
+     "mkts": 70,
+     "outs": 210,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -655,16 +655,16 @@
   "ladbrokes_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -227.75401504090686,
-     "outs": 2117
+     "ev": -228.96331981766002,
+     "outs": 2132
     },
     "mid (1.5-2.5)": {
-     "ev": -122.13641231176605,
-     "outs": 2479
+     "ev": -122.81778027915298,
+     "outs": 2488
     },
     "short (<1.5)": {
-     "ev": -20.32048600631257,
-     "outs": 797
+     "ev": -20.40399732582165,
+     "outs": 799
     }
    },
    "sports": {
@@ -686,10 +686,10 @@
     },
     "basketball_euroleague": {
      "best": 3,
-     "ev": -5.8777907590128535,
-     "margin": 2.489962583371718,
-     "mkts": 31,
-     "outs": 62,
+     "ev": -6.584384005797764,
+     "margin": 2.8082990088510007,
+     "mkts": 35,
+     "outs": 70,
      "pos": 1
     },
     "basketball_nba": {
@@ -750,18 +750,18 @@
     },
     "soccer_australia_aleague": {
      "best": 20,
-     "ev": -9.544883614383336,
-     "margin": 2.983673094002454,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 0
+     "ev": -9.902979977097257,
+     "margin": 3.1168084685171387,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 1
     },
     "soccer_efl_champ": {
      "best": 9,
-     "ev": -17.30467995297066,
-     "margin": 5.43586276097868,
-     "mkts": 80,
-     "outs": 240,
+     "ev": -17.47506902054546,
+     "margin": 5.498540823656743,
+     "mkts": 81,
+     "outs": 243,
      "pos": 3
     },
     "soccer_england_league1": {
@@ -782,10 +782,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 16,
-     "ev": -9.920746138509008,
-     "margin": 2.708440675552106,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -10.111261057203361,
+     "margin": 2.7692514863629167,
+     "mkts": 43,
+     "outs": 129,
      "pos": 2
     },
     "soccer_germany_bundesliga": {
@@ -798,18 +798,18 @@
     },
     "soccer_italy_serie_a": {
      "best": 31,
-     "ev": -18.351923149583314,
-     "margin": 4.464116038139885,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -18.550032234213027,
+     "margin": 4.533759349162506,
+     "mkts": 72,
+     "outs": 216,
      "pos": 4
     },
     "soccer_spain_la_liga": {
      "best": 25,
-     "ev": -17.1902307676748,
-     "margin": 4.444224189536056,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -17.54071215092628,
+     "margin": 4.565572810884678,
+     "mkts": 70,
+     "outs": 210,
      "pos": 6
     },
     "soccer_uefa_champs_league": {
@@ -842,16 +842,16 @@
   "neds": {
    "bands": {
     "long (2.5+)": {
-     "ev": -231.69377144602507,
-     "outs": 2156
+     "ev": -232.90307622277822,
+     "outs": 2171
     },
     "mid (1.5-2.5)": {
-     "ev": -104.27513458900519,
-     "outs": 2075
+     "ev": -104.95650255639212,
+     "outs": 2084
     },
     "short (<1.5)": {
-     "ev": -19.666840745712097,
-     "outs": 765
+     "ev": -19.750352065221175,
+     "outs": 767
     }
    },
    "sports": {
@@ -873,10 +873,10 @@
     },
     "basketball_euroleague": {
      "best": 3,
-     "ev": -5.8777907590128535,
-     "margin": 2.489962583371718,
-     "mkts": 31,
-     "outs": 62,
+     "ev": -6.584384005797764,
+     "margin": 2.8082990088510007,
+     "mkts": 35,
+     "outs": 70,
      "pos": 1
     },
     "basketball_nba": {
@@ -929,18 +929,18 @@
     },
     "soccer_australia_aleague": {
      "best": 20,
-     "ev": -9.544883614383336,
-     "margin": 2.983673094002454,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 0
+     "ev": -9.902979977097257,
+     "margin": 3.1168084685171387,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 1
     },
     "soccer_efl_champ": {
      "best": 9,
-     "ev": -17.30467995297066,
-     "margin": 5.43586276097868,
-     "mkts": 80,
-     "outs": 240,
+     "ev": -17.47506902054546,
+     "margin": 5.498540823656743,
+     "mkts": 81,
+     "outs": 243,
      "pos": 3
     },
     "soccer_england_league1": {
@@ -961,10 +961,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 16,
-     "ev": -9.920746138509008,
-     "margin": 2.708440675552106,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -10.111261057203361,
+     "margin": 2.7692514863629167,
+     "mkts": 43,
+     "outs": 129,
      "pos": 2
     },
     "soccer_germany_bundesliga": {
@@ -977,10 +977,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 31,
-     "ev": -18.351923149583314,
-     "margin": 4.464116038139885,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -18.550032234213027,
+     "margin": 4.533759349162506,
+     "mkts": 72,
+     "outs": 216,
      "pos": 4
     },
     "soccer_netherlands_eredivisie": {
@@ -993,10 +993,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 25,
-     "ev": -17.1902307676748,
-     "margin": 4.444224189536056,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -17.54071215092628,
+     "margin": 4.565572810884678,
+     "mkts": 70,
+     "outs": 210,
      "pos": 6
     },
     "soccer_uefa_champs_league": {
@@ -1029,16 +1029,16 @@
   "picklebet_au": {
    "bands": {
     "long (2.5+)": {
-     "ev": -485.50426087610316,
-     "outs": 3207
+     "ev": -487.3791924739883,
+     "outs": 3224
     },
     "mid (1.5-2.5)": {
-     "ev": -181.20588973538858,
-     "outs": 2668
+     "ev": -182.0220269181417,
+     "outs": 2679
     },
     "short (<1.5)": {
-     "ev": -94.01600802552143,
-     "outs": 2012
+     "ev": -94.18476157025499,
+     "outs": 2016
     }
    },
    "sports": {
@@ -1060,10 +1060,10 @@
     },
     "basketball_euroleague": {
      "best": 0,
-     "ev": -5.910026459420415,
-     "margin": 2.5411852890153384,
-     "mkts": 28,
-     "outs": 56,
+     "ev": -6.703731447380225,
+     "margin": 2.9005524362350577,
+     "mkts": 32,
+     "outs": 64,
      "pos": 0
     },
     "basketball_nba": {
@@ -1091,27 +1091,27 @@
      "pos": 0
     },
     "boxing_boxing": {
-     "best": 242,
-     "ev": -141.34518876470497,
-     "margin": 44.17573425278189,
-     "mkts": 522,
-     "outs": 1044,
+     "best": 243,
+     "ev": -142.24136723639558,
+     "margin": 44.406425936425485,
+     "mkts": 525,
+     "outs": 1050,
      "pos": 21
     },
     "soccer_australia_aleague": {
      "best": 4,
-     "ev": -9.644442900828526,
-     "margin": 3.117121270296332,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 0
+     "ev": -9.97805642235913,
+     "margin": 3.2431442692775887,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 1
     },
     "soccer_efl_champ": {
      "best": 9,
-     "ev": -17.81656540671984,
-     "margin": 5.4573480660675475,
-     "mkts": 80,
-     "outs": 240,
+     "ev": -18.00200825610558,
+     "margin": 5.524833821053303,
+     "mkts": 81,
+     "outs": 243,
      "pos": 3
     },
     "soccer_england_league1": {
@@ -1132,10 +1132,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 3,
-     "ev": -10.361001978359116,
-     "margin": 2.933112674529628,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -10.599636485908507,
+     "margin": 3.007841249258203,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1148,10 +1148,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 5,
-     "ev": -19.022207555667983,
-     "margin": 4.9084376091297175,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -19.22423463763185,
+     "margin": 4.975487417558837,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -1164,10 +1164,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 6,
-     "ev": -16.42023699569645,
-     "margin": 4.45290602549383,
-     "mkts": 65,
-     "outs": 195,
+     "ev": -16.63045790098832,
+     "margin": 4.519912920970864,
+     "mkts": 66,
+     "outs": 198,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -1200,12 +1200,12 @@
   "playup": {
    "bands": {
     "long (2.5+)": {
-     "ev": -206.42970945592,
-     "outs": 2121
+     "ev": -207.44960454312695,
+     "outs": 2134
     },
     "mid (1.5-2.5)": {
-     "ev": -99.89171681458262,
-     "outs": 1947
+     "ev": -100.30833629416638,
+     "outs": 1954
     },
     "short (<1.5)": {
      "ev": -29.699094680014436,
@@ -1246,11 +1246,11 @@
      "pos": 8
     },
     "boxing_boxing": {
-     "best": 14,
-     "ev": -1.460559994219241,
-     "margin": 0.8746442607399381,
-     "mkts": 14,
-     "outs": 28,
+     "best": 15,
+     "ev": -1.5667109541020507,
+     "margin": 0.9371188507927908,
+     "mkts": 15,
+     "outs": 30,
      "pos": 0
     },
     "cricket_international_t20": {
@@ -1279,18 +1279,18 @@
     },
     "soccer_australia_aleague": {
      "best": 2,
-     "ev": -9.646642121498436,
-     "margin": 3.2058276605253972,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 0
+     "ev": -10.007109690249681,
+     "margin": 3.337914839564642,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 1
     },
     "soccer_efl_champ": {
      "best": 0,
-     "ev": -21.748892778905052,
-     "margin": 7.110804922276808,
-     "mkts": 87,
-     "outs": 261,
+     "ev": -21.96928184647986,
+     "margin": 7.192820275587944,
+     "mkts": 88,
+     "outs": 264,
      "pos": 0
     },
     "soccer_england_league1": {
@@ -1311,10 +1311,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -11.176553409985187,
-     "margin": 3.434705487012347,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -11.437109447678148,
+     "margin": 3.5186716119620787,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1327,10 +1327,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 0,
-     "ev": -20.824399346448544,
-     "margin": 5.759008316637711,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -21.05485091786192,
+     "margin": 5.836020094909682,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -1343,10 +1343,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 0,
-     "ev": -18.569476784734768,
-     "margin": 5.560745932201439,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -18.827976146210275,
+     "margin": 5.6450904553510135,
+     "mkts": 70,
+     "outs": 210,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -1379,16 +1379,16 @@
   "pointsbetau": {
    "bands": {
     "long (2.5+)": {
-     "ev": -284.88295345852674,
-     "outs": 3246
+     "ev": -285.9889166401936,
+     "outs": 3261
     },
     "mid (1.5-2.5)": {
-     "ev": -151.02443842577486,
-     "outs": 3544
+     "ev": -151.55121610165043,
+     "outs": 3553
     },
     "short (<1.5)": {
-     "ev": -52.1082759039403,
-     "outs": 1752
+     "ev": -52.17425963806023,
+     "outs": 1754
     }
    },
    "sports": {
@@ -1410,10 +1410,10 @@
     },
     "basketball_euroleague": {
      "best": 3,
-     "ev": -4.906130359652628,
-     "margin": 2.019978682901253,
-     "mkts": 31,
-     "outs": 62,
+     "ev": -5.49770471237295,
+     "margin": 2.271572273998096,
+     "mkts": 35,
+     "outs": 70,
      "pos": 0
     },
     "basketball_nba": {
@@ -1481,20 +1481,20 @@
      "pos": 0
     },
     "soccer_australia_aleague": {
-     "best": 8,
-     "ev": -8.863770347510455,
-     "margin": 2.8648278149528803,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 2
+     "best": 9,
+     "ev": -9.179441588102769,
+     "margin": 2.9832237559294663,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 3
     },
     "soccer_efl_champ": {
-     "best": 33,
-     "ev": -16.143263844033548,
-     "margin": 5.100695544487951,
-     "mkts": 87,
-     "outs": 261,
-     "pos": 3
+     "best": 34,
+     "ev": -16.321428118112163,
+     "margin": 5.172171682112812,
+     "mkts": 88,
+     "outs": 264,
+     "pos": 4
     },
     "soccer_england_league1": {
      "best": 1,
@@ -1514,10 +1514,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 19,
-     "ev": -8.955516849789232,
-     "margin": 2.6345129745326337,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -9.162622176477209,
+     "margin": 2.6988890575600797,
+     "mkts": 43,
+     "outs": 129,
      "pos": 2
     },
     "soccer_germany_bundesliga": {
@@ -1530,10 +1530,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 34,
-     "ev": -14.87713679049447,
-     "margin": 4.16350011979552,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -15.083081869792487,
+     "margin": 4.228824600412355,
+     "mkts": 72,
+     "outs": 216,
      "pos": 5
     },
     "soccer_netherlands_eredivisie": {
@@ -1546,10 +1546,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 29,
-     "ev": -14.66215830599294,
-     "margin": 4.125242966099169,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -14.862422624278079,
+     "margin": 4.18693565937081,
+     "mkts": 70,
+     "outs": 210,
      "pos": 2
     },
     "soccer_uefa_champs_league": {
@@ -1574,16 +1574,16 @@
   "sportsbet": {
    "bands": {
     "long (2.5+)": {
-     "ev": -300.5148385731506,
-     "outs": 3162
+     "ev": -301.3042801430004,
+     "outs": 3177
     },
     "mid (1.5-2.5)": {
-     "ev": -178.7624923371281,
-     "outs": 3354
+     "ev": -179.32739361711063,
+     "outs": 3363
     },
     "short (<1.5)": {
-     "ev": -78.30241142484869,
-     "outs": 1837
+     "ev": -78.40587741758976,
+     "outs": 1839
     }
    },
    "sports": {
@@ -1604,11 +1604,11 @@
      "pos": 8
     },
     "basketball_euroleague": {
-     "best": 7,
-     "ev": -3.62935732618654,
-     "margin": 1.8723874342701734,
-     "mkts": 31,
-     "outs": 62,
+     "best": 8,
+     "ev": -4.127483747173225,
+     "margin": 2.1130452688960615,
+     "mkts": 35,
+     "outs": 70,
      "pos": 3
     },
     "basketball_nba": {
@@ -1669,19 +1669,19 @@
     },
     "soccer_australia_aleague": {
      "best": 7,
-     "ev": -8.039390502765626,
-     "margin": 2.702774158821568,
-     "mkts": 48,
-     "outs": 144,
-     "pos": 0
+     "ev": -8.355279850736276,
+     "margin": 2.8229526224433856,
+     "mkts": 50,
+     "outs": 150,
+     "pos": 1
     },
     "soccer_efl_champ": {
      "best": 6,
-     "ev": -14.302842754987065,
-     "margin": 4.677932658120639,
-     "mkts": 87,
-     "outs": 261,
-     "pos": 1
+     "ev": -14.444158708246048,
+     "margin": 4.732233347188668,
+     "mkts": 88,
+     "outs": 264,
+     "pos": 2
     },
     "soccer_england_league1": {
      "best": 1,
@@ -1701,10 +1701,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 5,
-     "ev": -7.105427410532558,
-     "margin": 2.2778874296714573,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -7.249760537568605,
+     "margin": 2.326793478577506,
+     "mkts": 43,
+     "outs": 129,
      "pos": 2
     },
     "soccer_germany_bundesliga": {
@@ -1717,10 +1717,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 11,
-     "ev": -11.583505344198786,
-     "margin": 3.6581526813239647,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -11.775752465698757,
+     "margin": 3.7238092469805304,
+     "mkts": 70,
+     "outs": 210,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -1733,10 +1733,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 14,
-     "ev": -11.220812777059038,
-     "margin": 3.6469836150795505,
-     "mkts": 68,
-     "outs": 204,
+     "ev": -11.386709648880167,
+     "margin": 3.699659200363832,
+     "mkts": 69,
+     "outs": 207,
      "pos": 3
     },
     "soccer_uefa_champs_league": {
@@ -1769,16 +1769,16 @@
   "swiftbet": {
    "bands": {
     "long (2.5+)": {
-     "ev": -318.086350351561,
-     "outs": 2602
+     "ev": -319.41610772952185,
+     "outs": 2617
     },
     "mid (1.5-2.5)": {
-     "ev": -176.17208363758087,
-     "outs": 2770
+     "ev": -176.83396782648362,
+     "outs": 2779
     },
     "short (<1.5)": {
-     "ev": -67.3641760530992,
-     "outs": 1548
+     "ev": -67.46673680229003,
+     "outs": 1550
     }
    },
    "sports": {
@@ -1800,10 +1800,10 @@
     },
     "basketball_euroleague": {
      "best": 0,
-     "ev": -4.159573497866347,
-     "margin": 1.7487944027874263,
-     "mkts": 24,
-     "outs": 48,
+     "ev": -4.788005658206279,
+     "margin": 2.0385474251122035,
+     "mkts": 28,
+     "outs": 56,
      "pos": 0
     },
     "basketball_nba": {
@@ -1840,18 +1840,18 @@
     },
     "soccer_australia_aleague": {
      "best": 0,
-     "ev": -12.775468390846186,
-     "margin": 4.22737448599675,
-     "mkts": 48,
-     "outs": 144,
+     "ev": -13.243701010486182,
+     "margin": 4.398320398321973,
+     "mkts": 50,
+     "outs": 150,
      "pos": 0
     },
     "soccer_efl_champ": {
      "best": 0,
-     "ev": -22.435555793952858,
-     "margin": 7.08782398421787,
-     "mkts": 83,
-     "outs": 249,
+     "ev": -22.655944861527665,
+     "margin": 7.169839337529006,
+     "mkts": 84,
+     "outs": 252,
      "pos": 0
     },
     "soccer_england_league1": {
@@ -1872,10 +1872,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -12.027267321405228,
-     "margin": 3.520004480782567,
-     "mkts": 39,
-     "outs": 117,
+     "ev": -12.2918420345271,
+     "margin": 3.6097480705261566,
+     "mkts": 40,
+     "outs": 120,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -1888,10 +1888,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 0,
-     "ev": -18.765396635598798,
-     "margin": 5.25459145014341,
-     "mkts": 61,
-     "outs": 183,
+     "ev": -19.01449273599779,
+     "margin": 5.339678776610047,
+     "mkts": 62,
+     "outs": 186,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -1904,10 +1904,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 0,
-     "ev": -12.990107943280272,
-     "margin": 3.816355525307096,
-     "mkts": 45,
-     "outs": 135,
+     "ev": -13.253585598259143,
+     "margin": 3.9034556285062707,
+     "mkts": 46,
+     "outs": 138,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -1940,12 +1940,12 @@
   "tab": {
    "bands": {
     "long (2.5+)": {
-     "ev": -335.45837132131896,
-     "outs": 2922
+     "ev": -336.4304282871066,
+     "outs": 2935
     },
     "mid (1.5-2.5)": {
-     "ev": -152.91967223683756,
-     "outs": 3159
+     "ev": -153.20656836269123,
+     "outs": 3164
     },
     "short (<1.5)": {
      "ev": -40.213936772858055,
@@ -2043,18 +2043,18 @@
     },
     "soccer_australia_aleague": {
      "best": 1,
-     "ev": -9.552503214132937,
-     "margin": 3.126256018613593,
-     "mkts": 46,
-     "outs": 138,
-     "pos": 1
+     "ev": -9.91699418536091,
+     "margin": 3.2581329187240233,
+     "mkts": 48,
+     "outs": 144,
+     "pos": 2
     },
     "soccer_efl_champ": {
      "best": 0,
-     "ev": -19.994898561379813,
-     "margin": 6.423143796945575,
-     "mkts": 87,
-     "outs": 261,
+     "ev": -20.180341410765553,
+     "margin": 6.490629551931329,
+     "mkts": 88,
+     "outs": 264,
      "pos": 0
     },
     "soccer_england_league1": {
@@ -2075,10 +2075,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 0,
-     "ev": -10.161512027221784,
-     "margin": 3.106548302525083,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -10.425175227797059,
+     "margin": 3.1892133851901656,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -2091,18 +2091,18 @@
     },
     "soccer_italy_serie_a": {
      "best": 3,
-     "ev": -18.76771100389817,
-     "margin": 5.208105156041528,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -18.995231593746677,
+     "margin": 5.283091472407154,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_spain_la_liga": {
      "best": 10,
-     "ev": -15.182593841121196,
-     "margin": 4.603004138444115,
-     "mkts": 63,
-     "outs": 189,
+     "ev": -15.400429321725026,
+     "margin": 4.674365375246529,
+     "mkts": 64,
+     "outs": 192,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -2127,25 +2127,25 @@
   "tabtouch": {
    "bands": {
     "long (2.5+)": {
-     "ev": -330.67133659190023,
-     "outs": 3015
+     "ev": -331.95598161117164,
+     "outs": 3029
     },
     "mid (1.5-2.5)": {
-     "ev": -166.42238511616486,
-     "outs": 2812
+     "ev": -167.24439677209767,
+     "outs": 2822
     },
     "short (<1.5)": {
-     "ev": -82.69261750713358,
-     "outs": 1734
+     "ev": -82.7238347132831,
+     "outs": 1736
     }
    },
    "sports": {
     "basketball_euroleague": {
      "best": 4,
-     "ev": -5.0378795818211835,
-     "margin": 1.9894322271047582,
-     "mkts": 31,
-     "outs": 62,
+     "ev": -5.6758601900000105,
+     "margin": 2.2472847727876313,
+     "mkts": 35,
+     "outs": 70,
      "pos": 1
     },
     "basketball_nba": {
@@ -2205,19 +2205,19 @@
      "pos": 0
     },
     "soccer_australia_aleague": {
-     "best": 30,
-     "ev": -12.41099510171206,
-     "margin": 4.043815617514227,
-     "mkts": 48,
-     "outs": 144,
+     "best": 31,
+     "ev": -12.876796398093761,
+     "margin": 4.215000013165616,
+     "mkts": 50,
+     "outs": 150,
      "pos": 9
     },
     "soccer_efl_champ": {
      "best": 0,
-     "ev": -27.082263139544697,
-     "margin": 8.710756263620553,
-     "mkts": 87,
-     "outs": 261,
+     "ev": -27.355588759056122,
+     "margin": 8.81603491354206,
+     "mkts": 88,
+     "outs": 264,
      "pos": 0
     },
     "soccer_england_league1": {
@@ -2238,10 +2238,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 1,
-     "ev": -12.217527957984172,
-     "margin": 3.7451741829757115,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -12.470557223191468,
+     "margin": 3.8316720732710703,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -2254,10 +2254,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 10,
-     "ev": -19.504764639236424,
-     "margin": 6.2587826798793165,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -19.76153973999989,
+     "margin": 6.354575384826951,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -2270,10 +2270,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 0,
-     "ev": -19.85517516292341,
-     "margin": 6.093774628981305,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -20.10613715423444,
+     "margin": 6.180607241695149,
+     "mkts": 70,
+     "outs": 210,
      "pos": 0
     },
     "soccer_uefa_champs_league": {
@@ -2306,16 +2306,16 @@
   "unibet": {
    "bands": {
     "long (2.5+)": {
-     "ev": -308.13612158736026,
-     "outs": 3084
+     "ev": -309.4613193592988,
+     "outs": 3099
     },
     "mid (1.5-2.5)": {
-     "ev": -144.73379190973736,
-     "outs": 2808
+     "ev": -145.45356169975489,
+     "outs": 2817
     },
     "short (<1.5)": {
-     "ev": -66.30283017463871,
-     "outs": 1711
+     "ev": -66.33404738078823,
+     "outs": 1713
     }
    },
    "sports": {
@@ -2337,10 +2337,10 @@
     },
     "basketball_euroleague": {
      "best": 4,
-     "ev": -5.018120653237313,
-     "margin": 1.9783234062285198,
-     "mkts": 31,
-     "outs": 62,
+     "ev": -5.65610126141614,
+     "margin": 2.236175951911393,
+     "mkts": 35,
+     "outs": 70,
      "pos": 1
     },
     "basketball_nba": {
@@ -2401,18 +2401,18 @@
     },
     "soccer_australia_aleague": {
      "best": 0,
-     "ev": -13.936715248919366,
-     "margin": 4.613005738344851,
-     "mkts": 48,
-     "outs": 144,
+     "ev": -14.430989746347013,
+     "margin": 4.796259016581944,
+     "mkts": 50,
+     "outs": 150,
      "pos": 2
     },
     "soccer_efl_champ": {
      "best": 37,
-     "ev": -20.623814046939103,
-     "margin": 6.475807210927833,
-     "mkts": 87,
-     "outs": 261,
+     "ev": -20.832085884639593,
+     "margin": 6.556196004524174,
+     "mkts": 88,
+     "outs": 264,
      "pos": 13
     },
     "soccer_england_league1": {
@@ -2433,10 +2433,10 @@
     },
     "soccer_france_ligue_one": {
      "best": 6,
-     "ev": -11.344118894858122,
-     "margin": 3.400441759054097,
-     "mkts": 42,
-     "outs": 126,
+     "ev": -11.597148160065418,
+     "margin": 3.486939649349456,
+     "mkts": 43,
+     "outs": 129,
      "pos": 0
     },
     "soccer_germany_bundesliga": {
@@ -2449,10 +2449,10 @@
     },
     "soccer_italy_serie_a": {
      "best": 10,
-     "ev": -19.423671229905775,
-     "margin": 6.200020492362959,
-     "mkts": 71,
-     "outs": 213,
+     "ev": -19.68044633066924,
+     "margin": 6.2958131973105935,
+     "mkts": 72,
+     "outs": 216,
      "pos": 0
     },
     "soccer_netherlands_eredivisie": {
@@ -2465,10 +2465,10 @@
     },
     "soccer_spain_la_liga": {
      "best": 18,
-     "ev": -16.407950240820156,
-     "margin": 4.978981658797414,
-     "mkts": 69,
-     "outs": 207,
+     "ev": -16.633803699648013,
+     "margin": 5.058178756435284,
+     "mkts": 70,
+     "outs": 210,
      "pos": 1
     },
     "soccer_uefa_champs_league": {
@@ -2502,28 +2502,28 @@
  "ref_markets": {
   "americanfootball_ncaaf": 52,
   "americanfootball_nfl": 74,
-  "basketball_euroleague": 31,
+  "basketball_euroleague": 35,
   "basketball_nba": 651,
   "basketball_nbl": 108,
   "basketball_ncaab": 1593,
-  "boxing_boxing": 773,
+  "boxing_boxing": 780,
   "cricket_international_t20": 71,
   "cricket_odi": 66,
   "cricket_test_match": 23,
   "icehockey_nhl": 443,
   "mma_mixed_martial_arts": 281,
-  "soccer_australia_aleague": 48,
-  "soccer_efl_champ": 87,
+  "soccer_australia_aleague": 50,
+  "soccer_efl_champ": 88,
   "soccer_england_league1": 19,
   "soccer_epl": 112,
-  "soccer_france_ligue_one": 42,
+  "soccer_france_ligue_one": 43,
   "soccer_germany_bundesliga": 62,
-  "soccer_italy_serie_a": 71,
+  "soccer_italy_serie_a": 72,
   "soccer_netherlands_eredivisie": 55,
-  "soccer_spain_la_liga": 69,
+  "soccer_spain_la_liga": 70,
   "soccer_uefa_champs_league": 32,
   "soccer_uefa_europa_league": 27,
   "soccer_usa_mls": 28
  },
- "runs": 423
+ "runs": 424
 }

@@ -5,7 +5,7 @@
     "away": "Be\u015fikta\u015f J.K.",
     "books": {
      "betfair_ex_au": {
-      "Be\u015fikta\u015f J.K.": 4.5,
+      "Be\u015fikta\u015f J.K.": 4.4,
       "Dubai Basketball": 1.26
      },
      "pinnacle": {
@@ -20,9 +20,69 @@
     "home": "Dubai Basketball",
     "lines": {},
     "start": "2026-12-11T16:00:00Z"
+   },
+   {
+    "away": "Olympiacos",
+    "books": {
+     "betfair_ex_au": {
+      "Olympiacos": 2.38,
+      "Panathinaikos": 1.71
+     },
+     "pinnacle": {
+      "Olympiacos": 2.27,
+      "Panathinaikos": 1.67
+     },
+     "sportsbet": {
+      "Olympiacos": 2.18,
+      "Panathinaikos": 1.66
+     }
+    },
+    "home": "Panathinaikos",
+    "lines": {},
+    "start": "2026-12-11T19:15:00Z"
+   },
+   {
+    "away": "Maccabi Tel Aviv",
+    "books": {
+     "betfair_ex_au": {
+      "Maccabi Tel Aviv": 2.7,
+      "Virtus Segafredo Bologna": 1.57
+     },
+     "pinnacle": {
+      "Maccabi Tel Aviv": 2.63,
+      "Virtus Segafredo Bologna": 1.52
+     },
+     "sportsbet": {
+      "Maccabi Tel Aviv": 2.49,
+      "Virtus Segafredo Bologna": 1.52
+     }
+    },
+    "home": "Virtus Segafredo Bologna",
+    "lines": {},
+    "start": "2026-12-11T19:30:00Z"
+   },
+   {
+    "away": "FC Barcelona B\u00e0squet",
+    "books": {
+     "betfair_ex_au": {
+      "FC Barcelona B\u00e0squet": 3.15,
+      "KK Partizan NIS": 1.46
+     },
+     "pinnacle": {
+      "FC Barcelona B\u00e0squet": 3.09,
+      "KK Partizan NIS": 1.4
+     },
+     "sportsbet": {
+      "FC Barcelona B\u00e0squet": 3.07,
+      "KK Partizan NIS": 1.36
+     }
+    },
+    "home": "KK Partizan NIS",
+    "lines": {},
+    "start": "2026-12-11T19:45:00Z"
    }
   ],
-  "ts": "2026-12-11T04:00:52.729680+00:00"
+  "ts": "2026-12-11T08:00:53.589290+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -125,7 +185,7 @@
      "betfair_ex_au": {
       "Constantino Nanga": 2.58,
       "Draw": 13.0,
-      "Lerrone Richards": 1.69
+      "Lerrone Richards": 1.72
      },
      "pinnacle": {
       "Constantino Nanga": 2.24,
@@ -224,9 +284,9 @@
     "away": "Martin Bakole",
     "books": {
      "betfair_ex_au": {
-      "Deontay Wilder": 2.86,
-      "Draw": 29.0,
-      "Martin Bakole": 1.54
+      "Deontay Wilder": 2.9,
+      "Draw": 32.0,
+      "Martin Bakole": 1.55
      },
      "pinnacle": {
       "Deontay Wilder": 2.98,
@@ -246,7 +306,7 @@
     "away": "Anthony Joshua",
     "books": {
      "betfair_ex_au": {
-      "Anthony Joshua": 2.62,
+      "Anthony Joshua": 2.64,
       "Draw": 20.0,
       "Tyson Fury": 1.74
      },
@@ -269,7 +329,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T07:30:45.785421+00:00"
+  "ts": "2026-12-11T08:00:53.589290+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -277,24 +337,24 @@
     "away": "Macarthur FC",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 2.52,
+      "Adelaide United": 2.3,
       "Draw": 4.0,
-      "Macarthur FC": 2.78
+      "Macarthur FC": 3.1
      },
      "pinnacle": {
       "Adelaide United": 2.43,
-      "Draw": 3.92,
-      "Macarthur FC": 2.75
+      "Draw": 3.93,
+      "Macarthur FC": 2.74
      },
      "playup": {
-      "Adelaide United": 2.4,
+      "Adelaide United": 2.2,
       "Draw": 3.75,
-      "Macarthur FC": 2.6
+      "Macarthur FC": 2.9
      },
      "sportsbet": {
-      "Adelaide United": 2.4,
+      "Adelaide United": 2.2,
       "Draw": 3.8,
-      "Macarthur FC": 2.7
+      "Macarthur FC": 2.95
      }
     },
     "home": "Adelaide United",
@@ -304,12 +364,12 @@
        [
         "Over",
         3.0,
-        1.88
+        1.87
        ],
        [
         "Under",
         3.0,
-        2.01
+        2.03
        ]
       ]
      },
@@ -318,12 +378,12 @@
        [
         "Over",
         3.5,
-        2.3
+        2.2
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.65
        ]
       ]
      }
@@ -339,14 +399,14 @@
       "Perth Glory": 3.15
      },
      "pinnacle": {
-      "Draw": 3.59,
+      "Draw": 3.58,
       "Melbourne City": 2.37,
       "Perth Glory": 3.03
      },
      "playup": {
-      "Draw": 3.5,
-      "Melbourne City": 2.3,
-      "Perth Glory": 2.9
+      "Draw": 3.4,
+      "Melbourne City": 2.28,
+      "Perth Glory": 3.0
      },
      "sportsbet": {
       "Draw": 3.5,
@@ -388,7 +448,131 @@
     "start": "2026-12-11T10:45:00Z"
    }
   ],
-  "ts": "2026-12-11T07:41:52.496152+00:00"
+  "ts": "2026-12-11T08:00:53.589290+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Wrexham AFC",
+    "books": {
+     "betfair_ex_au": {
+      "Bolton Wanderers": 2.9,
+      "Draw": 3.45,
+      "Wrexham AFC": 2.7
+     },
+     "pinnacle": {
+      "Bolton Wanderers": 2.85,
+      "Draw": 3.2,
+      "Wrexham AFC": 2.69
+     },
+     "playup": {
+      "Bolton Wanderers": 2.65,
+      "Draw": 3.2,
+      "Wrexham AFC": 2.55
+     },
+     "sportsbet": {
+      "Bolton Wanderers": 2.75,
+      "Draw": 3.35,
+      "Wrexham AFC": 2.55
+     }
+    },
+    "home": "Bolton Wanderers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.87
+       ],
+       [
+        "Under",
+        2.25,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.08
+       ],
+       [
+        "Under",
+        2.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-11T08:00:53.589290+00:00"
+ },
+ "soccer_france_ligue_one": {
+  "events": [
+   {
+    "away": "Toulouse",
+    "books": {
+     "betfair_ex_au": {
+      "Auxerre": 4.4,
+      "Draw": 3.9,
+      "Toulouse": 1.92
+     },
+     "pinnacle": {
+      "Auxerre": 4.14,
+      "Draw": 3.83,
+      "Toulouse": 1.88
+     },
+     "playup": {
+      "Auxerre": 3.85,
+      "Draw": 3.6,
+      "Toulouse": 1.83
+     },
+     "sportsbet": {
+      "Auxerre": 4.2,
+      "Draw": 3.7,
+      "Toulouse": 1.85
+     }
+    },
+    "home": "Auxerre",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.01
+       ],
+       [
+        "Under",
+        2.75,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T19:45:00Z"
+   }
+  ],
+  "ts": "2026-12-11T08:00:53.589290+00:00"
  },
  "soccer_germany_bundesliga": {
   "events": [
@@ -451,5 +635,129 @@
    }
   ],
   "ts": "2026-12-11T07:30:45.785421+00:00"
+ },
+ "soccer_italy_serie_a": {
+  "events": [
+   {
+    "away": "Frosinone",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.85,
+      "Frosinone": 2.36,
+      "Udinese": 3.1
+     },
+     "pinnacle": {
+      "Draw": 3.78,
+      "Frosinone": 2.26,
+      "Udinese": 3.09
+     },
+     "playup": {
+      "Draw": 3.55,
+      "Frosinone": 2.25,
+      "Udinese": 2.85
+     },
+     "sportsbet": {
+      "Draw": 3.6,
+      "Frosinone": 2.2,
+      "Udinese": 3.0
+     }
+    },
+    "home": "Udinese",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.88
+       ],
+       [
+        "Under",
+        3.0,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.35
+       ],
+       [
+        "Under",
+        3.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T19:45:00Z"
+   }
+  ],
+  "ts": "2026-12-11T08:00:53.589290+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Sevilla",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "Elche CF": 4.2,
+      "Sevilla": 2.02
+     },
+     "pinnacle": {
+      "Draw": 3.64,
+      "Elche CF": 4.03,
+      "Sevilla": 1.96
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Elche CF": 3.75,
+      "Sevilla": 1.91
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Elche CF": 4.0,
+      "Sevilla": 1.95
+     }
+    },
+    "home": "Elche CF",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.96
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.87
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-11T08:00:53.589290+00:00"
  }
 }
