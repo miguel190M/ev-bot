@@ -4998,7 +4998,7 @@
     "alerted_at": "2026-12-10T20:00:54.610289+00:00",
     "lead_hours": 10.5,
     "logged_at": "2026-12-10T20:30:38.347379+00:00",
-    "closing_fair_odds": 1.482,
+    "closing_fair_odds": 1.383,
     "closing_captured_at": "2026-12-11T06:00:55.839934+00:00",
     "closing_betfair_odds": 1.49
   },
@@ -5026,8 +5026,8 @@
     "alerted_at": "2026-12-10T20:00:54.610289+00:00",
     "lead_hours": 21.5,
     "logged_at": "2026-12-10T21:00:47.883351+00:00",
-    "closing_fair_odds": 1.201,
-    "closing_captured_at": "2026-12-11T06:00:55.839934+00:00"
+    "closing_fair_odds": 1.192,
+    "closing_captured_at": "2026-12-11T06:30:41.743729+00:00"
   },
   "9535": {
     "event_id": "c5131f1a4e61b2edece6b7856fe6b436",
@@ -5059,5 +5059,35 @@
     "clv_pct": -0.1,
     "net_clv_pct": -0.1,
     "resolved_at": "2026-12-11T04:00:52.741926+00:00"
+  },
+  "68db": {
+    "event_id": "0b629a238b2f333babea078766b9a4bb",
+    "sport_key": "boxing_boxing",
+    "commence_time": "2026-12-12T02:00:00Z",
+    "home_team": "Tyson Fury",
+    "away_team": "Anthony Joshua",
+    "market_key": "h2h",
+    "bookmaker_title": "Betfair",
+    "outcome": "Anthony Joshua",
+    "price": 2.64,
+    "commission": 0.03,
+    "ev_pct": 7.57,
+    "anchor": "pinnacle",
+    "sharp_disagreement": false,
+    "large_edge": false,
+    "arb_hedge": false,
+    "stake": 10.0,
+    "status": "open",
+    "profit": null,
+    "source": "live",
+    "bookmaker_key": "betfair_ex_au",
+    "alerted_at": "2026-12-11T01:00:51.644192+00:00",
+    "lead_hours": 25.0,
+    "logged_at": "2026-12-11T06:30:36.257698+00:00",
+    "alert_price": 2.62,
+    "alert_ev_pct": 6.76,
+    "closing_fair_odds": 2.388,
+    "closing_captured_at": "2026-12-11T06:30:41.743729+00:00",
+    "closing_betfair_odds": 2.649
   }
 }
