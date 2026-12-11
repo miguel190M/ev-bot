@@ -182,7 +182,7 @@
      "betfair_ex_au": {
       "Damazion Vanhouter": 1.04,
       "Draw": 48.0,
-      "Michael Essomba": 23.0
+      "Michael Essomba": 24.0
      },
      "pinnacle": {
       "Damazion Vanhouter": 1.02,
@@ -225,7 +225,7 @@
     "books": {
      "betfair_ex_au": {
       "Deontay Wilder": 2.86,
-      "Draw": 34.0,
+      "Draw": 29.0,
       "Martin Bakole": 1.54
      },
      "pinnacle": {
@@ -246,13 +246,13 @@
     "away": "Anthony Joshua",
     "books": {
      "betfair_ex_au": {
-      "Anthony Joshua": 2.64,
+      "Anthony Joshua": 2.62,
       "Draw": 20.0,
       "Tyson Fury": 1.74
      },
      "pinnacle": {
-      "Anthony Joshua": 2.31,
-      "Tyson Fury": 1.68
+      "Anthony Joshua": 2.33,
+      "Tyson Fury": 1.67
      },
      "playup": {
       "Anthony Joshua": 2.35,
@@ -269,7 +269,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T07:00:57.534099+00:00"
+  "ts": "2026-12-11T07:30:45.785421+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -277,13 +277,13 @@
     "away": "Macarthur FC",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 2.48,
-      "Draw": 3.95,
-      "Macarthur FC": 2.76
+      "Adelaide United": 2.5,
+      "Draw": 4.0,
+      "Macarthur FC": 2.8
      },
      "pinnacle": {
-      "Adelaide United": 2.42,
-      "Draw": 3.95,
+      "Adelaide United": 2.44,
+      "Draw": 3.89,
       "Macarthur FC": 2.75
      },
      "playup": {
@@ -304,12 +304,12 @@
        [
         "Over",
         3.0,
-        1.84
+        1.91
        ],
        [
         "Under",
         3.0,
-        2.06
+        1.98
        ]
       ]
      },
@@ -339,13 +339,13 @@
       "Perth Glory": 3.15
      },
      "pinnacle": {
-      "Draw": 3.57,
+      "Draw": 3.59,
       "Melbourne City": 2.38,
       "Perth Glory": 3.02
      },
      "playup": {
-      "Draw": 3.4,
-      "Melbourne City": 2.35,
+      "Draw": 3.5,
+      "Melbourne City": 2.3,
       "Perth Glory": 2.9
      },
      "sportsbet": {
@@ -360,13 +360,13 @@
       "totals": [
        [
         "Over",
-        2.5,
-        1.85
+        2.75,
+        2.06
        ],
        [
         "Under",
-        2.5,
-        2.04
+        2.75,
+        1.84
        ]
       ]
      },
@@ -375,12 +375,12 @@
        [
         "Over",
         2.5,
-        1.8
+        1.77
        ],
        [
         "Under",
         2.5,
-        1.98
+        2.02
        ]
       ]
      }
@@ -388,6 +388,68 @@
     "start": "2026-12-11T10:45:00Z"
    }
   ],
-  "ts": "2026-12-11T07:00:57.534099+00:00"
+  "ts": "2026-12-11T07:30:45.785421+00:00"
+ },
+ "soccer_germany_bundesliga": {
+  "events": [
+   {
+    "away": "FC Schalke 04",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "FC Schalke 04": 3.3,
+      "Hamburger SV": 2.34
+     },
+     "pinnacle": {
+      "Draw": 3.63,
+      "FC Schalke 04": 3.17,
+      "Hamburger SV": 2.27
+     },
+     "playup": {
+      "Draw": 3.4,
+      "FC Schalke 04": 3.0,
+      "Hamburger SV": 2.2
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "FC Schalke 04": 3.05,
+      "Hamburger SV": 2.25
+     }
+    },
+    "home": "Hamburger SV",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.94
+       ],
+       [
+        "Under",
+        2.75,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.7
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T19:30:00Z"
+   }
+  ],
+  "ts": "2026-12-11T07:30:45.785421+00:00"
  }
 }
