@@ -2,319 +2,10 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "Denver Nuggets",
-    "books": {
-     "betfair_ex_au": {
-      "Denver Nuggets": 1.81,
-      "Golden State Warriors": 2.18
-     },
-     "pinnacle": {
-      "Denver Nuggets": 1.82,
-      "Golden State Warriors": 2.13
-     },
-     "playup": {
-      "Denver Nuggets": 1.75,
-      "Golden State Warriors": 2.05
-     },
-     "sportsbet": {
-      "Denver Nuggets": 1.77,
-      "Golden State Warriors": 2.09
-     }
-    },
-    "home": "Golden State Warriors",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -1.5,
-        1.9
-       ],
-       [
-        "Golden State Warriors",
-        1.5,
-        2.01
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        234.0,
-        1.88
-       ],
-       [
-        "Under",
-        234.0,
-        2.0
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -1.5,
-        1.88
-       ],
-       [
-        "Golden State Warriors",
-        1.5,
-        1.91
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        234.5,
-        1.92
-       ],
-       [
-        "Under",
-        234.5,
-        1.86
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -1.5,
-        1.9
-       ],
-       [
-        "Golden State Warriors",
-        1.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        234.5,
-        1.91
-       ],
-       [
-        "Under",
-        234.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-11T03:10:00Z"
-   },
-   {
-    "away": "Utah Jazz",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Lakers": 1.45,
-      "Utah Jazz": 3.1
-     },
-     "pinnacle": {
-      "Los Angeles Lakers": 1.43,
-      "Utah Jazz": 3.04
-     },
-     "playup": {
-      "Los Angeles Lakers": 1.42,
-      "Utah Jazz": 2.9
-     },
-     "sportsbet": {
-      "Los Angeles Lakers": 1.42,
-      "Utah Jazz": 2.96
-     }
-    },
-    "home": "Los Angeles Lakers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -6.0,
-        1.93
-       ],
-       [
-        "Utah Jazz",
-        6.0,
-        1.97
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        225.0,
-        2.01
-       ],
-       [
-        "Under",
-        225.0,
-        1.88
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -6.5,
-        1.98
-       ],
-       [
-        "Utah Jazz",
-        6.5,
-        1.83
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        224.5,
-        1.92
-       ],
-       [
-        "Under",
-        224.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -6.5,
-        1.94
-       ],
-       [
-        "Utah Jazz",
-        6.5,
-        1.86
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        224.5,
-        1.91
-       ],
-       [
-        "Under",
-        224.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-11T03:10:00Z"
-   },
-   {
-    "away": "Minnesota Timberwolves",
-    "books": {
-     "betfair_ex_au": {
-      "Minnesota Timberwolves": 1.25,
-      "Sacramento Kings": 4.7
-     },
-     "pinnacle": {
-      "Minnesota Timberwolves": 1.22,
-      "Sacramento Kings": 4.71
-     },
-     "playup": {
-      "Minnesota Timberwolves": 1.2,
-      "Sacramento Kings": 4.3
-     },
-     "sportsbet": {
-      "Minnesota Timberwolves": 1.2,
-      "Sacramento Kings": 4.75
-     }
-    },
-    "home": "Sacramento Kings",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Minnesota Timberwolves",
-        -10.5,
-        1.93
-       ],
-       [
-        "Sacramento Kings",
-        10.5,
-        1.97
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        217.0,
-        1.93
-       ],
-       [
-        "Under",
-        217.0,
-        1.96
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Minnesota Timberwolves",
-        -10.5,
-        1.94
-       ],
-       [
-        "Sacramento Kings",
-        10.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        217.5,
-        1.91
-       ],
-       [
-        "Under",
-        217.5,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Minnesota Timberwolves",
-        -10.5,
-        1.9
-       ],
-       [
-        "Sacramento Kings",
-        10.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        216.5,
-        1.87
-       ],
-       [
-        "Under",
-        216.5,
-        1.93
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-11T03:10:00Z"
-   },
-   {
     "away": "Houston Rockets",
     "books": {
      "betfair_ex_au": {
-      "Houston Rockets": 1.27,
+      "Houston Rockets": 1.28,
       "Los Angeles Clippers": 4.5
      },
      "pinnacle": {
@@ -322,7 +13,7 @@
       "Los Angeles Clippers": 4.22
      },
      "playup": {
-      "Houston Rockets": 1.24,
+      "Houston Rockets": 1.22,
       "Los Angeles Clippers": 4.0
      },
      "sportsbet": {
@@ -349,12 +40,12 @@
        [
         "Over",
         221.0,
-        1.97
+        1.98
        ],
        [
         "Under",
         221.0,
-        1.92
+        1.91
        ]
       ]
      },
@@ -414,7 +105,7 @@
     "start": "2026-12-11T03:40:00Z"
    }
   ],
-  "ts": "2026-12-11T03:00:52.781809+00:00"
+  "ts": "2026-12-11T03:30:40.308774+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -422,12 +113,12 @@
     "away": "Sydney Kings",
     "books": {
      "betfair_ex_au": {
-      "New Zealand Breakers": 2.7,
+      "New Zealand Breakers": 2.72,
       "Sydney Kings": 1.56
      },
      "pinnacle": {
-      "New Zealand Breakers": 2.6,
-      "Sydney Kings": 1.49
+      "New Zealand Breakers": 2.63,
+      "Sydney Kings": 1.5
      },
      "playup": {
       "New Zealand Breakers": 2.6,
@@ -443,7 +134,7 @@
     "start": "2026-12-11T06:30:00Z"
    }
   ],
-  "ts": "2026-12-11T00:00:49.616263+00:00"
+  "ts": "2026-12-11T03:30:40.308774+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -451,18 +142,18 @@
     "away": "Alan Abel Chaves",
     "books": {
      "pinnacle": {
-      "Alan Abel Chaves": 1.46,
-      "Christopher Diaz-Velez": 2.78
+      "Alan Abel Chaves": 1.48,
+      "Christopher Diaz-Velez": 2.71
      },
      "sportsbet": {
-      "Alan Abel Chaves": 1.57,
-      "Christopher Diaz-Velez": 2.65,
+      "Alan Abel Chaves": 1.58,
+      "Christopher Diaz-Velez": 2.6,
       "Draw": 18.0
      }
     },
     "home": "Christopher Diaz-Velez",
     "lines": {},
-    "start": "2026-12-11T04:20:00Z"
+    "start": "2026-12-11T03:50:00Z"
    },
    {
     "away": "Rogger Rivera",
@@ -657,7 +348,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T03:00:52.781809+00:00"
+  "ts": "2026-12-11T03:30:40.308774+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
