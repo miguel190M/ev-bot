@@ -188,8 +188,8 @@
       "Lerrone Richards": 1.67
      },
      "pinnacle": {
-      "Constantino Nanga": 2.2,
-      "Lerrone Richards": 1.7
+      "Constantino Nanga": 2.21,
+      "Lerrone Richards": 1.69
      },
      "sportsbet": {
       "Constantino Nanga": 2.5,
@@ -267,8 +267,8 @@
       "Moses Jolly": 1.8
      },
      "pinnacle": {
-      "Igor Macedo": 2.15,
-      "Moses Jolly": 1.74
+      "Igor Macedo": 2.18,
+      "Moses Jolly": 1.71
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -311,8 +311,8 @@
       "Tyson Fury": 1.73
      },
      "pinnacle": {
-      "Anthony Joshua": 2.34,
-      "Tyson Fury": 1.66
+      "Anthony Joshua": 2.38,
+      "Tyson Fury": 1.64
      },
      "playup": {
       "Anthony Joshua": 2.35,
@@ -329,7 +329,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T11:00:53.963271+00:00"
+  "ts": "2026-12-11T11:30:41.409107+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -354,7 +354,36 @@
     "start": "2026-12-12T09:10:00Z"
    }
   ],
-  "ts": "2026-12-11T11:00:53.963271+00:00"
+  "ts": "2026-12-11T11:30:41.409107+00:00"
+ },
+ "cricket_international_t20": {
+  "events": [
+   {
+    "away": "Bangladesh",
+    "books": {
+     "betfair_ex_au": {
+      "Bangladesh": 4.3,
+      "South Africa": 1.29
+     },
+     "pinnacle": {
+      "Bangladesh": 4.17,
+      "South Africa": 1.23
+     },
+     "playup": {
+      "Bangladesh": 4.35,
+      "South Africa": 1.22
+     },
+     "sportsbet": {
+      "Bangladesh": 4.05,
+      "South Africa": 1.23
+     }
+    },
+    "home": "South Africa",
+    "lines": {},
+    "start": "2026-12-12T12:30:00Z"
+   }
+  ],
+  "ts": "2026-12-11T11:30:41.409107+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -364,7 +393,7 @@
      "betfair_ex_au": {
       "Australia": 9.6,
       "Draw": 1.39,
-      "New Zealand": 5.4
+      "New Zealand": 5.5
      }
     },
     "home": "Australia",
@@ -372,7 +401,7 @@
     "start": "2026-12-12T02:20:00Z"
    }
   ],
-  "ts": "2026-12-11T11:00:53.963271+00:00"
+  "ts": "2026-12-11T11:30:41.409107+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -509,9 +538,9 @@
       "Hamburger SV": 2.34
      },
      "pinnacle": {
-      "Draw": 3.63,
-      "FC Schalke 04": 3.17,
-      "Hamburger SV": 2.27
+      "Draw": 3.65,
+      "FC Schalke 04": 3.16,
+      "Hamburger SV": 2.3
      },
      "playup": {
       "Draw": 3.4,
@@ -519,8 +548,8 @@
       "Hamburger SV": 2.2
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "FC Schalke 04": 3.05,
+      "Draw": 3.45,
+      "FC Schalke 04": 3.15,
       "Hamburger SV": 2.25
      }
     },
@@ -531,12 +560,12 @@
        [
         "Over",
         2.75,
-        1.94
+        1.93
        ],
        [
         "Under",
         2.75,
-        1.94
+        1.98
        ]
       ]
      },
@@ -545,12 +574,12 @@
        [
         "Over",
         2.5,
-        1.7
+        1.68
        ],
        [
         "Under",
         2.5,
-        2.1
+        2.12
        ]
       ]
      }
@@ -558,7 +587,7 @@
     "start": "2026-12-11T19:30:00Z"
    }
   ],
-  "ts": "2026-12-11T07:30:45.785421+00:00"
+  "ts": "2026-12-11T11:30:41.409107+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
