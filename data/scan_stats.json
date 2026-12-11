@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-09T02:30:49.282519+00:00",
-  "markets": 5,
-  "markets_sharp": 5,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.037,
-   "ev_pct": -1.54,
-   "threshold_pct": 1.5,
-   "price": 1.27,
-   "outcome": "San Antonio Spurs",
-   "book": "Betfair",
-   "matchup": "San Antonio Spurs @ Memphis Grizzlies",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-09T04:00:46.879616+00:00",
   "markets": 1,
   "markets_sharp": 0,
@@ -1301,6 +1282,25 @@
   "best": {
    "gap": 3.889,
    "ev_pct": 6.76,
+   "threshold_pct": 2.87,
+   "price": 2.62,
+   "outcome": "Anthony Joshua",
+   "book": "Betfair",
+   "matchup": "Anthony Joshua @ Tyson Fury",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-11T03:00:52.783013+00:00",
+  "markets": 23,
+  "markets_sharp": 16,
+  "outcomes": 133,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 4.825,
+   "ev_pct": 7.7,
    "threshold_pct": 2.87,
    "price": 2.62,
    "outcome": "Anthony Joshua",
