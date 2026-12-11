@@ -30,20 +30,20 @@
     "away": "Sydney Kings",
     "books": {
      "betfair_ex_au": {
-      "New Zealand Breakers": 2.76,
-      "Sydney Kings": 1.56
+      "New Zealand Breakers": 2.96,
+      "Sydney Kings": 1.5
      },
      "pinnacle": {
-      "New Zealand Breakers": 2.64,
-      "Sydney Kings": 1.5
+      "New Zealand Breakers": 2.73,
+      "Sydney Kings": 1.47
      },
      "playup": {
       "New Zealand Breakers": 2.6,
       "Sydney Kings": 1.48
      },
      "sportsbet": {
-      "New Zealand Breakers": 2.73,
-      "Sydney Kings": 1.46
+      "New Zealand Breakers": 2.7,
+      "Sydney Kings": 1.47
      }
     },
     "home": "New Zealand Breakers",
@@ -51,7 +51,57 @@
     "start": "2026-12-11T06:30:00Z"
    }
   ],
-  "ts": "2026-12-11T04:30:40.554409+00:00"
+  "ts": "2026-12-11T05:00:51.207601+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Denver Pioneers",
+    "books": {
+     "pinnacle": {
+      "Denver Pioneers": 2.29,
+      "UTSA Roadrunners": 1.66
+     },
+     "sportsbet": {
+      "Denver Pioneers": 2.18,
+      "UTSA Roadrunners": 1.63
+     }
+    },
+    "home": "UTSA Roadrunners",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        146.5,
+        1.93
+       ],
+       [
+        "Under",
+        146.5,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        146.5,
+        1.8
+       ],
+       [
+        "Under",
+        146.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-11T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-11T05:00:51.207601+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -248,7 +298,7 @@
     "start": "2026-12-12T02:00:00Z"
    }
   ],
-  "ts": "2026-12-11T04:30:40.554409+00:00"
+  "ts": "2026-12-11T05:00:51.207601+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -256,24 +306,24 @@
     "away": "Macarthur FC",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 2.58,
+      "Adelaide United": 2.6,
       "Draw": 3.95,
       "Macarthur FC": 2.66
      },
      "pinnacle": {
-      "Adelaide United": 2.53,
-      "Draw": 3.93,
-      "Macarthur FC": 2.62
+      "Adelaide United": 2.57,
+      "Draw": 3.94,
+      "Macarthur FC": 2.59
      },
      "playup": {
-      "Adelaide United": 2.4,
+      "Adelaide United": 2.5,
       "Draw": 3.75,
-      "Macarthur FC": 2.6
+      "Macarthur FC": 2.5
      },
      "sportsbet": {
-      "Adelaide United": 2.45,
+      "Adelaide United": 2.55,
       "Draw": 3.8,
-      "Macarthur FC": 2.6
+      "Macarthur FC": 2.5
      }
     },
     "home": "Adelaide United",
@@ -297,12 +347,12 @@
        [
         "Over",
         3.5,
-        2.3
+        2.35
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.58
        ]
       ]
      }
@@ -313,19 +363,19 @@
     "away": "Melbourne City",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.75,
-      "Melbourne City": 2.3,
-      "Perth Glory": 3.2
+      "Draw": 3.8,
+      "Melbourne City": 2.28,
+      "Perth Glory": 3.25
      },
      "pinnacle": {
-      "Draw": 3.67,
-      "Melbourne City": 2.24,
-      "Perth Glory": 3.22
+      "Draw": 3.7,
+      "Melbourne City": 2.23,
+      "Perth Glory": 3.2
      },
      "playup": {
-      "Draw": 3.5,
+      "Draw": 3.55,
       "Melbourne City": 2.15,
-      "Perth Glory": 3.15
+      "Perth Glory": 3.1
      },
      "sportsbet": {
       "Draw": 3.7,
@@ -340,12 +390,12 @@
        [
         "Over",
         2.75,
-        2.0
+        1.96
        ],
        [
         "Under",
         2.75,
-        1.89
+        1.93
        ]
       ]
      },
@@ -359,7 +409,7 @@
        [
         "Under",
         2.5,
-        2.08
+        2.1
        ]
       ]
      }
@@ -367,6 +417,6 @@
     "start": "2026-12-11T10:45:00Z"
    }
   ],
-  "ts": "2026-12-11T01:00:51.641623+00:00"
+  "ts": "2026-12-11T05:00:51.207601+00:00"
  }
 }
