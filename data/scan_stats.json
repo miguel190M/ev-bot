@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T11:30:42.611790+00:00",
-  "markets": 7,
-  "markets_sharp": 6,
-  "outcomes": 35,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.043,
-   "ev_pct": 3.54,
-   "threshold_pct": 2.5,
-   "price": 1.46,
-   "outcome": "Sam Gilley",
-   "book": "SportsBet",
-   "matchup": "Brad Pauls @ Sam Gilley",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T12:00:53.231657+00:00",
   "markets": 9,
   "markets_sharp": 7,
@@ -1410,6 +1391,25 @@
   "markets": 88,
   "markets_sharp": 66,
   "outcomes": 532,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 5.955,
+   "ev_pct": 8.12,
+   "threshold_pct": 2.16,
+   "price": 1.58,
+   "outcome": "Daniel Garcia",
+   "book": "SportsBet",
+   "matchup": "Frency Fortunato Saya @ Daniel Garcia",
+   "sport_key": "boxing_boxing",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-12T12:00:49.396656+00:00",
+  "markets": 51,
+  "markets_sharp": 38,
+  "outcomes": 276,
   "capped": 1,
   "flagged": 0,
   "best": {
