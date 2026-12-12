@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T08:00:56.932295+00:00",
-  "markets": 9,
-  "markets_sharp": 8,
-  "outcomes": 51,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.164,
-   "ev_pct": 3.67,
-   "threshold_pct": 2.51,
-   "price": 1.52,
-   "outcome": "Alan Abel Chaves",
-   "book": "SportsBet",
-   "matchup": "Alan Abel Chaves @ Christopher Diaz-Velez",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T08:30:41.262258+00:00",
   "markets": 7,
   "markets_sharp": 7,
@@ -1410,6 +1391,25 @@
   "markets": 32,
   "markets_sharp": 29,
   "outcomes": 152,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 7.308,
+   "ev_pct": 10.06,
+   "threshold_pct": 2.75,
+   "price": 2.25,
+   "outcome": "Junaid Bostan",
+   "book": "SportsBet",
+   "matchup": "Junaid Bostan @ Ishmael Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-12T08:30:40.943616+00:00",
+  "markets": 83,
+  "markets_sharp": 59,
+  "outcomes": 510,
   "capped": 1,
   "flagged": 0,
   "best": {
