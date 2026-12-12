@@ -51,11 +51,11 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 15.0,
-      "Ishmael Davis": 1.89,
+      "Ishmael Davis": 1.9,
       "Junaid Bostan": 2.14
      },
      "pinnacle": {
-      "Ishmael Davis": 1.9,
+      "Ishmael Davis": 1.91,
       "Junaid Bostan": 1.93
      },
      "sportsbet": {
@@ -138,7 +138,7 @@
       "Draw": 55.0
      },
      "pinnacle": {
-      "Callum Smith": 10.0,
+      "Callum Smith": 10.16,
       "Dmitry Bivol": 1.06
      }
     },
@@ -234,7 +234,7 @@
      "betfair_ex_au": {
       "Draw": 2.12,
       "Elnur Samedov": 2.28,
-      "Liam Wilson": 1.79
+      "Liam Wilson": 1.77
      },
      "pinnacle": {
       "Elnur Samedov": 2.04,
@@ -251,7 +251,7 @@
     "start": "2026-12-13T03:00:00Z"
    }
   ],
-  "ts": "2026-12-12T03:00:49.561143+00:00"
+  "ts": "2026-12-12T03:30:38.847588+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -276,7 +276,7 @@
     "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-12T03:00:49.561143+00:00"
+  "ts": "2026-12-12T03:30:38.847588+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -305,65 +305,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T03:00:49.561143+00:00"
- },
- "icehockey_nhl": {
-  "events": [
-   {
-    "away": "Los Angeles Kings",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Kings": 1.82,
-      "San Jose Sharks": 2.18
-     },
-     "pinnacle": {
-      "Los Angeles Kings": 1.75,
-      "San Jose Sharks": 2.2
-     },
-     "playup": {
-      "Los Angeles Kings": 1.72,
-      "San Jose Sharks": 2.12
-     },
-     "sportsbet": {
-      "Los Angeles Kings": 1.75,
-      "San Jose Sharks": 2.08
-     }
-    },
-    "home": "San Jose Sharks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.92
-       ],
-       [
-        "Under",
-        6.5,
-        1.97
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.9
-       ],
-       [
-        "Under",
-        6.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-12T03:10:00Z"
-   }
-  ],
-  "ts": "2026-12-12T02:30:40.959251+00:00"
+  "ts": "2026-12-12T03:30:38.847588+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
@@ -419,7 +361,7 @@
     "away": "Michelle Montague",
     "books": {
      "betfair_ex_au": {
-      "Jacqueline Cavalcanti": 2.46,
+      "Jacqueline Cavalcanti": 2.44,
       "Michelle Montague": 1.66
      },
      "pinnacle": {
@@ -563,7 +505,7 @@
     "away": "Alex Pereira",
     "books": {
      "betfair_ex_au": {
-      "Alex Pereira": 2.58,
+      "Alex Pereira": 2.62,
       "Sergey Pavlovich": 1.6
      },
      "pinnacle": {
@@ -578,9 +520,29 @@
     "home": "Sergey Pavlovich",
     "lines": {},
     "start": "2026-12-13T03:45:00Z"
+   },
+   {
+    "away": "Diego Lopes",
+    "books": {
+     "betfair_ex_au": {
+      "Charles Oliveira": 1.7,
+      "Diego Lopes": 2.4
+     },
+     "pinnacle": {
+      "Charles Oliveira": 1.68,
+      "Diego Lopes": 2.29
+     },
+     "sportsbet": {
+      "Charles Oliveira": 1.68,
+      "Diego Lopes": 2.19
+     }
+    },
+    "home": "Charles Oliveira",
+    "lines": {},
+    "start": "2026-12-13T04:15:00Z"
    }
   ],
-  "ts": "2026-12-12T03:00:49.561143+00:00"
+  "ts": "2026-12-12T03:30:38.847588+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -588,24 +550,24 @@
     "away": "Sydney FC",
     "books": {
      "betfair_ex_au": {
-      "Auckland FC": 2.42,
-      "Draw": 3.6,
-      "Sydney FC": 3.1
+      "Auckland FC": 2.38,
+      "Draw": 3.5,
+      "Sydney FC": 3.25
      },
      "pinnacle": {
-      "Auckland FC": 2.39,
-      "Draw": 3.48,
-      "Sydney FC": 3.08
+      "Auckland FC": 2.35,
+      "Draw": 3.42,
+      "Sydney FC": 3.21
      },
      "playup": {
-      "Auckland FC": 2.35,
-      "Draw": 3.4,
-      "Sydney FC": 2.9
+      "Auckland FC": 2.3,
+      "Draw": 3.35,
+      "Sydney FC": 3.0
      },
      "sportsbet": {
-      "Auckland FC": 2.35,
-      "Draw": 3.45,
-      "Sydney FC": 3.0
+      "Auckland FC": 2.3,
+      "Draw": 3.35,
+      "Sydney FC": 3.1
      }
     },
     "home": "Auckland FC",
@@ -615,12 +577,12 @@
        [
         "Over",
         2.5,
-        1.88
+        1.97
        ],
        [
         "Under",
         2.5,
-        2.01
+        1.92
        ]
       ]
      },
@@ -629,12 +591,12 @@
        [
         "Over",
         2.5,
-        1.83
+        1.9
        ],
        [
         "Under",
         2.5,
-        1.95
+        1.88
        ]
       ]
      }
@@ -645,8 +607,8 @@
     "away": "Brisbane Roar",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Roar": 2.16,
-      "Central Coast Mariners": 3.4,
+      "Brisbane Roar": 2.14,
+      "Central Coast Mariners": 3.5,
       "Draw": 3.8
      },
      "pinnacle": {
@@ -655,9 +617,9 @@
       "Draw": 3.74
      },
      "playup": {
-      "Brisbane Roar": 2.08,
-      "Central Coast Mariners": 3.25,
-      "Draw": 3.55
+      "Brisbane Roar": 2.05,
+      "Central Coast Mariners": 3.3,
+      "Draw": 3.6
      },
      "sportsbet": {
       "Brisbane Roar": 2.1,
@@ -686,12 +648,12 @@
        [
         "Over",
         2.5,
-        1.68
+        1.65
        ],
        [
         "Under",
         2.5,
-        2.15
+        2.2
        ]
       ]
      }
@@ -703,13 +665,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.0,
-      "Melbourne Victory": 2.12,
-      "Newcastle Jets FC": 3.35
+      "Melbourne Victory": 2.16,
+      "Newcastle Jets FC": 3.3
      },
      "pinnacle": {
-      "Draw": 4.0,
-      "Melbourne Victory": 2.08,
-      "Newcastle Jets FC": 3.32
+      "Draw": 3.99,
+      "Melbourne Victory": 2.1,
+      "Newcastle Jets FC": 3.28
      },
      "playup": {
       "Draw": 3.75,
@@ -756,7 +718,7 @@
     "start": "2026-12-12T08:40:00Z"
    }
   ],
-  "ts": "2026-12-12T03:00:49.561143+00:00"
+  "ts": "2026-12-12T03:30:38.847588+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1523,6 +1485,68 @@
    }
   ],
   "ts": "2026-12-12T02:00:48.209655+00:00"
+ },
+ "soccer_netherlands_eredivisie": {
+  "events": [
+   {
+    "away": "Fortuna Sittard",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.3,
+      "FC Utrecht": 1.74,
+      "Fortuna Sittard": 4.8
+     },
+     "pinnacle": {
+      "Draw": 4.24,
+      "FC Utrecht": 1.68,
+      "Fortuna Sittard": 4.8
+     },
+     "playup": {
+      "Draw": 4.0,
+      "FC Utrecht": 1.65,
+      "Fortuna Sittard": 4.5
+     },
+     "sportsbet": {
+      "Draw": 4.1,
+      "FC Utrecht": 1.65,
+      "Fortuna Sittard": 4.6
+     }
+    },
+    "home": "FC Utrecht",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.9
+       ],
+       [
+        "Under",
+        3.0,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.4
+       ],
+       [
+        "Under",
+        3.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T15:30:00Z"
+   }
+  ],
+  "ts": "2026-12-12T03:30:38.847588+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
