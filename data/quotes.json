@@ -4,16 +4,20 @@
    {
     "away": "Brisbane Bullets",
     "books": {
+     "betfair_ex_au": {
+      "Brisbane Bullets": 2.98,
+      "Cairns Taipans": 1.46
+     },
      "pinnacle": {
-      "Brisbane Bullets": 2.84,
-      "Cairns Taipans": 1.42
+      "Brisbane Bullets": 2.88,
+      "Cairns Taipans": 1.43
      },
      "playup": {
       "Brisbane Bullets": 2.7,
       "Cairns Taipans": 1.45
      },
      "sportsbet": {
-      "Brisbane Bullets": 2.7,
+      "Brisbane Bullets": 2.68,
       "Cairns Taipans": 1.47
      }
     },
@@ -24,13 +28,17 @@
    {
     "away": "Tasmania JackJumpers",
     "books": {
+     "betfair_ex_au": {
+      "Melbourne United": 1.54,
+      "Tasmania JackJumpers": 2.74
+     },
      "pinnacle": {
-      "Melbourne United": 1.41,
-      "Tasmania JackJumpers": 2.86
+      "Melbourne United": 1.5,
+      "Tasmania JackJumpers": 2.63
      },
      "playup": {
-      "Melbourne United": 1.45,
-      "Tasmania JackJumpers": 2.75
+      "Melbourne United": 1.48,
+      "Tasmania JackJumpers": 2.65
      },
      "sportsbet": {
       "Melbourne United": 1.49,
@@ -42,7 +50,7 @@
     "start": "2026-12-12T08:36:00Z"
    }
   ],
-  "ts": "2026-12-12T00:00:53.756405+00:00"
+  "ts": "2026-12-12T04:00:46.050469+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -52,7 +60,7 @@
      "betfair_ex_au": {
       "Draw": 15.0,
       "Ishmael Davis": 1.9,
-      "Junaid Bostan": 2.14
+      "Junaid Bostan": 1.93
      },
      "pinnacle": {
       "Ishmael Davis": 1.91,
@@ -72,7 +80,7 @@
     "away": "Moussa Gholam",
     "books": {
      "betfair_ex_au": {
-      "Draw": 23.0,
+      "Draw": 24.0,
       "Joshua Padley": 3.85,
       "Moussa Gholam": 1.37
      },
@@ -234,7 +242,7 @@
      "betfair_ex_au": {
       "Draw": 2.12,
       "Elnur Samedov": 2.28,
-      "Liam Wilson": 1.77
+      "Liam Wilson": 1.72
      },
      "pinnacle": {
       "Elnur Samedov": 2.04,
@@ -249,9 +257,31 @@
     "home": "Elnur Samedov",
     "lines": {},
     "start": "2026-12-13T03:00:00Z"
+   },
+   {
+    "away": "Tim Tszyu",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 15.0,
+      "Erislandy Lara": 2.08,
+      "Tim Tszyu": 2.02
+     },
+     "pinnacle": {
+      "Erislandy Lara": 2.01,
+      "Tim Tszyu": 1.83
+     },
+     "sportsbet": {
+      "Draw": 17.0,
+      "Erislandy Lara": 2.02,
+      "Tim Tszyu": 1.9
+     }
+    },
+    "home": "Erislandy Lara",
+    "lines": {},
+    "start": "2026-12-13T05:00:00Z"
    }
   ],
-  "ts": "2026-12-12T03:30:38.847588+00:00"
+  "ts": "2026-12-12T04:00:46.050469+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -259,8 +289,8 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.54,
-      "Perth Scorchers": 1.64
+      "Melbourne Renegades": 2.6,
+      "Perth Scorchers": 1.61
      },
      "playup": {
       "Melbourne Renegades": 2.5,
@@ -276,7 +306,7 @@
     "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-12T03:30:38.847588+00:00"
+  "ts": "2026-12-12T04:00:46.050469+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -305,7 +335,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T03:30:38.847588+00:00"
+  "ts": "2026-12-12T04:00:46.050469+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
@@ -345,12 +375,12 @@
     "away": "John Yannis",
     "books": {
      "betfair_ex_au": {
-      "John Yannis": 2.46,
+      "John Yannis": 2.42,
       "Malcolm Wellmaker": 1.67
      },
      "pinnacle": {
-      "John Yannis": 2.36,
-      "Malcolm Wellmaker": 1.64
+      "John Yannis": 2.33,
+      "Malcolm Wellmaker": 1.65
      }
     },
     "home": "Malcolm Wellmaker",
@@ -361,7 +391,7 @@
     "away": "Michelle Montague",
     "books": {
      "betfair_ex_au": {
-      "Jacqueline Cavalcanti": 2.44,
+      "Jacqueline Cavalcanti": 2.46,
       "Michelle Montague": 1.66
      },
      "pinnacle": {
@@ -542,67 +572,10 @@
     "start": "2026-12-13T04:15:00Z"
    }
   ],
-  "ts": "2026-12-12T03:30:38.847588+00:00"
+  "ts": "2026-12-12T04:00:46.050469+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
-   {
-    "away": "Sydney FC",
-    "books": {
-     "betfair_ex_au": {
-      "Auckland FC": 2.38,
-      "Draw": 3.5,
-      "Sydney FC": 3.25
-     },
-     "pinnacle": {
-      "Auckland FC": 2.35,
-      "Draw": 3.42,
-      "Sydney FC": 3.21
-     },
-     "playup": {
-      "Auckland FC": 2.3,
-      "Draw": 3.35,
-      "Sydney FC": 3.0
-     },
-     "sportsbet": {
-      "Auckland FC": 2.3,
-      "Draw": 3.35,
-      "Sydney FC": 3.1
-     }
-    },
-    "home": "Auckland FC",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.97
-       ],
-       [
-        "Under",
-        2.5,
-        1.92
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.9
-       ],
-       [
-        "Under",
-        2.5,
-        1.88
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-12T04:00:00Z"
-   },
    {
     "away": "Brisbane Roar",
     "books": {
@@ -612,9 +585,9 @@
       "Draw": 3.8
      },
      "pinnacle": {
-      "Brisbane Roar": 2.16,
-      "Central Coast Mariners": 3.33,
-      "Draw": 3.74
+      "Brisbane Roar": 2.09,
+      "Central Coast Mariners": 3.48,
+      "Draw": 3.77
      },
      "playup": {
       "Brisbane Roar": 2.05,
@@ -634,12 +607,12 @@
        [
         "Over",
         2.75,
-        1.89
+        1.88
        ],
        [
         "Under",
         2.75,
-        2.0
+        2.01
        ]
       ]
      },
@@ -664,14 +637,9 @@
     "away": "Newcastle Jets FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.0,
+      "Draw": 4.1,
       "Melbourne Victory": 2.16,
       "Newcastle Jets FC": 3.3
-     },
-     "pinnacle": {
-      "Draw": 3.99,
-      "Melbourne Victory": 2.1,
-      "Newcastle Jets FC": 3.28
      },
      "playup": {
       "Draw": 3.75,
@@ -686,31 +654,17 @@
     },
     "home": "Melbourne Victory",
     "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        2.05
-       ],
-       [
-        "Under",
-        3.25,
-        1.85
-       ]
-      ]
-     },
      "playup": {
       "totals": [
        [
         "Over",
         3.5,
-        2.2
+        2.28
        ],
        [
         "Under",
         3.5,
-        1.65
+        1.6
        ]
       ]
      }
@@ -718,7 +672,7 @@
     "start": "2026-12-12T08:40:00Z"
    }
   ],
-  "ts": "2026-12-12T03:30:38.847588+00:00"
+  "ts": "2026-12-12T04:00:46.050469+00:00"
  },
  "soccer_efl_champ": {
   "events": [
