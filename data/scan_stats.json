@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T02:00:48.990887+00:00",
-  "markets": 15,
-  "markets_sharp": 8,
-  "outcomes": 69,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.756,
-   "ev_pct": 3.26,
-   "threshold_pct": 1.5,
-   "price": 1.46,
-   "outcome": "Sam Gilley",
-   "book": "SportsBet",
-   "matchup": "Brad Pauls @ Sam Gilley",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T02:30:54.703262+00:00",
   "markets": 8,
   "markets_sharp": 8,
@@ -1391,6 +1372,25 @@
   "markets": 41,
   "markets_sharp": 31,
   "outcomes": 191,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 13.755,
+   "ev_pct": 16.54,
+   "threshold_pct": 2.78,
+   "price": 2.35,
+   "outcome": "Junaid Bostan",
+   "book": "SportsBet",
+   "matchup": "Junaid Bostan @ Ishmael Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-12T02:30:40.960867+00:00",
+  "markets": 40,
+  "markets_sharp": 34,
+  "outcomes": 206,
   "capped": 1,
   "flagged": 0,
   "best": {
