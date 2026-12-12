@@ -44,109 +44,14 @@
   ],
   "ts": "2026-12-12T00:00:53.756405+00:00"
  },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "Montana St Bobcats",
-    "books": {
-     "pinnacle": {
-      "Montana St Bobcats": 8.33,
-      "San Diego St Aztecs": 1.09
-     },
-     "sportsbet": {
-      "Montana St Bobcats": 7.5,
-      "San Diego St Aztecs": 1.06
-     }
-    },
-    "home": "San Diego St Aztecs",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        147.0,
-        1.93
-       ],
-       [
-        "Under",
-        147.0,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.83
-       ],
-       [
-        "Under",
-        146.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-12T03:00:00Z"
-   },
-   {
-    "away": "Northern Iowa Panthers",
-    "books": {
-     "pinnacle": {
-      "Northern Iowa Panthers": 6.24,
-      "UC Irvine Anteaters": 1.14
-     },
-     "sportsbet": {
-      "Northern Iowa Panthers": 6.0,
-      "UC Irvine Anteaters": 1.11
-     }
-    },
-    "home": "UC Irvine Anteaters",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        147.0,
-        1.88
-       ],
-       [
-        "Under",
-        147.0,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.8
-       ],
-       [
-        "Under",
-        145.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-12T03:00:00Z"
-   }
-  ],
-  "ts": "2026-12-12T02:00:48.209655+00:00"
- },
  "boxing_boxing": {
   "events": [
    {
     "away": "Junaid Bostan",
     "books": {
      "betfair_ex_au": {
-      "Draw": 1.79,
-      "Ishmael Davis": 1.88,
+      "Draw": 15.0,
+      "Ishmael Davis": 1.89,
       "Junaid Bostan": 2.14
      },
      "pinnacle": {
@@ -155,8 +60,8 @@
      },
      "sportsbet": {
       "Draw": 18.0,
-      "Ishmael Davis": 1.69,
-      "Junaid Bostan": 2.35
+      "Ishmael Davis": 1.75,
+      "Junaid Bostan": 2.25
      }
     },
     "home": "Ishmael Davis",
@@ -167,7 +72,7 @@
     "away": "Moussa Gholam",
     "books": {
      "betfair_ex_au": {
-      "Draw": 24.0,
+      "Draw": 23.0,
       "Joshua Padley": 3.85,
       "Moussa Gholam": 1.37
      },
@@ -177,8 +82,8 @@
      },
      "sportsbet": {
       "Draw": 18.0,
-      "Joshua Padley": 3.3,
-      "Moussa Gholam": 1.41
+      "Joshua Padley": 3.4,
+      "Moussa Gholam": 1.39
      }
     },
     "home": "Joshua Padley",
@@ -337,8 +242,8 @@
      },
      "sportsbet": {
       "Draw": 15.0,
-      "Elnur Samedov": 2.02,
-      "Liam Wilson": 1.93
+      "Elnur Samedov": 2.1,
+      "Liam Wilson": 1.85
      }
     },
     "home": "Elnur Samedov",
@@ -346,7 +251,7 @@
     "start": "2026-12-13T03:00:00Z"
    }
   ],
-  "ts": "2026-12-12T02:30:40.959251+00:00"
+  "ts": "2026-12-12T03:00:49.561143+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -354,8 +259,8 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.56,
-      "Perth Scorchers": 1.63
+      "Melbourne Renegades": 2.54,
+      "Perth Scorchers": 1.64
      },
      "playup": {
       "Melbourne Renegades": 2.5,
@@ -371,7 +276,7 @@
     "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-12T02:30:40.959251+00:00"
+  "ts": "2026-12-12T03:00:49.561143+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -400,7 +305,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T02:30:40.959251+00:00"
+  "ts": "2026-12-12T03:00:49.561143+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -502,8 +407,8 @@
       "Malcolm Wellmaker": 1.67
      },
      "pinnacle": {
-      "John Yannis": 2.38,
-      "Malcolm Wellmaker": 1.63
+      "John Yannis": 2.36,
+      "Malcolm Wellmaker": 1.64
      }
     },
     "home": "Malcolm Wellmaker",
@@ -602,12 +507,12 @@
     "away": "Christopher Ewert",
     "books": {
      "betfair_ex_au": {
-      "Christopher Ewert": 8.6,
+      "Christopher Ewert": 8.8,
       "Damian Pinas": 1.11
      },
      "pinnacle": {
-      "Christopher Ewert": 9.14,
-      "Damian Pinas": 1.08
+      "Christopher Ewert": 8.81,
+      "Damian Pinas": 1.09
      },
      "sportsbet": {
       "Christopher Ewert": 6.7,
@@ -653,9 +558,29 @@
     "home": "Brandon Moreno",
     "lines": {},
     "start": "2026-12-13T03:15:00Z"
+   },
+   {
+    "away": "Alex Pereira",
+    "books": {
+     "betfair_ex_au": {
+      "Alex Pereira": 2.58,
+      "Sergey Pavlovich": 1.6
+     },
+     "pinnacle": {
+      "Alex Pereira": 2.49,
+      "Sergey Pavlovich": 1.58
+     },
+     "sportsbet": {
+      "Alex Pereira": 2.52,
+      "Sergey Pavlovich": 1.53
+     }
+    },
+    "home": "Sergey Pavlovich",
+    "lines": {},
+    "start": "2026-12-13T03:45:00Z"
    }
   ],
-  "ts": "2026-12-12T02:30:40.959251+00:00"
+  "ts": "2026-12-12T03:00:49.561143+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -664,18 +589,18 @@
     "books": {
      "betfair_ex_au": {
       "Auckland FC": 2.42,
-      "Draw": 3.5,
-      "Sydney FC": 3.15
+      "Draw": 3.6,
+      "Sydney FC": 3.1
      },
      "pinnacle": {
-      "Auckland FC": 2.36,
+      "Auckland FC": 2.39,
       "Draw": 3.48,
-      "Sydney FC": 3.13
+      "Sydney FC": 3.08
      },
      "playup": {
-      "Auckland FC": 2.28,
+      "Auckland FC": 2.35,
       "Draw": 3.4,
-      "Sydney FC": 3.0
+      "Sydney FC": 2.9
      },
      "sportsbet": {
       "Auckland FC": 2.35,
@@ -777,24 +702,24 @@
     "away": "Newcastle Jets FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.1,
-      "Melbourne Victory": 2.1,
+      "Draw": 4.0,
+      "Melbourne Victory": 2.12,
       "Newcastle Jets FC": 3.35
      },
      "pinnacle": {
-      "Draw": 3.96,
-      "Melbourne Victory": 2.09,
+      "Draw": 4.0,
+      "Melbourne Victory": 2.08,
       "Newcastle Jets FC": 3.32
      },
      "playup": {
       "Draw": 3.75,
-      "Melbourne Victory": 2.05,
-      "Newcastle Jets FC": 3.2
+      "Melbourne Victory": 2.08,
+      "Newcastle Jets FC": 3.1
      },
      "sportsbet": {
       "Draw": 3.9,
-      "Melbourne Victory": 2.02,
-      "Newcastle Jets FC": 3.35
+      "Melbourne Victory": 2.08,
+      "Newcastle Jets FC": 3.2
      }
     },
     "home": "Melbourne Victory",
@@ -804,12 +729,12 @@
        [
         "Over",
         3.25,
-        2.06
+        2.05
        ],
        [
         "Under",
         3.25,
-        1.84
+        1.85
        ]
       ]
      },
@@ -831,7 +756,7 @@
     "start": "2026-12-12T08:40:00Z"
    }
   ],
-  "ts": "2026-12-12T02:38:49.235856+00:00"
+  "ts": "2026-12-12T03:00:49.561143+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1127,6 +1052,182 @@
    }
   ],
   "ts": "2026-12-12T00:30:43.045429+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Brentford",
+    "books": {
+     "betfair_ex_au": {
+      "Brentford": 2.3,
+      "Draw": 3.65,
+      "Fulham": 3.35
+     },
+     "pinnacle": {
+      "Brentford": 2.27,
+      "Draw": 3.54,
+      "Fulham": 3.25
+     },
+     "playup": {
+      "Brentford": 2.2,
+      "Draw": 3.4,
+      "Fulham": 3.15
+     },
+     "sportsbet": {
+      "Brentford": 2.2,
+      "Draw": 3.45,
+      "Fulham": 3.2
+     }
+    },
+    "home": "Fulham",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.07
+       ],
+       [
+        "Under",
+        2.75,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T15:00:00Z"
+   },
+   {
+    "away": "Newcastle United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Ipswich Town": 3.85,
+      "Newcastle United": 2.12
+     },
+     "pinnacle": {
+      "Draw": 3.58,
+      "Ipswich Town": 3.78,
+      "Newcastle United": 2.05
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Ipswich Town": 3.55,
+      "Newcastle United": 2.0
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Ipswich Town": 3.6,
+      "Newcastle United": 2.05
+     }
+    },
+    "home": "Ipswich Town",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.95
+       ],
+       [
+        "Under",
+        2.75,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T15:00:00Z"
+   },
+   {
+    "away": "Leeds United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.8,
+      "Leeds United": 4.0,
+      "Liverpool": 2.02
+     },
+     "pinnacle": {
+      "Draw": 3.75,
+      "Leeds United": 3.77,
+      "Liverpool": 2.0
+     },
+     "playup": {
+      "Draw": 3.65,
+      "Leeds United": 3.6,
+      "Liverpool": 1.93
+     },
+     "sportsbet": {
+      "Draw": 3.6,
+      "Leeds United": 3.8,
+      "Liverpool": 1.96
+     }
+    },
+    "home": "Liverpool",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.0
+       ],
+       [
+        "Under",
+        2.75,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.75
+       ],
+       [
+        "Under",
+        2.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T15:00:00Z"
+   }
+  ],
+  "ts": "2026-12-12T03:00:49.561143+00:00"
  },
  "soccer_germany_bundesliga": {
   "events": [

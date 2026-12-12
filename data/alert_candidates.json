@@ -1,28 +1,4 @@
 {
-  "b61e": {
-    "event_id": "3a8551625c31f1dbe111c949869cadbc",
-    "sport_key": "boxing_boxing",
-    "commence_time": "2026-12-11T03:00:00Z",
-    "home_team": "Christopher Diaz-Velez",
-    "away_team": "Alan Abel Chaves",
-    "market_key": "h2h",
-    "bookmaker_key": "sportsbet",
-    "bookmaker_title": "SportsBet",
-    "outcome": "Alan Abel Chaves",
-    "price": 1.52,
-    "commission": 0.0,
-    "fair_probability": 0.682,
-    "fair_odds": 1.466,
-    "ev_pct": 3.67,
-    "anchor": "pinnacle",
-    "num_books": 1,
-    "sharp_disagreement": false,
-    "sharp_probability": 0.682,
-    "consensus_probability": 0.6439,
-    "large_edge": false,
-    "suggested_stake": 20.0,
-    "alerted_at": "2026-12-10T08:00:56.933516+00:00"
-  },
   "619e": {
     "event_id": "306fb42ada914a719a4b80fd11c2d594",
     "sport_key": "boxing_boxing",
@@ -959,5 +935,29 @@
     "large_edge": false,
     "suggested_stake": 11.0,
     "alerted_at": "2026-12-12T02:00:48.212144+00:00"
+  },
+  "d1554a67": {
+    "event_id": "090eb704233e5a76c8ef0a97e14641e0",
+    "sport_key": "boxing_boxing",
+    "commence_time": "2026-12-12T17:00:00Z",
+    "home_team": "Ishmael Davis",
+    "away_team": "Junaid Bostan",
+    "market_key": "h2h",
+    "bookmaker_key": "sportsbet",
+    "bookmaker_title": "SportsBet",
+    "outcome": "Junaid Bostan",
+    "price": 2.25,
+    "commission": 0.0,
+    "fair_probability": 0.4959,
+    "fair_odds": 2.016,
+    "ev_pct": 11.58,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.4959,
+    "consensus_probability": 0.4476,
+    "large_edge": false,
+    "suggested_stake": 26.0,
+    "alerted_at": "2026-12-12T03:00:49.563786+00:00"
   }
 }
