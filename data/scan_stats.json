@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-10T20:30:42.710674+00:00",
-  "markets": 11,
-  "markets_sharp": 6,
-  "outcomes": 48,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 6.696,
-   "ev_pct": 10.84,
-   "threshold_pct": 4.14,
-   "price": 4.6,
-   "outcome": "Arnold Gonzalez",
-   "book": "SportsBet",
-   "matchup": "Arnold Gonzalez @ Kelvin Davis",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-10T21:00:53.206274+00:00",
-  "markets": 41,
-  "markets_sharp": 23,
-  "outcomes": 158,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 6.696,
-   "ev_pct": 10.84,
-   "threshold_pct": 4.14,
-   "price": 4.6,
-   "outcome": "Arnold Gonzalez",
-   "book": "SportsBet",
-   "matchup": "Arnold Gonzalez @ Kelvin Davis",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T21:30:41.177042+00:00",
   "markets": 71,
   "markets_sharp": 50,
@@ -1411,6 +1373,25 @@
   "markets_sharp": 38,
   "outcomes": 233,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 5.955,
+   "ev_pct": 8.12,
+   "threshold_pct": 2.16,
+   "price": 1.58,
+   "outcome": "Daniel Garcia",
+   "book": "SportsBet",
+   "matchup": "Frency Fortunato Saya @ Daniel Garcia",
+   "sport_key": "boxing_boxing",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-12T21:00:56.327617+00:00",
+  "markets": 144,
+  "markets_sharp": 95,
+  "outcomes": 647,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 5.955,
