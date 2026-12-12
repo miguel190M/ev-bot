@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T00:30:39.331676+00:00",
-  "markets": 11,
-  "markets_sharp": 9,
-  "outcomes": 60,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.881,
-   "ev_pct": 8.02,
-   "threshold_pct": 4.14,
-   "price": 4.6,
-   "outcome": "Arnold Gonzalez",
-   "book": "SportsBet",
-   "matchup": "Arnold Gonzalez @ Kelvin Davis",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T01:00:51.743460+00:00",
   "markets": 26,
   "markets_sharp": 15,
@@ -1372,6 +1353,25 @@
   "markets": 48,
   "markets_sharp": 34,
   "outcomes": 229,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 12.473,
+   "ev_pct": 15.26,
+   "threshold_pct": 2.78,
+   "price": 2.35,
+   "outcome": "Junaid Bostan",
+   "book": "SportsBet",
+   "matchup": "Junaid Bostan @ Ishmael Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-12T00:30:43.047043+00:00",
+  "markets": 35,
+  "markets_sharp": 27,
+  "outcomes": 186,
   "capped": 1,
   "flagged": 0,
   "best": {
