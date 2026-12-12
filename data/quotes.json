@@ -2,30 +2,6 @@
  "basketball_nbl": {
   "events": [
    {
-    "away": "Brisbane Bullets",
-    "books": {
-     "betfair_ex_au": {
-      "Brisbane Bullets": 2.2,
-      "Cairns Taipans": 1.79
-     },
-     "pinnacle": {
-      "Brisbane Bullets": 2.18,
-      "Cairns Taipans": 1.7
-     },
-     "playup": {
-      "Brisbane Bullets": 2.15,
-      "Cairns Taipans": 1.7
-     },
-     "sportsbet": {
-      "Brisbane Bullets": 2.29,
-      "Cairns Taipans": 1.63
-     }
-    },
-    "home": "Cairns Taipans",
-    "lines": {},
-    "start": "2026-12-12T06:36:00Z"
-   },
-   {
     "away": "Tasmania JackJumpers",
     "books": {
      "betfair_ex_au": {
@@ -50,7 +26,7 @@
     "start": "2026-12-12T08:36:00Z"
    }
   ],
-  "ts": "2026-12-12T06:30:41.658373+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -256,7 +232,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 15.0,
-      "Ishmael Davis": 1.9,
+      "Ishmael Davis": 1.91,
       "Junaid Bostan": 1.94
      },
      "pinnacle": {
@@ -340,7 +316,7 @@
      "betfair_ex_au": {
       "Callum Smith": 11.0,
       "Dmitry Bivol": 1.1,
-      "Draw": 50.0
+      "Draw": 55.0
      },
      "pinnacle": {
       "Callum Smith": 10.16,
@@ -478,7 +454,7 @@
     "start": "2026-12-13T05:00:00Z"
    }
   ],
-  "ts": "2026-12-12T06:30:41.658373+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -486,8 +462,8 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.58,
-      "Perth Scorchers": 1.62
+      "Melbourne Renegades": 2.56,
+      "Perth Scorchers": 1.63
      },
      "pinnacle": {
       "Melbourne Renegades": 2.51,
@@ -498,8 +474,8 @@
       "Perth Scorchers": 1.52
      },
      "sportsbet": {
-      "Melbourne Renegades": 2.54,
-      "Perth Scorchers": 1.5
+      "Melbourne Renegades": 2.49,
+      "Perth Scorchers": 1.52
      }
     },
     "home": "Melbourne Renegades",
@@ -507,7 +483,7 @@
     "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-12T06:30:41.658373+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -536,7 +512,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T06:30:41.658373+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -884,7 +860,7 @@
     "start": "2026-12-13T04:15:00Z"
    }
   ],
-  "ts": "2026-12-12T06:30:41.658373+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -892,24 +868,24 @@
     "away": "Newcastle Jets FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.2,
-      "Melbourne Victory": 2.14,
-      "Newcastle Jets FC": 3.25
+      "Draw": 4.1,
+      "Melbourne Victory": 2.2,
+      "Newcastle Jets FC": 3.2
      },
      "pinnacle": {
       "Draw": 4.01,
-      "Melbourne Victory": 2.13,
-      "Newcastle Jets FC": 3.21
+      "Melbourne Victory": 2.19,
+      "Newcastle Jets FC": 3.08
      },
      "playup": {
-      "Draw": 3.75,
-      "Melbourne Victory": 2.08,
-      "Newcastle Jets FC": 3.1
+      "Draw": 3.85,
+      "Melbourne Victory": 2.12,
+      "Newcastle Jets FC": 3.0
      },
      "sportsbet": {
       "Draw": 3.9,
       "Melbourne Victory": 2.1,
-      "Newcastle Jets FC": 3.15
+      "Newcastle Jets FC": 3.1
      }
     },
     "home": "Melbourne Victory",
@@ -919,12 +895,12 @@
        [
         "Over",
         3.25,
-        1.88
+        1.87
        ],
        [
         "Under",
         3.25,
-        2.01
+        2.03
        ]
       ]
      },
@@ -933,12 +909,12 @@
        [
         "Over",
         3.5,
-        2.05
+        2.02
        ],
        [
         "Under",
         3.5,
-        1.75
+        1.77
        ]
       ]
      }
@@ -946,7 +922,7 @@
     "start": "2026-12-12T08:40:00Z"
    }
   ],
-  "ts": "2026-12-12T06:30:41.658373+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2166,14 +2142,14 @@
       "Fulham": 3.35
      },
      "pinnacle": {
-      "Brentford": 2.27,
-      "Draw": 3.54,
+      "Brentford": 2.29,
+      "Draw": 3.48,
       "Fulham": 3.25
      },
      "playup": {
-      "Brentford": 2.2,
-      "Draw": 3.4,
-      "Fulham": 3.15
+      "Brentford": 2.25,
+      "Draw": 3.35,
+      "Fulham": 3.1
      },
      "sportsbet": {
       "Brentford": 2.2,
@@ -2188,12 +2164,12 @@
        [
         "Over",
         2.75,
-        2.07
+        2.09
        ],
        [
         "Under",
         2.75,
-        1.83
+        1.82
        ]
       ]
      },
@@ -2202,12 +2178,12 @@
        [
         "Over",
         2.5,
-        1.8
+        1.83
        ],
        [
         "Under",
         2.5,
-        1.98
+        1.95
        ]
       ]
      }
@@ -2219,23 +2195,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.7,
-      "Ipswich Town": 3.85,
+      "Ipswich Town": 3.8,
       "Newcastle United": 2.12
      },
      "pinnacle": {
-      "Draw": 3.58,
-      "Ipswich Town": 3.78,
-      "Newcastle United": 2.05
+      "Draw": 3.55,
+      "Ipswich Town": 3.68,
+      "Newcastle United": 2.09
      },
      "playup": {
-      "Draw": 3.5,
-      "Ipswich Town": 3.55,
-      "Newcastle United": 2.0
+      "Draw": 3.4,
+      "Ipswich Town": 3.5,
+      "Newcastle United": 2.05
      },
      "sportsbet": {
-      "Draw": 3.45,
+      "Draw": 3.5,
       "Ipswich Town": 3.6,
-      "Newcastle United": 2.05
+      "Newcastle United": 2.03
      }
     },
     "home": "Ipswich Town",
@@ -2245,12 +2221,12 @@
        [
         "Over",
         2.75,
-        1.95
+        1.87
        ],
        [
         "Under",
         2.75,
-        1.93
+        2.02
        ]
       ]
      },
@@ -2259,12 +2235,12 @@
        [
         "Over",
         2.5,
-        1.72
+        1.68
        ],
        [
         "Under",
         2.5,
-        2.1
+        2.15
        ]
       ]
      }
@@ -2275,24 +2251,24 @@
     "away": "Leeds United",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.8,
-      "Leeds United": 4.0,
+      "Draw": 3.9,
+      "Leeds United": 3.9,
       "Liverpool": 2.02
      },
      "pinnacle": {
-      "Draw": 3.75,
-      "Leeds United": 3.77,
-      "Liverpool": 2.0
+      "Draw": 3.67,
+      "Leeds United": 3.8,
+      "Liverpool": 2.02
      },
      "playup": {
-      "Draw": 3.65,
+      "Draw": 3.6,
       "Leeds United": 3.6,
-      "Liverpool": 1.93
+      "Liverpool": 1.95
      },
      "sportsbet": {
-      "Draw": 3.6,
-      "Leeds United": 3.8,
-      "Liverpool": 1.96
+      "Draw": 3.7,
+      "Leeds United": 3.75,
+      "Liverpool": 1.95
      }
     },
     "home": "Liverpool",
@@ -2302,12 +2278,12 @@
        [
         "Over",
         2.75,
-        2.0
+        1.89
        ],
        [
         "Under",
         2.75,
-        1.88
+        2.0
        ]
       ]
      },
@@ -2316,20 +2292,77 @@
        [
         "Over",
         2.5,
-        1.75
+        1.68
        ],
        [
         "Under",
         2.5,
-        2.05
+        2.15
        ]
       ]
      }
     },
     "start": "2026-12-12T15:00:00Z"
+   },
+   {
+    "away": "Chelsea",
+    "books": {
+     "betfair_ex_au": {
+      "Chelsea": 5.1,
+      "Draw": 4.7,
+      "Manchester City": 1.67
+     },
+     "pinnacle": {
+      "Chelsea": 4.92,
+      "Draw": 4.49,
+      "Manchester City": 1.65
+     },
+     "playup": {
+      "Chelsea": 4.85,
+      "Draw": 4.4,
+      "Manchester City": 1.58
+     },
+     "sportsbet": {
+      "Chelsea": 4.8,
+      "Draw": 4.4,
+      "Manchester City": 1.61
+     }
+    },
+    "home": "Manchester City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.95
+       ],
+       [
+        "Under",
+        3.25,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.12
+       ],
+       [
+        "Under",
+        3.5,
+        1.7
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T17:30:00Z"
    }
   ],
-  "ts": "2026-12-12T03:00:49.561143+00:00"
+  "ts": "2026-12-12T07:00:52.403252+00:00"
  },
  "soccer_france_ligue_one": {
   "events": [
