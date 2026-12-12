@@ -887,5 +887,29 @@
     "suggested_stake": 34.0,
     "source": "daily_digest",
     "alerted_at": "2026-12-11T22:00:52.944123+00:00"
+  },
+  "40b3": {
+    "event_id": "ff1c6b4f4d0efc6c477652d1b7b21513",
+    "sport_key": "boxing_boxing",
+    "commence_time": "2026-12-13T01:45:00Z",
+    "home_team": "Daniel Garcia",
+    "away_team": "Frency Fortunato Saya",
+    "market_key": "h2h",
+    "bookmaker_key": "sportsbet",
+    "bookmaker_title": "SportsBet",
+    "outcome": "Daniel Garcia",
+    "price": 1.58,
+    "commission": 0.0,
+    "fair_probability": 0.655,
+    "fair_odds": 1.527,
+    "ev_pct": 3.48,
+    "anchor": "retail_consensus",
+    "num_books": 7,
+    "sharp_disagreement": false,
+    "sharp_probability": null,
+    "consensus_probability": 0.655,
+    "large_edge": false,
+    "suggested_stake": 17.0,
+    "alerted_at": "2026-12-12T01:00:48.801708+00:00"
   }
 }
