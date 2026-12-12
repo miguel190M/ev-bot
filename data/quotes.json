@@ -50,7 +50,7 @@
     "away": "Lamar Cardinals",
     "books": {
      "pinnacle": {
-      "Lamar Cardinals": 9.45,
+      "Lamar Cardinals": 9.28,
       "Oregon St Beavers": 1.07
      },
      "sportsbet": {
@@ -65,12 +65,12 @@
        [
         "Over",
         169.5,
-        1.89
+        1.9
        ],
        [
         "Under",
         169.5,
-        1.93
+        1.92
        ]
       ]
      },
@@ -106,12 +106,12 @@
        [
         "Over",
         136.5,
-        1.94
+        1.95
        ],
        [
         "Under",
         136.5,
-        1.88
+        1.87
        ]
       ]
      },
@@ -223,7 +223,7 @@
     "start": "2026-12-12T03:00:00Z"
    }
   ],
-  "ts": "2026-12-12T01:00:48.798130+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -231,27 +231,27 @@
     "away": "Anthony Joshua",
     "books": {
      "betfair_ex_au": {
-      "Anthony Joshua": 2.8,
-      "Draw": 19.0,
-      "Tyson Fury": 1.69
+      "Anthony Joshua": 2.84,
+      "Draw": 22.0,
+      "Tyson Fury": 1.64
      },
      "pinnacle": {
-      "Anthony Joshua": 2.51,
-      "Tyson Fury": 1.6
+      "Anthony Joshua": 2.61,
+      "Tyson Fury": 1.56
      },
      "playup": {
       "Anthony Joshua": 2.35,
       "Tyson Fury": 1.57
      },
      "sportsbet": {
-      "Anthony Joshua": 2.35,
+      "Anthony Joshua": 2.55,
       "Draw": 17.0,
-      "Tyson Fury": 1.66
+      "Tyson Fury": 1.58
      }
     },
     "home": "Tyson Fury",
     "lines": {},
-    "start": "2026-12-12T01:40:00Z"
+    "start": "2026-12-12T02:05:00Z"
    },
    {
     "away": "Junaid Bostan",
@@ -262,8 +262,8 @@
       "Junaid Bostan": 2.14
      },
      "pinnacle": {
-      "Ishmael Davis": 1.88,
-      "Junaid Bostan": 1.95
+      "Ishmael Davis": 1.9,
+      "Junaid Bostan": 1.93
      },
      "sportsbet": {
       "Draw": 18.0,
@@ -279,8 +279,8 @@
     "away": "Moussa Gholam",
     "books": {
      "betfair_ex_au": {
-      "Draw": 23.0,
-      "Joshua Padley": 3.8,
+      "Draw": 24.0,
+      "Joshua Padley": 3.85,
       "Moussa Gholam": 1.37
      },
      "pinnacle": {
@@ -345,8 +345,8 @@
       "Draw": 55.0
      },
      "pinnacle": {
-      "Callum Smith": 9.33,
-      "Dmitry Bivol": 1.07
+      "Callum Smith": 10.0,
+      "Dmitry Bivol": 1.06
      }
     },
     "home": "Dmitry Bivol",
@@ -422,8 +422,8 @@
     "away": "Isaias Lucero",
     "books": {
      "pinnacle": {
-      "Hebert Conceicao Sousa": 1.13,
-      "Isaias Lucero": 6.41
+      "Hebert Conceicao Sousa": 1.09,
+      "Isaias Lucero": 8.15
      },
      "sportsbet": {
       "Draw": 21.0,
@@ -434,9 +434,31 @@
     "home": "Hebert Conceicao Sousa",
     "lines": {},
     "start": "2026-12-13T02:30:00Z"
+   },
+   {
+    "away": "Liam Wilson",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 2.12,
+      "Elnur Samedov": 2.28,
+      "Liam Wilson": 1.79
+     },
+     "pinnacle": {
+      "Elnur Samedov": 2.04,
+      "Liam Wilson": 1.81
+     },
+     "sportsbet": {
+      "Draw": 15.0,
+      "Elnur Samedov": 2.02,
+      "Liam Wilson": 1.93
+     }
+    },
+    "home": "Elnur Samedov",
+    "lines": {},
+    "start": "2026-12-13T03:00:00Z"
    }
   ],
-  "ts": "2026-12-12T01:30:40.921622+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -461,7 +483,7 @@
     "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-12T01:30:40.921622+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -490,7 +512,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T01:30:40.921622+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -498,9 +520,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 9.6,
-      "Draw": 1.42,
-      "New Zealand": 4.9
+      "Australia": 9.2,
+      "Draw": 1.41,
+      "New Zealand": 5.1
      }
     },
     "home": "Australia",
@@ -508,7 +530,7 @@
     "start": "2026-12-12T02:20:00Z"
    }
   ],
-  "ts": "2026-12-12T01:30:40.921622+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -690,7 +712,7 @@
     "away": "Ethyn Ewing",
     "books": {
      "betfair_ex_au": {
-      "Ethyn Ewing": 1.4,
+      "Ethyn Ewing": 1.38,
       "Kyler Phillips": 3.4
      },
      "pinnacle": {
@@ -725,9 +747,25 @@
     "home": "Damian Pinas",
     "lines": {},
     "start": "2026-12-13T02:15:00Z"
+   },
+   {
+    "away": "Jared Gordon",
+    "books": {
+     "betfair_ex_au": {
+      "Jared Gordon": 3.0,
+      "King Green": 1.48
+     },
+     "pinnacle": {
+      "Jared Gordon": 2.93,
+      "King Green": 1.44
+     }
+    },
+    "home": "King Green",
+    "lines": {},
+    "start": "2026-12-13T02:45:00Z"
    }
   ],
-  "ts": "2026-12-12T01:30:40.921622+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -736,7 +774,7 @@
     "books": {
      "betfair_ex_au": {
       "Auckland FC": 2.52,
-      "Draw": 3.55,
+      "Draw": 3.6,
       "Sydney FC": 3.0
      },
      "pinnacle": {
@@ -750,7 +788,7 @@
       "Sydney FC": 2.8
      },
      "sportsbet": {
-      "Auckland FC": 2.45,
+      "Auckland FC": 2.4,
       "Draw": 3.4,
       "Sydney FC": 2.85
      }
@@ -792,7 +830,7 @@
     "away": "Brisbane Roar",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Roar": 2.18,
+      "Brisbane Roar": 2.16,
       "Central Coast Mariners": 3.4,
       "Draw": 3.8
      },
@@ -903,7 +941,7 @@
     "start": "2026-12-12T08:40:00Z"
    }
   ],
-  "ts": "2026-12-12T01:30:40.921622+00:00"
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1199,6 +1237,68 @@
    }
   ],
   "ts": "2026-12-12T00:30:43.045429+00:00"
+ },
+ "soccer_italy_serie_a": {
+  "events": [
+   {
+    "away": "Venezia",
+    "books": {
+     "betfair_ex_au": {
+      "Cagliari": 3.05,
+      "Draw": 3.25,
+      "Venezia": 2.7
+     },
+     "pinnacle": {
+      "Cagliari": 2.96,
+      "Draw": 3.22,
+      "Venezia": 2.62
+     },
+     "playup": {
+      "Cagliari": 2.8,
+      "Draw": 3.0,
+      "Venezia": 2.55
+     },
+     "sportsbet": {
+      "Cagliari": 2.9,
+      "Draw": 3.1,
+      "Venezia": 2.55
+     }
+    },
+    "home": "Cagliari",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.87
+       ],
+       [
+        "Under",
+        2.25,
+        2.02
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.08
+       ],
+       [
+        "Under",
+        2.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T14:00:00Z"
+   }
+  ],
+  "ts": "2026-12-12T02:00:48.209655+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
