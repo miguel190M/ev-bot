@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T02:30:54.703262+00:00",
-  "markets": 8,
-  "markets_sharp": 8,
-  "outcomes": 39,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.756,
-   "ev_pct": 3.26,
-   "threshold_pct": 1.5,
-   "price": 1.46,
-   "outcome": "Sam Gilley",
-   "book": "SportsBet",
-   "matchup": "Brad Pauls @ Sam Gilley",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T03:00:51.504863+00:00",
   "markets": 6,
   "markets_sharp": 6,
@@ -1403,6 +1384,25 @@
    "matchup": "Junaid Bostan @ Ishmael Davis",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-12T02:38:49.237667+00:00",
+  "markets": 6,
+  "markets_sharp": 4,
+  "outcomes": 42,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.106,
+   "ev_pct": 0.29,
+   "threshold_pct": 3.4,
+   "price": 2.2,
+   "outcome": "Over 3.5",
+   "book": "NextBet",
+   "matchup": "Newcastle Jets FC @ Melbourne Victory",
+   "sport_key": "soccer_australia_aleague",
+   "anchor": "retail_consensus"
   }
  }
 ]
