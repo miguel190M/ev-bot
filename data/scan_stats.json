@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-10T07:01:05.637045+00:00",
-  "markets": 7,
-  "markets_sharp": 7,
-  "outcomes": 37,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.043,
-   "ev_pct": 3.54,
-   "threshold_pct": 2.5,
-   "price": 1.46,
-   "outcome": "Sam Gilley",
-   "book": "SportsBet",
-   "matchup": "Brad Pauls @ Sam Gilley",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-10T07:30:39.522556+00:00",
-  "markets": 7,
-  "markets_sharp": 7,
-  "outcomes": 37,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.043,
-   "ev_pct": 3.54,
-   "threshold_pct": 2.5,
-   "price": 1.46,
-   "outcome": "Sam Gilley",
-   "book": "SportsBet",
-   "matchup": "Brad Pauls @ Sam Gilley",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T08:00:56.932295+00:00",
   "markets": 9,
   "markets_sharp": 8,
@@ -1422,6 +1384,25 @@
    "matchup": "Frency Fortunato Saya @ Daniel Garcia",
    "sport_key": "boxing_boxing",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-12T07:30:41.420972+00:00",
+  "markets": 35,
+  "markets_sharp": 31,
+  "outcomes": 166,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 7.308,
+   "ev_pct": 10.06,
+   "threshold_pct": 2.75,
+   "price": 2.25,
+   "outcome": "Junaid Bostan",
+   "book": "SportsBet",
+   "matchup": "Junaid Bostan @ Ishmael Davis",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
   }
  }
 ]

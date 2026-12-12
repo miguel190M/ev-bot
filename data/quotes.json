@@ -6,7 +6,7 @@
     "books": {
      "betfair_ex_au": {
       "Melbourne United": 1.54,
-      "Tasmania JackJumpers": 2.84
+      "Tasmania JackJumpers": 2.8
      },
      "pinnacle": {
       "Melbourne United": 1.49,
@@ -26,7 +26,7 @@
     "start": "2026-12-12T08:36:00Z"
    }
   ],
-  "ts": "2026-12-12T07:00:52.403252+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -253,7 +253,7 @@
     "away": "Moussa Gholam",
     "books": {
      "betfair_ex_au": {
-      "Draw": 24.0,
+      "Draw": 23.0,
       "Joshua Padley": 3.8,
       "Moussa Gholam": 1.37
      },
@@ -333,16 +333,16 @@
      "betfair_ex_au": {
       "Brock Jarvis": 1.01,
       "Draw": 1.67,
-      "Jermell Charlo": 1.07
+      "Jermell Charlo": 1.08
      },
      "pinnacle": {
       "Brock Jarvis": 11.03,
       "Jermell Charlo": 1.05
      },
      "sportsbet": {
-      "Brock Jarvis": 11.0,
+      "Brock Jarvis": 10.5,
       "Draw": 29.0,
-      "Jermell Charlo": 1.07
+      "Jermell Charlo": 1.08
      }
     },
     "home": "Jermell Charlo",
@@ -454,7 +454,7 @@
     "start": "2026-12-13T05:00:00Z"
    }
   ],
-  "ts": "2026-12-12T07:00:52.403252+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -474,8 +474,8 @@
       "Perth Scorchers": 1.52
      },
      "sportsbet": {
-      "Melbourne Renegades": 2.49,
-      "Perth Scorchers": 1.52
+      "Melbourne Renegades": 2.53,
+      "Perth Scorchers": 1.5
      }
     },
     "home": "Melbourne Renegades",
@@ -483,7 +483,7 @@
     "start": "2026-12-12T09:50:00Z"
    }
   ],
-  "ts": "2026-12-12T07:00:52.403252+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -491,7 +491,7 @@
     "away": "Bangladesh",
     "books": {
      "betfair_ex_au": {
-      "Bangladesh": 4.0,
+      "Bangladesh": 3.95,
       "South Africa": 1.32
      },
      "pinnacle": {
@@ -512,7 +512,36 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T07:00:52.403252+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
+ },
+ "cricket_odi": {
+  "events": [
+   {
+    "away": "Sri Lanka",
+    "books": {
+     "betfair_ex_au": {
+      "India": 1.22,
+      "Sri Lanka": 5.3
+     },
+     "pinnacle": {
+      "India": 1.18,
+      "Sri Lanka": 4.94
+     },
+     "playup": {
+      "India": 1.16,
+      "Sri Lanka": 5.25
+     },
+     "sportsbet": {
+      "India": 1.17,
+      "Sri Lanka": 4.9
+     }
+    },
+    "home": "India",
+    "lines": {},
+    "start": "2026-12-13T08:30:00Z"
+   }
+  ],
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -843,8 +872,8 @@
     "away": "Diego Lopes",
     "books": {
      "betfair_ex_au": {
-      "Charles Oliveira": 1.7,
-      "Diego Lopes": 2.38
+      "Charles Oliveira": 1.71,
+      "Diego Lopes": 2.36
      },
      "pinnacle": {
       "Charles Oliveira": 1.68,
@@ -860,7 +889,7 @@
     "start": "2026-12-13T04:15:00Z"
    }
   ],
-  "ts": "2026-12-12T07:00:52.403252+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -868,14 +897,14 @@
     "away": "Newcastle Jets FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.1,
-      "Melbourne Victory": 2.2,
+      "Draw": 4.2,
+      "Melbourne Victory": 2.18,
       "Newcastle Jets FC": 3.2
      },
      "pinnacle": {
-      "Draw": 4.01,
-      "Melbourne Victory": 2.19,
-      "Newcastle Jets FC": 3.08
+      "Draw": 4.0,
+      "Melbourne Victory": 2.17,
+      "Newcastle Jets FC": 3.13
      },
      "playup": {
       "Draw": 3.85,
@@ -884,8 +913,8 @@
      },
      "sportsbet": {
       "Draw": 3.9,
-      "Melbourne Victory": 2.1,
-      "Newcastle Jets FC": 3.1
+      "Melbourne Victory": 2.12,
+      "Newcastle Jets FC": 3.05
      }
     },
     "home": "Melbourne Victory",
@@ -895,7 +924,7 @@
        [
         "Over",
         3.25,
-        1.87
+        1.86
        ],
        [
         "Under",
@@ -922,7 +951,7 @@
     "start": "2026-12-12T08:40:00Z"
    }
   ],
-  "ts": "2026-12-12T07:00:52.403252+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2842,22 +2871,22 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.3,
-      "FC Utrecht": 1.74,
-      "Fortuna Sittard": 4.8
+      "FC Utrecht": 1.73,
+      "Fortuna Sittard": 5.0
      },
      "pinnacle": {
-      "Draw": 4.24,
-      "FC Utrecht": 1.68,
-      "Fortuna Sittard": 4.8
+      "Draw": 4.18,
+      "FC Utrecht": 1.69,
+      "Fortuna Sittard": 4.9
      },
      "playup": {
-      "Draw": 4.0,
+      "Draw": 3.85,
       "FC Utrecht": 1.65,
-      "Fortuna Sittard": 4.5
+      "Fortuna Sittard": 4.6
      },
      "sportsbet": {
-      "Draw": 4.1,
-      "FC Utrecht": 1.65,
+      "Draw": 4.0,
+      "FC Utrecht": 1.66,
       "Fortuna Sittard": 4.6
      }
     },
@@ -2868,12 +2897,69 @@
        [
         "Over",
         3.0,
-        1.9
+        2.04
        ],
        [
         "Under",
         3.0,
-        1.97
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.58
+       ],
+       [
+        "Under",
+        2.5,
+        2.3
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T15:30:00Z"
+   },
+   {
+    "away": "Go Ahead Eagles",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.6,
+      "Go Ahead Eagles": 5.0,
+      "Heerenveen": 1.67
+     },
+     "pinnacle": {
+      "Draw": 4.61,
+      "Go Ahead Eagles": 4.79,
+      "Heerenveen": 1.65
+     },
+     "playup": {
+      "Draw": 4.3,
+      "Go Ahead Eagles": 4.6,
+      "Heerenveen": 1.58
+     },
+     "sportsbet": {
+      "Draw": 4.4,
+      "Go Ahead Eagles": 4.7,
+      "Heerenveen": 1.59
+     }
+    },
+    "home": "Heerenveen",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.02
+       ],
+       [
+        "Under",
+        3.5,
+        1.88
        ]
       ]
      },
@@ -2882,20 +2968,20 @@
        [
         "Over",
         3.5,
-        2.4
+        1.95
        ],
        [
         "Under",
         3.5,
-        1.55
+        1.82
        ]
       ]
      }
     },
-    "start": "2026-12-12T15:30:00Z"
+    "start": "2026-12-12T17:45:00Z"
    }
   ],
-  "ts": "2026-12-12T03:30:38.847588+00:00"
+  "ts": "2026-12-12T07:30:41.417669+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
