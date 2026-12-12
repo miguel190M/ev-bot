@@ -34,16 +34,24 @@ def _metric(opp: dict) -> float:
 
 
 def filter_new_or_changed(opportunities: list[dict], state: dict) -> list[dict]:
-    """Only return opportunities that are new, or whose EV% has moved by at
-    least MIN_EV_DELTA_TO_REALERT percentage points since the last alert -
-    avoids spamming on tiny odds jitter."""
+    """Return opportunities that are new, or that have got better since the LAST ALERT by at
+    least MIN_EV_DELTA_TO_REALERT percentage points.
+
+    The comparison is against the edge we last alerted on, not the previous scan: judging
+    against the previous scan let an edge that wobbles by about a point (15.9 -> 14.7 -> 15.9)
+    re-alert the same pick every few scans. A drop is never re-alerted, because there is
+    nothing new to act on."""
     fresh = []
     for opp in opportunities:
         key = make_key(opp)
         prev = state.get(key)
-        if prev is None or abs(_metric(opp) - prev["ev_pct"]) >= config.MIN_EV_DELTA_TO_REALERT:
+        metric = _metric(opp)
+        last_alerted = None if prev is None else prev.get("alerted_ev", prev["ev_pct"])
+        alert = last_alerted is None or metric - last_alerted >= config.MIN_EV_DELTA_TO_REALERT
+        if alert:
             fresh.append(opp)
-        state[key] = {"ev_pct": _metric(opp), "commence_time": opp["commence_time"]}
+        state[key] = {"ev_pct": metric, "alerted_ev": metric if alert else last_alerted,
+                      "commence_time": opp["commence_time"]}
     return fresh
 
 

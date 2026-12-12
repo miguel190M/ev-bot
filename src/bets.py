@@ -62,6 +62,14 @@ def short_id(opp: dict, existing: dict) -> str:
 def register_candidate(opp: dict, candidates: dict) -> str:
     """Store this alerted opportunity so a later /bet command can reference
     it by a short id, and return that id."""
+    # A pick that's alerted again (its edge improved) keeps the id it already has, so the
+    # chat doesn't fill up with several ids for one bet and an old /bet command still works.
+    for sid, c in candidates.items():
+        if (c.get("event_id") == opp.get("event_id") and c.get("bookmaker_key") == opp.get("bookmaker_key")
+                and c.get("outcome") == opp.get("outcome") and c.get("market_key", "h2h") == opp.get("market_key", "h2h")
+                and bool(c.get("arb")) == bool(opp.get("arb"))):
+            candidates[sid] = opp
+            return sid
     sid = short_id(opp, candidates)
     candidates[sid] = opp
     return sid
