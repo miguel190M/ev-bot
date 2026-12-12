@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T23:01:04.300134+00:00",
-  "markets": 79,
-  "markets_sharp": 54,
-  "outcomes": 412,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 6.708,
-   "ev_pct": 9.57,
-   "threshold_pct": 2.87,
-   "price": 2.6,
-   "outcome": "Constantino Nanga",
-   "book": "Betfair",
-   "matchup": "Lerrone Richards @ Constantino Nanga",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T23:30:41.874855+00:00",
   "markets": 102,
   "markets_sharp": 73,
@@ -1421,6 +1402,25 @@
    "book": "SportsBet",
    "matchup": "Frency Fortunato Saya @ Daniel Garcia",
    "sport_key": "boxing_boxing",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-12T23:30:41.641291+00:00",
+  "markets": 102,
+  "markets_sharp": 71,
+  "outcomes": 490,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 4.33,
+   "ev_pct": 7.79,
+   "threshold_pct": 3.46,
+   "price": 2.23,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Anaheim Ducks @ Buffalo Sabres",
+   "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
   }
  }
