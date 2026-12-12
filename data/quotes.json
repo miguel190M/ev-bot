@@ -1873,13 +1873,13 @@
       "Junaid Bostan": 1.89
      },
      "pinnacle": {
-      "Ishmael Davis": 1.88,
-      "Junaid Bostan": 1.96
+      "Ishmael Davis": 1.9,
+      "Junaid Bostan": 1.93
      },
      "sportsbet": {
       "Draw": 18.0,
-      "Ishmael Davis": 1.75,
-      "Junaid Bostan": 2.25
+      "Ishmael Davis": 1.93,
+      "Junaid Bostan": 2.03
      }
     },
     "home": "Ishmael Davis",
@@ -1891,7 +1891,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 24.0,
-      "Joshua Padley": 3.85,
+      "Joshua Padley": 3.8,
       "Moussa Gholam": 1.37
      },
      "pinnacle": {
@@ -1969,7 +1969,7 @@
     "books": {
      "betfair_ex_au": {
       "Brock Jarvis": 1.01,
-      "Draw": 1.67,
+      "Draw": 1.09,
       "Jermell Charlo": 1.09
      },
      "pinnacle": {
@@ -2077,8 +2077,8 @@
       "Tim Tszyu": 2.02
      },
      "pinnacle": {
-      "Erislandy Lara": 2.01,
-      "Tim Tszyu": 1.83
+      "Erislandy Lara": 2.05,
+      "Tim Tszyu": 1.8
      },
      "sportsbet": {
       "Draw": 17.0,
@@ -2091,36 +2091,7 @@
     "start": "2026-12-13T05:00:00Z"
    }
   ],
-  "ts": "2026-12-12T09:30:39.382798+00:00"
- },
- "cricket_big_bash": {
-  "events": [
-   {
-    "away": "Perth Scorchers",
-    "books": {
-     "betfair_ex_au": {
-      "Melbourne Renegades": 2.74,
-      "Perth Scorchers": 1.57
-     },
-     "pinnacle": {
-      "Melbourne Renegades": 2.59,
-      "Perth Scorchers": 1.53
-     },
-     "playup": {
-      "Melbourne Renegades": 2.4,
-      "Perth Scorchers": 1.58
-     },
-     "sportsbet": {
-      "Melbourne Renegades": 2.53,
-      "Perth Scorchers": 1.5
-     }
-    },
-    "home": "Melbourne Renegades",
-    "lines": {},
-    "start": "2026-12-12T09:50:00Z"
-   }
-  ],
-  "ts": "2026-12-12T09:30:39.382798+00:00"
+  "ts": "2026-12-12T10:00:47.682142+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -2136,8 +2107,8 @@
       "South Africa": 1.23
      },
      "playup": {
-      "Bangladesh": 4.35,
-      "South Africa": 1.22
+      "Bangladesh": 3.7,
+      "South Africa": 1.28
      },
      "sportsbet": {
       "Bangladesh": 3.85,
@@ -2149,7 +2120,7 @@
     "start": "2026-12-12T16:00:00Z"
    }
   ],
-  "ts": "2026-12-12T09:30:39.382798+00:00"
+  "ts": "2026-12-12T10:00:47.682142+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -2178,7 +2149,25 @@
     "start": "2026-12-13T08:30:00Z"
    }
   ],
-  "ts": "2026-12-12T09:30:39.382798+00:00"
+  "ts": "2026-12-12T10:00:47.682142+00:00"
+ },
+ "cricket_test_match": {
+  "events": [
+   {
+    "away": "New Zealand",
+    "books": {
+     "betfair_ex_au": {
+      "Australia": 23.0,
+      "Draw": 1.28,
+      "New Zealand": 5.4
+     }
+    },
+    "home": "Australia",
+    "lines": {},
+    "start": "2026-12-13T02:20:00Z"
+   }
+  ],
+  "ts": "2026-12-12T10:00:47.682142+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -2349,7 +2338,7 @@
       "Michelle Montague": 1.67
      },
      "pinnacle": {
-      "Jacqueline Cavalcanti": 2.4,
+      "Jacqueline Cavalcanti": 2.42,
       "Michelle Montague": 1.62
      }
     },
@@ -2510,7 +2499,7 @@
     "books": {
      "betfair_ex_au": {
       "Charles Oliveira": 1.73,
-      "Diego Lopes": 2.34
+      "Diego Lopes": 2.32
      },
      "pinnacle": {
       "Charles Oliveira": 1.68,
@@ -2526,7 +2515,7 @@
     "start": "2026-12-13T04:15:00Z"
    }
   ],
-  "ts": "2026-12-12T09:30:39.382798+00:00"
+  "ts": "2026-12-12T10:00:47.682142+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -4554,23 +4543,23 @@
     "away": "Venezia",
     "books": {
      "betfair_ex_au": {
-      "Cagliari": 3.1,
+      "Cagliari": 3.15,
       "Draw": 3.25,
-      "Venezia": 2.66
+      "Venezia": 2.62
      },
      "pinnacle": {
-      "Cagliari": 2.98,
-      "Draw": 3.19,
-      "Venezia": 2.62
+      "Cagliari": 3.12,
+      "Draw": 3.18,
+      "Venezia": 2.56
      },
      "playup": {
       "Cagliari": 2.85,
-      "Draw": 3.0,
-      "Venezia": 2.5
+      "Draw": 3.1,
+      "Venezia": 2.45
      },
      "sportsbet": {
-      "Cagliari": 2.9,
-      "Draw": 3.15,
+      "Cagliari": 3.0,
+      "Draw": 3.1,
       "Venezia": 2.55
      }
     },
@@ -4581,12 +4570,12 @@
        [
         "Over",
         2.25,
-        1.91
+        1.92
        ],
        [
         "Under",
         2.25,
-        1.98
+        1.99
        ]
       ]
      },
@@ -4595,12 +4584,12 @@
        [
         "Over",
         2.5,
-        2.1
+        2.08
        ],
        [
         "Under",
         2.5,
-        1.7
+        1.72
        ]
       ]
      }
@@ -4612,23 +4601,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.5,
-      "Lecce": 2.88,
-      "Sassuolo": 2.68
+      "Lecce": 2.92,
+      "Sassuolo": 2.66
      },
      "pinnacle": {
-      "Draw": 3.49,
-      "Lecce": 2.74,
+      "Draw": 3.34,
+      "Lecce": 2.89,
       "Sassuolo": 2.64
      },
      "playup": {
       "Draw": 3.3,
-      "Lecce": 2.65,
-      "Sassuolo": 2.5
+      "Lecce": 2.7,
+      "Sassuolo": 2.45
      },
      "sportsbet": {
       "Draw": 3.35,
-      "Lecce": 2.7,
-      "Sassuolo": 2.6
+      "Lecce": 2.8,
+      "Sassuolo": 2.55
      }
     },
     "home": "Lecce",
@@ -4638,12 +4627,12 @@
        [
         "Over",
         2.5,
-        1.84
+        1.9
        ],
        [
         "Under",
         2.5,
-        2.06
+        2.01
        ]
       ]
      },
@@ -4652,20 +4641,77 @@
        [
         "Over",
         2.5,
-        1.8
+        1.82
        ],
        [
         "Under",
         2.5,
-        1.98
+        1.93
        ]
       ]
      }
     },
     "start": "2026-12-12T17:00:00Z"
+   },
+   {
+    "away": "Bologna",
+    "books": {
+     "betfair_ex_au": {
+      "Bologna": 6.6,
+      "Como": 1.64,
+      "Draw": 4.1
+     },
+     "pinnacle": {
+      "Bologna": 6.19,
+      "Como": 1.59,
+      "Draw": 4.15
+     },
+     "playup": {
+      "Bologna": 5.5,
+      "Como": 1.55,
+      "Draw": 3.85
+     },
+     "sportsbet": {
+      "Bologna": 6.0,
+      "Como": 1.57,
+      "Draw": 4.0
+     }
+    },
+    "home": "Como",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.98
+       ],
+       [
+        "Under",
+        2.75,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.08
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-12T19:45:00Z"
    }
   ],
-  "ts": "2026-12-12T06:00:46.150861+00:00"
+  "ts": "2026-12-12T10:00:47.682142+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
@@ -4792,14 +4838,14 @@
     "away": "Alav\u00e9s",
     "books": {
      "betfair_ex_au": {
-      "Alav\u00e9s": 2.64,
+      "Alav\u00e9s": 2.66,
       "Draw": 3.6,
-      "Levante": 2.86
+      "Levante": 2.84
      },
      "pinnacle": {
-      "Alav\u00e9s": 2.59,
-      "Draw": 3.49,
-      "Levante": 2.8
+      "Alav\u00e9s": 2.58,
+      "Draw": 3.53,
+      "Levante": 2.78
      },
      "playup": {
       "Alav\u00e9s": 2.5,
@@ -4809,7 +4855,7 @@
      "sportsbet": {
       "Alav\u00e9s": 2.5,
       "Draw": 3.45,
-      "Levante": 2.7
+      "Levante": 2.75
      }
     },
     "home": "Levante",
@@ -4819,12 +4865,12 @@
        [
         "Over",
         2.75,
-        2.05
+        2.0
        ],
        [
         "Under",
         2.75,
-        1.85
+        1.88
        ]
       ]
      },
@@ -4849,12 +4895,12 @@
     "away": "Rayo Vallecano",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.4,
+      "Draw": 4.5,
       "Rayo Vallecano": 4.8,
-      "Villarreal": 1.74
+      "Villarreal": 1.73
      },
      "pinnacle": {
-      "Draw": 4.33,
+      "Draw": 4.32,
       "Rayo Vallecano": 4.61,
       "Villarreal": 1.71
      },
@@ -4876,12 +4922,12 @@
        [
         "Over",
         3.25,
-        1.95
+        1.97
        ],
        [
         "Under",
         3.25,
-        1.93
+        1.92
        ]
       ]
      },
@@ -4907,23 +4953,23 @@
     "books": {
      "betfair_ex_au": {
       "Barcelona": 1.18,
-      "Draw": 10.0,
-      "M\u00e1laga": 16.5
+      "Draw": 10.5,
+      "M\u00e1laga": 15.0
      },
      "pinnacle": {
       "Barcelona": 1.17,
-      "Draw": 9.17,
-      "M\u00e1laga": 13.86
+      "Draw": 9.11,
+      "M\u00e1laga": 13.74
      },
      "playup": {
-      "Barcelona": 1.16,
+      "Barcelona": 1.15,
       "Draw": 7.75,
-      "M\u00e1laga": 12.0
+      "M\u00e1laga": 13.0
      },
      "sportsbet": {
-      "Barcelona": 1.14,
-      "Draw": 10.0,
-      "M\u00e1laga": 13.0
+      "Barcelona": 1.15,
+      "Draw": 9.25,
+      "M\u00e1laga": 14.0
      }
     },
     "home": "M\u00e1laga",
@@ -4933,12 +4979,12 @@
        [
         "Over",
         4.0,
-        1.86
+        1.88
        ],
        [
         "Under",
         4.0,
-        2.01
+        1.98
        ]
       ]
      },
@@ -4947,7 +4993,7 @@
        [
         "Over",
         4.5,
-        2.25
+        2.28
        ],
        [
         "Under",
@@ -4963,14 +5009,14 @@
     "away": "Real Racing Club de Santander",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.5,
+      "Draw": 5.4,
       "Real Betis": 1.51,
       "Real Racing Club de Santander": 6.2
      },
      "pinnacle": {
-      "Draw": 5.25,
-      "Real Betis": 1.49,
-      "Real Racing Club de Santander": 5.75
+      "Draw": 5.32,
+      "Real Betis": 1.47,
+      "Real Racing Club de Santander": 5.93
      },
      "playup": {
       "Draw": 4.85,
@@ -5017,6 +5063,6 @@
     "start": "2026-12-12T20:00:00Z"
    }
   ],
-  "ts": "2026-12-12T09:00:50.837461+00:00"
+  "ts": "2026-12-12T10:00:47.682142+00:00"
  }
 }

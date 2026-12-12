@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-10T09:30:42.714917+00:00",
-  "markets": 6,
-  "markets_sharp": 6,
-  "outcomes": 29,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.164,
-   "ev_pct": 3.67,
-   "threshold_pct": 2.51,
-   "price": 1.52,
-   "outcome": "Alan Abel Chaves",
-   "book": "SportsBet",
-   "matchup": "Alan Abel Chaves @ Christopher Diaz-Velez",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-10T10:00:51.252016+00:00",
   "markets": 49,
   "markets_sharp": 34,
@@ -1422,6 +1403,25 @@
    "matchup": "Junaid Bostan @ Ishmael Davis",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-12T10:00:47.687058+00:00",
+  "markets": 42,
+  "markets_sharp": 33,
+  "outcomes": 216,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 5.955,
+   "ev_pct": 8.12,
+   "threshold_pct": 2.16,
+   "price": 1.58,
+   "outcome": "Daniel Garcia",
+   "book": "SportsBet",
+   "matchup": "Frency Fortunato Saya @ Daniel Garcia",
+   "sport_key": "boxing_boxing",
+   "anchor": "retail_consensus"
   }
  }
 ]
