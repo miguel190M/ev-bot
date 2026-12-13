@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-11T22:00:51.586410+00:00",
-  "markets": 41,
-  "markets_sharp": 29,
-  "outcomes": 180,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 13.114,
-   "ev_pct": 15.9,
-   "threshold_pct": 2.78,
-   "price": 2.35,
-   "outcome": "Junaid Bostan",
-   "book": "SportsBet",
-   "matchup": "Junaid Bostan @ Ishmael Davis",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-11T22:30:42.902922+00:00",
   "markets": 27,
   "markets_sharp": 23,
@@ -1354,6 +1335,25 @@
   "markets_sharp": 11,
   "outcomes": 110,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 2.743,
+   "ev_pct": 6.16,
+   "threshold_pct": 3.42,
+   "price": 2.21,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Anaheim Ducks @ Toronto Maple Leafs",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-13T22:30:37.662477+00:00",
+  "markets": 26,
+  "markets_sharp": 14,
+  "outcomes": 138,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 2.743,

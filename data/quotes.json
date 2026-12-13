@@ -6,11 +6,11 @@
     "books": {
      "betfair_ex_au": {
       "Buffalo Bills": 1.72,
-      "Green Bay Packers": 2.38
+      "Green Bay Packers": 2.36
      },
      "pinnacle": {
-      "Buffalo Bills": 1.69,
-      "Green Bay Packers": 2.3
+      "Buffalo Bills": 1.68,
+      "Green Bay Packers": 2.32
      },
      "playup": {
       "Buffalo Bills": 1.65,
@@ -28,24 +28,24 @@
        [
         "Buffalo Bills",
         -2.5,
-        1.89
+        1.86
        ],
        [
         "Green Bay Packers",
         2.5,
-        2.02
+        2.05
        ]
       ],
       "totals": [
        [
         "Over",
         51.0,
-        1.9
+        1.93
        ],
        [
         "Under",
         51.0,
-        1.99
+        1.96
        ]
       ]
      },
@@ -105,113 +105,10 @@
     "start": "2026-12-14T01:20:00Z"
    }
   ],
-  "ts": "2026-12-13T21:30:36.536586+00:00"
+  "ts": "2026-12-13T22:30:37.661424+00:00"
  },
  "basketball_nba": {
   "events": [
-   {
-    "away": "Detroit Pistons",
-    "books": {
-     "betfair_ex_au": {
-      "Detroit Pistons": 1.9,
-      "Indiana Pacers": 2.06
-     },
-     "pinnacle": {
-      "Detroit Pistons": 1.85,
-      "Indiana Pacers": 2.07
-     },
-     "playup": {
-      "Detroit Pistons": 1.83,
-      "Indiana Pacers": 1.98
-     },
-     "sportsbet": {
-      "Detroit Pistons": 1.82,
-      "Indiana Pacers": 2.03
-     }
-    },
-    "home": "Indiana Pacers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Detroit Pistons",
-        -1.0,
-        1.9
-       ],
-       [
-        "Indiana Pacers",
-        1.0,
-        2.01
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        216.0,
-        1.91
-       ],
-       [
-        "Under",
-        216.0,
-        1.98
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Detroit Pistons",
-        -1.5,
-        1.9
-       ],
-       [
-        "Indiana Pacers",
-        1.5,
-        1.87
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        216.5,
-        1.93
-       ],
-       [
-        "Under",
-        216.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Detroit Pistons",
-        -1.5,
-        1.9
-       ],
-       [
-        "Indiana Pacers",
-        1.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        216.5,
-        1.94
-       ],
-       [
-        "Under",
-        216.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T22:10:00Z"
-   },
    {
     "away": "Houston Rockets",
     "books": {
@@ -220,8 +117,8 @@
       "Houston Rockets": 1.27
      },
      "pinnacle": {
-      "Chicago Bulls": 4.25,
-      "Houston Rockets": 1.26
+      "Chicago Bulls": 4.15,
+      "Houston Rockets": 1.27
      },
      "playup": {
       "Chicago Bulls": 4.1,
@@ -239,24 +136,24 @@
        [
         "Chicago Bulls",
         10.5,
-        1.93
+        1.89
        ],
        [
         "Houston Rockets",
         -10.5,
-        1.98
+        2.02
        ]
       ],
       "totals": [
        [
         "Over",
         227.0,
-        1.91
+        1.88
        ],
        [
         "Under",
         227.0,
-        1.98
+        2.01
        ]
       ]
      },
@@ -276,13 +173,13 @@
       "totals": [
        [
         "Over",
-        226.5,
-        1.86
+        227.5,
+        1.9
        ],
        [
         "Under",
-        226.5,
-        1.88
+        227.5,
+        1.9
        ]
       ]
      },
@@ -302,13 +199,13 @@
       "totals": [
        [
         "Over",
-        226.5,
-        1.85
+        227.5,
+        1.93
        ],
        [
         "Under",
-        226.5,
-        1.96
+        227.5,
+        1.87
        ]
       ]
      }
@@ -319,12 +216,12 @@
     "away": "Los Angeles Clippers",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Clippers": 3.1,
-      "San Antonio Spurs": 1.46
+      "Los Angeles Clippers": 3.15,
+      "San Antonio Spurs": 1.45
      },
      "pinnacle": {
-      "Los Angeles Clippers": 2.93,
-      "San Antonio Spurs": 1.45
+      "Los Angeles Clippers": 3.01,
+      "San Antonio Spurs": 1.43
      },
      "playup": {
       "Los Angeles Clippers": 2.9,
@@ -341,13 +238,13 @@
       "spreads": [
        [
         "Los Angeles Clippers",
-        6.5,
-        1.88
+        5.5,
+        2.02
        ],
        [
         "San Antonio Spurs",
-        -6.5,
-        2.01
+        -5.5,
+        1.87
        ]
       ],
       "totals": [
@@ -426,12 +323,12 @@
       "Sacramento Kings": 2.66
      },
      "pinnacle": {
-      "New Orleans Pelicans": 1.55,
+      "New Orleans Pelicans": 1.56,
       "Sacramento Kings": 2.58
      },
      "playup": {
       "New Orleans Pelicans": 1.53,
-      "Sacramento Kings": 2.45
+      "Sacramento Kings": 2.5
      },
      "sportsbet": {
       "New Orleans Pelicans": 1.53,
@@ -445,24 +342,24 @@
        [
         "New Orleans Pelicans",
         -4.5,
-        1.9
+        1.91
        ],
        [
         "Sacramento Kings",
         4.5,
-        1.99
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
         230.0,
-        1.96
+        1.86
        ],
        [
         "Under",
         230.0,
-        1.91
+        2.01
        ]
       ]
      },
@@ -522,7 +419,7 @@
     "start": "2026-12-14T02:10:00Z"
    }
   ],
-  "ts": "2026-12-13T22:00:44.717213+00:00"
+  "ts": "2026-12-13T22:30:37.661424+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -541,12 +438,12 @@
        [
         "Over",
         132.0,
-        1.95
+        1.87
        ],
        [
         "Under",
         132.0,
-        1.87
+        1.95
        ]
       ]
      },
@@ -582,12 +479,12 @@
        [
         "Over",
         137.0,
-        1.97
+        2.0
        ],
        [
         "Under",
         137.0,
-        1.85
+        1.83
        ]
       ]
      },
@@ -703,7 +600,7 @@
     "start": "2026-12-14T01:00:00Z"
    }
   ],
-  "ts": "2026-12-13T21:30:36.536586+00:00"
+  "ts": "2026-12-13T22:30:37.661424+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -711,16 +608,16 @@
     "away": "Columbus Blue Jackets",
     "books": {
      "betfair_ex_au": {
-      "Columbus Blue Jackets": 2.14,
-      "New York Rangers": 1.84
+      "Columbus Blue Jackets": 2.16,
+      "New York Rangers": 1.83
      },
      "pinnacle": {
-      "Columbus Blue Jackets": 2.12,
+      "Columbus Blue Jackets": 2.13,
       "New York Rangers": 1.81
      },
      "playup": {
-      "Columbus Blue Jackets": 2.05,
-      "New York Rangers": 1.77
+      "Columbus Blue Jackets": 2.08,
+      "New York Rangers": 1.75
      },
      "sportsbet": {
       "Columbus Blue Jackets": 2.11,
@@ -734,12 +631,12 @@
        [
         "Over",
         6.0,
-        1.93
+        1.92
        ],
        [
         "Under",
         6.0,
-        1.96
+        1.97
        ]
       ]
      },
@@ -768,8 +665,8 @@
       "Toronto Maple Leafs": 1.79
      },
      "pinnacle": {
-      "Anaheim Ducks": 2.17,
-      "Toronto Maple Leafs": 1.77
+      "Anaheim Ducks": 2.19,
+      "Toronto Maple Leafs": 1.76
      },
      "playup": {
       "Anaheim Ducks": 2.12,
@@ -787,7 +684,7 @@
        [
         "Over",
         7.0,
-        2.13
+        2.12
        ],
        [
         "Under",
@@ -817,7 +714,7 @@
     "away": "Tampa Bay Lightning",
     "books": {
      "betfair_ex_au": {
-      "St Louis Blues": 2.1,
+      "St Louis Blues": 2.12,
       "Tampa Bay Lightning": 1.88
      },
      "pinnacle": {
@@ -867,6 +764,6 @@
     "start": "2026-12-14T01:10:00Z"
    }
   ],
-  "ts": "2026-12-13T22:00:44.717213+00:00"
+  "ts": "2026-12-13T22:30:37.661424+00:00"
  }
 }
