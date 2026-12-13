@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-11T00:30:39.415379+00:00",
-  "markets": 59,
-  "markets_sharp": 41,
-  "outcomes": 325,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 1.417,
-   "ev_pct": 3.93,
-   "threshold_pct": 2.51,
-   "price": 1.54,
-   "outcome": "Martin Bakole",
-   "book": "Betfair",
-   "matchup": "Martin Bakole @ Deontay Wilder",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-11T01:00:51.643047+00:00",
-  "markets": 37,
-  "markets_sharp": 26,
-  "outcomes": 221,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 3.889,
-   "ev_pct": 6.76,
-   "threshold_pct": 2.87,
-   "price": 2.62,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-11T01:30:40.763231+00:00",
   "markets": 37,
   "markets_sharp": 26,
@@ -1411,6 +1373,25 @@
   "markets_sharp": 37,
   "outcomes": 256,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 2.339,
+   "ev_pct": 5.1,
+   "threshold_pct": 2.76,
+   "price": 2.28,
+   "outcome": "Elnur Samedov",
+   "book": "Betfair",
+   "matchup": "Liam Wilson @ Elnur Samedov",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-13T01:01:00.434832+00:00",
+  "markets": 40,
+  "markets_sharp": 33,
+  "outcomes": 228,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 2.339,
