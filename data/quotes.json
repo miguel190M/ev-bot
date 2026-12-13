@@ -1119,15 +1119,15 @@
     "books": {
      "betfair_ex_au": {
       "Bangladesh": 4.2,
-      "South Africa": 1.29
+      "South Africa": 1.3
      },
      "playup": {
       "Bangladesh": 4.1,
       "South Africa": 1.25
      },
      "sportsbet": {
-      "Bangladesh": 4.4,
-      "South Africa": 1.2
+      "Bangladesh": 4.05,
+      "South Africa": 1.23
      }
     },
     "home": "South Africa",
@@ -1135,36 +1135,7 @@
     "start": "2026-12-13T16:00:00Z"
    }
   ],
-  "ts": "2026-12-13T08:30:40.629338+00:00"
- },
- "cricket_odi": {
-  "events": [
-   {
-    "away": "Sri Lanka",
-    "books": {
-     "betfair_ex_au": {
-      "India": 1.28,
-      "Sri Lanka": 4.5
-     },
-     "pinnacle": {
-      "India": 1.22,
-      "Sri Lanka": 4.37
-     },
-     "playup": {
-      "India": 1.25,
-      "Sri Lanka": 4.1
-     },
-     "sportsbet": {
-      "India": 1.23,
-      "Sri Lanka": 4.0
-     }
-    },
-    "home": "India",
-    "lines": {},
-    "start": "2026-12-13T08:35:00Z"
-   }
-  ],
-  "ts": "2026-12-13T08:30:40.629338+00:00"
+  "ts": "2026-12-13T09:00:50.641785+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -2343,24 +2314,24 @@
     "away": "Valencia",
     "books": {
      "betfair_ex_au": {
-      "Atl\u00e9tico Madrid": 1.39,
-      "Draw": 5.5,
-      "Valencia": 9.8
-     },
-     "pinnacle": {
-      "Atl\u00e9tico Madrid": 1.38,
-      "Draw": 5.25,
-      "Valencia": 8.42
-     },
-     "playup": {
-      "Atl\u00e9tico Madrid": 1.33,
-      "Draw": 4.85,
-      "Valencia": 7.75
-     },
-     "sportsbet": {
-      "Atl\u00e9tico Madrid": 1.34,
+      "Atl\u00e9tico Madrid": 1.42,
       "Draw": 5.2,
       "Valencia": 9.0
+     },
+     "pinnacle": {
+      "Atl\u00e9tico Madrid": 1.41,
+      "Draw": 4.93,
+      "Valencia": 8.23
+     },
+     "playup": {
+      "Atl\u00e9tico Madrid": 1.38,
+      "Draw": 4.5,
+      "Valencia": 7.25
+     },
+     "sportsbet": {
+      "Atl\u00e9tico Madrid": 1.38,
+      "Draw": 4.8,
+      "Valencia": 8.0
      }
     },
     "home": "Atl\u00e9tico Madrid",
@@ -2369,13 +2340,13 @@
       "totals": [
        [
         "Over",
-        2.75,
-        2.01
+        2.5,
+        1.85
        ],
        [
         "Under",
-        2.75,
-        1.88
+        2.5,
+        2.04
        ]
       ]
      },
@@ -2384,12 +2355,12 @@
        [
         "Over",
         2.5,
-        1.72
+        1.8
        ],
        [
         "Under",
         2.5,
-        2.05
+        1.95
        ]
       ]
      }
@@ -2401,18 +2372,18 @@
     "books": {
      "betfair_ex_au": {
       "Athletic Bilbao": 2.22,
-      "Deportivo La Coru\u00f1a": 3.55,
+      "Deportivo La Coru\u00f1a": 3.6,
       "Draw": 3.6
      },
      "pinnacle": {
-      "Athletic Bilbao": 2.21,
-      "Deportivo La Coru\u00f1a": 3.39,
-      "Draw": 3.53
+      "Athletic Bilbao": 2.15,
+      "Deportivo La Coru\u00f1a": 3.56,
+      "Draw": 3.52
      },
      "playup": {
-      "Athletic Bilbao": 2.15,
-      "Deportivo La Coru\u00f1a": 3.25,
-      "Draw": 3.25
+      "Athletic Bilbao": 2.1,
+      "Deportivo La Coru\u00f1a": 3.3,
+      "Draw": 3.3
      },
      "sportsbet": {
       "Athletic Bilbao": 2.12,
@@ -2427,12 +2398,12 @@
        [
         "Over",
         2.5,
-        1.93
+        1.94
        ],
        [
         "Under",
         2.5,
-        1.96
+        1.94
        ]
       ]
      },
@@ -2452,8 +2423,122 @@
      }
     },
     "start": "2026-12-13T15:15:00Z"
+   },
+   {
+    "away": "Getafe",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.4,
+      "Getafe": 6.6,
+      "Real Sociedad": 1.58
+     },
+     "pinnacle": {
+      "Draw": 4.28,
+      "Getafe": 6.33,
+      "Real Sociedad": 1.56
+     },
+     "playup": {
+      "Draw": 4.1,
+      "Getafe": 5.75,
+      "Real Sociedad": 1.5
+     },
+     "sportsbet": {
+      "Draw": 4.2,
+      "Getafe": 6.25,
+      "Real Sociedad": 1.53
+     }
+    },
+    "home": "Real Sociedad",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.87
+       ],
+       [
+        "Under",
+        2.5,
+        2.02
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.95
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T17:30:00Z"
+   },
+   {
+    "away": "CA Osasuna",
+    "books": {
+     "betfair_ex_au": {
+      "CA Osasuna": 23.0,
+      "Draw": 12.0,
+      "Real Madrid": 1.13
+     },
+     "pinnacle": {
+      "CA Osasuna": 19.77,
+      "Draw": 10.58,
+      "Real Madrid": 1.12
+     },
+     "playup": {
+      "CA Osasuna": 19.0,
+      "Draw": 9.5,
+      "Real Madrid": 1.1
+     },
+     "sportsbet": {
+      "CA Osasuna": 19.0,
+      "Draw": 11.0,
+      "Real Madrid": 1.1
+     }
+    },
+    "home": "Real Madrid",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        1.88
+       ],
+       [
+        "Under",
+        3.75,
+        1.99
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.72
+       ],
+       [
+        "Under",
+        3.5,
+        2.08
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T20:00:00Z"
    }
   ],
-  "ts": "2026-12-13T05:00:50.012550+00:00"
+  "ts": "2026-12-13T09:00:50.641785+00:00"
  }
 }
