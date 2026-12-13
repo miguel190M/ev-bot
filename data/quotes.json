@@ -419,118 +419,15 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "Toronto Raptors",
-    "books": {
-     "betfair_ex_au": {
-      "Oklahoma City Thunder": 1.67,
-      "Toronto Raptors": 2.44
-     },
-     "pinnacle": {
-      "Oklahoma City Thunder": 1.65,
-      "Toronto Raptors": 2.39
-     },
-     "playup": {
-      "Oklahoma City Thunder": 1.58,
-      "Toronto Raptors": 2.35
-     },
-     "sportsbet": {
-      "Oklahoma City Thunder": 1.61,
-      "Toronto Raptors": 2.39
-     }
-    },
-    "home": "Oklahoma City Thunder",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Oklahoma City Thunder",
-        -3.5,
-        1.93
-       ],
-       [
-        "Toronto Raptors",
-        3.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.0,
-        1.89
-       ],
-       [
-        "Under",
-        222.0,
-        2.0
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Oklahoma City Thunder",
-        -3.5,
-        1.88
-       ],
-       [
-        "Toronto Raptors",
-        3.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.92
-       ],
-       [
-        "Under",
-        222.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Oklahoma City Thunder",
-        -3.5,
-        1.88
-       ],
-       [
-        "Toronto Raptors",
-        3.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        221.5,
-        1.89
-       ],
-       [
-        "Under",
-        221.5,
-        1.91
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T20:40:00Z"
-   },
-   {
     "away": "Detroit Pistons",
     "books": {
      "betfair_ex_au": {
-      "Detroit Pistons": 1.99,
-      "Indiana Pacers": 2.0
+      "Detroit Pistons": 1.93,
+      "Indiana Pacers": 2.04
      },
      "pinnacle": {
-      "Detroit Pistons": 1.92,
-      "Indiana Pacers": 1.97
+      "Detroit Pistons": 1.89,
+      "Indiana Pacers": 2.02
      },
      "playup": {
       "Detroit Pistons": 1.88,
@@ -548,24 +445,24 @@
        [
         "Detroit Pistons",
         -1.0,
-        1.96
+        1.95
        ],
        [
         "Indiana Pacers",
         1.0,
-        1.93
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
         216.0,
-        1.93
+        1.95
        ],
        [
         "Under",
         216.0,
-        1.92
+        1.93
        ]
       ]
      },
@@ -574,12 +471,12 @@
        [
         "Detroit Pistons",
         -1.5,
-        1.95
+        1.9
        ],
        [
         "Indiana Pacers",
         1.5,
-        1.8
+        1.87
        ]
       ],
       "totals": [
@@ -591,7 +488,7 @@
        [
         "Under",
         216.5,
-        1.86
+        1.88
        ]
       ]
      },
@@ -600,7 +497,7 @@
        [
         "Detroit Pistons",
         -1.5,
-        1.95
+        1.96
        ],
        [
         "Indiana Pacers",
@@ -612,12 +509,12 @@
        [
         "Over",
         216.5,
-        1.91
+        1.94
        ],
        [
         "Under",
         216.5,
-        1.89
+        1.86
        ]
       ]
      }
@@ -632,7 +529,7 @@
       "Houston Rockets": 1.27
      },
      "pinnacle": {
-      "Chicago Bulls": 4.23,
+      "Chicago Bulls": 4.25,
       "Houston Rockets": 1.26
      },
      "playup": {
@@ -640,7 +537,7 @@
       "Houston Rockets": 1.22
      },
      "sportsbet": {
-      "Chicago Bulls": 4.55,
+      "Chicago Bulls": 4.5,
       "Houston Rockets": 1.22
      }
     },
@@ -663,12 +560,12 @@
        [
         "Over",
         227.0,
-        1.92
+        1.91
        ],
        [
         "Under",
         227.0,
-        1.97
+        1.98
        ]
       ]
      },
@@ -731,8 +628,8 @@
     "away": "Los Angeles Clippers",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Clippers": 3.35,
-      "San Antonio Spurs": 1.41
+      "Los Angeles Clippers": 3.4,
+      "San Antonio Spurs": 1.4
      },
      "pinnacle": {
       "Los Angeles Clippers": 3.21,
@@ -780,7 +677,7 @@
        [
         "Los Angeles Clippers",
         7.5,
-        1.88
+        1.87
        ],
        [
         "San Antonio Spurs",
@@ -934,231 +831,10 @@
     "start": "2026-12-14T02:10:00Z"
    }
   ],
-  "ts": "2026-12-13T20:30:40.155751+00:00"
+  "ts": "2026-12-13T21:00:51.271754+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Alabama St Hornets",
-    "books": {
-     "sportsbet": {
-      "Alabama St Hornets": 126.0,
-      "Auburn Tigers": 1.0
-     }
-    },
-    "home": "Auburn Tigers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        142.0,
-        1.92
-       ],
-       [
-        "Under",
-        142.0,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        142.5,
-        1.83
-       ],
-       [
-        "Under",
-        142.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T21:00:00Z"
-   },
-   {
-    "away": "Drexel Dragons",
-    "books": {
-     "pinnacle": {
-      "Drexel Dragons": 1.57,
-      "NJIT Highlanders": 2.48
-     },
-     "sportsbet": {
-      "Drexel Dragons": 1.53,
-      "NJIT Highlanders": 2.4
-     }
-    },
-    "home": "NJIT Highlanders",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        134.5,
-        1.9
-       ],
-       [
-        "Under",
-        134.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        134.5,
-        1.83
-       ],
-       [
-        "Under",
-        134.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T21:00:00Z"
-   },
-   {
-    "away": "Lipscomb Bisons",
-    "books": {
-     "pinnacle": {
-      "Eastern Kentucky Colonels": 1.99,
-      "Lipscomb Bisons": 1.87
-     },
-     "sportsbet": {
-      "Eastern Kentucky Colonels": 1.94,
-      "Lipscomb Bisons": 1.8
-     }
-    },
-    "home": "Eastern Kentucky Colonels",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        159.0,
-        1.93
-       ],
-       [
-        "Under",
-        159.0,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        159.5,
-        1.8
-       ],
-       [
-        "Under",
-        159.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T21:00:00Z"
-   },
-   {
-    "away": "Eastern Washington Eagles",
-    "books": {
-     "pinnacle": {
-      "Eastern Washington Eagles": 2.37,
-      "Portland Pilots": 1.62
-     },
-     "sportsbet": {
-      "Eastern Washington Eagles": 2.31,
-      "Portland Pilots": 1.57
-     }
-    },
-    "home": "Portland Pilots",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        158.0,
-        1.89
-       ],
-       [
-        "Under",
-        158.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        157.5,
-        1.83
-       ],
-       [
-        "Under",
-        157.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T21:00:00Z"
-   },
-   {
-    "away": "Northeastern Huskies",
-    "books": {
-     "pinnacle": {
-      "Northeastern Huskies": 2.46,
-      "Vermont Catamounts": 1.58
-     },
-     "sportsbet": {
-      "Northeastern Huskies": 2.31,
-      "Vermont Catamounts": 1.57
-     }
-    },
-    "home": "Vermont Catamounts",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.91
-       ],
-       [
-        "Under",
-        145.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.83
-       ],
-       [
-        "Under",
-        146.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T21:00:00Z"
-   },
    {
     "away": "Texas State Bobcats",
     "books": {
