@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-11T13:00:56.411498+00:00",
-  "markets": 35,
-  "markets_sharp": 18,
-  "outcomes": 126,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 2.101,
-   "ev_pct": 4.98,
-   "threshold_pct": 2.88,
-   "price": 2.64,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-11T13:30:50.351664+00:00",
   "markets": 20,
   "markets_sharp": 13,
@@ -1373,6 +1354,25 @@
   "markets_sharp": 15,
   "outcomes": 176,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.339,
+   "ev_pct": 1.98,
+   "threshold_pct": 1.64,
+   "price": 1.32,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "Bangladesh @ South Africa",
+   "sport_key": "cricket_international_t20",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-13T13:30:42.385326+00:00",
+  "markets": 68,
+  "markets_sharp": 23,
+  "outcomes": 282,
+  "capped": 6,
   "flagged": 0,
   "best": {
    "gap": 0.339,
