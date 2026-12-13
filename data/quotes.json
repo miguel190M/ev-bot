@@ -2,118 +2,15 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "New York Knicks",
-    "books": {
-     "betfair_ex_au": {
-      "Miami Heat": 1.94,
-      "New York Knicks": 2.02
-     },
-     "pinnacle": {
-      "Miami Heat": 1.85,
-      "New York Knicks": 2.06
-     },
-     "playup": {
-      "Miami Heat": 1.78,
-      "New York Knicks": 2.0
-     },
-     "sportsbet": {
-      "Miami Heat": 1.83,
-      "New York Knicks": 2.02
-     }
-    },
-    "home": "Miami Heat",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Miami Heat",
-        -2.0,
-        1.98
-       ],
-       [
-        "New York Knicks",
-        2.0,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        221.0,
-        1.99
-       ],
-       [
-        "Under",
-        221.0,
-        1.9
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Miami Heat",
-        -1.5,
-        1.88
-       ],
-       [
-        "New York Knicks",
-        1.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        220.5,
-        1.9
-       ],
-       [
-        "Under",
-        220.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Miami Heat",
-        -1.5,
-        1.85
-       ],
-       [
-        "New York Knicks",
-        1.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        219.5,
-        1.86
-       ],
-       [
-        "Under",
-        219.5,
-        1.94
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T01:40:00Z"
-   },
-   {
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Timberwolves": 1.97,
-      "Phoenix Suns": 2.0
+      "Minnesota Timberwolves": 1.96,
+      "Phoenix Suns": 2.02
      },
      "pinnacle": {
-      "Minnesota Timberwolves": 1.93,
-      "Phoenix Suns": 1.99
+      "Minnesota Timberwolves": 1.94,
+      "Phoenix Suns": 1.98
      },
      "playup": {
       "Minnesota Timberwolves": 1.86,
@@ -131,24 +28,24 @@
        [
         "Minnesota Timberwolves",
         -1.5,
-        2.0
+        2.03
        ],
        [
         "Phoenix Suns",
         1.5,
-        1.9
+        1.88
        ]
       ],
       "totals": [
        [
         "Over",
-        216.0,
-        1.98
+        215.0,
+        1.94
        ],
        [
         "Under",
-        216.0,
-        1.9
+        215.0,
+        1.94
        ]
       ]
      },
@@ -157,7 +54,7 @@
        [
         "Minnesota Timberwolves",
         -1.5,
-        1.9
+        1.95
        ],
        [
         "Phoenix Suns",
@@ -211,16 +108,16 @@
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.49,
-      "Utah Jazz": 2.98
+      "Denver Nuggets": 1.51,
+      "Utah Jazz": 2.88
      },
      "pinnacle": {
-      "Denver Nuggets": 1.48,
-      "Utah Jazz": 2.9
+      "Denver Nuggets": 1.5,
+      "Utah Jazz": 2.81
      },
      "playup": {
       "Denver Nuggets": 1.44,
-      "Utah Jazz": 2.85
+      "Utah Jazz": 2.75
      },
      "sportsbet": {
       "Denver Nuggets": 1.46,
@@ -234,24 +131,24 @@
        [
         "Denver Nuggets",
         -6.0,
-        1.94
+        2.0
        ],
        [
         "Utah Jazz",
         6.0,
-        1.96
+        1.91
        ]
       ],
       "totals": [
        [
         "Over",
-        235.5,
-        1.86
+        236.5,
+        1.97
        ],
        [
         "Under",
-        235.5,
-        2.03
+        236.5,
+        1.91
        ]
       ]
      },
@@ -260,7 +157,7 @@
        [
         "Denver Nuggets",
         -5.5,
-        1.83
+        1.88
        ],
        [
         "Utah Jazz",
@@ -272,7 +169,7 @@
        [
         "Over",
         235.5,
-        1.9
+        1.83
        ],
        [
         "Under",
@@ -297,13 +194,13 @@
       "totals": [
        [
         "Over",
-        235.5,
-        1.86
+        236.5,
+        1.9
        ],
        [
         "Under",
-        235.5,
-        1.94
+        236.5,
+        1.9
        ]
       ]
      }
@@ -414,7 +311,7 @@
     "start": "2026-12-13T03:10:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -434,8 +331,8 @@
       "Sydney Kings": 1.98
      },
      "sportsbet": {
-      "Adelaide 36ers": 1.82,
-      "Sydney Kings": 1.99
+      "Adelaide 36ers": 1.8,
+      "Sydney Kings": 2.01
      }
     },
     "home": "Adelaide 36ers",
@@ -446,11 +343,11 @@
     "away": "Perth Wildcats",
     "books": {
      "betfair_ex_au": {
-      "Perth Wildcats": 2.2,
-      "S.E. Melbourne Phoenix": 1.81
+      "Perth Wildcats": 2.22,
+      "S.E. Melbourne Phoenix": 1.79
      },
      "pinnacle": {
-      "Perth Wildcats": 2.05,
+      "Perth Wildcats": 2.07,
       "S.E. Melbourne Phoenix": 1.78
      },
      "playup": {
@@ -467,100 +364,10 @@
     "start": "2026-12-13T06:00:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Central Arkansas Bears",
-    "books": {
-     "pinnacle": {
-      "Central Arkansas Bears": 5.91,
-      "Colorado Buffaloes": 1.15
-     },
-     "sportsbet": {
-      "Central Arkansas Bears": 5.2,
-      "Colorado Buffaloes": 1.14
-     }
-    },
-    "home": "Colorado Buffaloes",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        148.5,
-        1.9
-       ],
-       [
-        "Under",
-        148.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        147.5,
-        1.83
-       ],
-       [
-        "Under",
-        147.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T02:00:00Z"
-   },
-   {
-    "away": "Southern Utah Thunderbirds",
-    "books": {
-     "pinnacle": {
-      "San Jos\u00e9 St Spartans": 1.09,
-      "Southern Utah Thunderbirds": 8.11
-     },
-     "sportsbet": {
-      "San Jos\u00e9 St Spartans": 1.1,
-      "Southern Utah Thunderbirds": 6.0
-     }
-    },
-    "home": "San Jos\u00e9 St Spartans",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        149.0,
-        1.87
-       ],
-       [
-        "Under",
-        149.0,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        149.5,
-        1.83
-       ],
-       [
-        "Under",
-        149.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T02:00:00Z"
-   },
    {
     "away": "North Dakota Fighting Hawks",
     "books": {
@@ -815,41 +622,6 @@
  "boxing_boxing": {
   "events": [
    {
-    "away": "Frency Fortunato Saya",
-    "books": {
-     "sportsbet": {
-      "Daniel Garcia": 1.58,
-      "Draw": 16.0,
-      "Frency Fortunato Saya": 2.65
-     }
-    },
-    "home": "Daniel Garcia",
-    "lines": {},
-    "start": "2026-12-13T01:45:00Z"
-   },
-   {
-    "away": "Brock Jarvis",
-    "books": {
-     "betfair_ex_au": {
-      "Brock Jarvis": 12.0,
-      "Draw": 18.5,
-      "Jermell Charlo": 1.08
-     },
-     "pinnacle": {
-      "Brock Jarvis": 8.8,
-      "Jermell Charlo": 1.08
-     },
-     "sportsbet": {
-      "Brock Jarvis": 10.5,
-      "Draw": 29.0,
-      "Jermell Charlo": 1.08
-     }
-    },
-    "home": "Jermell Charlo",
-    "lines": {},
-    "start": "2026-12-13T02:00:00Z"
-   },
-   {
     "away": "Winston Hill",
     "books": {
      "sportsbet": {
@@ -863,29 +635,12 @@
     "start": "2026-12-13T02:10:00Z"
    },
    {
-    "away": "Isaias Lucero",
-    "books": {
-     "sportsbet": {
-      "Draw": 21.0,
-      "Hebert Conceicao Sousa": 1.13,
-      "Isaias Lucero": 7.0
-     }
-    },
-    "home": "Hebert Conceicao Sousa",
-    "lines": {},
-    "start": "2026-12-13T02:30:00Z"
-   },
-   {
     "away": "Liam Wilson",
     "books": {
      "betfair_ex_au": {
       "Draw": 15.0,
       "Elnur Samedov": 2.28,
       "Liam Wilson": 1.81
-     },
-     "pinnacle": {
-      "Elnur Samedov": 2.15,
-      "Liam Wilson": 1.74
      },
      "sportsbet": {
       "Draw": 15.0,
@@ -903,11 +658,11 @@
      "betfair_ex_au": {
       "Draw": 15.0,
       "Erislandy Lara": 2.3,
-      "Tim Tszyu": 1.88
+      "Tim Tszyu": 1.86
      },
      "pinnacle": {
-      "Erislandy Lara": 2.14,
-      "Tim Tszyu": 1.74
+      "Erislandy Lara": 2.08,
+      "Tim Tszyu": 1.78
      },
      "sportsbet": {
       "Draw": 17.0,
@@ -920,7 +675,7 @@
     "start": "2026-12-13T05:00:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -945,7 +700,7 @@
     "start": "2026-12-13T16:00:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -966,7 +721,7 @@
      },
      "sportsbet": {
       "India": 1.17,
-      "Sri Lanka": 4.9
+      "Sri Lanka": 4.85
      }
     },
     "home": "India",
@@ -974,7 +729,7 @@
     "start": "2026-12-13T08:30:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -982,8 +737,8 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 34.0,
-      "Draw": 1.3,
+      "Australia": 29.0,
+      "Draw": 1.31,
       "New Zealand": 4.6
      }
     },
@@ -992,7 +747,7 @@
     "start": "2026-12-13T02:20:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1000,16 +755,16 @@
     "away": "Washington Capitals",
     "books": {
      "betfair_ex_au": {
-      "Colorado Avalanche": 1.79,
+      "Colorado Avalanche": 1.78,
       "Washington Capitals": 2.24
      },
      "pinnacle": {
-      "Colorado Avalanche": 1.74,
-      "Washington Capitals": 2.23
+      "Colorado Avalanche": 1.75,
+      "Washington Capitals": 2.21
      },
      "playup": {
-      "Colorado Avalanche": 1.7,
-      "Washington Capitals": 2.15
+      "Colorado Avalanche": 1.72,
+      "Washington Capitals": 2.12
      },
      "sportsbet": {
       "Colorado Avalanche": 1.69,
@@ -1023,12 +778,12 @@
        [
         "Over",
         6.5,
-        1.81
+        1.76
        ],
        [
         "Under",
         6.5,
-        2.1
+        2.17
        ]
       ]
      },
@@ -1037,12 +792,12 @@
        [
         "Over",
         6.5,
-        1.81
+        1.77
        ],
        [
         "Under",
         6.5,
-        2.0
+        2.06
        ]
       ]
      }
@@ -1058,7 +813,7 @@
      },
      "pinnacle": {
       "Los Angeles Kings": 1.4,
-      "Vancouver Canucks": 3.18
+      "Vancouver Canucks": 3.19
      },
      "playup": {
       "Los Angeles Kings": 1.4,
@@ -1076,12 +831,12 @@
        [
         "Over",
         6.5,
-        2.03
+        2.01
        ],
        [
         "Under",
         6.5,
-        1.87
+        1.88
        ]
       ]
      },
@@ -1106,12 +861,12 @@
     "away": "Nashville Predators",
     "books": {
      "betfair_ex_au": {
-      "Nashville Predators": 1.6,
+      "Nashville Predators": 1.59,
       "Seattle Kraken": 2.62
      },
      "pinnacle": {
-      "Nashville Predators": 1.56,
-      "Seattle Kraken": 2.58
+      "Nashville Predators": 1.55,
+      "Seattle Kraken": 2.63
      },
      "playup": {
       "Nashville Predators": 1.55,
@@ -1134,7 +889,7 @@
        [
         "Under",
         6.5,
-        1.98
+        1.99
        ]
       ]
      },
@@ -1156,35 +911,15 @@
     "start": "2026-12-13T03:10:00Z"
    }
   ],
-  "ts": "2026-12-13T01:01:00.433168+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "mma_mixed_martial_arts": {
   "events": [
    {
-    "away": "Ethyn Ewing",
-    "books": {
-     "betfair_ex_au": {
-      "Ethyn Ewing": 1.43,
-      "Kyler Phillips": 3.2
-     },
-     "pinnacle": {
-      "Ethyn Ewing": 1.39,
-      "Kyler Phillips": 3.23
-     },
-     "sportsbet": {
-      "Ethyn Ewing": 1.35,
-      "Kyler Phillips": 3.2
-     }
-    },
-    "home": "Kyler Phillips",
-    "lines": {},
-    "start": "2026-12-13T01:45:00Z"
-   },
-   {
     "away": "Christopher Ewert",
     "books": {
      "betfair_ex_au": {
-      "Christopher Ewert": 8.2,
+      "Christopher Ewert": 7.8,
       "Damian Pinas": 1.13
      },
      "pinnacle": {
@@ -1204,7 +939,7 @@
     "away": "Jared Gordon",
     "books": {
      "betfair_ex_au": {
-      "Jared Gordon": 2.92,
+      "Jared Gordon": 2.9,
       "King Green": 1.51
      },
      "pinnacle": {
@@ -1224,8 +959,8 @@
       "Charles Johnson": 3.3
      },
      "pinnacle": {
-      "Brandon Moreno": 1.39,
-      "Charles Johnson": 3.21
+      "Brandon Moreno": 1.38,
+      "Charles Johnson": 3.27
      },
      "sportsbet": {
       "Brandon Moreno": 1.38,
@@ -1241,11 +976,11 @@
     "books": {
      "betfair_ex_au": {
       "Alex Pereira": 2.56,
-      "Sergey Pavlovich": 1.61
+      "Sergey Pavlovich": 1.62
      },
      "pinnacle": {
-      "Alex Pereira": 2.49,
-      "Sergey Pavlovich": 1.61
+      "Alex Pereira": 2.52,
+      "Sergey Pavlovich": 1.6
      },
      "sportsbet": {
       "Alex Pereira": 2.39,
@@ -1260,12 +995,12 @@
     "away": "Diego Lopes",
     "books": {
      "betfair_ex_au": {
-      "Charles Oliveira": 1.7,
-      "Diego Lopes": 2.4
+      "Charles Oliveira": 1.69,
+      "Diego Lopes": 2.42
      },
      "pinnacle": {
-      "Charles Oliveira": 1.66,
-      "Diego Lopes": 2.37
+      "Charles Oliveira": 1.65,
+      "Diego Lopes": 2.39
      },
      "sportsbet": {
       "Charles Oliveira": 1.61,
@@ -1277,7 +1012,7 @@
     "start": "2026-12-13T04:15:00Z"
    }
   ],
-  "ts": "2026-12-13T01:30:39.081728+00:00"
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -1340,6 +1075,306 @@
    }
   ],
   "ts": "2026-12-13T00:00:53.686977+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Norwich City",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Lincoln City": 3.6,
+      "Norwich City": 2.16
+     },
+     "pinnacle": {
+      "Draw": 3.7,
+      "Lincoln City": 3.34,
+      "Norwich City": 2.14
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Lincoln City": 3.3,
+      "Norwich City": 2.05
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Lincoln City": 3.45,
+      "Norwich City": 2.08
+     }
+    },
+    "home": "Lincoln City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.94
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.88
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T14:00:00Z"
+   }
+  ],
+  "ts": "2026-12-13T02:00:58.108996+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Bournemouth",
+    "books": {
+     "betfair_ex_au": {
+      "Arsenal": 1.67,
+      "Bournemouth": 5.9,
+      "Draw": 4.2
+     },
+     "pinnacle": {
+      "Arsenal": 1.67,
+      "Bournemouth": 5.29,
+      "Draw": 4.09
+     },
+     "playup": {
+      "Arsenal": 1.65,
+      "Bournemouth": 5.0,
+      "Draw": 3.85
+     },
+     "sportsbet": {
+      "Arsenal": 1.62,
+      "Bournemouth": 5.5,
+      "Draw": 4.0
+     }
+    },
+    "home": "Arsenal",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.05
+       ],
+       [
+        "Under",
+        2.75,
+        1.84
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.77
+       ],
+       [
+        "Under",
+        2.5,
+        2.02
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T14:00:00Z"
+   },
+   {
+    "away": "Everton",
+    "books": {
+     "betfair_ex_au": {
+      "Brighton and Hove Albion": 1.82,
+      "Draw": 4.0,
+      "Everton": 4.8
+     },
+     "pinnacle": {
+      "Brighton and Hove Albion": 1.77,
+      "Draw": 3.95,
+      "Everton": 4.66
+     },
+     "playup": {
+      "Brighton and Hove Albion": 1.72,
+      "Draw": 3.85,
+      "Everton": 4.4
+     },
+     "sportsbet": {
+      "Brighton and Hove Albion": 1.75,
+      "Draw": 3.8,
+      "Everton": 4.6
+     }
+    },
+    "home": "Brighton and Hove Albion",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.97
+       ],
+       [
+        "Under",
+        2.75,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T14:00:00Z"
+   },
+   {
+    "away": "Nottingham Forest",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.25,
+      "Nottingham Forest": 2.22,
+      "Sunderland": 4.0
+     },
+     "pinnacle": {
+      "Draw": 3.18,
+      "Nottingham Forest": 2.17,
+      "Sunderland": 3.89
+     },
+     "playup": {
+      "Draw": 3.1,
+      "Nottingham Forest": 2.1,
+      "Sunderland": 3.75
+     },
+     "sportsbet": {
+      "Draw": 3.1,
+      "Nottingham Forest": 2.15,
+      "Sunderland": 3.8
+     }
+    },
+    "home": "Sunderland",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.0,
+        1.84
+       ],
+       [
+        "Under",
+        2.0,
+        2.06
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.4
+       ],
+       [
+        "Under",
+        2.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T14:00:00Z"
+   }
+  ],
+  "ts": "2026-12-13T02:00:58.108996+00:00"
+ },
+ "soccer_france_ligue_one": {
+  "events": [
+   {
+    "away": "Lille",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.2,
+      "Lille": 2.58,
+      "Lorient": 3.25
+     },
+     "pinnacle": {
+      "Draw": 3.19,
+      "Lille": 2.58,
+      "Lorient": 3.04
+     },
+     "playup": {
+      "Draw": 3.0,
+      "Lille": 2.45,
+      "Lorient": 2.9
+     },
+     "sportsbet": {
+      "Draw": 3.1,
+      "Lille": 2.45,
+      "Lorient": 3.1
+     }
+    },
+    "home": "Lorient",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        2.13
+       ],
+       [
+        "Under",
+        2.25,
+        1.79
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.35
+       ],
+       [
+        "Under",
+        2.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T14:00:00Z"
+   }
+  ],
+  "ts": "2026-12-13T02:00:58.108996+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
@@ -1526,67 +1561,5 @@
    }
   ],
   "ts": "2026-12-13T01:01:00.433168+00:00"
- },
- "soccer_usa_mls": {
-  "events": [
-   {
-    "away": "St. Louis City SC",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.6,
-      "St. Louis City SC": 5.9,
-      "Vancouver Whitecaps FC": 1.59
-     },
-     "pinnacle": {
-      "Draw": 4.5,
-      "St. Louis City SC": 5.74,
-      "Vancouver Whitecaps FC": 1.57
-     },
-     "playup": {
-      "Draw": 4.25,
-      "St. Louis City SC": 5.0,
-      "Vancouver Whitecaps FC": 1.55
-     },
-     "sportsbet": {
-      "Draw": 4.3,
-      "St. Louis City SC": 5.6,
-      "Vancouver Whitecaps FC": 1.56
-     }
-    },
-    "home": "Vancouver Whitecaps FC",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.0,
-        2.03
-       ],
-       [
-        "Under",
-        3.0,
-        1.86
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.58
-       ],
-       [
-        "Under",
-        2.5,
-        2.3
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T02:00:00Z"
-   }
-  ],
-  "ts": "2026-12-13T00:30:37.799395+00:00"
  }
 }

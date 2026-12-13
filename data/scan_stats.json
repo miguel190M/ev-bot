@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-11T01:30:40.763231+00:00",
-  "markets": 37,
-  "markets_sharp": 26,
-  "outcomes": 205,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 3.889,
-   "ev_pct": 6.76,
-   "threshold_pct": 2.87,
-   "price": 2.62,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-11T02:00:48.942198+00:00",
-  "markets": 27,
-  "markets_sharp": 18,
-  "outcomes": 159,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 3.889,
-   "ev_pct": 6.76,
-   "threshold_pct": 2.87,
-   "price": 2.62,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-11T02:30:38.023962+00:00",
   "markets": 27,
   "markets_sharp": 18,
@@ -1420,6 +1382,25 @@
    "outcome": "Daniel Garcia",
    "book": "SportsBet",
    "matchup": "Frency Fortunato Saya @ Daniel Garcia",
+   "sport_key": "boxing_boxing",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-13T02:00:58.110525+00:00",
+  "markets": 38,
+  "markets_sharp": 27,
+  "outcomes": 198,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 2.1,
+   "ev_pct": 5.66,
+   "threshold_pct": 3.56,
+   "price": 2.28,
+   "outcome": "Elnur Samedov",
+   "book": "Betfair",
+   "matchup": "Liam Wilson @ Elnur Samedov",
    "sport_key": "boxing_boxing",
    "anchor": "retail_consensus"
   }
