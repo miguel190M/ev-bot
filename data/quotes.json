@@ -114,19 +114,19 @@
     "books": {
      "betfair_ex_au": {
       "Detroit Pistons": 1.9,
-      "Indiana Pacers": 2.08
+      "Indiana Pacers": 2.06
      },
      "pinnacle": {
       "Detroit Pistons": 1.85,
-      "Indiana Pacers": 2.06
+      "Indiana Pacers": 2.07
      },
      "playup": {
       "Detroit Pistons": 1.83,
-      "Indiana Pacers": 1.94
+      "Indiana Pacers": 1.98
      },
      "sportsbet": {
-      "Detroit Pistons": 1.86,
-      "Indiana Pacers": 1.98
+      "Detroit Pistons": 1.82,
+      "Indiana Pacers": 2.03
      }
     },
     "home": "Indiana Pacers",
@@ -136,24 +136,24 @@
        [
         "Detroit Pistons",
         -1.0,
-        1.92
+        1.9
        ],
        [
         "Indiana Pacers",
         1.0,
-        1.99
+        2.01
        ]
       ],
       "totals": [
        [
         "Over",
         216.0,
-        1.96
+        1.91
        ],
        [
         "Under",
         216.0,
-        1.92
+        1.98
        ]
       ]
      },
@@ -188,12 +188,12 @@
        [
         "Detroit Pistons",
         -1.5,
-        1.92
+        1.9
        ],
        [
         "Indiana Pacers",
         1.5,
-        1.88
+        1.9
        ]
       ],
       "totals": [
@@ -224,8 +224,8 @@
       "Houston Rockets": 1.26
      },
      "playup": {
-      "Chicago Bulls": 4.3,
-      "Houston Rockets": 1.22
+      "Chicago Bulls": 4.1,
+      "Houston Rockets": 1.23
      },
      "sportsbet": {
       "Chicago Bulls": 4.5,
@@ -319,20 +319,20 @@
     "away": "Los Angeles Clippers",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Clippers": 3.35,
-      "San Antonio Spurs": 1.41
+      "Los Angeles Clippers": 3.1,
+      "San Antonio Spurs": 1.46
      },
      "pinnacle": {
-      "Los Angeles Clippers": 3.2,
-      "San Antonio Spurs": 1.38
+      "Los Angeles Clippers": 2.93,
+      "San Antonio Spurs": 1.45
      },
      "playup": {
-      "Los Angeles Clippers": 3.2,
-      "San Antonio Spurs": 1.36
+      "Los Angeles Clippers": 2.9,
+      "San Antonio Spurs": 1.4
      },
      "sportsbet": {
-      "Los Angeles Clippers": 3.17,
-      "San Antonio Spurs": 1.38
+      "Los Angeles Clippers": 3.03,
+      "San Antonio Spurs": 1.41
      }
     },
     "home": "San Antonio Spurs",
@@ -341,13 +341,13 @@
       "spreads": [
        [
         "Los Angeles Clippers",
-        7.5,
-        1.89
+        6.5,
+        1.88
        ],
        [
         "San Antonio Spurs",
-        -7.5,
-        1.99
+        -6.5,
+        2.01
        ]
       ],
       "totals": [
@@ -368,12 +368,12 @@
        [
         "Los Angeles Clippers",
         6.5,
-        1.95
+        1.9
        ],
        [
         "San Antonio Spurs",
         -6.5,
-        1.86
+        1.91
        ]
       ],
       "totals": [
@@ -393,12 +393,12 @@
       "spreads": [
        [
         "Los Angeles Clippers",
-        7.5,
+        6.5,
         1.9
        ],
        [
         "San Antonio Spurs",
-        -7.5,
+        -6.5,
         1.9
        ]
       ],
@@ -422,7 +422,7 @@
     "away": "New Orleans Pelicans",
     "books": {
      "betfair_ex_au": {
-      "New Orleans Pelicans": 1.59,
+      "New Orleans Pelicans": 1.58,
       "Sacramento Kings": 2.66
      },
      "pinnacle": {
@@ -522,231 +522,10 @@
     "start": "2026-12-14T02:10:00Z"
    }
   ],
-  "ts": "2026-12-13T21:30:36.536586+00:00"
+  "ts": "2026-12-13T22:00:44.717213+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "UT-Arlington Mavericks",
-    "books": {
-     "sportsbet": {
-      "Arkansas Razorbacks": 1.0,
-      "UT-Arlington Mavericks": 41.0
-     }
-    },
-    "home": "Arkansas Razorbacks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        155.0,
-        1.89
-       ],
-       [
-        "Under",
-        155.0,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        155.5,
-        1.83
-       ],
-       [
-        "Under",
-        155.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T22:00:00Z"
-   },
-   {
-    "away": "Central Connecticut St Blue Devils",
-    "books": {
-     "pinnacle": {
-      "Central Connecticut St Blue Devils": 1.75,
-      "Loyola (MD) Greyhounds": 2.15
-     },
-     "sportsbet": {
-      "Central Connecticut St Blue Devils": 1.71,
-      "Loyola (MD) Greyhounds": 2.06
-     }
-    },
-    "home": "Loyola (MD) Greyhounds",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        130.5,
-        1.83
-       ],
-       [
-        "Under",
-        130.5,
-        1.99
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        130.5,
-        1.8
-       ],
-       [
-        "Under",
-        130.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T22:00:00Z"
-   },
-   {
-    "away": "Le Moyne Dolphins",
-    "books": {
-     "pinnacle": {
-      "Fairfield Stags": 1.37,
-      "Le Moyne Dolphins": 3.22
-     },
-     "sportsbet": {
-      "Fairfield Stags": 1.33,
-      "Le Moyne Dolphins": 3.14
-     }
-    },
-    "home": "Fairfield Stags",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        140.5,
-        1.87
-       ],
-       [
-        "Under",
-        140.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        140.5,
-        1.83
-       ],
-       [
-        "Under",
-        140.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T22:00:00Z"
-   },
-   {
-    "away": "North Dakota St Bison",
-    "books": {
-     "pinnacle": {
-      "Illinois St Redbirds": 1.1,
-      "North Dakota St Bison": 7.8
-     },
-     "sportsbet": {
-      "Illinois St Redbirds": 1.07,
-      "North Dakota St Bison": 7.0
-     }
-    },
-    "home": "Illinois St Redbirds",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.88
-       ],
-       [
-        "Under",
-        146.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        147.5,
-        1.83
-       ],
-       [
-        "Under",
-        147.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T22:00:00Z"
-   },
-   {
-    "away": "Pepperdine Waves",
-    "books": {
-     "pinnacle": {
-      "Pepperdine Waves": 1.6,
-      "Sacramento St Hornets": 2.43
-     },
-     "sportsbet": {
-      "Pepperdine Waves": 1.53,
-      "Sacramento St Hornets": 2.39
-     }
-    },
-    "home": "Sacramento St Hornets",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        155.5,
-        1.91
-       ],
-       [
-        "Under",
-        155.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        155.5,
-        1.83
-       ],
-       [
-        "Under",
-        155.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T22:00:00Z"
-   },
    {
     "away": "Western Illinois Leathernecks",
     "books": {
@@ -932,8 +711,8 @@
     "away": "Columbus Blue Jackets",
     "books": {
      "betfair_ex_au": {
-      "Columbus Blue Jackets": 2.16,
-      "New York Rangers": 1.83
+      "Columbus Blue Jackets": 2.14,
+      "New York Rangers": 1.84
      },
      "pinnacle": {
       "Columbus Blue Jackets": 2.12,
@@ -985,8 +764,8 @@
     "away": "Anaheim Ducks",
     "books": {
      "betfair_ex_au": {
-      "Anaheim Ducks": 2.2,
-      "Toronto Maple Leafs": 1.81
+      "Anaheim Ducks": 2.22,
+      "Toronto Maple Leafs": 1.79
      },
      "pinnacle": {
       "Anaheim Ducks": 2.17,
@@ -1038,12 +817,12 @@
     "away": "Tampa Bay Lightning",
     "books": {
      "betfair_ex_au": {
-      "St Louis Blues": 2.14,
-      "Tampa Bay Lightning": 1.86
+      "St Louis Blues": 2.1,
+      "Tampa Bay Lightning": 1.88
      },
      "pinnacle": {
-      "St Louis Blues": 2.11,
-      "Tampa Bay Lightning": 1.81
+      "St Louis Blues": 2.08,
+      "Tampa Bay Lightning": 1.84
      },
      "playup": {
       "St Louis Blues": 2.02,
@@ -1088,6 +867,6 @@
     "start": "2026-12-14T01:10:00Z"
    }
   ],
-  "ts": "2026-12-13T21:30:36.536586+00:00"
+  "ts": "2026-12-13T22:00:44.717213+00:00"
  }
 }
