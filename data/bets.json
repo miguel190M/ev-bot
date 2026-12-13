@@ -5656,5 +5656,32 @@
     "closing_fair_odds": 4.928,
     "closing_captured_at": "2026-12-13T17:30:34.748968+00:00",
     "closing_betfair_odds": 5.228
+  },
+  "17cc": {
+    "event_id": "40386ec9a74f06ef333feb616ce2e470",
+    "sport_key": "icehockey_nhl",
+    "commence_time": "2026-12-14T00:10:00Z",
+    "home_team": "Toronto Maple Leafs",
+    "away_team": "Anaheim Ducks",
+    "market_key": "totals",
+    "bookmaker_title": "SportsBet",
+    "outcome": "Under 6.5",
+    "price": 2.21,
+    "commission": 0.0,
+    "ev_pct": 6.16,
+    "anchor": "retail_consensus",
+    "sharp_disagreement": false,
+    "large_edge": false,
+    "arb_hedge": false,
+    "stake": 15.0,
+    "status": "open",
+    "profit": null,
+    "source": "live",
+    "bookmaker_key": "sportsbet",
+    "alerted_at": "2026-12-13T20:30:40.158183+00:00",
+    "lead_hours": 3.7,
+    "logged_at": "2026-12-13T21:30:33.091338+00:00",
+    "closing_fair_odds": 2.082,
+    "closing_captured_at": "2026-12-13T21:30:36.567522+00:00"
   }
 }
