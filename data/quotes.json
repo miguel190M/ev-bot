@@ -931,35 +931,6 @@
   ],
   "ts": "2026-12-13T06:00:47.523245+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Perth Wildcats",
-    "books": {
-     "betfair_ex_au": {
-      "Perth Wildcats": 2.34,
-      "S.E. Melbourne Phoenix": 1.7
-     },
-     "pinnacle": {
-      "Perth Wildcats": 2.28,
-      "S.E. Melbourne Phoenix": 1.64
-     },
-     "playup": {
-      "Perth Wildcats": 2.2,
-      "S.E. Melbourne Phoenix": 1.68
-     },
-     "sportsbet": {
-      "Perth Wildcats": 2.18,
-      "S.E. Melbourne Phoenix": 1.69
-     }
-    },
-    "home": "S.E. Melbourne Phoenix",
-    "lines": {},
-    "start": "2026-12-13T06:06:00Z"
-   }
-  ],
-  "ts": "2026-12-13T06:00:47.523245+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -1056,7 +1027,7 @@
     "start": "2026-12-13T16:00:00Z"
    }
   ],
-  "ts": "2026-12-13T06:00:47.523245+00:00"
+  "ts": "2026-12-13T06:30:40.370473+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -1064,8 +1035,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.27,
-      "Sri Lanka": 4.5
+      "India": 1.29,
+      "Sri Lanka": 4.1
      },
      "pinnacle": {
       "India": 1.2,
@@ -1085,7 +1056,65 @@
     "start": "2026-12-13T08:30:00Z"
    }
   ],
-  "ts": "2026-12-13T06:00:47.523245+00:00"
+  "ts": "2026-12-13T06:30:40.370473+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Boston Bruins",
+    "books": {
+     "betfair_ex_au": {
+      "Boston Bruins": 4.4,
+      "Carolina Hurricanes": 1.27
+     },
+     "pinnacle": {
+      "Boston Bruins": 4.4,
+      "Carolina Hurricanes": 1.25
+     },
+     "playup": {
+      "Boston Bruins": 4.0,
+      "Carolina Hurricanes": 1.25
+     },
+     "sportsbet": {
+      "Boston Bruins": 4.3,
+      "Carolina Hurricanes": 1.22
+     }
+    },
+    "home": "Carolina Hurricanes",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.02
+       ],
+       [
+        "Under",
+        6.5,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.98
+       ],
+       [
+        "Under",
+        6.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T18:10:00Z"
+   }
+  ],
+  "ts": "2026-12-13T06:30:40.370473+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -1095,11 +1124,11 @@
      "betfair_ex_au": {
       "Draw": 3.95,
       "Wellington Phoenix FC": 4.0,
-      "Western Sydney Wanderers": 1.96
+      "Western Sydney Wanderers": 1.97
      },
      "pinnacle": {
-      "Draw": 3.83,
-      "Wellington Phoenix FC": 3.93,
+      "Draw": 3.84,
+      "Wellington Phoenix FC": 3.92,
       "Western Sydney Wanderers": 1.93
      },
      "playup": {
@@ -1147,7 +1176,7 @@
     "start": "2026-12-13T08:00:00Z"
    }
   ],
-  "ts": "2026-12-13T06:00:47.523245+00:00"
+  "ts": "2026-12-13T06:30:40.370473+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1569,24 +1598,24 @@
     "away": "SC Freiburg",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.65,
-      "FSV Mainz 05": 2.58,
+      "Draw": 3.6,
+      "FSV Mainz 05": 2.62,
       "SC Freiburg": 2.9
      },
      "pinnacle": {
-      "Draw": 3.62,
-      "FSV Mainz 05": 2.48,
-      "SC Freiburg": 2.84
+      "Draw": 3.36,
+      "FSV Mainz 05": 2.59,
+      "SC Freiburg": 2.88
      },
      "playup": {
-      "Draw": 3.4,
-      "FSV Mainz 05": 2.4,
+      "Draw": 3.3,
+      "FSV Mainz 05": 2.45,
       "SC Freiburg": 2.7
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "FSV Mainz 05": 2.45,
-      "SC Freiburg": 2.8
+      "Draw": 3.45,
+      "FSV Mainz 05": 2.5,
+      "SC Freiburg": 2.75
      }
     },
     "home": "FSV Mainz 05",
@@ -1595,13 +1624,13 @@
       "totals": [
        [
         "Over",
-        2.75,
-        1.95
+        2.5,
+        2.01
        ],
        [
         "Under",
-        2.75,
-        1.93
+        2.5,
+        1.88
        ]
       ]
      },
@@ -1610,20 +1639,134 @@
        [
         "Over",
         2.5,
-        1.7
+        1.93
        ],
        [
         "Under",
         2.5,
-        2.1
+        1.83
        ]
       ]
      }
     },
     "start": "2026-12-13T14:30:00Z"
+   },
+   {
+    "away": "Bayern Munich",
+    "books": {
+     "betfair_ex_au": {
+      "Bayern Munich": 1.99,
+      "Draw": 4.4,
+      "TSG Hoffenheim": 3.65
+     },
+     "pinnacle": {
+      "Bayern Munich": 1.96,
+      "Draw": 4.2,
+      "TSG Hoffenheim": 3.52
+     },
+     "playup": {
+      "Bayern Munich": 1.91,
+      "Draw": 3.85,
+      "TSG Hoffenheim": 3.35
+     },
+     "sportsbet": {
+      "Bayern Munich": 1.91,
+      "Draw": 4.2,
+      "TSG Hoffenheim": 3.5
+     }
+    },
+    "home": "TSG Hoffenheim",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        2.08
+       ],
+       [
+        "Under",
+        3.75,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.77
+       ],
+       [
+        "Under",
+        3.5,
+        2.0
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T16:30:00Z"
+   },
+   {
+    "away": "Bayer Leverkusen",
+    "books": {
+     "betfair_ex_au": {
+      "Bayer Leverkusen": 1.94,
+      "Draw": 4.3,
+      "Werder Bremen": 3.9
+     },
+     "pinnacle": {
+      "Bayer Leverkusen": 1.88,
+      "Draw": 4.24,
+      "Werder Bremen": 3.77
+     },
+     "playup": {
+      "Bayer Leverkusen": 1.83,
+      "Draw": 4.0,
+      "Werder Bremen": 3.55
+     },
+     "sportsbet": {
+      "Bayer Leverkusen": 1.87,
+      "Draw": 4.0,
+      "Werder Bremen": 3.75
+     }
+    },
+    "home": "Werder Bremen",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.98
+       ],
+       [
+        "Under",
+        3.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.92
+       ],
+       [
+        "Under",
+        3.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T18:30:00Z"
    }
   ],
-  "ts": "2026-12-13T02:30:41.030266+00:00"
+  "ts": "2026-12-13T06:30:40.370473+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
