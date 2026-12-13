@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-11T08:00:53.590466+00:00",
-  "markets": 26,
-  "markets_sharp": 18,
-  "outcomes": 150,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 4.688,
-   "ev_pct": 7.57,
-   "threshold_pct": 2.88,
-   "price": 2.64,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-11T08:30:38.221820+00:00",
-  "markets": 15,
-  "markets_sharp": 9,
-  "outcomes": 86,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 4.688,
-   "ev_pct": 7.57,
-   "threshold_pct": 2.88,
-   "price": 2.64,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-11T09:00:51.034381+00:00",
   "markets": 15,
   "markets_sharp": 11,
@@ -1383,6 +1345,25 @@
    "book": "Betfair",
    "matchup": "Sri Lanka @ India",
    "sport_key": "cricket_odi",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-13T08:30:40.631494+00:00",
+  "markets": 23,
+  "markets_sharp": 14,
+  "outcomes": 147,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.765,
+   "ev_pct": 2.81,
+   "threshold_pct": 3.57,
+   "price": 3.8,
+   "outcome": "Brooklyn Nets",
+   "book": "TAB",
+   "matchup": "Boston Celtics @ Brooklyn Nets",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
