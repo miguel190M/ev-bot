@@ -26,61 +26,16 @@
     "start": "2026-12-13T06:00:00Z"
    }
   ],
-  "ts": "2026-12-13T04:30:39.444651+00:00"
+  "ts": "2026-12-13T05:00:50.012550+00:00"
  },
  "basketball_ncaab": {
   "events": [
    {
-    "away": "SE Louisiana Lions",
-    "books": {
-     "pinnacle": {
-      "Hawai'i Rainbow Warriors": 1.13,
-      "SE Louisiana Lions": 6.64
-     },
-     "sportsbet": {
-      "Hawai'i Rainbow Warriors": 1.11,
-      "SE Louisiana Lions": 6.0
-     }
-    },
-    "home": "Hawai'i Rainbow Warriors",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        136.5,
-        1.92
-       ],
-       [
-        "Under",
-        136.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        136.5,
-        1.83
-       ],
-       [
-        "Under",
-        136.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-13T04:59:00Z"
-   },
-   {
     "away": "Murray St Racers",
     "books": {
      "sportsbet": {
-      "Murray St Racers": 1.51,
-      "Santa Clara Broncos": 2.44
+      "Murray St Racers": 1.56,
+      "Santa Clara Broncos": 2.34
      }
     },
     "home": "Santa Clara Broncos",
@@ -89,48 +44,89 @@
       "totals": [
        [
         "Over",
-        167.5,
-        1.8
+        168.5,
+        1.83
        ],
        [
         "Under",
-        167.5,
+        168.5,
         1.83
        ]
       ]
      }
     },
-    "start": "2026-12-13T04:59:00Z"
-   }
-  ],
-  "ts": "2026-12-13T04:00:47.083945+00:00"
- },
- "boxing_boxing": {
-  "events": [
+    "start": "2026-12-13T05:06:00Z"
+   },
    {
-    "away": "Tim Tszyu",
+    "away": "Alcorn St Braves",
     "books": {
-     "betfair_ex_au": {
-      "Draw": 18.0,
-      "Erislandy Lara": 2.36,
-      "Tim Tszyu": 1.81
-     },
-     "pinnacle": {
-      "Erislandy Lara": 2.27,
-      "Tim Tszyu": 1.66
-     },
      "sportsbet": {
-      "Draw": 17.0,
-      "Erislandy Lara": 2.15,
-      "Tim Tszyu": 1.8
+      "Alcorn St Braves": 13.0,
+      "Florida Gulf Coast Eagles": 1.01
      }
     },
-    "home": "Erislandy Lara",
-    "lines": {},
-    "start": "2026-12-13T04:45:00Z"
+    "home": "Florida Gulf Coast Eagles",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        152.5,
+        1.8
+       ],
+       [
+        "Under",
+        152.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T17:00:00Z"
+   },
+   {
+    "away": "Western Carolina Catamounts",
+    "books": {
+     "sportsbet": {
+      "Virginia Cavaliers": 1.0,
+      "Western Carolina Catamounts": 67.0
+     }
+    },
+    "home": "Virginia Cavaliers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        149.0,
+        1.95
+       ],
+       [
+        "Under",
+        149.0,
+        1.86
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        148.5,
+        1.8
+       ],
+       [
+        "Under",
+        148.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T17:00:00Z"
    }
   ],
-  "ts": "2026-12-13T04:30:39.444651+00:00"
+  "ts": "2026-12-13T05:00:50.012550+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -155,7 +151,7 @@
     "start": "2026-12-13T16:00:00Z"
    }
   ],
-  "ts": "2026-12-13T04:30:39.444651+00:00"
+  "ts": "2026-12-13T05:00:50.012550+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -184,32 +180,7 @@
     "start": "2026-12-13T08:30:00Z"
    }
   ],
-  "ts": "2026-12-13T04:30:39.444651+00:00"
- },
- "mma_mixed_martial_arts": {
-  "events": [
-   {
-    "away": "Diego Lopes",
-    "books": {
-     "betfair_ex_au": {
-      "Charles Oliveira": 1.69,
-      "Diego Lopes": 2.42
-     },
-     "pinnacle": {
-      "Charles Oliveira": 1.68,
-      "Diego Lopes": 2.35
-     },
-     "sportsbet": {
-      "Charles Oliveira": 1.61,
-      "Diego Lopes": 2.33
-     }
-    },
-    "home": "Charles Oliveira",
-    "lines": {},
-    "start": "2026-12-13T04:40:00Z"
-   }
-  ],
-  "ts": "2026-12-13T04:30:39.444651+00:00"
+  "ts": "2026-12-13T05:00:50.012550+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -217,18 +188,18 @@
     "away": "Wellington Phoenix FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.0,
+      "Draw": 3.95,
       "Wellington Phoenix FC": 4.1,
       "Western Sydney Wanderers": 1.93
      },
      "pinnacle": {
-      "Draw": 3.91,
+      "Draw": 3.85,
       "Wellington Phoenix FC": 3.95,
-      "Western Sydney Wanderers": 1.91
+      "Western Sydney Wanderers": 1.93
      },
      "playup": {
-      "Draw": 3.85,
-      "Wellington Phoenix FC": 3.7,
+      "Draw": 3.75,
+      "Wellington Phoenix FC": 3.75,
       "Western Sydney Wanderers": 1.87
      },
      "sportsbet": {
@@ -244,12 +215,12 @@
        [
         "Over",
         2.75,
-        1.83
+        1.88
        ],
        [
         "Under",
         2.75,
-        2.07
+        2.01
        ]
       ]
      },
@@ -258,12 +229,12 @@
        [
         "Over",
         2.5,
-        1.63
+        1.65
        ],
        [
         "Under",
         2.5,
-        2.25
+        2.2
        ]
       ]
      }
@@ -271,7 +242,7 @@
     "start": "2026-12-13T08:00:00Z"
    }
   ],
-  "ts": "2026-12-13T04:00:47.083945+00:00"
+  "ts": "2026-12-13T05:00:50.012550+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -994,7 +965,7 @@
     "books": {
      "betfair_ex_au": {
       "Atl\u00e9tico Madrid": 1.39,
-      "Draw": 5.4,
+      "Draw": 5.5,
       "Valencia": 9.8
      },
      "pinnacle": {
@@ -1005,11 +976,11 @@
      "playup": {
       "Atl\u00e9tico Madrid": 1.33,
       "Draw": 4.85,
-      "Valencia": 8.0
+      "Valencia": 7.75
      },
      "sportsbet": {
       "Atl\u00e9tico Madrid": 1.34,
-      "Draw": 5.1,
+      "Draw": 5.2,
       "Valencia": 9.0
      }
     },
@@ -1034,19 +1005,76 @@
        [
         "Over",
         2.5,
-        1.75
+        1.72
        ],
        [
         "Under",
         2.5,
-        2.02
+        2.05
        ]
       ]
      }
     },
     "start": "2026-12-13T13:00:00Z"
+   },
+   {
+    "away": "Athletic Bilbao",
+    "books": {
+     "betfair_ex_au": {
+      "Athletic Bilbao": 2.22,
+      "Deportivo La Coru\u00f1a": 3.55,
+      "Draw": 3.6
+     },
+     "pinnacle": {
+      "Athletic Bilbao": 2.21,
+      "Deportivo La Coru\u00f1a": 3.39,
+      "Draw": 3.53
+     },
+     "playup": {
+      "Athletic Bilbao": 2.15,
+      "Deportivo La Coru\u00f1a": 3.25,
+      "Draw": 3.25
+     },
+     "sportsbet": {
+      "Athletic Bilbao": 2.12,
+      "Deportivo La Coru\u00f1a": 3.4,
+      "Draw": 3.45
+     }
+    },
+    "home": "Deportivo La Coru\u00f1a",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.93
+       ],
+       [
+        "Under",
+        2.5,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.87
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-13T15:15:00Z"
    }
   ],
-  "ts": "2026-12-13T01:01:00.433168+00:00"
+  "ts": "2026-12-13T05:00:50.012550+00:00"
  }
 }
