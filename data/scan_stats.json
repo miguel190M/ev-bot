@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-11T03:00:52.783013+00:00",
-  "markets": 23,
-  "markets_sharp": 16,
-  "outcomes": 133,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 4.825,
-   "ev_pct": 7.7,
-   "threshold_pct": 2.87,
-   "price": 2.62,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-11T03:30:40.309296+00:00",
-  "markets": 15,
-  "markets_sharp": 11,
-  "outcomes": 81,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 4.825,
-   "ev_pct": 7.7,
-   "threshold_pct": 2.87,
-   "price": 2.62,
-   "outcome": "Anthony Joshua",
-   "book": "Betfair",
-   "matchup": "Anthony Joshua @ Tyson Fury",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-11T04:00:52.730429+00:00",
   "markets": 12,
   "markets_sharp": 9,
@@ -1419,6 +1381,25 @@
    "price": 1.85,
    "outcome": "Tim Tszyu",
    "book": "Betfair",
+   "matchup": "Tim Tszyu @ Erislandy Lara",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-13T04:00:47.085513+00:00",
+  "markets": 26,
+  "markets_sharp": 15,
+  "outcomes": 156,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.988,
+   "ev_pct": 6.59,
+   "threshold_pct": 2.6,
+   "price": 1.8,
+   "outcome": "Tim Tszyu",
+   "book": "SportsBet",
    "matchup": "Tim Tszyu @ Erislandy Lara",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
