@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-12T09:30:39.387300+00:00",
-  "markets": 70,
-  "markets_sharp": 52,
-  "outcomes": 418,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 7.308,
-   "ev_pct": 10.06,
-   "threshold_pct": 2.75,
-   "price": 2.25,
-   "outcome": "Junaid Bostan",
-   "book": "SportsBet",
-   "matchup": "Junaid Bostan @ Ishmael Davis",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-12T10:00:47.687058+00:00",
   "markets": 42,
   "markets_sharp": 33,
@@ -1213,6 +1194,25 @@
    "matchup": "Sydney Sixers @ Brisbane Heat",
    "sport_key": "cricket_big_bash",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-14T09:30:42.610605+00:00",
+  "markets": 6,
+  "markets_sharp": 2,
+  "outcomes": 40,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.416,
+   "ev_pct": 6.44,
+   "threshold_pct": 7.86,
+   "price": 9.8,
+   "outcome": "Monza",
+   "book": "Betfair",
+   "matchup": "Monza @ Juventus",
+   "sport_key": "soccer_italy_serie_a",
+   "anchor": "pinnacle"
   }
  }
 ]
