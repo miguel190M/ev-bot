@@ -1668,7 +1668,7 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.34,
+      "Brisbane Heat": 2.32,
       "Sydney Sixers": 1.74
      },
      "pinnacle": {
@@ -1689,7 +1689,7 @@
     "start": "2026-12-15T08:15:00Z"
    }
   ],
-  "ts": "2026-12-14T20:00:55.364784+00:00"
+  "ts": "2026-12-14T20:30:38.840939+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1710,7 +1710,7 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T20:00:55.364784+00:00"
+  "ts": "2026-12-14T20:30:38.840939+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1928,5 +1928,62 @@
    }
   ],
   "ts": "2026-12-14T20:00:55.364784+00:00"
+ },
+ "soccer_australia_aleague": {
+  "events": [
+   {
+    "away": "Brisbane Roar",
+    "books": {
+     "pinnacle": {
+      "Adelaide United": 2.21,
+      "Brisbane Roar": 3.06,
+      "Draw": 3.88
+     },
+     "playup": {
+      "Adelaide United": 2.2,
+      "Brisbane Roar": 2.9,
+      "Draw": 3.7
+     },
+     "sportsbet": {
+      "Adelaide United": 2.2,
+      "Brisbane Roar": 2.9,
+      "Draw": 3.8
+     }
+    },
+    "home": "Adelaide United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.92
+       ],
+       [
+        "Under",
+        3.0,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.4
+       ],
+       [
+        "Under",
+        3.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T08:30:00Z"
+   }
+  ],
+  "ts": "2026-12-14T20:30:38.840939+00:00"
  }
 }
