@@ -29,7 +29,7 @@
     "start": "2026-12-14T16:00:00Z"
    }
   ],
-  "ts": "2026-12-14T04:00:44.558435+00:00"
+  "ts": "2026-12-14T08:00:59.526353+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -54,7 +54,7 @@
     "start": "2026-12-15T08:15:00Z"
    }
   ],
-  "ts": "2026-12-14T07:30:50.498741+00:00"
+  "ts": "2026-12-14T08:00:59.526353+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -63,7 +63,7 @@
     "books": {
      "betfair_ex_au": {
       "Bhutan": 1.2,
-      "Maldives": 2.0
+      "Maldives": 3.5
      },
      "sportsbet": {
       "Bhutan": 1.26,
@@ -75,7 +75,7 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T07:30:50.498741+00:00"
+  "ts": "2026-12-14T08:00:59.526353+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -134,6 +134,68 @@
    }
   ],
   "ts": "2026-12-14T07:30:50.498741+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Tottenham Hotspur",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Hull City": 4.5,
+      "Tottenham Hotspur": 1.95
+     },
+     "pinnacle": {
+      "Draw": 3.66,
+      "Hull City": 4.21,
+      "Tottenham Hotspur": 1.92
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Hull City": 4.0,
+      "Tottenham Hotspur": 1.88
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Hull City": 4.3,
+      "Tottenham Hotspur": 1.88
+     }
+    },
+    "home": "Hull City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.98
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.93
+       ],
+       [
+        "Under",
+        2.5,
+        1.85
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-14T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-14T08:00:59.526353+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
@@ -196,5 +258,67 @@
    }
   ],
   "ts": "2026-12-14T05:30:38.255831+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Celta Vigo",
+    "books": {
+     "betfair_ex_au": {
+      "Celta Vigo": 3.05,
+      "Draw": 3.2,
+      "Espanyol": 2.7
+     },
+     "pinnacle": {
+      "Celta Vigo": 2.98,
+      "Draw": 3.15,
+      "Espanyol": 2.65
+     },
+     "playup": {
+      "Celta Vigo": 2.8,
+      "Draw": 3.1,
+      "Espanyol": 2.5
+     },
+     "sportsbet": {
+      "Celta Vigo": 2.95,
+      "Draw": 3.1,
+      "Espanyol": 2.55
+     }
+    },
+    "home": "Espanyol",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.91
+       ],
+       [
+        "Under",
+        2.25,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.1
+       ],
+       [
+        "Under",
+        2.5,
+        1.7
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-14T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-14T08:00:59.526353+00:00"
  }
 }
