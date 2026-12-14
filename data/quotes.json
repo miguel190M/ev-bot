@@ -31,6 +31,31 @@
   ],
   "ts": "2026-12-14T04:00:44.558435+00:00"
  },
+ "cricket_big_bash": {
+  "events": [
+   {
+    "away": "Sydney Sixers",
+    "books": {
+     "betfair_ex_au": {
+      "Brisbane Heat": 2.4,
+      "Sydney Sixers": 1.71
+     },
+     "playup": {
+      "Brisbane Heat": 2.35,
+      "Sydney Sixers": 1.6
+     },
+     "sportsbet": {
+      "Brisbane Heat": 2.31,
+      "Sydney Sixers": 1.59
+     }
+    },
+    "home": "Brisbane Heat",
+    "lines": {},
+    "start": "2026-12-15T08:15:00Z"
+   }
+  ],
+  "ts": "2026-12-14T07:30:50.498741+00:00"
+ },
  "cricket_international_t20": {
   "events": [
    {
@@ -38,7 +63,7 @@
     "books": {
      "betfair_ex_au": {
       "Bhutan": 1.2,
-      "Maldives": 2.34
+      "Maldives": 2.0
      },
      "sportsbet": {
       "Bhutan": 1.26,
@@ -50,7 +75,65 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T07:00:51.846479+00:00"
+  "ts": "2026-12-14T07:30:50.498741+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Buffalo Sabres",
+    "books": {
+     "betfair_ex_au": {
+      "Buffalo Sabres": 2.62,
+      "Ottawa Senators": 1.58
+     },
+     "pinnacle": {
+      "Buffalo Sabres": 2.58,
+      "Ottawa Senators": 1.56
+     },
+     "playup": {
+      "Buffalo Sabres": 2.4,
+      "Ottawa Senators": 1.58
+     },
+     "sportsbet": {
+      "Buffalo Sabres": 2.47,
+      "Ottawa Senators": 1.55
+     }
+    },
+    "home": "Ottawa Senators",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.94
+       ],
+       [
+        "Under",
+        6.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.71
+       ],
+       [
+        "Under",
+        5.5,
+        2.14
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-14T19:10:00Z"
+   }
+  ],
+  "ts": "2026-12-14T07:30:50.498741+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
