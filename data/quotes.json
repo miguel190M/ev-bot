@@ -1,4 +1,36 @@
 {
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Queens University Royals",
+    "books": {
+     "sportsbet": {
+      "Queens University Royals": 1.39,
+      "Sacred Heart Pioneers": 2.83
+     }
+    },
+    "home": "Sacred Heart Pioneers",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        167.5,
+        1.83
+       ],
+       [
+        "Under",
+        167.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-14T16:00:00Z"
+   }
+  ],
+  "ts": "2026-12-14T04:00:44.558435+00:00"
+ },
  "cricket_international_t20": {
   "events": [
    {
@@ -6,7 +38,7 @@
     "books": {
      "betfair_ex_au": {
       "Bhutan": 1.2,
-      "Maldives": 2.06
+      "Maldives": 2.0
      },
      "sportsbet": {
       "Bhutan": 1.26,
@@ -18,6 +50,6 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T03:30:48.356723+00:00"
+  "ts": "2026-12-14T04:00:44.558435+00:00"
  }
 }
