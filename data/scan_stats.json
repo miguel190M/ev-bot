@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-12T20:00:47.383199+00:00",
-  "markets": 176,
-  "markets_sharp": 114,
-  "outcomes": 782,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 5.955,
-   "ev_pct": 8.12,
-   "threshold_pct": 2.16,
-   "price": 1.58,
-   "outcome": "Daniel Garcia",
-   "book": "SportsBet",
-   "matchup": "Frency Fortunato Saya @ Daniel Garcia",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-12T20:30:41.312386+00:00",
   "markets": 52,
   "markets_sharp": 38,
@@ -1212,6 +1193,25 @@
    "book": "SportsBet",
    "matchup": "Sydney Sixers @ Brisbane Heat",
    "sport_key": "cricket_big_bash",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-14T20:00:55.366568+00:00",
+  "markets": 66,
+  "markets_sharp": 42,
+  "outcomes": 360,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 6.68,
+   "ev_pct": 10.22,
+   "threshold_pct": 3.54,
+   "price": 2.27,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ San Jose Sharks",
+   "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
   }
  }
