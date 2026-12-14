@@ -1,124 +1,16 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Buffalo Bills",
-    "books": {
-     "betfair_ex_au": {
-      "Buffalo Bills": 1.7,
-      "Green Bay Packers": 2.4
-     },
-     "pinnacle": {
-      "Buffalo Bills": 1.68,
-      "Green Bay Packers": 2.34
-     },
-     "playup": {
-      "Buffalo Bills": 1.65,
-      "Green Bay Packers": 2.2
-     },
-     "sportsbet": {
-      "Buffalo Bills": 1.68,
-      "Green Bay Packers": 2.19
-     }
-    },
-    "home": "Green Bay Packers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Buffalo Bills",
-        -2.5,
-        1.86
-       ],
-       [
-        "Green Bay Packers",
-        2.5,
-        2.05
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        1.92
-       ],
-       [
-        "Under",
-        51.5,
-        1.97
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Buffalo Bills",
-        -2.5,
-        1.87
-       ],
-       [
-        "Green Bay Packers",
-        2.5,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        1.88
-       ],
-       [
-        "Under",
-        51.5,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Buffalo Bills",
-        -2.5,
-        1.87
-       ],
-       [
-        "Green Bay Packers",
-        2.5,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        1.93
-       ],
-       [
-        "Under",
-        51.5,
-        1.87
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-14T01:20:00Z"
-   }
-  ],
-  "ts": "2026-12-14T00:30:42.727056+00:00"
- },
  "basketball_nba": {
   "events": [
    {
     "away": "New Orleans Pelicans",
     "books": {
      "betfair_ex_au": {
-      "New Orleans Pelicans": 1.56,
-      "Sacramento Kings": 2.72
+      "New Orleans Pelicans": 1.55,
+      "Sacramento Kings": 2.74
      },
      "pinnacle": {
       "New Orleans Pelicans": 1.52,
-      "Sacramento Kings": 2.69
+      "Sacramento Kings": 2.68
      },
      "playup": {
       "New Orleans Pelicans": 1.52,
@@ -126,7 +18,7 @@
      },
      "sportsbet": {
       "New Orleans Pelicans": 1.52,
-      "Sacramento Kings": 2.59
+      "Sacramento Kings": 2.6
      }
     },
     "home": "Sacramento Kings",
@@ -136,24 +28,24 @@
        [
         "New Orleans Pelicans",
         -5.5,
-        1.98
+        1.99
        ],
        [
         "Sacramento Kings",
         5.5,
-        1.91
+        1.9
        ]
       ],
       "totals": [
        [
         "Over",
-        230.0,
-        1.85
+        231.0,
+        1.92
        ],
        [
         "Under",
-        230.0,
-        2.02
+        231.0,
+        1.95
        ]
       ]
      },
@@ -200,12 +92,12 @@
        [
         "Over",
         230.5,
-        1.9
+        1.89
        ],
        [
         "Under",
         230.5,
-        1.9
+        1.91
        ]
       ]
      }
@@ -213,6 +105,6 @@
     "start": "2026-12-14T02:10:00Z"
    }
   ],
-  "ts": "2026-12-14T01:10:31.388691+00:00"
+  "ts": "2026-12-14T01:30:41.704219+00:00"
  }
 }
