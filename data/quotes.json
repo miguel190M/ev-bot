@@ -6,7 +6,7 @@
     "books": {
      "sportsbet": {
       "Queens University Royals": 1.39,
-      "Sacred Heart Pioneers": 2.83
+      "Sacred Heart Pioneers": 2.84
      }
     },
     "home": "Sacred Heart Pioneers",
@@ -27,9 +27,90 @@
      }
     },
     "start": "2026-12-14T16:00:00Z"
+   },
+   {
+    "away": "Stetson Hatters",
+    "books": {
+     "sportsbet": {
+      "Cincinnati Bearcats": 1.0,
+      "Stetson Hatters": 101.0
+     }
+    },
+    "home": "Cincinnati Bearcats",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        147.5,
+        1.8
+       ],
+       [
+        "Under",
+        147.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T00:00:00Z"
+   },
+   {
+    "away": "Towson Tigers",
+    "books": {
+     "sportsbet": {
+      "Howard Bison": 1.87,
+      "Towson Tigers": 1.86
+     }
+    },
+    "home": "Howard Bison",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        137.5,
+        1.83
+       ],
+       [
+        "Under",
+        137.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T00:00:00Z"
+   },
+   {
+    "away": "Northwestern St Demons",
+    "books": {
+     "sportsbet": {
+      "Northwestern St Demons": 4.25,
+      "Tenn-Martin Skyhawks": 1.2
+     }
+    },
+    "home": "Tenn-Martin Skyhawks",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        130.5,
+        1.83
+       ],
+       [
+        "Under",
+        130.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T00:00:00Z"
    }
   ],
-  "ts": "2026-12-14T08:00:59.526353+00:00"
+  "ts": "2026-12-14T12:00:53.982002+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -37,8 +118,8 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.28,
-      "Sydney Sixers": 1.77
+      "Brisbane Heat": 2.24,
+      "Sydney Sixers": 1.78
      },
      "playup": {
       "Brisbane Heat": 2.2,
@@ -54,7 +135,7 @@
     "start": "2026-12-15T08:15:00Z"
    }
   ],
-  "ts": "2026-12-14T11:30:44.911179+00:00"
+  "ts": "2026-12-14T12:00:53.982002+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -75,7 +156,7 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T11:30:44.911179+00:00"
+  "ts": "2026-12-14T12:00:53.982002+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -141,24 +222,24 @@
     "away": "Tottenham Hotspur",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.7,
-      "Hull City": 4.5,
-      "Tottenham Hotspur": 1.95
+      "Draw": 3.75,
+      "Hull City": 4.7,
+      "Tottenham Hotspur": 1.9
      },
      "pinnacle": {
-      "Draw": 3.66,
-      "Hull City": 4.21,
-      "Tottenham Hotspur": 1.92
+      "Draw": 3.65,
+      "Hull City": 4.5,
+      "Tottenham Hotspur": 1.88
      },
      "playup": {
-      "Draw": 3.5,
-      "Hull City": 4.0,
-      "Tottenham Hotspur": 1.88
+      "Draw": 3.55,
+      "Hull City": 4.1,
+      "Tottenham Hotspur": 1.85
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "Hull City": 4.3,
-      "Tottenham Hotspur": 1.88
+      "Draw": 3.6,
+      "Hull City": 4.5,
+      "Tottenham Hotspur": 1.82
      }
     },
     "home": "Hull City",
@@ -173,7 +254,7 @@
        [
         "Under",
         2.5,
-        1.91
+        1.93
        ]
       ]
      },
@@ -182,12 +263,12 @@
        [
         "Over",
         2.5,
-        1.93
+        1.9
        ],
        [
         "Under",
         2.5,
-        1.85
+        1.87
        ]
       ]
      }
@@ -195,7 +276,7 @@
     "start": "2026-12-14T20:00:00Z"
    }
   ],
-  "ts": "2026-12-14T08:00:59.526353+00:00"
+  "ts": "2026-12-14T12:00:53.982002+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
@@ -322,24 +403,24 @@
     "away": "Celta Vigo",
     "books": {
      "betfair_ex_au": {
-      "Celta Vigo": 3.05,
+      "Celta Vigo": 2.96,
       "Draw": 3.2,
-      "Espanyol": 2.7
+      "Espanyol": 2.8
      },
      "pinnacle": {
-      "Celta Vigo": 2.98,
-      "Draw": 3.15,
-      "Espanyol": 2.65
+      "Celta Vigo": 2.91,
+      "Draw": 3.17,
+      "Espanyol": 2.73
      },
      "playup": {
-      "Celta Vigo": 2.8,
-      "Draw": 3.1,
-      "Espanyol": 2.5
+      "Celta Vigo": 2.75,
+      "Draw": 3.0,
+      "Espanyol": 2.6
      },
      "sportsbet": {
-      "Celta Vigo": 2.95,
-      "Draw": 3.1,
-      "Espanyol": 2.55
+      "Celta Vigo": 2.85,
+      "Draw": 3.05,
+      "Espanyol": 2.65
      }
     },
     "home": "Espanyol",
@@ -349,12 +430,12 @@
        [
         "Over",
         2.25,
-        1.91
+        1.93
        ],
        [
         "Under",
         2.25,
-        1.97
+        1.98
        ]
       ]
      },
@@ -363,12 +444,12 @@
        [
         "Over",
         2.5,
-        2.1
+        2.12
        ],
        [
         "Under",
         2.5,
-        1.7
+        1.68
        ]
       ]
      }
@@ -376,6 +457,6 @@
     "start": "2026-12-14T20:00:00Z"
    }
   ],
-  "ts": "2026-12-14T08:00:59.526353+00:00"
+  "ts": "2026-12-14T12:00:53.982002+00:00"
  }
 }
