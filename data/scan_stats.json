@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-12T11:00:50.394508+00:00",
-  "markets": 50,
-  "markets_sharp": 37,
-  "outcomes": 272,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 5.955,
-   "ev_pct": 8.12,
-   "threshold_pct": 2.16,
-   "price": 1.58,
-   "outcome": "Daniel Garcia",
-   "book": "SportsBet",
-   "matchup": "Frency Fortunato Saya @ Daniel Garcia",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-12T11:30:40.409116+00:00",
   "markets": 88,
   "markets_sharp": 66,
@@ -1208,6 +1189,25 @@
    "ev_pct": 0.42,
    "threshold_pct": 2.44,
    "price": 1.72,
+   "outcome": "Sydney Sixers",
+   "book": "Betfair",
+   "matchup": "Sydney Sixers @ Brisbane Heat",
+   "sport_key": "cricket_big_bash",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-14T11:00:50.472988+00:00",
+  "markets": 2,
+  "markets_sharp": 0,
+  "outcomes": 12,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.575,
+   "ev_pct": -0.16,
+   "threshold_pct": 2.42,
+   "price": 1.71,
    "outcome": "Sydney Sixers",
    "book": "Betfair",
    "matchup": "Sydney Sixers @ Brisbane Heat",
