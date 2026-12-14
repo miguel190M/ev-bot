@@ -50,6 +50,68 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T05:00:47.525499+00:00"
+  "ts": "2026-12-14T05:30:38.255831+00:00"
+ },
+ "soccer_italy_serie_a": {
+  "events": [
+   {
+    "away": "Genoa",
+    "books": {
+     "betfair_ex_au": {
+      "Atalanta BC": 1.86,
+      "Draw": 4.0,
+      "Genoa": 4.5
+     },
+     "pinnacle": {
+      "Atalanta BC": 1.85,
+      "Draw": 3.9,
+      "Genoa": 4.25
+     },
+     "playup": {
+      "Atalanta BC": 1.8,
+      "Draw": 3.75,
+      "Genoa": 3.85
+     },
+     "sportsbet": {
+      "Atalanta BC": 1.82,
+      "Draw": 3.8,
+      "Genoa": 4.25
+     }
+    },
+    "home": "Atalanta BC",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.91
+       ],
+       [
+        "Under",
+        2.75,
+        1.98
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.68
+       ],
+       [
+        "Under",
+        2.5,
+        2.12
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-14T17:30:00Z"
+   }
+  ],
+  "ts": "2026-12-14T05:30:38.255831+00:00"
  }
 }
