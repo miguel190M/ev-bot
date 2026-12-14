@@ -111,6 +111,14 @@ def test_logging_the_bet_stops_the_watch():
     assert len(ledger) == 1 and "a1" not in store
 
 
+def test_help_and_start():
+    from src import telegram_commands as tc
+    assert tc.is_help_command("/start") and tc.is_help_command("/help") and tc.is_help_command("/HELP@my_bot")
+    assert not tc.is_help_command("/starting") and not tc.is_help_command("help me")
+    for cmd in ("/bet", "/offer", "/settle", "/open", "/stats", "/breakdown", "/quotes"):
+        assert cmd in tc.HELP_TEXT
+
+
 def test_roundtrip_and_list():
     store = {}
     offers.add(store, "a1", 20, 1.60, OPP, NOW)

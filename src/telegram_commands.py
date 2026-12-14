@@ -124,6 +124,33 @@ def parse_settle_command(text: str):
     return sid, res
 
 
+HELP_TEXT = (
+    "👋 EV bot - I message you +EV bets and track the ones you place. Commands:\n"
+    "\n"
+    "Logging a bet\n"
+    "/bet <id> <stake> - log a bet from an alert (add @<price> if you got a different price, "
+    "on <book> if it was placed elsewhere, again for a second bet on the same pick)\n"
+    "/price <id> <price> - fix the price on a logged bet\n"
+    "/settle <id> won|lost|void - settle by hand (boxing, MMA, cricket, tennis totals/handicaps)\n"
+    "\n"
+    "Betfair offers not matched yet\n"
+    "/offer <id> <stake> @<price> - watch it; I message you when it looks matched, and once ~40 min before the start if not\n"
+    "/offers - list watched offers   ·   /offer <id> cancel - stop\n"
+    "\n"
+    "Reports\n"
+    "/open - open bets   ·   /stats - results and CLV   ·   /record - record by sport\n"
+    "/breakdown [price|book|sport|market|flag] - results by slice\n"
+    "/suppressed - picks I skipped   ·   /books - book coverage   ·   /bookquality - margins vs Pinnacle\n"
+    "/quotes <team> - current prices for a team\n"
+    "\n"
+    "/help - this list"
+)
+
+
+def is_help_command(text: str) -> bool:
+    return text.strip().lower().split("@")[0] in ("/start", "/help")
+
+
 def is_open_command(text: str) -> bool:
     return text.strip().lower() in ("/open", "/outstanding")
 
