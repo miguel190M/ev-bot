@@ -117,11 +117,11 @@
       "Sacramento Kings": 2.7
      },
      "pinnacle": {
-      "New Orleans Pelicans": 1.51,
+      "New Orleans Pelicans": 1.52,
       "Sacramento Kings": 2.69
      },
      "playup": {
-      "New Orleans Pelicans": 1.48,
+      "New Orleans Pelicans": 1.52,
       "Sacramento Kings": 2.5
      },
      "sportsbet": {
@@ -213,61 +213,7 @@
     "start": "2026-12-14T02:10:00Z"
    }
   ],
-  "ts": "2026-12-14T00:30:42.727056+00:00"
- },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "UCLA Bruins",
-    "books": {
-     "betfair_ex_au": {
-      "UCLA Bruins": 1.22,
-      "Washington Huskies": 5.0
-     },
-     "pinnacle": {
-      "UCLA Bruins": 1.19,
-      "Washington Huskies": 4.96
-     },
-     "sportsbet": {
-      "UCLA Bruins": 1.17,
-      "Washington Huskies": 4.6
-     }
-    },
-    "home": "Washington Huskies",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        144.0,
-        1.83
-       ],
-       [
-        "Under",
-        144.0,
-        1.99
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        144.5,
-        1.83
-       ],
-       [
-        "Under",
-        144.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-14T01:00:00Z"
-   }
-  ],
-  "ts": "2026-12-14T00:30:42.727056+00:00"
+  "ts": "2026-12-14T01:00:45.708118+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -275,20 +221,20 @@
     "away": "Tampa Bay Lightning",
     "books": {
      "betfair_ex_au": {
-      "St Louis Blues": 2.08,
-      "Tampa Bay Lightning": 1.9
+      "St Louis Blues": 2.22,
+      "Tampa Bay Lightning": 1.78
      },
      "pinnacle": {
-      "St Louis Blues": 2.02,
-      "Tampa Bay Lightning": 1.89
+      "St Louis Blues": 2.17,
+      "Tampa Bay Lightning": 1.77
      },
      "playup": {
-      "St Louis Blues": 1.98,
-      "Tampa Bay Lightning": 1.83
+      "St Louis Blues": 2.08,
+      "Tampa Bay Lightning": 1.75
      },
      "sportsbet": {
-      "St Louis Blues": 1.98,
-      "Tampa Bay Lightning": 1.83
+      "St Louis Blues": 2.08,
+      "Tampa Bay Lightning": 1.75
      }
     },
     "home": "St Louis Blues",
@@ -297,13 +243,13 @@
       "totals": [
        [
         "Over",
-        5.5,
-        1.87
+        6.0,
+        2.03
        ],
        [
         "Under",
-        5.5,
-        2.03
+        6.0,
+        1.86
        ]
       ]
      },
@@ -325,6 +271,6 @@
     "start": "2026-12-14T01:10:00Z"
    }
   ],
-  "ts": "2026-12-14T00:00:50.907632+00:00"
+  "ts": "2026-12-14T01:00:45.708118+00:00"
  }
 }
