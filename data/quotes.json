@@ -1,4 +1,228 @@
 {
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Brooklyn Nets",
+    "books": {
+     "betfair_ex_au": {
+      "Brooklyn Nets": 3.7,
+      "Detroit Pistons": 1.35
+     },
+     "playup": {
+      "Brooklyn Nets": 3.5,
+      "Detroit Pistons": 1.28
+     },
+     "sportsbet": {
+      "Brooklyn Nets": 3.55,
+      "Detroit Pistons": 1.32
+     }
+    },
+    "home": "Detroit Pistons",
+    "lines": {
+     "playup": {
+      "spreads": [
+       [
+        "Brooklyn Nets",
+        8.5,
+        1.88
+       ],
+       [
+        "Detroit Pistons",
+        -8.5,
+        1.94
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        212.5,
+        1.9
+       ],
+       [
+        "Under",
+        212.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Brooklyn Nets",
+        8.5,
+        1.85
+       ],
+       [
+        "Detroit Pistons",
+        -8.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        211.5,
+        1.85
+       ],
+       [
+        "Under",
+        211.5,
+        1.96
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T00:10:00Z"
+   },
+   {
+    "away": "Toronto Raptors",
+    "books": {
+     "betfair_ex_au": {
+      "Charlotte Hornets": 2.02,
+      "Toronto Raptors": 1.96
+     },
+     "playup": {
+      "Charlotte Hornets": 2.0,
+      "Toronto Raptors": 1.82
+     },
+     "sportsbet": {
+      "Charlotte Hornets": 1.96,
+      "Toronto Raptors": 1.89
+     }
+    },
+    "home": "Charlotte Hornets",
+    "lines": {
+     "playup": {
+      "spreads": [
+       [
+        "Charlotte Hornets",
+        1.5,
+        1.87
+       ],
+       [
+        "Toronto Raptors",
+        -1.5,
+        1.94
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        211.5,
+        1.9
+       ],
+       [
+        "Under",
+        211.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Charlotte Hornets",
+        1.5,
+        1.85
+       ],
+       [
+        "Toronto Raptors",
+        -1.5,
+        1.96
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        210.5,
+        1.87
+       ],
+       [
+        "Under",
+        210.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T00:10:00Z"
+   },
+   {
+    "away": "Philadelphia 76ers",
+    "books": {
+     "betfair_ex_au": {
+      "Orlando Magic": 2.22,
+      "Philadelphia 76ers": 1.8
+     },
+     "playup": {
+      "Orlando Magic": 2.15,
+      "Philadelphia 76ers": 1.72
+     },
+     "sportsbet": {
+      "Orlando Magic": 2.18,
+      "Philadelphia 76ers": 1.72
+     }
+    },
+    "home": "Orlando Magic",
+    "lines": {
+     "playup": {
+      "spreads": [
+       [
+        "Orlando Magic",
+        2.5,
+        1.88
+       ],
+       [
+        "Philadelphia 76ers",
+        -2.5,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        210.5,
+        1.9
+       ],
+       [
+        "Under",
+        210.5,
+        1.92
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Orlando Magic",
+        2.5,
+        1.85
+       ],
+       [
+        "Philadelphia 76ers",
+        -2.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        210.5,
+        1.9
+       ],
+       [
+        "Under",
+        210.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-14T12:31:00.012247+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -118,7 +342,7 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.24,
+      "Brisbane Heat": 2.26,
       "Sydney Sixers": 1.78
      },
      "playup": {
@@ -135,7 +359,7 @@
     "start": "2026-12-15T08:15:00Z"
    }
   ],
-  "ts": "2026-12-14T12:00:53.982002+00:00"
+  "ts": "2026-12-14T12:31:00.012247+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -156,7 +380,7 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-14T12:00:53.982002+00:00"
+  "ts": "2026-12-14T12:31:00.012247+00:00"
  },
  "icehockey_nhl": {
   "events": [
