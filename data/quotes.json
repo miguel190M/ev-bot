@@ -2,30 +2,6 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Kennesaw State Owls",
-    "books": {
-     "betfair_ex_au": {
-      "Kennesaw State Owls": 2.62,
-      "Tulsa Golden Hurricane": 1.59
-     },
-     "pinnacle": {
-      "Kennesaw State Owls": 2.61,
-      "Tulsa Golden Hurricane": 1.56
-     },
-     "playup": {
-      "Kennesaw State Owls": 2.5,
-      "Tulsa Golden Hurricane": 1.53
-     },
-     "sportsbet": {
-      "Kennesaw State Owls": 2.34,
-      "Tulsa Golden Hurricane": 1.55
-     }
-    },
-    "home": "Tulsa Golden Hurricane",
-    "lines": {},
-    "start": "2026-12-15T22:30:00Z"
-   },
-   {
     "away": "Buffalo Bulls",
     "books": {
      "betfair_ex_au": {
@@ -62,8 +38,8 @@
       "San Antonio Spurs": 1.47
      },
      "pinnacle": {
-      "Cleveland Cavaliers": 2.88,
-      "San Antonio Spurs": 1.46
+      "Cleveland Cavaliers": 2.91,
+      "San Antonio Spurs": 1.45
      },
      "playup": {
       "Cleveland Cavaliers": 2.85,
@@ -81,7 +57,7 @@
        [
         "Cleveland Cavaliers",
         5.5,
-        1.95
+        1.96
        ],
        [
         "San Antonio Spurs",
@@ -93,12 +69,12 @@
        [
         "Over",
         223.5,
-        2.0
+        1.94
        ],
        [
         "Under",
         223.5,
-        1.88
+        1.93
        ]
       ]
      },
@@ -119,7 +95,7 @@
        [
         "Over",
         223.5,
-        1.88
+        1.94
        ],
        [
         "Under",
@@ -145,12 +121,12 @@
        [
         "Over",
         223.5,
-        1.91
+        1.93
        ],
        [
         "Under",
         223.5,
-        1.89
+        1.87
        ]
       ]
      }
@@ -161,20 +137,20 @@
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.83,
-      "Portland Trail Blazers": 2.16
+      "Denver Nuggets": 1.82,
+      "Portland Trail Blazers": 2.2
      },
      "pinnacle": {
       "Denver Nuggets": 1.81,
-      "Portland Trail Blazers": 2.11
+      "Portland Trail Blazers": 2.13
      },
      "playup": {
       "Denver Nuggets": 1.75,
       "Portland Trail Blazers": 2.05
      },
      "sportsbet": {
-      "Denver Nuggets": 1.79,
-      "Portland Trail Blazers": 2.07
+      "Denver Nuggets": 1.78,
+      "Portland Trail Blazers": 2.09
      }
     },
     "home": "Portland Trail Blazers",
@@ -189,7 +165,7 @@
        [
         "Portland Trail Blazers",
         1.5,
-        2.02
+        2.03
        ]
       ],
       "totals": [
@@ -222,12 +198,12 @@
        [
         "Over",
         234.5,
-        1.88
+        1.83
        ],
        [
         "Under",
         234.5,
-        1.95
+        1.9
        ]
       ]
      },
@@ -261,7 +237,36 @@
     "start": "2026-12-16T04:10:00Z"
    }
   ],
-  "ts": "2026-12-15T20:00:33.039421+00:00"
+  "ts": "2026-12-15T22:30:30.659639+00:00"
+ },
+ "basketball_nbl": {
+  "events": [
+   {
+    "away": "Melbourne United",
+    "books": {
+     "betfair_ex_au": {
+      "Melbourne United": 1.59,
+      "Perth Wildcats": 2.54
+     },
+     "pinnacle": {
+      "Melbourne United": 1.56,
+      "Perth Wildcats": 2.4
+     },
+     "playup": {
+      "Melbourne United": 1.55,
+      "Perth Wildcats": 2.5
+     },
+     "sportsbet": {
+      "Melbourne United": 1.51,
+      "Perth Wildcats": 2.56
+     }
+    },
+    "home": "Perth Wildcats",
+    "lines": {},
+    "start": "2026-12-16T10:30:00Z"
+   }
+  ],
+  "ts": "2026-12-15T22:30:30.659639+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -1720,7 +1725,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-15T22:00:31.326087+00:00"
+  "ts": "2026-12-15T22:30:30.659639+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -1745,7 +1750,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-15T22:00:31.326087+00:00"
+  "ts": "2026-12-15T22:30:30.659639+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1753,20 +1758,20 @@
     "away": "Florida Panthers",
     "books": {
      "betfair_ex_au": {
-      "Boston Bruins": 2.12,
+      "Boston Bruins": 2.1,
       "Florida Panthers": 1.87
      },
      "pinnacle": {
-      "Boston Bruins": 2.07,
-      "Florida Panthers": 1.85
+      "Boston Bruins": 2.05,
+      "Florida Panthers": 1.86
      },
      "playup": {
       "Boston Bruins": 1.98,
       "Florida Panthers": 1.83
      },
      "sportsbet": {
-      "Boston Bruins": 1.98,
-      "Florida Panthers": 1.83
+      "Boston Bruins": 1.97,
+      "Florida Panthers": 1.84
      }
     },
     "home": "Boston Bruins",
@@ -1790,12 +1795,12 @@
        [
         "Over",
         6.5,
-        2.08
+        2.03
        ],
        [
         "Under",
         6.5,
-        1.75
+        1.79
        ]
       ]
      }
@@ -1806,20 +1811,20 @@
     "away": "Calgary Flames",
     "books": {
      "betfair_ex_au": {
-      "Buffalo Sabres": 1.72,
-      "Calgary Flames": 2.36
+      "Buffalo Sabres": 1.78,
+      "Calgary Flames": 2.24
      },
      "pinnacle": {
-      "Buffalo Sabres": 1.69,
-      "Calgary Flames": 2.31
+      "Buffalo Sabres": 1.75,
+      "Calgary Flames": 2.21
      },
      "playup": {
-      "Buffalo Sabres": 1.65,
-      "Calgary Flames": 2.25
+      "Buffalo Sabres": 1.72,
+      "Calgary Flames": 2.12
      },
      "sportsbet": {
-      "Buffalo Sabres": 1.65,
-      "Calgary Flames": 2.25
+      "Buffalo Sabres": 1.73,
+      "Calgary Flames": 2.11
      }
     },
     "home": "Buffalo Sabres",
@@ -1843,12 +1848,12 @@
        [
         "Over",
         6.5,
-        1.98
+        1.96
        ],
        [
         "Under",
         6.5,
-        1.83
+        1.85
        ]
       ]
      }
@@ -1863,16 +1868,16 @@
       "Columbus Blue Jackets": 3.35
      },
      "pinnacle": {
-      "Carolina Hurricanes": 1.39,
-      "Columbus Blue Jackets": 3.23
+      "Carolina Hurricanes": 1.4,
+      "Columbus Blue Jackets": 3.22
      },
      "playup": {
       "Carolina Hurricanes": 1.38,
       "Columbus Blue Jackets": 3.1
      },
      "sportsbet": {
-      "Carolina Hurricanes": 1.36,
-      "Columbus Blue Jackets": 3.17
+      "Carolina Hurricanes": 1.38,
+      "Columbus Blue Jackets": 3.07
      }
     },
     "home": "Columbus Blue Jackets",
@@ -1896,12 +1901,12 @@
        [
         "Over",
         6.5,
-        2.07
+        2.06
        ],
        [
         "Under",
         6.5,
-        1.76
+        1.77
        ]
       ]
      }
@@ -1912,8 +1917,8 @@
     "away": "New York Rangers",
     "books": {
      "betfair_ex_au": {
-      "New Jersey Devils": 1.45,
-      "New York Rangers": 3.15
+      "New Jersey Devils": 1.44,
+      "New York Rangers": 3.2
      },
      "pinnacle": {
       "New Jersey Devils": 1.41,
@@ -1949,12 +1954,12 @@
        [
         "Over",
         6.5,
-        1.97
+        1.95
        ],
        [
         "Under",
         6.5,
-        1.84
+        1.86
        ]
       ]
      }
@@ -1977,8 +1982,8 @@
       "Tampa Bay Lightning": 1.7
      },
      "sportsbet": {
-      "Pittsburgh Penguins": 2.17,
-      "Tampa Bay Lightning": 1.69
+      "Pittsburgh Penguins": 2.12,
+      "Tampa Bay Lightning": 1.73
      }
     },
     "home": "Pittsburgh Penguins",
@@ -2002,12 +2007,12 @@
        [
         "Over",
         5.5,
-        1.81
+        1.83
        ],
        [
         "Under",
         5.5,
-        2.0
+        1.98
        ]
       ]
      }
@@ -2046,7 +2051,7 @@
        [
         "Under",
         6.0,
-        1.99
+        1.98
        ]
       ]
      },
@@ -2071,8 +2076,8 @@
     "away": "Toronto Maple Leafs",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Wild": 1.61,
-      "Toronto Maple Leafs": 2.6
+      "Minnesota Wild": 1.62,
+      "Toronto Maple Leafs": 2.56
      },
      "pinnacle": {
       "Minnesota Wild": 1.58,
@@ -2083,8 +2088,8 @@
       "Toronto Maple Leafs": 2.45
      },
      "sportsbet": {
-      "Minnesota Wild": 1.52,
-      "Toronto Maple Leafs": 2.55
+      "Minnesota Wild": 1.54,
+      "Toronto Maple Leafs": 2.48
      }
     },
     "home": "Minnesota Wild",
@@ -2108,12 +2113,12 @@
        [
         "Over",
         5.5,
-        1.74
+        1.75
        ],
        [
         "Under",
         5.5,
-        2.1
+        2.08
        ]
       ]
      }
@@ -2129,7 +2134,7 @@
      },
      "pinnacle": {
       "Nashville Predators": 1.48,
-      "Seattle Kraken": 2.87
+      "Seattle Kraken": 2.86
      },
      "playup": {
       "Nashville Predators": 1.45,
@@ -2147,12 +2152,12 @@
        [
         "Over",
         6.5,
-        1.95
+        1.97
        ],
        [
         "Under",
         6.5,
-        1.93
+        1.92
        ]
       ]
      },
@@ -2177,20 +2182,20 @@
     "away": "Winnipeg Jets",
     "books": {
      "betfair_ex_au": {
-      "St Louis Blues": 1.94,
+      "St Louis Blues": 1.93,
       "Winnipeg Jets": 2.04
      },
      "pinnacle": {
-      "St Louis Blues": 1.93,
-      "Winnipeg Jets": 1.98
+      "St Louis Blues": 1.92,
+      "Winnipeg Jets": 1.99
      },
      "playup": {
       "St Louis Blues": 1.87,
       "Winnipeg Jets": 1.95
      },
      "sportsbet": {
-      "St Louis Blues": 1.83,
-      "Winnipeg Jets": 1.98
+      "St Louis Blues": 1.86,
+      "Winnipeg Jets": 1.95
      }
     },
     "home": "St Louis Blues",
@@ -2200,7 +2205,7 @@
        [
         "Over",
         6.5,
-        2.05
+        2.04
        ],
        [
         "Under",
@@ -2214,12 +2219,12 @@
        [
         "Over",
         6.5,
-        1.99
+        2.0
        ],
        [
         "Under",
         6.5,
-        1.82
+        1.81
        ]
       ]
      }
@@ -2239,11 +2244,11 @@
      },
      "playup": {
       "New York Islanders": 1.95,
-      "Utah Mammoth": 1.85
+      "Utah Mammoth": 1.87
      },
      "sportsbet": {
-      "New York Islanders": 1.99,
-      "Utah Mammoth": 1.82
+      "New York Islanders": 2.0,
+      "Utah Mammoth": 1.81
      }
     },
     "home": "Utah Mammoth",
@@ -2267,12 +2272,12 @@
        [
         "Over",
         6.5,
-        2.07
+        2.06
        ],
        [
         "Under",
         6.5,
-        1.76
+        1.77
        ]
       ]
      }
@@ -2283,16 +2288,16 @@
     "away": "Washington Capitals",
     "books": {
      "betfair_ex_au": {
-      "Dallas Stars": 1.84,
-      "Washington Capitals": 2.16
-     },
-     "pinnacle": {
-      "Dallas Stars": 1.79,
+      "Dallas Stars": 1.85,
       "Washington Capitals": 2.14
      },
+     "pinnacle": {
+      "Dallas Stars": 1.83,
+      "Washington Capitals": 2.09
+     },
      "playup": {
-      "Dallas Stars": 1.75,
-      "Washington Capitals": 2.08
+      "Dallas Stars": 1.8,
+      "Washington Capitals": 2.02
      },
      "sportsbet": {
       "Dallas Stars": 1.78,
@@ -2320,12 +2325,12 @@
        [
         "Over",
         6.5,
-        2.07
+        2.11
        ],
        [
         "Under",
         6.5,
-        1.76
+        1.73
        ]
       ]
      }
@@ -2333,6 +2338,6 @@
     "start": "2026-12-16T02:40:00Z"
    }
   ],
-  "ts": "2026-12-15T21:30:31.177369+00:00"
+  "ts": "2026-12-15T22:30:30.659639+00:00"
  }
 }
