@@ -274,7 +274,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.79,
+      "Adelaide Strikers": 1.8,
       "Sydney Thunder": 2.24
      },
      "pinnacle": {
@@ -295,7 +295,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-15T12:00:34.482264+00:00"
+  "ts": "2026-12-15T12:30:28.421311+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -303,8 +303,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.35,
-      "Sri Lanka": 3.7
+      "India": 1.34,
+      "Sri Lanka": 3.85
      },
      "playup": {
       "India": 1.28,
@@ -320,7 +320,259 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-15T12:00:34.482264+00:00"
+  "ts": "2026-12-15T12:30:28.421311+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Florida Panthers",
+    "books": {
+     "betfair_ex_au": {
+      "Boston Bruins": 1.95,
+      "Florida Panthers": 1.95
+     },
+     "playup": {
+      "Boston Bruins": 1.9,
+      "Florida Panthers": 1.91
+     },
+     "sportsbet": {
+      "Boston Bruins": 1.89,
+      "Florida Panthers": 1.91
+     }
+    },
+    "home": "Boston Bruins",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.06
+       ],
+       [
+        "Under",
+        6.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-16T00:10:00Z"
+   },
+   {
+    "away": "Calgary Flames",
+    "books": {
+     "betfair_ex_au": {
+      "Buffalo Sabres": 1.68,
+      "Calgary Flames": 2.42
+     },
+     "pinnacle": {
+      "Buffalo Sabres": 1.65,
+      "Calgary Flames": 2.38
+     },
+     "playup": {
+      "Buffalo Sabres": 1.63,
+      "Calgary Flames": 2.3
+     },
+     "sportsbet": {
+      "Buffalo Sabres": 1.63,
+      "Calgary Flames": 2.28
+     }
+    },
+    "home": "Buffalo Sabres",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.05
+       ],
+       [
+        "Under",
+        6.5,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.99
+       ],
+       [
+        "Under",
+        6.5,
+        1.82
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-16T00:10:00Z"
+   },
+   {
+    "away": "Carolina Hurricanes",
+    "books": {
+     "betfair_ex_au": {
+      "Carolina Hurricanes": 1.41,
+      "Columbus Blue Jackets": 3.35
+     },
+     "pinnacle": {
+      "Carolina Hurricanes": 1.38,
+      "Columbus Blue Jackets": 3.29
+     },
+     "playup": {
+      "Carolina Hurricanes": 1.4,
+      "Columbus Blue Jackets": 3.0
+     },
+     "sportsbet": {
+      "Carolina Hurricanes": 1.38,
+      "Columbus Blue Jackets": 3.07
+     }
+    },
+    "home": "Columbus Blue Jackets",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.89
+       ],
+       [
+        "Under",
+        6.0,
+        1.98
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.06
+       ],
+       [
+        "Under",
+        6.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-16T00:10:00Z"
+   },
+   {
+    "away": "New York Rangers",
+    "books": {
+     "betfair_ex_au": {
+      "New Jersey Devils": 1.45,
+      "New York Rangers": 3.1
+     },
+     "pinnacle": {
+      "New Jersey Devils": 1.42,
+      "New York Rangers": 3.11
+     },
+     "playup": {
+      "New Jersey Devils": 1.42,
+      "New York Rangers": 2.9
+     },
+     "sportsbet": {
+      "New Jersey Devils": 1.42,
+      "New York Rangers": 2.87
+     }
+    },
+    "home": "New Jersey Devils",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.97
+       ],
+       [
+        "Under",
+        6.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.97
+       ],
+       [
+        "Under",
+        6.5,
+        1.84
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-16T00:10:00Z"
+   },
+   {
+    "away": "Tampa Bay Lightning",
+    "books": {
+     "betfair_ex_au": {
+      "Pittsburgh Penguins": 2.18,
+      "Tampa Bay Lightning": 1.8
+     },
+     "pinnacle": {
+      "Pittsburgh Penguins": 2.15,
+      "Tampa Bay Lightning": 1.79
+     },
+     "playup": {
+      "Pittsburgh Penguins": 2.08,
+      "Tampa Bay Lightning": 1.75
+     },
+     "sportsbet": {
+      "Pittsburgh Penguins": 2.07,
+      "Tampa Bay Lightning": 1.76
+     }
+    },
+    "home": "Pittsburgh Penguins",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.89
+       ],
+       [
+        "Under",
+        6.0,
+        1.98
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.06
+       ],
+       [
+        "Under",
+        6.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-16T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-15T12:30:28.421311+00:00"
  },
  "soccer_england_league1": {
   "events": [
