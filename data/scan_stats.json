@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-13T00:00:53.690002+00:00",
-  "markets": 60,
-  "markets_sharp": 43,
-  "outcomes": 289,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.839,
-   "ev_pct": 9.38,
-   "threshold_pct": 3.54,
-   "price": 2.27,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Anaheim Ducks @ Buffalo Sabres",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-13T00:30:37.801133+00:00",
-  "markets": 60,
-  "markets_sharp": 37,
-  "outcomes": 256,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 2.339,
-   "ev_pct": 5.1,
-   "threshold_pct": 2.76,
-   "price": 2.28,
-   "outcome": "Elnur Samedov",
-   "book": "Betfair",
-   "matchup": "Liam Wilson @ Elnur Samedov",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-13T01:01:00.434832+00:00",
   "markets": 40,
   "markets_sharp": 33,
@@ -1231,6 +1193,25 @@
    "book": "Betfair",
    "matchup": "Maldives @ Bhutan",
    "sport_key": "cricket_international_t20",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-15T00:30:38.844765+00:00",
+  "markets": 37,
+  "markets_sharp": 28,
+  "outcomes": 238,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 7.235,
+   "ev_pct": 10.77,
+   "threshold_pct": 3.54,
+   "price": 2.27,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ San Jose Sharks",
+   "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
   }
  }

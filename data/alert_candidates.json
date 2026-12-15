@@ -1,28 +1,4 @@
 {
-  "17cc": {
-    "event_id": "40386ec9a74f06ef333feb616ce2e470",
-    "sport_key": "icehockey_nhl",
-    "commence_time": "2026-12-14T00:10:00Z",
-    "home_team": "Toronto Maple Leafs",
-    "away_team": "Anaheim Ducks",
-    "market_key": "totals",
-    "bookmaker_key": "sportsbet",
-    "bookmaker_title": "SportsBet",
-    "outcome": "Under 6.5",
-    "price": 2.21,
-    "commission": 0.0,
-    "fair_probability": 0.4804,
-    "fair_odds": 2.082,
-    "ev_pct": 6.16,
-    "anchor": "retail_consensus",
-    "num_books": 15,
-    "sharp_disagreement": false,
-    "sharp_probability": null,
-    "consensus_probability": 0.4804,
-    "large_edge": false,
-    "suggested_stake": 14.0,
-    "alerted_at": "2026-12-13T20:30:40.158183+00:00"
-  },
   "f53a": {
     "event_id": "354f7c285b74d670261dc358d9591222",
     "sport_key": "cricket_big_bash",
@@ -94,5 +70,29 @@
     "large_edge": false,
     "suggested_stake": 25.0,
     "alerted_at": "2026-12-14T22:00:49.836096+00:00"
+  },
+  "d82b": {
+    "event_id": "ed41f375a2f17a48806f9238016f5ff9",
+    "sport_key": "basketball_nba",
+    "commence_time": "2026-12-15T01:40:00Z",
+    "home_team": "Houston Rockets",
+    "away_team": "New York Knicks",
+    "market_key": "h2h",
+    "bookmaker_key": "betfair_ex_au",
+    "bookmaker_title": "Betfair",
+    "outcome": "Houston Rockets",
+    "price": 1.94,
+    "commission": 0.03,
+    "fair_probability": 0.5547,
+    "fair_odds": 1.803,
+    "ev_pct": 6.05,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.5547,
+    "consensus_probability": 0.5553,
+    "large_edge": false,
+    "suggested_stake": 19.0,
+    "alerted_at": "2026-12-15T00:30:38.846078+00:00"
   }
 }

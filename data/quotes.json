@@ -6,19 +6,19 @@
     "books": {
      "betfair_ex_au": {
       "Jacksonville Jaguars": 1.42,
-      "Pittsburgh Steelers": 3.35
+      "Pittsburgh Steelers": 3.3
      },
      "pinnacle": {
-      "Jacksonville Jaguars": 1.39,
-      "Pittsburgh Steelers": 3.23
+      "Jacksonville Jaguars": 1.4,
+      "Pittsburgh Steelers": 3.2
      },
      "playup": {
       "Jacksonville Jaguars": 1.36,
       "Pittsburgh Steelers": 3.1
      },
      "sportsbet": {
-      "Jacksonville Jaguars": 1.34,
-      "Pittsburgh Steelers": 3.27
+      "Jacksonville Jaguars": 1.35,
+      "Pittsburgh Steelers": 3.25
      }
     },
     "home": "Jacksonville Jaguars",
@@ -28,24 +28,24 @@
        [
         "Jacksonville Jaguars",
         -6.0,
-        2.02
+        2.04
        ],
        [
         "Pittsburgh Steelers",
         6.0,
-        1.89
+        1.87
        ]
       ],
       "totals": [
        [
         "Over",
         37.5,
-        1.93
+        1.96
        ],
        [
         "Under",
         37.5,
-        1.95
+        1.92
        ]
       ]
      },
@@ -66,12 +66,12 @@
        [
         "Over",
         37.5,
-        1.87
+        1.9
        ],
        [
         "Under",
         37.5,
-        1.9
+        1.87
        ]
       ]
      },
@@ -80,24 +80,24 @@
        [
         "Jacksonville Jaguars",
         -5.5,
-        1.84
+        1.86
        ],
        [
         "Pittsburgh Steelers",
         5.5,
-        1.97
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
         37.5,
-        1.9
+        1.97
        ],
        [
         "Under",
         37.5,
-        1.9
+        1.84
        ]
       ]
      }
@@ -105,319 +105,10 @@
     "start": "2026-12-15T01:15:00Z"
    }
   ],
-  "ts": "2026-12-14T23:30:41.430748+00:00"
+  "ts": "2026-12-15T00:30:38.843369+00:00"
  },
  "basketball_nba": {
   "events": [
-   {
-    "away": "Brooklyn Nets",
-    "books": {
-     "betfair_ex_au": {
-      "Brooklyn Nets": 3.95,
-      "Detroit Pistons": 1.33
-     },
-     "pinnacle": {
-      "Brooklyn Nets": 3.78,
-      "Detroit Pistons": 1.32
-     },
-     "playup": {
-      "Brooklyn Nets": 3.7,
-      "Detroit Pistons": 1.28
-     },
-     "sportsbet": {
-      "Brooklyn Nets": 3.85,
-      "Detroit Pistons": 1.28
-     }
-    },
-    "home": "Detroit Pistons",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        9.0,
-        1.93
-       ],
-       [
-        "Detroit Pistons",
-        -9.0,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        212.0,
-        1.99
-       ],
-       [
-        "Under",
-        212.0,
-        1.9
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        8.5,
-        1.94
-       ],
-       [
-        "Detroit Pistons",
-        -8.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        212.5,
-        1.92
-       ],
-       [
-        "Under",
-        212.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Brooklyn Nets",
-        8.5,
-        1.92
-       ],
-       [
-        "Detroit Pistons",
-        -8.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        212.5,
-        1.97
-       ],
-       [
-        "Under",
-        212.5,
-        1.84
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-15T00:10:00Z"
-   },
-   {
-    "away": "Toronto Raptors",
-    "books": {
-     "betfair_ex_au": {
-      "Charlotte Hornets": 1.97,
-      "Toronto Raptors": 2.02
-     },
-     "pinnacle": {
-      "Charlotte Hornets": 1.98,
-      "Toronto Raptors": 1.94
-     },
-     "playup": {
-      "Charlotte Hornets": 1.85,
-      "Toronto Raptors": 1.93
-     },
-     "sportsbet": {
-      "Charlotte Hornets": 1.92,
-      "Toronto Raptors": 1.92
-     }
-    },
-    "home": "Charlotte Hornets",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Charlotte Hornets",
-        1.0,
-        1.93
-       ],
-       [
-        "Toronto Raptors",
-        -1.0,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        210.5,
-        1.89
-       ],
-       [
-        "Under",
-        210.5,
-        2.0
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Charlotte Hornets",
-        -1.5,
-        1.93
-       ],
-       [
-        "Toronto Raptors",
-        1.5,
-        1.83
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        211.5,
-        1.9
-       ],
-       [
-        "Under",
-        211.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Charlotte Hornets",
-        1.5,
-        1.84
-       ],
-       [
-        "Toronto Raptors",
-        -1.5,
-        1.96
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        210.5,
-        1.87
-       ],
-       [
-        "Under",
-        210.5,
-        1.93
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-15T00:10:00Z"
-   },
-   {
-    "away": "Philadelphia 76ers",
-    "books": {
-     "betfair_ex_au": {
-      "Orlando Magic": 2.16,
-      "Philadelphia 76ers": 1.84
-     },
-     "pinnacle": {
-      "Orlando Magic": 2.11,
-      "Philadelphia 76ers": 1.83
-     },
-     "playup": {
-      "Orlando Magic": 2.05,
-      "Philadelphia 76ers": 1.75
-     },
-     "sportsbet": {
-      "Orlando Magic": 2.07,
-      "Philadelphia 76ers": 1.79
-     }
-    },
-    "home": "Orlando Magic",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Orlando Magic",
-        2.0,
-        1.93
-       ],
-       [
-        "Philadelphia 76ers",
-        -2.0,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        210.5,
-        1.88
-       ],
-       [
-        "Under",
-        210.5,
-        2.0
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Orlando Magic",
-        1.5,
-        1.95
-       ],
-       [
-        "Philadelphia 76ers",
-        -1.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        210.5,
-        1.83
-       ],
-       [
-        "Under",
-        210.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Orlando Magic",
-        2.5,
-        1.8
-       ],
-       [
-        "Philadelphia 76ers",
-        -2.5,
-        2.0
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        211.5,
-        1.95
-       ],
-       [
-        "Under",
-        211.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-15T00:10:00Z"
-   },
    {
     "away": "Washington Wizards",
     "books": {
@@ -426,8 +117,8 @@
       "Washington Wizards": 3.4
      },
      "pinnacle": {
-      "Boston Celtics": 1.39,
-      "Washington Wizards": 3.29
+      "Boston Celtics": 1.38,
+      "Washington Wizards": 3.37
      },
      "playup": {
       "Boston Celtics": 1.35,
@@ -445,24 +136,24 @@
        [
         "Boston Celtics",
         -7.5,
-        1.98
+        1.93
        ],
        [
         "Washington Wizards",
         7.5,
-        1.93
+        1.97
        ]
       ],
       "totals": [
        [
         "Over",
         212.5,
-        1.95
+        2.0
        ],
        [
         "Under",
         212.5,
-        1.93
+        1.89
        ]
       ]
      },
@@ -526,11 +217,11 @@
     "books": {
      "betfair_ex_au": {
       "Chicago Bulls": 3.95,
-      "Miami Heat": 1.32
+      "Miami Heat": 1.33
      },
      "pinnacle": {
-      "Chicago Bulls": 3.79,
-      "Miami Heat": 1.32
+      "Chicago Bulls": 3.83,
+      "Miami Heat": 1.31
      },
      "playup": {
       "Chicago Bulls": 3.6,
@@ -548,24 +239,24 @@
        [
         "Chicago Bulls",
         8.5,
-        1.98
+        1.99
        ],
        [
         "Miami Heat",
         -8.5,
-        1.93
+        1.92
        ]
       ],
       "totals": [
        [
         "Over",
         234.0,
-        1.94
+        1.9
        ],
        [
         "Under",
         234.0,
-        1.94
+        1.98
        ]
       ]
      },
@@ -586,7 +277,7 @@
        [
         "Over",
         233.5,
-        1.92
+        1.83
        ],
        [
         "Under",
@@ -612,12 +303,12 @@
        [
         "Over",
         233.5,
-        1.93
+        1.9
        ],
        [
         "Under",
         233.5,
-        1.87
+        1.89
        ]
       ]
      }
@@ -663,12 +354,12 @@
        [
         "Over",
         231.5,
-        1.88
+        1.92
        ],
        [
         "Under",
         231.5,
-        2.01
+        1.97
        ]
       ]
      },
@@ -731,20 +422,20 @@
     "away": "Golden State Warriors",
     "books": {
      "betfair_ex_au": {
-      "Golden State Warriors": 1.97,
-      "Memphis Grizzlies": 2.0
+      "Golden State Warriors": 2.02,
+      "Memphis Grizzlies": 1.97
      },
      "pinnacle": {
-      "Golden State Warriors": 1.95,
-      "Memphis Grizzlies": 1.95
+      "Golden State Warriors": 1.93,
+      "Memphis Grizzlies": 1.97
      },
      "playup": {
-      "Golden State Warriors": 1.83,
-      "Memphis Grizzlies": 1.98
+      "Golden State Warriors": 1.87,
+      "Memphis Grizzlies": 1.92
      },
      "sportsbet": {
-      "Golden State Warriors": 1.93,
-      "Memphis Grizzlies": 1.91
+      "Golden State Warriors": 1.9,
+      "Memphis Grizzlies": 1.93
      }
     },
     "home": "Memphis Grizzlies",
@@ -754,24 +445,24 @@
        [
         "Golden State Warriors",
         1.0,
-        1.9
+        1.89
        ],
        [
         "Memphis Grizzlies",
         -1.0,
-        2.0
+        2.01
        ]
       ],
       "totals": [
        [
         "Over",
         224.5,
-        1.88
+        1.94
        ],
        [
         "Under",
         224.5,
-        2.01
+        1.94
        ]
       ]
      },
@@ -780,24 +471,24 @@
        [
         "Golden State Warriors",
         -1.5,
-        1.88
+        1.95
        ],
        [
         "Memphis Grizzlies",
         1.5,
-        1.95
+        1.8
        ]
       ],
       "totals": [
        [
         "Over",
-        225.5,
-        1.92
+        224.5,
+        1.91
        ],
        [
         "Under",
-        225.5,
-        1.9
+        224.5,
+        1.91
        ]
       ]
      },
@@ -805,25 +496,25 @@
       "spreads": [
        [
         "Golden State Warriors",
-        1.5,
-        1.84
+        -1.5,
+        1.96
        ],
        [
         "Memphis Grizzlies",
-        -1.5,
-        1.96
+        1.5,
+        1.84
        ]
       ],
       "totals": [
        [
         "Over",
         224.5,
-        1.85
+        1.9
        ],
        [
         "Under",
         224.5,
-        1.96
+        1.9
        ]
       ]
      }
@@ -834,20 +525,20 @@
     "away": "New York Knicks",
     "books": {
      "betfair_ex_au": {
-      "Houston Rockets": 1.75,
-      "New York Knicks": 2.3
+      "Houston Rockets": 1.94,
+      "New York Knicks": 2.0
      },
      "pinnacle": {
       "Houston Rockets": 1.76,
-      "New York Knicks": 2.17
+      "New York Knicks": 2.18
      },
      "playup": {
       "Houston Rockets": 1.73,
       "New York Knicks": 2.15
      },
      "sportsbet": {
-      "Houston Rockets": 1.72,
-      "New York Knicks": 2.17
+      "Houston Rockets": 1.75,
+      "New York Knicks": 2.13
      }
     },
     "home": "Houston Rockets",
@@ -856,13 +547,13 @@
       "spreads": [
        [
         "Houston Rockets",
-        -2.0,
-        1.86
+        -3.0,
+        2.0
        ],
        [
         "New York Knicks",
-        2.0,
-        2.03
+        3.0,
+        1.89
        ]
       ],
       "totals": [
@@ -894,13 +585,13 @@
       "totals": [
        [
         "Over",
-        216.5,
-        1.86
+        217.5,
+        1.92
        ],
        [
         "Under",
-        216.5,
-        1.94
+        217.5,
+        1.9
        ]
       ]
      },
@@ -909,24 +600,24 @@
        [
         "Houston Rockets",
         -2.5,
-        1.9
+        1.94
        ],
        [
         "New York Knicks",
         2.5,
-        1.9
+        1.86
        ]
       ],
       "totals": [
        [
         "Over",
-        216.5,
-        1.85
+        217.5,
+        1.95
        ],
        [
         "Under",
-        216.5,
-        1.96
+        217.5,
+        1.86
        ]
       ]
      }
@@ -941,16 +632,16 @@
       "Phoenix Suns": 1.91
      },
      "pinnacle": {
-      "Atlanta Hawks": 2.04,
-      "Phoenix Suns": 1.88
+      "Atlanta Hawks": 2.07,
+      "Phoenix Suns": 1.86
      },
      "playup": {
       "Atlanta Hawks": 2.0,
       "Phoenix Suns": 1.82
      },
      "sportsbet": {
-      "Atlanta Hawks": 1.99,
-      "Phoenix Suns": 1.86
+      "Atlanta Hawks": 2.0,
+      "Phoenix Suns": 1.85
      }
     },
     "home": "Phoenix Suns",
@@ -960,24 +651,24 @@
        [
         "Atlanta Hawks",
         1.5,
-        1.93
+        1.96
        ],
        [
         "Phoenix Suns",
         -1.5,
-        1.97
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
         222.5,
-        1.96
+        2.0
        ],
        [
         "Under",
         222.5,
-        1.93
+        1.88
        ]
       ]
      },
@@ -1003,7 +694,7 @@
        [
         "Under",
         222.5,
-        1.92
+        1.86
        ]
       ]
      },
@@ -1040,8 +731,8 @@
     "away": "Minnesota Timberwolves",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Timberwolves": 1.55,
-      "Utah Jazz": 2.78
+      "Minnesota Timberwolves": 1.53,
+      "Utah Jazz": 2.82
      },
      "pinnacle": {
       "Minnesota Timberwolves": 1.51,
@@ -1243,55 +934,10 @@
     "start": "2026-12-15T03:10:00Z"
    }
   ],
-  "ts": "2026-12-15T00:00:48.919773+00:00"
+  "ts": "2026-12-15T00:30:38.843369+00:00"
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Charleston Cougars",
-    "books": {
-     "pinnacle": {
-      "Belmont Bruins": 1.95,
-      "Charleston Cougars": 1.9
-     },
-     "sportsbet": {
-      "Belmont Bruins": 1.91,
-      "Charleston Cougars": 1.82
-     }
-    },
-    "home": "Belmont Bruins",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        152.0,
-        1.85
-       ],
-       [
-        "Under",
-        152.0,
-        1.96
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        152.5,
-        1.83
-       ],
-       [
-        "Under",
-        152.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-15T00:30:00Z"
-   },
    {
     "away": "Winthrop Eagles",
     "books": {
@@ -1568,7 +1214,7 @@
     "books": {
      "betfair_ex_au": {
       "Brisbane Heat": 2.26,
-      "Sydney Sixers": 1.78
+      "Sydney Sixers": 1.79
      },
      "pinnacle": {
       "Brisbane Heat": 2.25,
@@ -1588,7 +1234,7 @@
     "start": "2026-12-15T08:15:00Z"
    }
   ],
-  "ts": "2026-12-15T00:00:48.919773+00:00"
+  "ts": "2026-12-15T00:30:38.843369+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1609,81 +1255,28 @@
     "start": "2026-12-15T03:30:00Z"
    }
   ],
-  "ts": "2026-12-15T00:00:48.919773+00:00"
+  "ts": "2026-12-15T00:30:38.843369+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Florida Panthers",
-    "books": {
-     "betfair_ex_au": {
-      "Florida Panthers": 1.87,
-      "Philadelphia Flyers": 2.12
-     },
-     "pinnacle": {
-      "Florida Panthers": 1.84,
-      "Philadelphia Flyers": 2.08
-     },
-     "playup": {
-      "Florida Panthers": 1.8,
-      "Philadelphia Flyers": 2.02
-     },
-     "sportsbet": {
-      "Florida Panthers": 1.79,
-      "Philadelphia Flyers": 2.03
-     }
-    },
-    "home": "Philadelphia Flyers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        2.01
-       ],
-       [
-        "Under",
-        6.0,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        1.81
-       ],
-       [
-        "Under",
-        5.5,
-        2.0
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-15T00:10:00Z"
-   },
    {
     "away": "Edmonton Oilers",
     "books": {
      "betfair_ex_au": {
       "Edmonton Oilers": 2.08,
-      "Montr\u00e9al Canadiens": 1.89
+      "Montr\u00e9al Canadiens": 1.9
      },
      "pinnacle": {
-      "Edmonton Oilers": 2.07,
+      "Edmonton Oilers": 2.06,
       "Montr\u00e9al Canadiens": 1.85
      },
      "playup": {
-      "Edmonton Oilers": 1.98,
-      "Montr\u00e9al Canadiens": 1.83
+      "Edmonton Oilers": 2.0,
+      "Montr\u00e9al Canadiens": 1.82
      },
      "sportsbet": {
-      "Edmonton Oilers": 2.03,
-      "Montr\u00e9al Canadiens": 1.79
+      "Edmonton Oilers": 2.02,
+      "Montr\u00e9al Canadiens": 1.8
      }
     },
     "home": "Montr\u00e9al Canadiens",
@@ -1692,13 +1285,13 @@
       "totals": [
        [
         "Over",
-        6.0,
-        1.89
+        5.5,
+        1.9
        ],
        [
         "Under",
-        6.0,
-        1.99
+        5.5,
+        1.98
        ]
       ]
      },
@@ -1706,13 +1299,13 @@
       "totals": [
        [
         "Over",
-        6.5,
-        2.1
+        5.5,
+        1.87
        ],
        [
         "Under",
-        6.5,
-        1.74
+        5.5,
+        1.93
        ]
       ]
      }
@@ -1723,7 +1316,7 @@
     "away": "Utah Mammoth",
     "books": {
      "betfair_ex_au": {
-      "Colorado Avalanche": 1.67,
+      "Colorado Avalanche": 1.66,
       "Utah Mammoth": 2.44
      },
      "pinnacle": {
@@ -1746,12 +1339,12 @@
        [
         "Over",
         6.5,
-        1.85
+        1.87
        ],
        [
         "Under",
         6.5,
-        2.04
+        2.02
        ]
       ]
      },
@@ -1760,12 +1353,12 @@
        [
         "Over",
         6.5,
-        1.86
+        1.84
        ],
        [
         "Under",
         6.5,
-        1.95
+        1.97
        ]
       ]
      }
@@ -1777,7 +1370,7 @@
     "books": {
      "betfair_ex_au": {
       "San Jose Sharks": 1.51,
-      "Vancouver Canucks": 2.92
+      "Vancouver Canucks": 2.88
      },
      "pinnacle": {
       "San Jose Sharks": 1.49,
@@ -1826,17 +1419,22 @@
     "start": "2026-12-15T03:10:00Z"
    }
   ],
-  "ts": "2026-12-14T23:30:41.430748+00:00"
+  "ts": "2026-12-15T00:30:38.843369+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
    {
     "away": "Brisbane Roar",
     "books": {
+     "betfair_ex_au": {
+      "Adelaide United": 2.34,
+      "Brisbane Roar": 3.0,
+      "Draw": 3.85
+     },
      "pinnacle": {
-      "Adelaide United": 2.21,
-      "Brisbane Roar": 3.06,
-      "Draw": 3.88
+      "Adelaide United": 2.28,
+      "Brisbane Roar": 3.03,
+      "Draw": 3.81
      },
      "playup": {
       "Adelaide United": 2.2,
@@ -1856,7 +1454,7 @@
        [
         "Over",
         3.0,
-        1.92
+        1.93
        ],
        [
         "Under",
@@ -1883,6 +1481,6 @@
     "start": "2026-12-15T08:30:00Z"
    }
   ],
-  "ts": "2026-12-14T20:30:38.840939+00:00"
+  "ts": "2026-12-15T00:30:38.843369+00:00"
  }
 }
