@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-13T21:30:36.566167+00:00",
-  "markets": 39,
-  "markets_sharp": 23,
-  "outcomes": 200,
-  "capped": 3,
-  "flagged": 0,
-  "best": {
-   "gap": 2.743,
-   "ev_pct": 6.16,
-   "threshold_pct": 3.42,
-   "price": 2.21,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Anaheim Ducks @ Toronto Maple Leafs",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-13T22:00:44.718362+00:00",
   "markets": 18,
   "markets_sharp": 11,
@@ -1259,6 +1240,25 @@
   "markets_sharp": 16,
   "outcomes": 100,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.487,
+   "ev_pct": 1.21,
+   "threshold_pct": 2.69,
+   "price": 2.08,
+   "outcome": "Sydney Thunder",
+   "book": "SportsBet",
+   "matchup": "Adelaide Strikers @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-15T22:00:31.327681+00:00",
+  "markets": 68,
+  "markets_sharp": 30,
+  "outcomes": 158,
+  "capped": 10,
   "flagged": 0,
   "best": {
    "gap": -1.487,
