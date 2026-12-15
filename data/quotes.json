@@ -144,6 +144,101 @@
   ],
   "ts": "2026-12-15T09:00:35.339374+00:00"
  },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Siena Saints",
+    "books": {
+     "pinnacle": {
+      "Monmouth Hawks": 3.24,
+      "Siena Saints": 1.37
+     },
+     "sportsbet": {
+      "Monmouth Hawks": 3.14,
+      "Siena Saints": 1.33
+     }
+    },
+    "home": "Monmouth Hawks",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        167.5,
+        1.91
+       ],
+       [
+        "Under",
+        167.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        167.5,
+        1.8
+       ],
+       [
+        "Under",
+        167.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T22:00:00Z"
+   },
+   {
+    "away": "North Alabama Lions",
+    "books": {
+     "pinnacle": {
+      "Morehead St Eagles": 1.98,
+      "North Alabama Lions": 1.87
+     },
+     "sportsbet": {
+      "Morehead St Eagles": 1.97,
+      "North Alabama Lions": 1.77
+     }
+    },
+    "home": "Morehead St Eagles",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        151.0,
+        1.88
+       ],
+       [
+        "Under",
+        151.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        150.5,
+        1.8
+       ],
+       [
+        "Under",
+        150.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T22:00:00Z"
+   }
+  ],
+  "ts": "2026-12-15T10:00:35.093024+00:00"
+ },
  "cricket_big_bash": {
   "events": [
    {
@@ -171,7 +266,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-15T09:30:28.049503+00:00"
+  "ts": "2026-12-15T10:00:35.093024+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -196,7 +291,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-15T09:30:28.049503+00:00"
+  "ts": "2026-12-15T10:00:35.093024+00:00"
  },
  "soccer_england_league1": {
   "events": [
