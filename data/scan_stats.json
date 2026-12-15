@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-13T01:01:00.434832+00:00",
-  "markets": 40,
-  "markets_sharp": 33,
-  "outcomes": 228,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.339,
-   "ev_pct": 5.1,
-   "threshold_pct": 2.76,
-   "price": 2.28,
-   "outcome": "Elnur Samedov",
-   "book": "Betfair",
-   "matchup": "Liam Wilson @ Elnur Samedov",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-13T01:30:39.083065+00:00",
-  "markets": 45,
-  "markets_sharp": 27,
-  "outcomes": 191,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 16.64,
-   "ev_pct": 18.8,
-   "threshold_pct": 2.16,
-   "price": 1.58,
-   "outcome": "Daniel Garcia",
-   "book": "SportsBet",
-   "matchup": "Frency Fortunato Saya @ Daniel Garcia",
-   "sport_key": "boxing_boxing",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-13T02:00:58.110525+00:00",
   "markets": 38,
   "markets_sharp": 27,
@@ -1220,6 +1182,25 @@
   "markets": 39,
   "markets_sharp": 27,
   "outcomes": 200,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 6.203,
+   "ev_pct": 9.74,
+   "threshold_pct": 3.54,
+   "price": 2.27,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ San Jose Sharks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-15T01:30:40.770534+00:00",
+  "markets": 18,
+  "markets_sharp": 12,
+  "outcomes": 112,
   "capped": 0,
   "flagged": 0,
   "best": {
