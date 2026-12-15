@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-13T03:00:48.657773+00:00",
-  "markets": 17,
-  "markets_sharp": 13,
-  "outcomes": 94,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 4.06,
-   "ev_pct": 6.68,
-   "threshold_pct": 2.62,
-   "price": 1.85,
-   "outcome": "Tim Tszyu",
-   "book": "Betfair",
-   "matchup": "Tim Tszyu @ Erislandy Lara",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-13T04:00:47.085513+00:00",
   "markets": 26,
   "markets_sharp": 15,
@@ -1206,6 +1187,25 @@
   "best": {
    "gap": 6.203,
    "ev_pct": 9.74,
+   "threshold_pct": 3.54,
+   "price": 2.27,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ San Jose Sharks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-15T03:00:52.114244+00:00",
+  "markets": 7,
+  "markets_sharp": 5,
+  "outcomes": 44,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 6.16,
+   "ev_pct": 9.7,
    "threshold_pct": 3.54,
    "price": 2.27,
    "outcome": "Under 6.5",
