@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-13T11:30:48.359713+00:00",
-  "markets": 13,
-  "markets_sharp": 9,
-  "outcomes": 92,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.131,
-   "ev_pct": 0.47,
-   "threshold_pct": 1.6,
-   "price": 1.3,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "Bangladesh @ South Africa",
-   "sport_key": "cricket_international_t20",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-13T12:00:49.768071+00:00",
   "markets": 19,
   "markets_sharp": 12,
@@ -1239,6 +1220,25 @@
   "markets": 2,
   "markets_sharp": 1,
   "outcomes": 14,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.057,
+   "ev_pct": 2.66,
+   "threshold_pct": 2.61,
+   "price": 1.82,
+   "outcome": "Adelaide Strikers",
+   "book": "NextBet",
+   "matchup": "Adelaide Strikers @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-15T12:00:34.483109+00:00",
+  "markets": 8,
+  "markets_sharp": 5,
+  "outcomes": 45,
   "capped": 0,
   "flagged": 0,
   "best": {
