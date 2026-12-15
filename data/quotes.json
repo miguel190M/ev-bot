@@ -30,20 +30,20 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.24,
-      "Sydney Sixers": 1.79
+      "Brisbane Heat": 2.2,
+      "Sydney Sixers": 1.82
      },
      "pinnacle": {
-      "Brisbane Heat": 2.25,
-      "Sydney Sixers": 1.68
+      "Brisbane Heat": 2.04,
+      "Sydney Sixers": 1.83
      },
      "playup": {
-      "Brisbane Heat": 2.2,
-      "Sydney Sixers": 1.68
+      "Brisbane Heat": 2.05,
+      "Sydney Sixers": 1.77
      },
      "sportsbet": {
-      "Brisbane Heat": 2.15,
-      "Sydney Sixers": 1.68
+      "Brisbane Heat": 2.1,
+      "Sydney Sixers": 1.72
      }
     },
     "home": "Brisbane Heat",
@@ -54,7 +54,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.76,
+      "Adelaide Strikers": 1.77,
       "Sydney Thunder": 2.28
      },
      "pinnacle": {
@@ -75,7 +75,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-15T07:30:43.324835+00:00"
+  "ts": "2026-12-15T08:01:01.554820+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -100,7 +100,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-15T07:30:43.324835+00:00"
+  "ts": "2026-12-15T08:01:01.554820+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -108,24 +108,24 @@
     "away": "Brisbane Roar",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 2.36,
+      "Adelaide United": 2.44,
       "Brisbane Roar": 3.05,
-      "Draw": 3.9
+      "Draw": 3.75
      },
      "pinnacle": {
-      "Adelaide United": 2.29,
-      "Brisbane Roar": 3.02,
-      "Draw": 3.8
+      "Adelaide United": 2.39,
+      "Brisbane Roar": 2.9,
+      "Draw": 3.73
      },
      "playup": {
       "Adelaide United": 2.3,
-      "Brisbane Roar": 2.8,
-      "Draw": 3.6
+      "Brisbane Roar": 2.85,
+      "Draw": 3.55
      },
      "sportsbet": {
-      "Adelaide United": 2.3,
+      "Adelaide United": 2.35,
       "Brisbane Roar": 2.9,
-      "Draw": 3.6
+      "Draw": 3.5
      }
     },
     "home": "Adelaide United",
@@ -135,12 +135,74 @@
        [
         "Over",
         3.0,
-        1.86
+        1.97
        ],
        [
         "Under",
         3.0,
-        2.03
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.3
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T08:30:00Z"
+   }
+  ],
+  "ts": "2026-12-15T08:01:01.554820+00:00"
+ },
+ "soccer_england_league1": {
+  "events": [
+   {
+    "away": "Milton Keynes Dons",
+    "books": {
+     "betfair_ex_au": {
+      "Barnsley": 3.3,
+      "Draw": 4.0,
+      "Milton Keynes Dons": 2.16
+     },
+     "pinnacle": {
+      "Barnsley": 3.23,
+      "Draw": 3.96,
+      "Milton Keynes Dons": 2.11
+     },
+     "playup": {
+      "Barnsley": 3.1,
+      "Draw": 3.65,
+      "Milton Keynes Dons": 2.05
+     },
+     "sportsbet": {
+      "Barnsley": 3.15,
+      "Draw": 3.8,
+      "Milton Keynes Dons": 2.05
+     }
+    },
+    "home": "Barnsley",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.99
+       ],
+       [
+        "Under",
+        3.25,
+        1.88
        ]
       ]
      },
@@ -149,19 +211,133 @@
        [
         "Over",
         3.5,
-        2.35
+        2.15
        ],
        [
         "Under",
         3.5,
-        1.58
+        1.68
        ]
       ]
      }
     },
-    "start": "2026-12-15T08:30:00Z"
+    "start": "2026-12-15T19:45:00Z"
+   },
+   {
+    "away": "Oxford United",
+    "books": {
+     "betfair_ex_au": {
+      "Doncaster Rovers": 3.25,
+      "Draw": 3.8,
+      "Oxford United": 2.24
+     },
+     "pinnacle": {
+      "Doncaster Rovers": 3.12,
+      "Draw": 3.68,
+      "Oxford United": 2.25
+     },
+     "playup": {
+      "Doncaster Rovers": 2.9,
+      "Draw": 3.5,
+      "Oxford United": 2.2
+     },
+     "sportsbet": {
+      "Doncaster Rovers": 2.95,
+      "Draw": 3.6,
+      "Oxford United": 2.2
+     }
+    },
+    "home": "Doncaster Rovers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.88
+       ],
+       [
+        "Under",
+        2.75,
+        1.99
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.65
+       ],
+       [
+        "Under",
+        2.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T19:45:00Z"
+   },
+   {
+    "away": "Notts County",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "Notts County": 3.1,
+      "Peterborough United": 2.42
+     },
+     "pinnacle": {
+      "Draw": 3.62,
+      "Notts County": 2.97,
+      "Peterborough United": 2.37
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Notts County": 2.85,
+      "Peterborough United": 2.28
+     },
+     "sportsbet": {
+      "Draw": 3.4,
+      "Notts County": 2.95,
+      "Peterborough United": 2.25
+     }
+    },
+    "home": "Peterborough United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.93
+       ],
+       [
+        "Under",
+        2.5,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-15T19:45:00Z"
    }
   ],
-  "ts": "2026-12-15T07:30:43.324835+00:00"
+  "ts": "2026-12-15T08:01:01.554820+00:00"
  }
 }
