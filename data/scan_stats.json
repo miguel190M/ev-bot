@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-14T21:00:50.999103+00:00",
-  "markets": 22,
-  "markets_sharp": 12,
-  "outcomes": 84,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": -0.611,
-   "ev_pct": 1.97,
-   "threshold_pct": 2.58,
-   "price": 1.75,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Sydney Sixers @ Brisbane Heat",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-14T21:30:41.942068+00:00",
   "markets": 43,
   "markets_sharp": 31,
@@ -1365,6 +1346,25 @@
    "matchup": "Florida Int'l Golden Panthers @ UCF Knights",
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-16T21:30:29.971774+00:00",
+  "markets": 43,
+  "markets_sharp": 30,
+  "outcomes": 200,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.37,
+   "ev_pct": 0.13,
+   "threshold_pct": 2.5,
+   "price": 1.14,
+   "outcome": "Houston Rockets",
+   "book": "Betfair",
+   "matchup": "Milwaukee Bucks @ Houston Rockets",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]
