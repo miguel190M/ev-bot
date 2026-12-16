@@ -30,8 +30,8 @@
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 1.5,
-      "Perth Wildcats": 2.96
+      "Melbourne United": 1.52,
+      "Perth Wildcats": 2.92
      },
      "pinnacle": {
       "Melbourne United": 1.45,
@@ -51,7 +51,7 @@
     "start": "2026-12-16T10:30:00Z"
    }
   ],
-  "ts": "2026-12-16T06:30:30.391464+00:00"
+  "ts": "2026-12-16T07:30:26.292112+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -59,28 +59,52 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.02,
-      "Sydney Thunder": 1.96
+      "Adelaide Strikers": 2.0,
+      "Sydney Thunder": 1.99
      },
      "pinnacle": {
       "Adelaide Strikers": 1.91,
       "Sydney Thunder": 1.94
      },
      "playup": {
-      "Adelaide Strikers": 1.85,
-      "Sydney Thunder": 1.95
+      "Adelaide Strikers": 1.9,
+      "Sydney Thunder": 1.9
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.86,
-      "Sydney Thunder": 1.94
+      "Adelaide Strikers": 1.92,
+      "Sydney Thunder": 1.88
      }
     },
     "home": "Sydney Thunder",
     "lines": {},
     "start": "2026-12-16T08:15:00Z"
+   },
+   {
+    "away": "Brisbane Heat",
+    "books": {
+     "betfair_ex_au": {
+      "Brisbane Heat": 1.16,
+      "Hobart Hurricanes": 1.16
+     },
+     "pinnacle": {
+      "Brisbane Heat": 2.47,
+      "Hobart Hurricanes": 1.57
+     },
+     "playup": {
+      "Brisbane Heat": 2.35,
+      "Hobart Hurricanes": 1.6
+     },
+     "sportsbet": {
+      "Brisbane Heat": 2.43,
+      "Hobart Hurricanes": 1.56
+     }
+    },
+    "home": "Hobart Hurricanes",
+    "lines": {},
+    "start": "2026-12-17T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T07:00:52.350791+00:00"
+  "ts": "2026-12-16T07:30:26.292112+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -89,7 +113,7 @@
     "books": {
      "betfair_ex_au": {
       "India": 1.34,
-      "Sri Lanka": 3.9
+      "Sri Lanka": 3.85
      },
      "pinnacle": {
       "India": 1.29,
@@ -109,7 +133,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T07:00:52.350791+00:00"
+  "ts": "2026-12-16T07:30:26.292112+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -117,7 +141,7 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.0,
+      "Australia": 1.98,
       "Draw": 4.6,
       "New Zealand": 3.5
      },
@@ -136,8 +160,8 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 6.2,
-      "England": 3.25,
-      "South Africa": 1.86
+      "England": 3.3,
+      "South Africa": 1.82
      }
     },
     "home": "South Africa",
@@ -145,6 +169,6 @@
     "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-16T07:00:52.350791+00:00"
+  "ts": "2026-12-16T07:30:26.292112+00:00"
  }
 }
