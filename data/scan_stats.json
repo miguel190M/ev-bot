@@ -1347,5 +1347,24 @@
    "sport_key": "cricket_odi",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-12-16T06:30:30.391763+00:00",
+  "markets": 4,
+  "markets_sharp": 4,
+  "outcomes": 21,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.592,
+   "ev_pct": 5.81,
+   "threshold_pct": 4.21,
+   "price": 4.7,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
  }
 ]

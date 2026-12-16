@@ -30,20 +30,20 @@
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 1.51,
-      "Perth Wildcats": 2.88
+      "Melbourne United": 1.5,
+      "Perth Wildcats": 2.96
      },
      "pinnacle": {
-      "Melbourne United": 1.44,
-      "Perth Wildcats": 2.77
+      "Melbourne United": 1.45,
+      "Perth Wildcats": 2.8
      },
      "playup": {
-      "Melbourne United": 1.5,
-      "Perth Wildcats": 2.6
+      "Melbourne United": 1.45,
+      "Perth Wildcats": 2.65
      },
      "sportsbet": {
-      "Melbourne United": 1.55,
-      "Perth Wildcats": 2.47
+      "Melbourne United": 1.52,
+      "Perth Wildcats": 2.55
      }
     },
     "home": "Perth Wildcats",
@@ -51,7 +51,7 @@
     "start": "2026-12-16T10:30:00Z"
    }
   ],
-  "ts": "2026-12-16T02:30:27.902981+00:00"
+  "ts": "2026-12-16T06:30:30.391464+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -59,12 +59,12 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.93,
+      "Adelaide Strikers": 1.96,
       "Sydney Thunder": 2.04
      },
      "pinnacle": {
-      "Adelaide Strikers": 1.89,
-      "Sydney Thunder": 1.96
+      "Adelaide Strikers": 1.91,
+      "Sydney Thunder": 1.94
      },
      "playup": {
       "Adelaide Strikers": 1.85,
@@ -80,7 +80,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T06:00:47.618567+00:00"
+  "ts": "2026-12-16T06:30:30.391464+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -89,7 +89,11 @@
     "books": {
      "betfair_ex_au": {
       "India": 1.34,
-      "Sri Lanka": 3.85
+      "Sri Lanka": 3.9
+     },
+     "pinnacle": {
+      "India": 1.29,
+      "Sri Lanka": 3.65
      },
      "playup": {
       "India": 1.3,
@@ -105,7 +109,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T06:00:47.618567+00:00"
+  "ts": "2026-12-16T06:30:30.391464+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -116,6 +120,11 @@
       "Australia": 2.04,
       "Draw": 4.7,
       "New Zealand": 3.35
+     },
+     "pinnacle": {
+      "Australia": 2.0,
+      "Draw": 4.06,
+      "New Zealand": 3.28
      }
     },
     "home": "Australia",
@@ -123,6 +132,6 @@
     "start": "2026-12-17T00:30:00Z"
    }
   ],
-  "ts": "2026-12-16T06:00:47.618567+00:00"
+  "ts": "2026-12-16T06:30:30.391464+00:00"
  }
 }
