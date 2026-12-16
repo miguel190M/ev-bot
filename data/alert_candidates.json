@@ -57,18 +57,18 @@
     "bookmaker_key": "betfair_ex_au",
     "bookmaker_title": "Betfair",
     "outcome": "Adelaide Strikers",
-    "price": 2.02,
+    "price": 2.4,
     "commission": 0.03,
-    "fair_probability": 0.5134,
-    "fair_odds": 1.948,
-    "ev_pct": 2.14,
+    "fair_probability": 0.449,
+    "fair_odds": 2.227,
+    "ev_pct": 5.88,
     "anchor": "pinnacle",
     "num_books": 1,
     "sharp_disagreement": false,
-    "sharp_probability": 0.5134,
-    "consensus_probability": 0.5,
+    "sharp_probability": 0.449,
+    "consensus_probability": 0.4384,
     "large_edge": false,
-    "suggested_stake": 6.0,
+    "suggested_stake": 12.0,
     "arb": {
       "held_ids": [
         "9578"
@@ -78,13 +78,13 @@
       "held_book": "Betfair",
       "held_stake": 10.0,
       "held_payout": 22.42,
-      "stake": 11.27,
+      "stake": 9.51,
       "payout": 22.42,
-      "profit": 1.15,
-      "profit_pct": 5.4,
-      "outlay": 21.27
+      "profit": 2.91,
+      "profit_pct": 14.92,
+      "outlay": 19.51
     },
-    "alerted_at": "2026-12-16T00:30:33.046289+00:00"
+    "alerted_at": "2026-12-16T08:00:37.762279+00:00"
   },
   "6253": {
     "event_id": "a62e48e3a96ad703c17212b918569170",
