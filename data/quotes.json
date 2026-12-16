@@ -1,112 +1,4 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Denver Nuggets",
-    "books": {
-     "betfair_ex_au": {
-      "Denver Nuggets": 1.86,
-      "Portland Trail Blazers": 2.14
-     },
-     "pinnacle": {
-      "Denver Nuggets": 1.82,
-      "Portland Trail Blazers": 2.13
-     },
-     "playup": {
-      "Denver Nuggets": 1.75,
-      "Portland Trail Blazers": 2.05
-     },
-     "sportsbet": {
-      "Denver Nuggets": 1.81,
-      "Portland Trail Blazers": 2.05
-     }
-    },
-    "home": "Portland Trail Blazers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -2.0,
-        1.94
-       ],
-       [
-        "Portland Trail Blazers",
-        2.0,
-        1.96
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        234.5,
-        1.91
-       ],
-       [
-        "Under",
-        234.5,
-        1.98
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -2.5,
-        1.92
-       ],
-       [
-        "Portland Trail Blazers",
-        2.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        234.5,
-        1.9
-       ],
-       [
-        "Under",
-        234.5,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -1.5,
-        1.86
-       ],
-       [
-        "Portland Trail Blazers",
-        1.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        234.5,
-        1.9
-       ],
-       [
-        "Under",
-        234.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T04:15:00Z"
-   }
-  ],
-  "ts": "2026-12-16T04:00:45.576825+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
@@ -142,7 +34,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.97,
+      "Adelaide Strikers": 1.96,
       "Sydney Thunder": 2.02
      },
      "pinnacle": {
@@ -163,7 +55,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T04:00:45.576825+00:00"
+  "ts": "2026-12-16T04:30:25.029330+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -188,7 +80,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T04:00:45.576825+00:00"
+  "ts": "2026-12-16T04:30:25.029330+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -196,9 +88,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.02,
+      "Australia": 2.0,
       "Draw": 4.6,
-      "New Zealand": 3.4
+      "New Zealand": 3.45
      }
     },
     "home": "Australia",
@@ -206,6 +98,6 @@
     "start": "2026-12-17T00:30:00Z"
    }
   ],
-  "ts": "2026-12-16T04:00:45.576825+00:00"
+  "ts": "2026-12-16T04:30:25.029330+00:00"
  }
 }
