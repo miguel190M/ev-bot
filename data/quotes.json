@@ -5,7 +5,7 @@
     "away": "Pallacanestro Olimpia Milano",
     "books": {
      "betfair_ex_au": {
-      "Be\u015fikta\u015f J.K.": 2.0,
+      "Be\u015fikta\u015f J.K.": 2.02,
       "Pallacanestro Olimpia Milano": 1.98
      },
      "pinnacle": {
@@ -20,9 +20,49 @@
     "home": "Be\u015fikta\u015f J.K.",
     "lines": {},
     "start": "2026-12-16T17:00:00Z"
+   },
+   {
+    "away": "KK Crvena zvezda",
+    "books": {
+     "betfair_ex_au": {
+      "KK Crvena zvezda": 4.9,
+      "Panathinaikos": 1.23
+     },
+     "pinnacle": {
+      "KK Crvena zvezda": 4.64,
+      "Panathinaikos": 1.22
+     },
+     "sportsbet": {
+      "KK Crvena zvezda": 4.7,
+      "Panathinaikos": 1.18
+     }
+    },
+    "home": "Panathinaikos",
+    "lines": {},
+    "start": "2026-12-16T19:15:00Z"
+   },
+   {
+    "away": "FC Barcelona B\u00e0squet",
+    "books": {
+     "betfair_ex_au": {
+      "FC Barcelona B\u00e0squet": 1.98,
+      "Saski Baskonia": 2.0
+     },
+     "pinnacle": {
+      "FC Barcelona B\u00e0squet": 1.89,
+      "Saski Baskonia": 1.96
+     },
+     "sportsbet": {
+      "FC Barcelona B\u00e0squet": 1.83,
+      "Saski Baskonia": 1.94
+     }
+    },
+    "home": "Saski Baskonia",
+    "lines": {},
+    "start": "2026-12-16T19:30:00Z"
    }
   ],
-  "ts": "2026-12-16T05:00:38.996053+00:00"
+  "ts": "2026-12-16T09:00:38.141362+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -30,8 +70,8 @@
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 1.45,
-      "Perth Wildcats": 3.15
+      "Melbourne United": 1.46,
+      "Perth Wildcats": 3.1
      },
      "pinnacle": {
       "Melbourne United": 1.37,
@@ -51,7 +91,7 @@
     "start": "2026-12-16T10:30:00Z"
    }
   ],
-  "ts": "2026-12-16T08:43:56.263982+00:00"
+  "ts": "2026-12-16T09:00:38.141362+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -80,7 +120,7 @@
     "start": "2026-12-17T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T08:30:27.903617+00:00"
+  "ts": "2026-12-16T09:00:38.141362+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -88,9 +128,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.02,
-      "Draw": 4.6,
-      "New Zealand": 3.35
+      "Australia": 2.1,
+      "Draw": 4.2,
+      "New Zealand": 3.45
      },
      "pinnacle": {
       "Australia": 2.0,
@@ -106,9 +146,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.2,
+      "Draw": 6.0,
       "England": 3.3,
-      "South Africa": 1.85
+      "South Africa": 1.86
      }
     },
     "home": "South Africa",
@@ -116,6 +156,6 @@
     "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-16T08:30:27.903617+00:00"
+  "ts": "2026-12-16T09:00:38.141362+00:00"
  }
 }
