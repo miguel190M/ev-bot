@@ -59,8 +59,8 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.96,
-      "Sydney Thunder": 2.04
+      "Adelaide Strikers": 2.02,
+      "Sydney Thunder": 1.96
      },
      "pinnacle": {
       "Adelaide Strikers": 1.91,
@@ -80,7 +80,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T06:30:30.391464+00:00"
+  "ts": "2026-12-16T07:00:52.350791+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -109,7 +109,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T06:30:30.391464+00:00"
+  "ts": "2026-12-16T07:00:52.350791+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -117,9 +117,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.04,
-      "Draw": 4.7,
-      "New Zealand": 3.35
+      "Australia": 2.0,
+      "Draw": 4.6,
+      "New Zealand": 3.5
      },
      "pinnacle": {
       "Australia": 2.0,
@@ -130,8 +130,21 @@
     "home": "Australia",
     "lines": {},
     "start": "2026-12-17T00:30:00Z"
+   },
+   {
+    "away": "England",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 6.2,
+      "England": 3.25,
+      "South Africa": 1.86
+     }
+    },
+    "home": "South Africa",
+    "lines": {},
+    "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-16T06:30:30.391464+00:00"
+  "ts": "2026-12-16T07:00:52.350791+00:00"
  }
 }

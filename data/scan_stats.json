@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-14T07:00:51.846705+00:00",
-  "markets": 1,
-  "markets_sharp": 0,
-  "outcomes": 4,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -8.058,
-   "ev_pct": -6.54,
-   "threshold_pct": 1.52,
-   "price": 1.26,
-   "outcome": "Bhutan",
-   "book": "SportsBet",
-   "matchup": "Maldives @ Bhutan",
-   "sport_key": "cricket_international_t20",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-14T07:30:50.499050+00:00",
   "markets": 4,
   "markets_sharp": 1,
@@ -1360,6 +1341,25 @@
    "ev_pct": 5.81,
    "threshold_pct": 4.21,
    "price": 4.7,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-16T07:00:52.351055+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 18,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.573,
+   "ev_pct": 3.57,
+   "threshold_pct": 4.14,
+   "price": 4.6,
    "outcome": "Draw",
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
