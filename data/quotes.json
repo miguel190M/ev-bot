@@ -34,20 +34,20 @@
     "away": "San Antonio Spurs",
     "books": {
      "betfair_ex_au": {
-      "Cleveland Cavaliers": 2.72,
-      "San Antonio Spurs": 1.56
+      "Cleveland Cavaliers": 2.36,
+      "San Antonio Spurs": 1.7
      },
      "pinnacle": {
-      "Cleveland Cavaliers": 2.64,
-      "San Antonio Spurs": 1.53
+      "Cleveland Cavaliers": 2.35,
+      "San Antonio Spurs": 1.65
      },
      "playup": {
-      "Cleveland Cavaliers": 2.6,
-      "San Antonio Spurs": 1.5
+      "Cleveland Cavaliers": 2.35,
+      "San Antonio Spurs": 1.62
      },
      "sportsbet": {
-      "Cleveland Cavaliers": 2.56,
-      "San Antonio Spurs": 1.54
+      "Cleveland Cavaliers": 2.32,
+      "San Antonio Spurs": 1.64
      }
     },
     "home": "Cleveland Cavaliers",
@@ -56,25 +56,25 @@
       "spreads": [
        [
         "Cleveland Cavaliers",
-        5.0,
-        1.92
+        3.5,
+        1.94
        ],
        [
         "San Antonio Spurs",
-        -5.0,
-        1.97
+        -3.5,
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
-        222.5,
-        1.94
+        223.5,
+        1.9
        ],
        [
         "Under",
-        222.5,
-        1.93
+        223.5,
+        1.97
        ]
       ]
      },
@@ -82,25 +82,25 @@
       "spreads": [
        [
         "Cleveland Cavaliers",
-        4.5,
-        1.92
+        3.5,
+        1.9
        ],
        [
         "San Antonio Spurs",
-        -4.5,
-        1.88
+        -3.5,
+        1.9
        ]
       ],
       "totals": [
        [
         "Over",
-        222.5,
+        223.5,
         1.9
        ],
        [
         "Under",
-        222.5,
-        1.92
+        223.5,
+        1.9
        ]
       ]
      },
@@ -108,25 +108,25 @@
       "spreads": [
        [
         "Cleveland Cavaliers",
-        4.5,
+        3.5,
         1.9
        ],
        [
         "San Antonio Spurs",
-        -4.5,
+        -3.5,
         1.9
        ]
       ],
       "totals": [
        [
         "Over",
-        222.5,
-        1.86
+        223.5,
+        1.89
        ],
        [
         "Under",
-        222.5,
-        1.94
+        223.5,
+        1.91
        ]
       ]
      }
@@ -137,8 +137,8 @@
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.82,
-      "Portland Trail Blazers": 2.2
+      "Denver Nuggets": 1.81,
+      "Portland Trail Blazers": 2.22
      },
      "pinnacle": {
       "Denver Nuggets": 1.78,
@@ -146,7 +146,7 @@
      },
      "playup": {
       "Denver Nuggets": 1.75,
-      "Portland Trail Blazers": 2.05
+      "Portland Trail Blazers": 2.1
      },
      "sportsbet": {
       "Denver Nuggets": 1.78,
@@ -185,13 +185,13 @@
       "spreads": [
        [
         "Denver Nuggets",
-        -1.5,
-        1.82
+        -2.5,
+        1.95
        ],
        [
         "Portland Trail Blazers",
-        1.5,
-        1.94
+        2.5,
+        1.88
        ]
       ],
       "totals": [
@@ -237,7 +237,7 @@
     "start": "2026-12-16T04:10:00Z"
    }
   ],
-  "ts": "2026-12-16T00:30:33.043575+00:00"
+  "ts": "2026-12-16T01:00:36.410382+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -271,355 +271,15 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Milwaukee Panthers",
-    "books": {
-     "pinnacle": {
-      "Arkansas-Little Rock Trojans": 1.56,
-      "Milwaukee Panthers": 2.53
-     },
-     "sportsbet": {
-      "Arkansas-Little Rock Trojans": 1.48,
-      "Milwaukee Panthers": 2.53
-     }
-    },
-    "home": "Arkansas-Little Rock Trojans",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.88
-       ],
-       [
-        "Under",
-        151.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.83
-       ],
-       [
-        "Under",
-        151.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "Middle Tennessee Blue Raiders",
-    "books": {
-     "sportsbet": {
-      "Auburn Tigers": 1.0,
-      "Middle Tennessee Blue Raiders": 21.0
-     }
-    },
-    "home": "Auburn Tigers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        145.0,
-        1.87
-       ],
-       [
-        "Under",
-        145.0,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.83
-       ],
-       [
-        "Under",
-        145.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "Mt. St. Mary's Mountaineers",
-    "books": {
-     "sportsbet": {
-      "Creighton Bluejays": 1.0,
-      "Mt. St. Mary's Mountaineers": 101.0
-     }
-    },
-    "home": "Creighton Bluejays",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.97
-       ],
-       [
-        "Under",
-        151.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.83
-       ],
-       [
-        "Under",
-        151.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "Drake Bulldogs",
-    "books": {
-     "pinnacle": {
-      "Drake Bulldogs": 1.61,
-      "Evansville Purple Aces": 2.39
-     },
-     "sportsbet": {
-      "Drake Bulldogs": 1.54,
-      "Evansville Purple Aces": 2.37
-     }
-    },
-    "home": "Evansville Purple Aces",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        144.5,
-        1.88
-       ],
-       [
-        "Under",
-        144.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        143.5,
-        1.8
-       ],
-       [
-        "Under",
-        143.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "Florida A&M Rattlers",
-    "books": {
-     "sportsbet": {
-      "Florida A&M Rattlers": 126.0,
-      "Saint Louis Billikens": 1.0
-     }
-    },
-    "home": "Saint Louis Billikens",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        158.5,
-        1.92
-       ],
-       [
-        "Under",
-        158.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        158.5,
-        1.83
-       ],
-       [
-        "Under",
-        158.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "Jackson St Tigers",
-    "books": {
-     "sportsbet": {
-      "Jackson St Tigers": 21.0,
-      "Tulsa Golden Hurricane": 1.0
-     }
-    },
-    "home": "Tulsa Golden Hurricane",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.98
-       ],
-       [
-        "Under",
-        146.5,
-        1.84
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        146.5,
-        1.83
-       ],
-       [
-        "Under",
-        146.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "Morgan St Bears",
-    "books": {
-     "sportsbet": {
-      "Maryland Terrapins": 1.0,
-      "Morgan St Bears": 101.0
-     }
-    },
-    "home": "Maryland Terrapins",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        150.5,
-        1.9
-       ],
-       [
-        "Under",
-        150.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        150.5,
-        1.83
-       ],
-       [
-        "Under",
-        150.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
-    "away": "UC San Diego Tritons",
-    "books": {
-     "pinnacle": {
-      "St. Thomas (MN) Tommies": 1.36,
-      "UC San Diego Tritons": 3.29
-     },
-     "sportsbet": {
-      "St. Thomas (MN) Tommies": 1.33,
-      "UC San Diego Tritons": 3.14
-     }
-    },
-    "home": "St. Thomas (MN) Tommies",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        155.0,
-        1.93
-       ],
-       [
-        "Under",
-        155.0,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        154.5,
-        1.83
-       ],
-       [
-        "Under",
-        154.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:00:00Z"
-   },
-   {
     "away": "Sam Houston St Bearkats",
     "books": {
      "pinnacle": {
-      "Omaha Mavericks": 3.37,
+      "Omaha Mavericks": 3.34,
       "Sam Houston St Bearkats": 1.35
      },
      "sportsbet": {
-      "Omaha Mavericks": 3.26,
-      "Sam Houston St Bearkats": 1.31
+      "Omaha Mavericks": 3.45,
+      "Sam Houston St Bearkats": 1.28
      }
     },
     "home": "Omaha Mavericks",
@@ -628,13 +288,13 @@
       "totals": [
        [
         "Over",
-        149.5,
-        1.88
+        150.5,
+        1.87
        ],
        [
         "Under",
-        149.5,
-        1.93
+        150.5,
+        1.95
        ]
       ]
      },
@@ -642,12 +302,12 @@
       "totals": [
        [
         "Over",
-        149.5,
+        151.5,
         1.83
        ],
        [
         "Under",
-        149.5,
+        151.5,
         1.83
        ]
       ]
@@ -658,10 +318,6 @@
    {
     "away": "Weber State Wildcats",
     "books": {
-     "betfair_ex_au": {
-      "BYU Cougars": 1.01,
-      "Weber State Wildcats": 6.0
-     },
      "sportsbet": {
       "BYU Cougars": 1.0,
       "Weber State Wildcats": 126.0
@@ -673,13 +329,13 @@
       "totals": [
        [
         "Over",
-        171.0,
-        1.93
+        172.5,
+        1.9
        ],
        [
         "Under",
-        171.0,
-        1.89
+        172.5,
+        1.91
        ]
       ]
      },
@@ -688,7 +344,7 @@
        [
         "Over",
         171.5,
-        1.83
+        1.8
        ],
        [
         "Under",
@@ -745,16 +401,16 @@
     "away": "Clemson Tigers",
     "books": {
      "betfair_ex_au": {
-      "Clemson Tigers": 2.5,
-      "South Carolina Gamecocks": 1.63
+      "Clemson Tigers": 2.64,
+      "South Carolina Gamecocks": 1.56
      },
      "pinnacle": {
-      "Clemson Tigers": 2.37,
-      "South Carolina Gamecocks": 1.62
+      "Clemson Tigers": 2.55,
+      "South Carolina Gamecocks": 1.55
      },
      "sportsbet": {
-      "Clemson Tigers": 2.31,
-      "South Carolina Gamecocks": 1.57
+      "Clemson Tigers": 2.4,
+      "South Carolina Gamecocks": 1.53
      }
     },
     "home": "South Carolina Gamecocks",
@@ -818,12 +474,12 @@
       "totals": [
        [
         "Over",
-        146.5,
+        145.5,
         1.8
        ],
        [
         "Under",
-        146.5,
+        145.5,
         1.83
        ]
       ]
@@ -851,7 +507,7 @@
        [
         "Under",
         164.5,
-        1.88
+        1.89
        ]
       ]
      },
@@ -890,13 +546,13 @@
       "totals": [
        [
         "Over",
-        141.0,
-        1.89
+        140.0,
+        1.85
        ],
        [
         "Under",
-        141.0,
-        1.93
+        140.0,
+        1.98
        ]
       ]
      },
@@ -905,7 +561,7 @@
        [
         "Over",
         140.5,
-        1.83
+        1.8
        ],
        [
         "Under",
@@ -921,7 +577,7 @@
     "away": "Austin Peay Governors",
     "books": {
      "pinnacle": {
-      "Austin Peay Governors": 9.63,
+      "Austin Peay Governors": 9.3,
       "Seattle Redhawks": 1.07
      },
      "sportsbet": {
@@ -936,7 +592,7 @@
        [
         "Over",
         146.5,
-        1.88
+        1.89
        ],
        [
         "Under",
@@ -963,7 +619,7 @@
     "start": "2026-12-16T03:00:00Z"
    }
   ],
-  "ts": "2026-12-16T00:00:34.678569+00:00"
+  "ts": "2026-12-16T01:00:36.410382+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -971,16 +627,16 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.02,
-      "Sydney Thunder": 1.94
+      "Adelaide Strikers": 2.0,
+      "Sydney Thunder": 1.98
      },
      "pinnacle": {
       "Adelaide Strikers": 1.88,
       "Sydney Thunder": 1.98
      },
      "playup": {
-      "Adelaide Strikers": 1.77,
-      "Sydney Thunder": 2.05
+      "Adelaide Strikers": 1.85,
+      "Sydney Thunder": 1.95
      },
      "sportsbet": {
       "Adelaide Strikers": 1.86,
@@ -992,7 +648,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T00:30:33.043575+00:00"
+  "ts": "2026-12-16T01:00:36.410382+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -1000,8 +656,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.33,
-      "Sri Lanka": 3.9
+      "India": 1.34,
+      "Sri Lanka": 3.85
      },
      "playup": {
       "India": 1.3,
@@ -1017,7 +673,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T00:30:33.043575+00:00"
+  "ts": "2026-12-16T01:00:36.410382+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1025,8 +681,8 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.02,
-      "Draw": 5.0,
+      "Australia": 2.04,
+      "Draw": 4.9,
       "New Zealand": 3.2
      }
     },
@@ -1035,63 +691,10 @@
     "start": "2026-12-17T00:30:00Z"
    }
   ],
-  "ts": "2026-12-16T00:30:33.043575+00:00"
+  "ts": "2026-12-16T01:00:36.410382+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Los Angeles Kings",
-    "books": {
-     "betfair_ex_au": {
-      "Detroit Red Wings": 1.9,
-      "Los Angeles Kings": 2.08
-     },
-     "pinnacle": {
-      "Detroit Red Wings": 1.9,
-      "Los Angeles Kings": 2.01
-     },
-     "playup": {
-      "Detroit Red Wings": 1.88,
-      "Los Angeles Kings": 1.93
-     },
-     "sportsbet": {
-      "Detroit Red Wings": 1.87,
-      "Los Angeles Kings": 1.93
-     }
-    },
-    "home": "Detroit Red Wings",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.91
-       ],
-       [
-        "Under",
-        6.0,
-        1.98
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.1
-       ],
-       [
-        "Under",
-        6.5,
-        1.74
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T00:40:00Z"
-   },
    {
     "away": "Toronto Maple Leafs",
     "books": {
