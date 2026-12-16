@@ -4,6 +4,7 @@ stored offset so each run only processes messages it hasn't seen yet."""
 
 import json
 import re
+import time
 from pathlib import Path
 
 import requests
@@ -33,14 +34,35 @@ def _save_offset(offset: int):
     p.write_text(json.dumps({"offset": offset}))
 
 
+RETRY_DELAYS = (1, 3, 8)       # seconds between attempts; a Telegram hiccup shouldn't kill a whole scan
+
+
+def telegram_request(method: str, url: str, **kwargs):
+    """requests.get/post with retries on connection resets, timeouts and 5xx/429 (GitHub's runners
+    occasionally get 'Connection reset by peer' from Telegram, which used to abort the whole scan)."""
+    kwargs.setdefault("timeout", 15)
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            resp = requests.request(method, url, **kwargs)
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < len(RETRY_DELAYS):
+                time.sleep(max(RETRY_DELAYS[attempt], float(resp.headers.get("Retry-After", 0) or 0)))
+                continue
+            resp.raise_for_status()
+            return resp
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if attempt >= len(RETRY_DELAYS):
+                raise
+            print(f"  Telegram {method} failed ({type(e).__name__}); retry {attempt + 1}/{len(RETRY_DELAYS)}")
+            time.sleep(RETRY_DELAYS[attempt])
+
+
 def get_new_messages() -> list[str]:
     """Return new message texts from the configured chat since the last
     processed update, and advance the stored offset so they aren't re-read
     on the next run."""
     offset = _load_offset()
     url = f"https://api.telegram.org/bot{config.TELEGRAM_BOT_TOKEN}/getUpdates"
-    resp = requests.get(url, params={"offset": offset, "timeout": 0}, timeout=15)
-    resp.raise_for_status()
+    resp = telegram_request("GET", url, params={"offset": offset, "timeout": 0})
     updates = resp.json().get("result", [])
 
     texts = []
@@ -194,8 +216,7 @@ def is_stats_command(text: str) -> bool:
 
 def send_message(text: str):
     url = f"https://api.telegram.org/bot{config.TELEGRAM_BOT_TOKEN}/sendMessage"
-    resp = requests.post(url, json={"chat_id": config.TELEGRAM_CHAT_ID, "text": text}, timeout=15)
-    resp.raise_for_status()
+    telegram_request("POST", url, json={"chat_id": config.TELEGRAM_CHAT_ID, "text": text})
 
 
 def parse_breakdown_command(text: str):

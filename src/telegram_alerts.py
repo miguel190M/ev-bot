@@ -70,8 +70,8 @@ def send_alert(opp: dict, bet_id: str | None = None):
         print("Telegram not configured - would have sent:\n" + format_message(opp, bet_id))
         return
     url = f"https://api.telegram.org/bot{config.TELEGRAM_BOT_TOKEN}/sendMessage"
-    resp = requests.post(url, json={
+    from .telegram_commands import telegram_request
+    telegram_request("POST", url, json={
         "chat_id": config.TELEGRAM_CHAT_ID,
         "text": format_message(opp, bet_id),
-    }, timeout=15)
-    resp.raise_for_status()
+    })
