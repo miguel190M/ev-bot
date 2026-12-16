@@ -31,126 +31,23 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "San Antonio Spurs",
-    "books": {
-     "betfair_ex_au": {
-      "Cleveland Cavaliers": 2.36,
-      "San Antonio Spurs": 1.7
-     },
-     "pinnacle": {
-      "Cleveland Cavaliers": 2.35,
-      "San Antonio Spurs": 1.65
-     },
-     "playup": {
-      "Cleveland Cavaliers": 2.35,
-      "San Antonio Spurs": 1.62
-     },
-     "sportsbet": {
-      "Cleveland Cavaliers": 2.32,
-      "San Antonio Spurs": 1.64
-     }
-    },
-    "home": "Cleveland Cavaliers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Cleveland Cavaliers",
-        3.5,
-        1.94
-       ],
-       [
-        "San Antonio Spurs",
-        -3.5,
-        1.94
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        223.5,
-        1.9
-       ],
-       [
-        "Under",
-        223.5,
-        1.97
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Cleveland Cavaliers",
-        3.5,
-        1.9
-       ],
-       [
-        "San Antonio Spurs",
-        -3.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        223.5,
-        1.9
-       ],
-       [
-        "Under",
-        223.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Cleveland Cavaliers",
-        3.5,
-        1.9
-       ],
-       [
-        "San Antonio Spurs",
-        -3.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        223.5,
-        1.89
-       ],
-       [
-        "Under",
-        223.5,
-        1.91
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:11:00Z"
-   },
-   {
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.81,
-      "Portland Trail Blazers": 2.22
+      "Denver Nuggets": 1.77,
+      "Portland Trail Blazers": 2.26
      },
      "pinnacle": {
-      "Denver Nuggets": 1.78,
-      "Portland Trail Blazers": 2.19
+      "Denver Nuggets": 1.74,
+      "Portland Trail Blazers": 2.25
      },
      "playup": {
-      "Denver Nuggets": 1.75,
+      "Denver Nuggets": 1.7,
       "Portland Trail Blazers": 2.1
      },
      "sportsbet": {
-      "Denver Nuggets": 1.78,
-      "Portland Trail Blazers": 2.09
+      "Denver Nuggets": 1.73,
+      "Portland Trail Blazers": 2.17
      }
     },
     "home": "Portland Trail Blazers",
@@ -160,24 +57,24 @@
        [
         "Denver Nuggets",
         -2.5,
-        1.98
+        1.93
        ],
        [
         "Portland Trail Blazers",
         2.5,
-        1.92
+        1.97
        ]
       ],
       "totals": [
        [
         "Over",
         234.5,
-        1.88
+        1.87
        ],
        [
         "Under",
         234.5,
-        2.01
+        2.02
        ]
       ]
      },
@@ -186,19 +83,19 @@
        [
         "Denver Nuggets",
         -2.5,
-        1.95
+        1.9
        ],
        [
         "Portland Trail Blazers",
         2.5,
-        1.88
+        1.93
        ]
       ],
       "totals": [
        [
         "Over",
         234.5,
-        1.85
+        1.88
        ],
        [
         "Under",
@@ -212,12 +109,12 @@
        [
         "Denver Nuggets",
         -2.5,
-        1.92
+        1.9
        ],
        [
         "Portland Trail Blazers",
         2.5,
-        1.88
+        1.9
        ]
       ],
       "totals": [
@@ -237,7 +134,7 @@
     "start": "2026-12-16T04:10:00Z"
    }
   ],
-  "ts": "2026-12-16T01:00:36.410382+00:00"
+  "ts": "2026-12-16T01:30:29.924881+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -648,7 +545,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T01:00:36.410382+00:00"
+  "ts": "2026-12-16T01:30:29.924881+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -673,7 +570,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T01:00:36.410382+00:00"
+  "ts": "2026-12-16T01:30:29.924881+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -691,175 +588,20 @@
     "start": "2026-12-17T00:30:00Z"
    }
   ],
-  "ts": "2026-12-16T01:00:36.410382+00:00"
+  "ts": "2026-12-16T01:30:29.924881+00:00"
  },
  "icehockey_nhl": {
   "events": [
    {
-    "away": "Toronto Maple Leafs",
-    "books": {
-     "betfair_ex_au": {
-      "Minnesota Wild": 1.67,
-      "Toronto Maple Leafs": 2.44
-     },
-     "pinnacle": {
-      "Minnesota Wild": 1.65,
-      "Toronto Maple Leafs": 2.39
-     },
-     "playup": {
-      "Minnesota Wild": 1.63,
-      "Toronto Maple Leafs": 2.3
-     },
-     "sportsbet": {
-      "Minnesota Wild": 1.61,
-      "Toronto Maple Leafs": 2.33
-     }
-    },
-    "home": "Minnesota Wild",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.98
-       ],
-       [
-        "Under",
-        6.0,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        1.77
-       ],
-       [
-        "Under",
-        5.5,
-        2.06
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:10:00Z"
-   },
-   {
-    "away": "Seattle Kraken",
-    "books": {
-     "betfair_ex_au": {
-      "Nashville Predators": 1.45,
-      "Seattle Kraken": 3.1
-     },
-     "pinnacle": {
-      "Nashville Predators": 1.46,
-      "Seattle Kraken": 2.94
-     },
-     "playup": {
-      "Nashville Predators": 1.45,
-      "Seattle Kraken": 2.8
-     },
-     "sportsbet": {
-      "Nashville Predators": 1.44,
-      "Seattle Kraken": 2.8
-     }
-    },
-    "home": "Nashville Predators",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.93
-       ],
-       [
-        "Under",
-        6.5,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.91
-       ],
-       [
-        "Under",
-        6.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:10:00Z"
-   },
-   {
-    "away": "Winnipeg Jets",
-    "books": {
-     "betfair_ex_au": {
-      "St Louis Blues": 1.94,
-      "Winnipeg Jets": 2.02
-     },
-     "pinnacle": {
-      "St Louis Blues": 1.92,
-      "Winnipeg Jets": 1.99
-     },
-     "playup": {
-      "St Louis Blues": 1.87,
-      "Winnipeg Jets": 1.95
-     },
-     "sportsbet": {
-      "St Louis Blues": 1.85,
-      "Winnipeg Jets": 1.96
-     }
-    },
-    "home": "St Louis Blues",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.04
-       ],
-       [
-        "Under",
-        6.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.0
-       ],
-       [
-        "Under",
-        6.5,
-        1.81
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:10:00Z"
-   },
-   {
     "away": "New York Islanders",
     "books": {
      "betfair_ex_au": {
+      "New York Islanders": 2.0,
+      "Utah Mammoth": 1.97
+     },
+     "pinnacle": {
       "New York Islanders": 2.02,
-      "Utah Mammoth": 1.95
+      "Utah Mammoth": 1.88
      },
      "playup": {
       "New York Islanders": 1.95,
@@ -872,6 +614,20 @@
     },
     "home": "Utah Mammoth",
     "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.92
+       ],
+       [
+        "Under",
+        6.0,
+        1.97
+       ]
+      ]
+     },
      "sportsbet": {
       "totals": [
        [
@@ -893,20 +649,20 @@
     "away": "Washington Capitals",
     "books": {
      "betfair_ex_au": {
-      "Dallas Stars": 1.84,
+      "Dallas Stars": 1.86,
       "Washington Capitals": 2.14
      },
      "pinnacle": {
-      "Dallas Stars": 1.81,
-      "Washington Capitals": 2.12
+      "Dallas Stars": 1.8,
+      "Washington Capitals": 2.13
      },
      "playup": {
       "Dallas Stars": 1.77,
       "Washington Capitals": 2.05
      },
      "sportsbet": {
-      "Dallas Stars": 1.77,
-      "Washington Capitals": 2.06
+      "Dallas Stars": 1.78,
+      "Washington Capitals": 2.04
      }
     },
     "home": "Dallas Stars",
@@ -916,12 +672,12 @@
        [
         "Over",
         5.5,
-        1.87
+        1.85
        ],
        [
         "Under",
         5.5,
-        2.02
+        2.04
        ]
       ]
      },
@@ -943,6 +699,6 @@
     "start": "2026-12-16T02:40:00Z"
    }
   ],
-  "ts": "2026-12-16T00:30:33.043575+00:00"
+  "ts": "2026-12-16T01:30:29.924881+00:00"
  }
 }

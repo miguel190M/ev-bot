@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-14T01:00:45.708565+00:00",
-  "markets": 5,
-  "markets_sharp": 3,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.66,
-   "ev_pct": -0.14,
-   "threshold_pct": 2.52,
-   "price": 1.57,
-   "outcome": "New Orleans Pelicans",
-   "book": "Betfair",
-   "matchup": "New Orleans Pelicans @ Sacramento Kings",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-14T01:10:31.389002+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 20,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.281,
-   "ev_pct": -0.76,
-   "threshold_pct": 2.52,
-   "price": 1.56,
-   "outcome": "New Orleans Pelicans",
-   "book": "Betfair",
-   "matchup": "New Orleans Pelicans @ Sacramento Kings",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-14T01:30:41.713744+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1259,6 +1221,25 @@
   "markets_sharp": 13,
   "outcomes": 77,
   "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -1.521,
+   "ev_pct": 1.15,
+   "threshold_pct": 2.67,
+   "price": 2.0,
+   "outcome": "Adelaide Strikers",
+   "book": "Betfair",
+   "matchup": "Adelaide Strikers @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-16T01:30:29.925679+00:00",
+  "markets": 10,
+  "markets_sharp": 7,
+  "outcomes": 45,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": -1.521,
