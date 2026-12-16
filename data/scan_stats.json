@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-14T23:00:48.990334+00:00",
-  "markets": 55,
-  "markets_sharp": 40,
-  "outcomes": 300,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 1.52,
-   "ev_pct": 3.3,
-   "threshold_pct": 1.78,
-   "price": 1.39,
-   "outcome": "Bhutan",
-   "book": "Betfair",
-   "matchup": "Maldives @ Bhutan",
-   "sport_key": "cricket_international_t20",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-14T23:30:41.432934+00:00",
   "markets": 46,
   "markets_sharp": 34,
@@ -1354,6 +1335,25 @@
   "markets_sharp": 65,
   "outcomes": 410,
   "capped": 9,
+  "flagged": 0,
+  "best": {
+   "gap": 3.503,
+   "ev_pct": 7.02,
+   "threshold_pct": 3.52,
+   "price": 2.26,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ Anaheim Ducks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-16T23:30:40.552805+00:00",
+  "markets": 51,
+  "markets_sharp": 37,
+  "outcomes": 232,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 3.503,
