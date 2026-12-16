@@ -1,4 +1,29 @@
 {
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "Pallacanestro Olimpia Milano",
+    "books": {
+     "betfair_ex_au": {
+      "Be\u015fikta\u015f J.K.": 2.0,
+      "Pallacanestro Olimpia Milano": 1.98
+     },
+     "pinnacle": {
+      "Be\u015fikta\u015f J.K.": 1.92,
+      "Pallacanestro Olimpia Milano": 1.93
+     },
+     "sportsbet": {
+      "Be\u015fikta\u015f J.K.": 1.87,
+      "Pallacanestro Olimpia Milano": 1.89
+     }
+    },
+    "home": "Be\u015fikta\u015f J.K.",
+    "lines": {},
+    "start": "2026-12-16T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-16T05:00:38.996053+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
@@ -34,7 +59,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.96,
+      "Adelaide Strikers": 1.94,
       "Sydney Thunder": 2.02
      },
      "pinnacle": {
@@ -55,7 +80,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T04:30:25.029330+00:00"
+  "ts": "2026-12-16T05:00:38.996053+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -80,7 +105,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T04:30:25.029330+00:00"
+  "ts": "2026-12-16T05:00:38.996053+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -98,6 +123,6 @@
     "start": "2026-12-17T00:30:00Z"
    }
   ],
-  "ts": "2026-12-16T04:30:25.029330+00:00"
+  "ts": "2026-12-16T05:00:38.996053+00:00"
  }
 }
