@@ -5,11 +5,11 @@
     "away": "Buffalo Bulls",
     "books": {
      "betfair_ex_au": {
-      "Buffalo Bulls": 5.3,
+      "Buffalo Bulls": 5.4,
       "North Texas Mean Green": 1.22
      },
      "pinnacle": {
-      "Buffalo Bulls": 4.9,
+      "Buffalo Bulls": 4.87,
       "North Texas Mean Green": 1.21
      },
      "playup": {
@@ -17,16 +17,16 @@
       "North Texas Mean Green": 1.2
      },
      "sportsbet": {
-      "Buffalo Bulls": 4.6,
+      "Buffalo Bulls": 4.65,
       "North Texas Mean Green": 1.17
      }
     },
     "home": "North Texas Mean Green",
     "lines": {},
-    "start": "2026-12-16T02:00:00Z"
+    "start": "2026-12-16T02:10:00Z"
    }
   ],
-  "ts": "2026-12-16T00:00:34.678569+00:00"
+  "ts": "2026-12-16T02:00:35.374327+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -34,7 +34,7 @@
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.77,
+      "Denver Nuggets": 1.76,
       "Portland Trail Blazers": 2.26
      },
      "pinnacle": {
@@ -43,11 +43,11 @@
      },
      "playup": {
       "Denver Nuggets": 1.7,
-      "Portland Trail Blazers": 2.1
+      "Portland Trail Blazers": 2.2
      },
      "sportsbet": {
-      "Denver Nuggets": 1.73,
-      "Portland Trail Blazers": 2.17
+      "Denver Nuggets": 1.72,
+      "Portland Trail Blazers": 2.18
      }
     },
     "home": "Portland Trail Blazers",
@@ -83,7 +83,7 @@
        [
         "Denver Nuggets",
         -2.5,
-        1.9
+        1.87
        ],
        [
         "Portland Trail Blazers",
@@ -109,12 +109,12 @@
        [
         "Denver Nuggets",
         -2.5,
-        1.9
+        1.88
        ],
        [
         "Portland Trail Blazers",
         2.5,
-        1.9
+        1.92
        ]
       ],
       "totals": [
@@ -134,7 +134,7 @@
     "start": "2026-12-16T04:10:00Z"
    }
   ],
-  "ts": "2026-12-16T01:30:29.924881+00:00"
+  "ts": "2026-12-16T02:00:35.374327+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -168,313 +168,10 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Sam Houston St Bearkats",
-    "books": {
-     "pinnacle": {
-      "Omaha Mavericks": 3.34,
-      "Sam Houston St Bearkats": 1.35
-     },
-     "sportsbet": {
-      "Omaha Mavericks": 3.45,
-      "Sam Houston St Bearkats": 1.28
-     }
-    },
-    "home": "Omaha Mavericks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        150.5,
-        1.87
-       ],
-       [
-        "Under",
-        150.5,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        151.5,
-        1.83
-       ],
-       [
-        "Under",
-        151.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T01:45:00Z"
-   },
-   {
-    "away": "Weber State Wildcats",
-    "books": {
-     "sportsbet": {
-      "BYU Cougars": 1.0,
-      "Weber State Wildcats": 126.0
-     }
-    },
-    "home": "BYU Cougars",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        172.5,
-        1.9
-       ],
-       [
-        "Under",
-        172.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        171.5,
-        1.8
-       ],
-       [
-        "Under",
-        171.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T02:00:00Z"
-   },
-   {
-    "away": "Cal Poly Mustangs",
-    "books": {
-     "sportsbet": {
-      "Cal Poly Mustangs": 10.0,
-      "Colorado Buffaloes": 1.03
-     }
-    },
-    "home": "Colorado Buffaloes",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        157.5,
-        1.92
-       ],
-       [
-        "Under",
-        157.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        157.5,
-        1.83
-       ],
-       [
-        "Under",
-        157.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T02:00:00Z"
-   },
-   {
-    "away": "Clemson Tigers",
-    "books": {
-     "betfair_ex_au": {
-      "Clemson Tigers": 2.64,
-      "South Carolina Gamecocks": 1.56
-     },
-     "pinnacle": {
-      "Clemson Tigers": 2.55,
-      "South Carolina Gamecocks": 1.55
-     },
-     "sportsbet": {
-      "Clemson Tigers": 2.4,
-      "South Carolina Gamecocks": 1.53
-     }
-    },
-    "home": "South Carolina Gamecocks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        135.0,
-        1.95
-       ],
-       [
-        "Under",
-        135.0,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        134.5,
-        1.83
-       ],
-       [
-        "Under",
-        134.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T02:00:00Z"
-   },
-   {
-    "away": "Gardner-Webb Bulldogs",
-    "books": {
-     "sportsbet": {
-      "Gardner-Webb Bulldogs": 101.0,
-      "Wake Forest Demon Deacons": 1.0
-     }
-    },
-    "home": "Wake Forest Demon Deacons",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        147.5,
-        1.96
-       ],
-       [
-        "Under",
-        147.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        145.5,
-        1.8
-       ],
-       [
-        "Under",
-        145.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T02:00:00Z"
-   },
-   {
-    "away": "Mercer Bears",
-    "books": {
-     "sportsbet": {
-      "Mercer Bears": 15.0,
-      "New Mexico Lobos": 1.01
-     }
-    },
-    "home": "New Mexico Lobos",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        164.5,
-        1.93
-       ],
-       [
-        "Under",
-        164.5,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        163.5,
-        1.8
-       ],
-       [
-        "Under",
-        163.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T02:00:00Z"
-   },
-   {
-    "away": "Pacific Tigers",
-    "books": {
-     "pinnacle": {
-      "New Mexico St Aggies": 1.69,
-      "Pacific Tigers": 2.24
-     },
-     "sportsbet": {
-      "New Mexico St Aggies": 1.67,
-      "Pacific Tigers": 2.11
-     }
-    },
-    "home": "New Mexico St Aggies",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        140.0,
-        1.85
-       ],
-       [
-        "Under",
-        140.0,
-        1.98
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        140.5,
-        1.8
-       ],
-       [
-        "Under",
-        140.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-16T02:00:00Z"
-   },
-   {
     "away": "Austin Peay Governors",
     "books": {
      "pinnacle": {
-      "Austin Peay Governors": 9.3,
+      "Austin Peay Governors": 9.35,
       "Seattle Redhawks": 1.07
      },
      "sportsbet": {
@@ -488,13 +185,13 @@
       "totals": [
        [
         "Over",
-        146.5,
-        1.89
+        148.0,
+        1.93
        ],
        [
         "Under",
-        146.5,
-        1.93
+        148.0,
+        1.89
        ]
       ]
      },
@@ -516,7 +213,7 @@
     "start": "2026-12-16T03:00:00Z"
    }
   ],
-  "ts": "2026-12-16T01:00:36.410382+00:00"
+  "ts": "2026-12-16T02:00:35.374327+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -524,7 +221,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.0,
+      "Adelaide Strikers": 2.02,
       "Sydney Thunder": 1.98
      },
      "pinnacle": {
@@ -536,8 +233,8 @@
       "Sydney Thunder": 1.95
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.86,
-      "Sydney Thunder": 1.94
+      "Adelaide Strikers": 1.9,
+      "Sydney Thunder": 1.9
      }
     },
     "home": "Sydney Thunder",
@@ -545,7 +242,7 @@
     "start": "2026-12-16T08:15:00Z"
    }
   ],
-  "ts": "2026-12-16T01:30:29.924881+00:00"
+  "ts": "2026-12-16T02:00:35.374327+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -553,8 +250,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.34,
-      "Sri Lanka": 3.85
+      "India": 1.33,
+      "Sri Lanka": 3.9
      },
      "playup": {
       "India": 1.3,
@@ -570,7 +267,7 @@
     "start": "2026-12-16T08:30:00Z"
    }
   ],
-  "ts": "2026-12-16T01:30:29.924881+00:00"
+  "ts": "2026-12-16T02:00:35.374327+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -588,7 +285,7 @@
     "start": "2026-12-17T00:30:00Z"
    }
   ],
-  "ts": "2026-12-16T01:30:29.924881+00:00"
+  "ts": "2026-12-16T02:00:35.374327+00:00"
  },
  "icehockey_nhl": {
   "events": [
