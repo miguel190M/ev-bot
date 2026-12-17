@@ -84,6 +84,217 @@
   ],
   "ts": "2026-12-17T10:00:37.167769+00:00"
  },
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Dallas Mavericks",
+    "books": {
+     "betfair_ex_au": {
+      "Dallas Mavericks": 3.65,
+      "Philadelphia 76ers": 1.36
+     },
+     "pinnacle": {
+      "Dallas Mavericks": 3.45,
+      "Philadelphia 76ers": 1.34
+     },
+     "playup": {
+      "Dallas Mavericks": 3.5,
+      "Philadelphia 76ers": 1.33
+     },
+     "sportsbet": {
+      "Dallas Mavericks": 3.6,
+      "Philadelphia 76ers": 1.31
+     }
+    },
+    "home": "Philadelphia 76ers",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Dallas Mavericks",
+        8.0,
+        1.91
+       ],
+       [
+        "Philadelphia 76ers",
+        -8.0,
+        1.98
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        225.0,
+        1.88
+       ],
+       [
+        "Under",
+        225.0,
+        1.99
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Dallas Mavericks",
+        7.5,
+        1.94
+       ],
+       [
+        "Philadelphia 76ers",
+        -7.5,
+        1.86
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        225.5,
+        1.91
+       ],
+       [
+        "Under",
+        225.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Dallas Mavericks",
+        7.5,
+        1.92
+       ],
+       [
+        "Philadelphia 76ers",
+        -7.5,
+        1.88
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        224.5,
+        1.85
+       ],
+       [
+        "Under",
+        224.5,
+        1.96
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T00:10:00Z"
+   },
+   {
+    "away": "Portland Trail Blazers",
+    "books": {
+     "betfair_ex_au": {
+      "Indiana Pacers": 2.18,
+      "Portland Trail Blazers": 1.82
+     },
+     "pinnacle": {
+      "Indiana Pacers": 2.17,
+      "Portland Trail Blazers": 1.76
+     },
+     "playup": {
+      "Indiana Pacers": 2.1,
+      "Portland Trail Blazers": 1.78
+     },
+     "sportsbet": {
+      "Indiana Pacers": 2.14,
+      "Portland Trail Blazers": 1.74
+     }
+    },
+    "home": "Indiana Pacers",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Indiana Pacers",
+        2.0,
+        1.98
+       ],
+       [
+        "Portland Trail Blazers",
+        -2.0,
+        1.91
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.9
+       ],
+       [
+        "Under",
+        226.5,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Indiana Pacers",
+        1.5,
+        1.94
+       ],
+       [
+        "Portland Trail Blazers",
+        -1.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.92
+       ],
+       [
+        "Under",
+        226.5,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Indiana Pacers",
+        1.5,
+        1.95
+       ],
+       [
+        "Portland Trail Blazers",
+        -1.5,
+        1.85
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.93
+       ],
+       [
+        "Under",
+        226.5,
+        1.87
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T00:10:00Z"
+   }
+  ],
+  "ts": "2026-12-17T12:30:34.431403+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -140,16 +351,16 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.1,
-      "Melbourne Stars": 1.89
+      "Adelaide Strikers": 2.04,
+      "Melbourne Stars": 1.92
      },
      "pinnacle": {
       "Adelaide Strikers": 1.92,
       "Melbourne Stars": 1.93
      },
      "playup": {
-      "Adelaide Strikers": 1.87,
-      "Melbourne Stars": 1.93
+      "Adelaide Strikers": 1.95,
+      "Melbourne Stars": 1.85
      },
      "sportsbet": {
       "Adelaide Strikers": 1.82,
@@ -161,7 +372,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T12:00:38.060950+00:00"
+  "ts": "2026-12-17T12:30:34.431403+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -169,7 +380,7 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 3.45,
+      "Australia": 3.5,
       "Draw": 2.06,
       "New Zealand": 4.3
      }
@@ -179,7 +390,7 @@
     "start": "2026-12-18T00:30:00Z"
    }
   ],
-  "ts": "2026-12-17T12:00:38.060950+00:00"
+  "ts": "2026-12-17T12:30:34.431403+00:00"
  },
  "icehockey_nhl": {
   "events": [
