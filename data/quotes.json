@@ -84,22 +84,72 @@
   ],
   "ts": "2026-12-17T10:00:37.167769+00:00"
  },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Illinois St Redbirds",
+    "books": {
+     "pinnacle": {
+      "Illinois St Redbirds": 4.48,
+      "Murray St Racers": 1.23
+     },
+     "sportsbet": {
+      "Illinois St Redbirds": 4.25,
+      "Murray St Racers": 1.2
+     }
+    },
+    "home": "Murray St Racers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        152.0,
+        1.85
+       ],
+       [
+        "Under",
+        152.0,
+        1.97
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        152.5,
+        1.83
+       ],
+       [
+        "Under",
+        152.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-17T23:00:00Z"
+   }
+  ],
+  "ts": "2026-12-17T11:00:45.338719+00:00"
+ },
  "cricket_big_bash": {
   "events": [
    {
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.77,
-      "Melbourne Stars": 2.0
+      "Adelaide Strikers": 2.04,
+      "Melbourne Stars": 1.85
      },
      "pinnacle": {
       "Adelaide Strikers": 1.85,
       "Melbourne Stars": 2.01
      },
      "playup": {
-      "Adelaide Strikers": 1.8,
-      "Melbourne Stars": 2.02
+      "Adelaide Strikers": 1.87,
+      "Melbourne Stars": 1.93
      },
      "sportsbet": {
       "Adelaide Strikers": 1.82,
@@ -111,7 +161,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T10:30:31.339963+00:00"
+  "ts": "2026-12-17T11:00:45.338719+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -119,7 +169,7 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 3.5,
+      "Australia": 3.45,
       "Draw": 2.06,
       "New Zealand": 4.3
      }
@@ -129,6 +179,6 @@
     "start": "2026-12-18T00:30:00Z"
    }
   ],
-  "ts": "2026-12-17T10:30:31.339963+00:00"
+  "ts": "2026-12-17T11:00:45.338719+00:00"
  }
 }
