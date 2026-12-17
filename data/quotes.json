@@ -1,15 +1,40 @@
 {
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "\u017dalgiris",
+    "books": {
+     "betfair_ex_au": {
+      "Hapoel Tel Aviv": 1.79,
+      "\u017dalgiris": 2.22
+     },
+     "pinnacle": {
+      "Hapoel Tel Aviv": 1.74,
+      "\u017dalgiris": 2.16
+     },
+     "sportsbet": {
+      "Hapoel Tel Aviv": 1.71,
+      "\u017dalgiris": 2.1
+     }
+    },
+    "home": "Hapoel Tel Aviv",
+    "lines": {},
+    "start": "2026-12-17T18:00:00Z"
+   }
+  ],
+  "ts": "2026-12-17T06:00:47.168386+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 4.6,
+      "Cairns Taipans": 4.7,
       "Sydney Kings": 1.24
      },
      "pinnacle": {
-      "Cairns Taipans": 4.32,
+      "Cairns Taipans": 4.37,
       "Sydney Kings": 1.22
      },
      "playup": {
@@ -26,7 +51,7 @@
     "start": "2026-12-17T08:30:00Z"
    }
   ],
-  "ts": "2026-12-17T05:30:34.799082+00:00"
+  "ts": "2026-12-17T06:00:47.168386+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -34,8 +59,8 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.62,
-      "Hobart Hurricanes": 1.6
+      "Brisbane Heat": 2.66,
+      "Hobart Hurricanes": 1.59
      },
      "pinnacle": {
       "Brisbane Heat": 2.61,
@@ -46,8 +71,8 @@
       "Hobart Hurricanes": 1.55
      },
      "sportsbet": {
-      "Brisbane Heat": 2.51,
-      "Hobart Hurricanes": 1.51
+      "Brisbane Heat": 2.54,
+      "Hobart Hurricanes": 1.5
      }
     },
     "home": "Hobart Hurricanes",
@@ -55,7 +80,7 @@
     "start": "2026-12-17T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T05:30:34.799082+00:00"
+  "ts": "2026-12-17T06:00:47.168386+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -64,13 +89,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 5.9,
-      "England": 3.25,
-      "South Africa": 1.88
+      "England": 3.3,
+      "South Africa": 1.86
      },
      "pinnacle": {
-      "Draw": 5.85,
-      "England": 3.2,
-      "South Africa": 1.74
+      "Draw": 5.73,
+      "England": 3.22,
+      "South Africa": 1.75
      }
     },
     "home": "South Africa",
@@ -78,6 +103,6 @@
     "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-17T05:30:34.799082+00:00"
+  "ts": "2026-12-17T06:00:47.168386+00:00"
  }
 }
