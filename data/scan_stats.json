@@ -1366,5 +1366,24 @@
    "sport_key": "basketball_euroleague",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-17T10:30:31.340314+00:00",
+  "markets": 2,
+  "markets_sharp": 1,
+  "outcomes": 9,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.722,
+   "ev_pct": -0.6,
+   "threshold_pct": 3.12,
+   "price": 2.06,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
