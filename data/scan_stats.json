@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-15T03:00:52.114244+00:00",
-  "markets": 7,
-  "markets_sharp": 5,
-  "outcomes": 44,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 6.16,
-   "ev_pct": 9.7,
-   "threshold_pct": 3.54,
-   "price": 2.27,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Vancouver Canucks @ San Jose Sharks",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-15T03:30:38.476706+00:00",
   "markets": 1,
   "markets_sharp": 1,
@@ -1379,6 +1360,25 @@
    "ev_pct": 2.65,
    "threshold_pct": 2.63,
    "price": 1.88,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "England @ South Africa",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-17T03:30:26.833954+00:00",
+  "markets": 2,
+  "markets_sharp": 2,
+  "outcomes": 9,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.559,
+   "ev_pct": 3.19,
+   "threshold_pct": 2.63,
+   "price": 1.89,
    "outcome": "South Africa",
    "book": "Betfair",
    "matchup": "England @ South Africa",
