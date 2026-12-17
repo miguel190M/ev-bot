@@ -1,112 +1,4 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Los Angeles Lakers",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Lakers": 1.91,
-      "Minnesota Timberwolves": 2.06
-     },
-     "pinnacle": {
-      "Los Angeles Lakers": 1.88,
-      "Minnesota Timberwolves": 2.04
-     },
-     "playup": {
-      "Los Angeles Lakers": 1.85,
-      "Minnesota Timberwolves": 1.98
-     },
-     "sportsbet": {
-      "Los Angeles Lakers": 1.83,
-      "Minnesota Timberwolves": 2.02
-     }
-    },
-    "home": "Minnesota Timberwolves",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -1.5,
-        1.95
-       ],
-       [
-        "Minnesota Timberwolves",
-        1.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        224.0,
-        2.02
-       ],
-       [
-        "Under",
-        224.0,
-        1.87
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -1.5,
-        1.92
-       ],
-       [
-        "Minnesota Timberwolves",
-        1.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.9
-       ],
-       [
-        "Under",
-        222.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -1.5,
-        1.9
-       ],
-       [
-        "Minnesota Timberwolves",
-        1.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.91
-       ],
-       [
-        "Under",
-        222.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-17T02:41:00Z"
-   }
-  ],
-  "ts": "2026-12-17T02:30:26.747813+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
@@ -143,11 +35,11 @@
     "books": {
      "betfair_ex_au": {
       "Oregon Ducks": 1.01,
-      "Southern Jaguars": 3.0
+      "Southern Jaguars": 55.0
      },
      "sportsbet": {
       "Oregon Ducks": 1.0,
-      "Southern Jaguars": 67.0
+      "Southern Jaguars": 81.0
      }
     },
     "home": "Oregon Ducks",
@@ -156,13 +48,13 @@
       "totals": [
        [
         "Over",
-        153.5,
-        1.91
+        156.0,
+        1.93
        ],
        [
         "Under",
-        153.5,
-        1.91
+        156.0,
+        1.88
        ]
       ]
      },
@@ -170,12 +62,12 @@
       "totals": [
        [
         "Over",
-        152.5,
+        154.5,
         1.8
        ],
        [
         "Under",
-        152.5,
+        154.5,
         1.83
        ]
       ]
@@ -184,7 +76,7 @@
     "start": "2026-12-17T03:30:00Z"
    }
   ],
-  "ts": "2026-12-17T02:00:34.360299+00:00"
+  "ts": "2026-12-17T03:00:33.180269+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -213,7 +105,7 @@
     "start": "2026-12-17T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T02:30:26.747813+00:00"
+  "ts": "2026-12-17T03:00:33.180269+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -221,9 +113,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.2,
-      "England": 3.05,
-      "South Africa": 1.9
+      "Draw": 6.0,
+      "England": 3.15,
+      "South Africa": 1.88
      },
      "pinnacle": {
       "Draw": 6.0,
@@ -236,7 +128,7 @@
     "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-17T02:30:26.747813+00:00"
+  "ts": "2026-12-17T03:00:33.180269+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -244,8 +136,8 @@
     "away": "San Jose Sharks",
     "books": {
      "betfair_ex_au": {
-      "San Jose Sharks": 3.05,
-      "Vegas Golden Knights": 1.48
+      "San Jose Sharks": 3.0,
+      "Vegas Golden Knights": 1.49
      },
      "pinnacle": {
       "San Jose Sharks": 3.03,
@@ -256,8 +148,8 @@
       "Vegas Golden Knights": 1.42
      },
      "sportsbet": {
-      "San Jose Sharks": 3.02,
-      "Vegas Golden Knights": 1.39
+      "San Jose Sharks": 2.97,
+      "Vegas Golden Knights": 1.4
      }
     },
     "home": "Vegas Golden Knights",
@@ -267,12 +159,12 @@
        [
         "Over",
         6.5,
-        1.76
+        1.81
        ],
        [
         "Under",
         6.5,
-        2.17
+        2.1
        ]
       ]
      },
@@ -281,12 +173,12 @@
        [
         "Over",
         6.5,
-        1.73
+        1.77
        ],
        [
         "Under",
         6.5,
-        2.1
+        2.06
        ]
       ]
      }
@@ -294,6 +186,6 @@
     "start": "2026-12-17T03:10:00Z"
    }
   ],
-  "ts": "2026-12-17T02:00:34.360299+00:00"
+  "ts": "2026-12-17T03:00:33.180269+00:00"
  }
 }
