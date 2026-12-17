@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-15T10:00:35.093576+00:00",
-  "markets": 6,
-  "markets_sharp": 4,
-  "outcomes": 20,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.057,
-   "ev_pct": 2.66,
-   "threshold_pct": 2.61,
-   "price": 1.82,
-   "outcome": "Adelaide Strikers",
-   "book": "NextBet",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-15T10:30:36.366589+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1365,6 +1346,25 @@
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-17T10:00:37.168027+00:00",
+  "markets": 6,
+  "markets_sharp": 5,
+  "outcomes": 25,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.267,
+   "ev_pct": -0.54,
+   "threshold_pct": 2.73,
+   "price": 2.18,
+   "outcome": "\u017dalgiris",
+   "book": "Betfair",
+   "matchup": "\u017dalgiris @ Hapoel Tel Aviv",
+   "sport_key": "basketball_euroleague",
+   "anchor": "pinnacle"
   }
  }
 ]
