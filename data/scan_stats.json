@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-15T01:00:57.644291+00:00",
-  "markets": 39,
-  "markets_sharp": 27,
-  "outcomes": 200,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 6.203,
-   "ev_pct": 9.74,
-   "threshold_pct": 3.54,
-   "price": 2.27,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Vancouver Canucks @ San Jose Sharks",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-15T01:30:40.770534+00:00",
   "markets": 18,
   "markets_sharp": 12,
@@ -1354,6 +1335,25 @@
   "markets_sharp": 20,
   "outcomes": 155,
   "capped": 3,
+  "flagged": 0,
+  "best": {
+   "gap": 2.215,
+   "ev_pct": 5.74,
+   "threshold_pct": 3.52,
+   "price": 2.26,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Vancouver Canucks @ Anaheim Ducks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-17T01:30:29.279061+00:00",
+  "markets": 14,
+  "markets_sharp": 9,
+  "outcomes": 61,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 2.215,
