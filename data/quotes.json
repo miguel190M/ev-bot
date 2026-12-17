@@ -2,109 +2,6 @@
  "basketball_nba": {
   "events": [
    {
-    "away": "Milwaukee Bucks",
-    "books": {
-     "betfair_ex_au": {
-      "Houston Rockets": 1.12,
-      "Milwaukee Bucks": 8.4
-     },
-     "pinnacle": {
-      "Houston Rockets": 1.11,
-      "Milwaukee Bucks": 8.07
-     },
-     "playup": {
-      "Houston Rockets": 1.09,
-      "Milwaukee Bucks": 8.0
-     },
-     "sportsbet": {
-      "Houston Rockets": 1.08,
-      "Milwaukee Bucks": 8.75
-     }
-    },
-    "home": "Houston Rockets",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Houston Rockets",
-        -16.0,
-        1.94
-       ],
-       [
-        "Milwaukee Bucks",
-        16.0,
-        1.96
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        231.0,
-        1.91
-       ],
-       [
-        "Under",
-        231.0,
-        1.98
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Houston Rockets",
-        -16.5,
-        1.9
-       ],
-       [
-        "Milwaukee Bucks",
-        16.5,
-        1.86
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        231.5,
-        1.91
-       ],
-       [
-        "Under",
-        231.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Houston Rockets",
-        -16.5,
-        1.9
-       ],
-       [
-        "Milwaukee Bucks",
-        16.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        230.5,
-        1.85
-       ],
-       [
-        "Under",
-        230.5,
-        1.96
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-17T01:40:00Z"
-   },
-   {
     "away": "Los Angeles Lakers",
     "books": {
      "betfair_ex_au": {
@@ -143,12 +40,12 @@
        [
         "Over",
         224.0,
-        1.95
+        1.97
        ],
        [
         "Under",
         224.0,
-        1.93
+        1.92
        ]
       ]
      },
@@ -162,7 +59,7 @@
        [
         "Minnesota Timberwolves",
         1.5,
-        1.83
+        1.88
        ]
       ],
       "totals": [
@@ -208,7 +105,7 @@
     "start": "2026-12-17T02:41:00Z"
    }
   ],
-  "ts": "2026-12-17T01:30:29.278090+00:00"
+  "ts": "2026-12-17T01:50:07.216243+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -523,20 +420,20 @@
     "away": "Vancouver Canucks",
     "books": {
      "betfair_ex_au": {
-      "Anaheim Ducks": 1.45,
-      "Vancouver Canucks": 3.15
+      "Anaheim Ducks": 1.48,
+      "Vancouver Canucks": 3.0
      },
      "pinnacle": {
       "Anaheim Ducks": 1.42,
       "Vancouver Canucks": 3.11
      },
      "playup": {
-      "Anaheim Ducks": 1.4,
-      "Vancouver Canucks": 3.0
+      "Anaheim Ducks": 1.42,
+      "Vancouver Canucks": 2.9
      },
      "sportsbet": {
-      "Anaheim Ducks": 1.39,
-      "Vancouver Canucks": 3.04
+      "Anaheim Ducks": 1.4,
+      "Vancouver Canucks": 2.98
      }
     },
     "home": "Anaheim Ducks",
@@ -560,12 +457,12 @@
        [
         "Over",
         6.5,
-        1.64
+        1.63
        ],
        [
         "Under",
         6.5,
-        2.26
+        2.28
        ]
       ]
      }
@@ -588,8 +485,8 @@
       "New York Islanders": 3.1
      },
      "sportsbet": {
-      "Colorado Avalanche": 1.36,
-      "New York Islanders": 3.18
+      "Colorado Avalanche": 1.35,
+      "New York Islanders": 3.21
      }
     },
     "home": "Colorado Avalanche",
@@ -599,12 +496,12 @@
        [
         "Over",
         6.5,
-        2.05
+        2.0
        ],
        [
         "Under",
         6.5,
-        1.85
+        1.89
        ]
       ]
      },
@@ -679,6 +576,6 @@
     "start": "2026-12-17T03:10:00Z"
    }
   ],
-  "ts": "2026-12-17T01:30:29.278090+00:00"
+  "ts": "2026-12-17T01:50:07.216243+00:00"
  }
 }
