@@ -5,20 +5,20 @@
     "away": "Los Angeles Lakers",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Lakers": 1.94,
-      "Minnesota Timberwolves": 2.04
+      "Los Angeles Lakers": 1.91,
+      "Minnesota Timberwolves": 2.06
      },
      "pinnacle": {
-      "Los Angeles Lakers": 1.91,
-      "Minnesota Timberwolves": 2.02
+      "Los Angeles Lakers": 1.88,
+      "Minnesota Timberwolves": 2.04
      },
      "playup": {
-      "Los Angeles Lakers": 1.88,
-      "Minnesota Timberwolves": 1.93
+      "Los Angeles Lakers": 1.85,
+      "Minnesota Timberwolves": 1.98
      },
      "sportsbet": {
-      "Los Angeles Lakers": 1.89,
-      "Minnesota Timberwolves": 1.95
+      "Los Angeles Lakers": 1.83,
+      "Minnesota Timberwolves": 2.02
      }
     },
     "home": "Minnesota Timberwolves",
@@ -27,25 +27,25 @@
       "spreads": [
        [
         "Los Angeles Lakers",
-        -1.0,
-        1.94
+        -1.5,
+        1.95
        ],
        [
         "Minnesota Timberwolves",
-        1.0,
-        1.96
+        1.5,
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
         224.0,
-        1.98
+        2.02
        ],
        [
         "Under",
         224.0,
-        1.91
+        1.87
        ]
       ]
      },
@@ -65,12 +65,12 @@
       "totals": [
        [
         "Over",
-        223.5,
+        222.5,
         1.9
        ],
        [
         "Under",
-        223.5,
+        222.5,
         1.92
        ]
       ]
@@ -80,23 +80,23 @@
        [
         "Los Angeles Lakers",
         -1.5,
-        1.92
+        1.9
        ],
        [
         "Minnesota Timberwolves",
         1.5,
-        1.88
+        1.9
        ]
       ],
       "totals": [
        [
         "Over",
-        223.5,
+        222.5,
         1.91
        ],
        [
         "Under",
-        223.5,
+        222.5,
         1.89
        ]
       ]
@@ -105,7 +105,7 @@
     "start": "2026-12-17T02:41:00Z"
    }
   ],
-  "ts": "2026-12-17T02:00:34.360299+00:00"
+  "ts": "2026-12-17T02:30:26.747813+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -192,8 +192,8 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.62,
-      "Hobart Hurricanes": 1.6
+      "Brisbane Heat": 2.64,
+      "Hobart Hurricanes": 1.59
      },
      "pinnacle": {
       "Brisbane Heat": 2.61,
@@ -213,7 +213,7 @@
     "start": "2026-12-17T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T02:00:34.360299+00:00"
+  "ts": "2026-12-17T02:30:26.747813+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -221,9 +221,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.4,
-      "England": 3.15,
-      "South Africa": 1.87
+      "Draw": 6.2,
+      "England": 3.05,
+      "South Africa": 1.9
      },
      "pinnacle": {
       "Draw": 6.0,
@@ -236,116 +236,10 @@
     "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-17T02:00:34.360299+00:00"
+  "ts": "2026-12-17T02:30:26.747813+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Vancouver Canucks",
-    "books": {
-     "betfair_ex_au": {
-      "Anaheim Ducks": 1.49,
-      "Vancouver Canucks": 3.0
-     },
-     "pinnacle": {
-      "Anaheim Ducks": 1.45,
-      "Vancouver Canucks": 2.95
-     },
-     "playup": {
-      "Anaheim Ducks": 1.42,
-      "Vancouver Canucks": 2.9
-     },
-     "sportsbet": {
-      "Anaheim Ducks": 1.4,
-      "Vancouver Canucks": 2.98
-     }
-    },
-    "home": "Anaheim Ducks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        7.0,
-        2.1
-       ],
-       [
-        "Under",
-        7.0,
-        1.81
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.63
-       ],
-       [
-        "Under",
-        6.5,
-        2.28
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-17T02:10:00Z"
-   },
-   {
-    "away": "New York Islanders",
-    "books": {
-     "betfair_ex_au": {
-      "Colorado Avalanche": 1.41,
-      "New York Islanders": 3.4
-     },
-     "pinnacle": {
-      "Colorado Avalanche": 1.4,
-      "New York Islanders": 3.19
-     },
-     "playup": {
-      "Colorado Avalanche": 1.38,
-      "New York Islanders": 3.1
-     },
-     "sportsbet": {
-      "Colorado Avalanche": 1.35,
-      "New York Islanders": 3.21
-     }
-    },
-    "home": "Colorado Avalanche",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.0
-       ],
-       [
-        "Under",
-        6.5,
-        1.89
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.03
-       ],
-       [
-        "Under",
-        6.5,
-        1.79
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-17T02:10:00Z"
-   },
    {
     "away": "San Jose Sharks",
     "books": {
