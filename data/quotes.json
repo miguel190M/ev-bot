@@ -30,55 +30,31 @@
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 5.0,
-      "Sydney Kings": 1.23
-     },
-     "pinnacle": {
-      "Cairns Taipans": 4.62,
-      "Sydney Kings": 1.2
-     },
-     "playup": {
-      "Cairns Taipans": 4.4,
+      "Cairns Taipans": 5.3,
       "Sydney Kings": 1.22
      },
+     "pinnacle": {
+      "Cairns Taipans": 4.83,
+      "Sydney Kings": 1.19
+     },
+     "playup": {
+      "Cairns Taipans": 4.9,
+      "Sydney Kings": 1.18
+     },
      "sportsbet": {
-      "Cairns Taipans": 4.1,
-      "Sydney Kings": 1.24
+      "Cairns Taipans": 4.6,
+      "Sydney Kings": 1.2
      }
     },
     "home": "Sydney Kings",
     "lines": {},
-    "start": "2026-12-17T08:30:00Z"
+    "start": "2026-12-17T08:36:00Z"
    }
   ],
-  "ts": "2026-12-17T08:00:38.302251+00:00"
+  "ts": "2026-12-17T08:30:29.736723+00:00"
  },
  "cricket_big_bash": {
   "events": [
-   {
-    "away": "Brisbane Heat",
-    "books": {
-     "betfair_ex_au": {
-      "Brisbane Heat": 2.64,
-      "Hobart Hurricanes": 1.6
-     },
-     "pinnacle": {
-      "Brisbane Heat": 2.62,
-      "Hobart Hurricanes": 1.52
-     },
-     "playup": {
-      "Brisbane Heat": 2.5,
-      "Hobart Hurricanes": 1.55
-     },
-     "sportsbet": {
-      "Brisbane Heat": 2.43,
-      "Hobart Hurricanes": 1.54
-     }
-    },
-    "home": "Hobart Hurricanes",
-    "lines": {},
-    "start": "2026-12-17T08:15:00Z"
-   },
    {
     "away": "Adelaide Strikers",
     "books": {
@@ -104,6 +80,24 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T08:00:38.302251+00:00"
+  "ts": "2026-12-17T08:30:29.736723+00:00"
+ },
+ "cricket_test_match": {
+  "events": [
+   {
+    "away": "New Zealand",
+    "books": {
+     "betfair_ex_au": {
+      "Australia": 3.6,
+      "Draw": 2.04,
+      "New Zealand": 4.2
+     }
+    },
+    "home": "Australia",
+    "lines": {},
+    "start": "2026-12-18T00:30:00Z"
+   }
+  ],
+  "ts": "2026-12-17T08:30:29.736723+00:00"
  }
 }
