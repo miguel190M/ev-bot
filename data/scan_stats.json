@@ -1366,5 +1366,24 @@
    "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-12-17T22:18:44.328126+00:00",
+  "markets": 14,
+  "markets_sharp": 7,
+  "outcomes": 62,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.86,
+   "ev_pct": 0.3,
+   "threshold_pct": 3.16,
+   "price": 2.08,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
