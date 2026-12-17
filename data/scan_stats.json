@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-15T21:00:40.673754+00:00",
-  "markets": 70,
-  "markets_sharp": 31,
-  "outcomes": 154,
-  "capped": 10,
-  "flagged": 0,
-  "best": {
-   "gap": -1.487,
-   "ev_pct": 1.21,
-   "threshold_pct": 2.69,
-   "price": 2.08,
-   "outcome": "Sydney Thunder",
-   "book": "SportsBet",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-15T21:30:31.180464+00:00",
-  "markets": 24,
-  "markets_sharp": 16,
-  "outcomes": 100,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.487,
-   "ev_pct": 1.21,
-   "threshold_pct": 2.69,
-   "price": 2.08,
-   "outcome": "Sydney Thunder",
-   "book": "SportsBet",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-15T22:00:31.327681+00:00",
   "markets": 68,
   "markets_sharp": 30,
@@ -1384,6 +1346,25 @@
    "matchup": "Toronto Maple Leafs @ New Jersey Devils",
    "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-17T21:30:31.951498+00:00",
+  "markets": 12,
+  "markets_sharp": 6,
+  "outcomes": 54,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.511,
+   "ev_pct": 0.17,
+   "threshold_pct": 2.68,
+   "price": 2.04,
+   "outcome": "Melbourne Stars",
+   "book": "Betfair",
+   "matchup": "Adelaide Strikers @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
   }
  }
 ]
