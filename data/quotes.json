@@ -140,12 +140,12 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.12,
-      "Melbourne Stars": 1.88
+      "Adelaide Strikers": 2.1,
+      "Melbourne Stars": 1.89
      },
      "pinnacle": {
-      "Adelaide Strikers": 1.87,
-      "Melbourne Stars": 1.99
+      "Adelaide Strikers": 1.92,
+      "Melbourne Stars": 1.93
      },
      "playup": {
       "Adelaide Strikers": 1.87,
@@ -161,7 +161,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T11:30:29.161176+00:00"
+  "ts": "2026-12-17T12:00:38.060950+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -179,6 +179,64 @@
     "start": "2026-12-18T00:30:00Z"
    }
   ],
-  "ts": "2026-12-17T11:30:29.161176+00:00"
+  "ts": "2026-12-17T12:00:38.060950+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Calgary Flames",
+    "books": {
+     "betfair_ex_au": {
+      "Calgary Flames": 3.1,
+      "Tampa Bay Lightning": 1.44
+     },
+     "pinnacle": {
+      "Calgary Flames": 3.06,
+      "Tampa Bay Lightning": 1.43
+     },
+     "playup": {
+      "Calgary Flames": 2.9,
+      "Tampa Bay Lightning": 1.42
+     },
+     "sportsbet": {
+      "Calgary Flames": 2.97,
+      "Tampa Bay Lightning": 1.4
+     }
+    },
+    "home": "Tampa Bay Lightning",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.88
+       ],
+       [
+        "Under",
+        6.0,
+        1.99
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.05
+       ],
+       [
+        "Under",
+        6.5,
+        1.78
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T00:00:00Z"
+   }
+  ],
+  "ts": "2026-12-17T12:00:38.060950+00:00"
  }
 }
