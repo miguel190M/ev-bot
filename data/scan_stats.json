@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-15T08:30:35.920267+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 12,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.553,
-   "ev_pct": 2.2,
-   "threshold_pct": 2.75,
-   "price": 2.26,
-   "outcome": "Sydney Thunder",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-15T09:00:35.340087+00:00",
-  "markets": 9,
-  "markets_sharp": 8,
-  "outcomes": 58,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.553,
-   "ev_pct": 2.2,
-   "threshold_pct": 2.75,
-   "price": 2.26,
-   "outcome": "Sydney Thunder",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-15T09:30:28.049900+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -1384,6 +1346,25 @@
    "matchup": "Cairns Taipans @ Sydney Kings",
    "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-17T09:00:35.375562+00:00",
+  "markets": 2,
+  "markets_sharp": 1,
+  "outcomes": 9,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.633,
+   "ev_pct": -1.55,
+   "threshold_pct": 3.08,
+   "price": 2.04,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]
