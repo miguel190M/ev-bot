@@ -30,16 +30,16 @@
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 4.8,
-      "Sydney Kings": 1.24
+      "Cairns Taipans": 4.9,
+      "Sydney Kings": 1.23
      },
      "pinnacle": {
-      "Cairns Taipans": 4.35,
-      "Sydney Kings": 1.22
+      "Cairns Taipans": 4.71,
+      "Sydney Kings": 1.2
      },
      "playup": {
-      "Cairns Taipans": 4.0,
-      "Sydney Kings": 1.24
+      "Cairns Taipans": 4.2,
+      "Sydney Kings": 1.22
      },
      "sportsbet": {
       "Cairns Taipans": 4.1,
@@ -51,7 +51,7 @@
     "start": "2026-12-17T08:30:00Z"
    }
   ],
-  "ts": "2026-12-17T07:00:35.314759+00:00"
+  "ts": "2026-12-17T07:30:34.913685+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -63,12 +63,12 @@
       "Hobart Hurricanes": 1.58
      },
      "pinnacle": {
-      "Brisbane Heat": 2.61,
-      "Hobart Hurricanes": 1.52
+      "Brisbane Heat": 2.51,
+      "Hobart Hurricanes": 1.56
      },
      "playup": {
-      "Brisbane Heat": 2.55,
-      "Hobart Hurricanes": 1.52
+      "Brisbane Heat": 2.5,
+      "Hobart Hurricanes": 1.53
      },
      "sportsbet": {
       "Brisbane Heat": 2.54,
@@ -78,9 +78,33 @@
     "home": "Hobart Hurricanes",
     "lines": {},
     "start": "2026-12-17T08:15:00Z"
+   },
+   {
+    "away": "Adelaide Strikers",
+    "books": {
+     "betfair_ex_au": {
+      "Adelaide Strikers": 1.75,
+      "Melbourne Stars": 1.98
+     },
+     "pinnacle": {
+      "Adelaide Strikers": 1.85,
+      "Melbourne Stars": 2.01
+     },
+     "playup": {
+      "Adelaide Strikers": 1.8,
+      "Melbourne Stars": 2.02
+     },
+     "sportsbet": {
+      "Adelaide Strikers": 1.82,
+      "Melbourne Stars": 1.98
+     }
+    },
+    "home": "Melbourne Stars",
+    "lines": {},
+    "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-17T07:00:35.314759+00:00"
+  "ts": "2026-12-17T07:30:34.913685+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -88,9 +112,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.0,
-      "England": 3.25,
-      "South Africa": 1.87
+      "Draw": 5.9,
+      "England": 3.3,
+      "South Africa": 1.86
      },
      "pinnacle": {
       "Draw": 5.73,
@@ -103,6 +127,6 @@
     "start": "2026-12-17T08:00:00Z"
    }
   ],
-  "ts": "2026-12-17T07:00:35.314759+00:00"
+  "ts": "2026-12-17T07:30:34.913685+00:00"
  }
 }
