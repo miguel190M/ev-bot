@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-15T06:00:47.998997+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 20,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.519,
-   "ev_pct": 1.07,
-   "threshold_pct": 2.59,
-   "price": 1.78,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Sydney Sixers @ Brisbane Heat",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-15T06:30:36.547580+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1379,6 +1360,25 @@
    "ev_pct": 0.8,
    "threshold_pct": 2.62,
    "price": 1.86,
+   "outcome": "South Africa",
+   "book": "Betfair",
+   "matchup": "England @ South Africa",
+   "sport_key": "cricket_test_match",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-17T06:30:30.213760+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 15,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.761,
+   "ev_pct": 1.87,
+   "threshold_pct": 2.63,
+   "price": 1.88,
    "outcome": "South Africa",
    "book": "Betfair",
    "matchup": "England @ South Africa",
