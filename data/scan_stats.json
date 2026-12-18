@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-16T21:00:38.002324+00:00",
-  "markets": 90,
-  "markets_sharp": 40,
-  "outcomes": 204,
-  "capped": 10,
-  "flagged": 0,
-  "best": {
-   "gap": -1.5,
-   "ev_pct": -0.36,
-   "threshold_pct": 1.14,
-   "price": 1.07,
-   "outcome": "UCF Knights",
-   "book": "Betfair",
-   "matchup": "Florida Int'l Golden Panthers @ UCF Knights",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-16T21:30:29.971774+00:00",
   "markets": 43,
   "markets_sharp": 30,
@@ -1420,6 +1401,25 @@
    "outcome": "Reese Lynch",
    "book": "SportsBet",
    "matchup": "Paddy Walsh @ Reese Lynch",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-18T21:00:38.301096+00:00",
+  "markets": 68,
+  "markets_sharp": 40,
+  "outcomes": 265,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 1.195,
+   "ev_pct": 4.09,
+   "threshold_pct": 2.89,
+   "price": 2.68,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
