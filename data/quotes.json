@@ -109,16 +109,16 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.9,
-      "Melbourne Stars": 2.08
+      "Adelaide Strikers": 1.92,
+      "Melbourne Stars": 2.06
      },
      "pinnacle": {
       "Adelaide Strikers": 1.92,
       "Melbourne Stars": 1.93
      },
      "playup": {
-      "Adelaide Strikers": 1.85,
-      "Melbourne Stars": 1.95
+      "Adelaide Strikers": 1.8,
+      "Melbourne Stars": 2.0
      },
      "sportsbet": {
       "Adelaide Strikers": 1.76,
@@ -130,7 +130,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T06:30:37.472016+00:00"
+  "ts": "2026-12-18T07:00:35.465753+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -148,7 +148,7 @@
     "start": "2026-12-18T08:00:00Z"
    }
   ],
-  "ts": "2026-12-18T06:30:37.472016+00:00"
+  "ts": "2026-12-18T07:00:35.465753+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -214,24 +214,24 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.3,
-      "Perth Glory": 5.4,
-      "Sydney FC": 1.69
+      "Draw": 4.4,
+      "Perth Glory": 5.5,
+      "Sydney FC": 1.68
      },
      "pinnacle": {
-      "Draw": 4.13,
-      "Perth Glory": 5.1,
-      "Sydney FC": 1.68
+      "Draw": 4.21,
+      "Perth Glory": 5.28,
+      "Sydney FC": 1.65
      },
      "playup": {
       "Draw": 4.1,
-      "Perth Glory": 5.0,
-      "Sydney FC": 1.6
+      "Perth Glory": 5.25,
+      "Sydney FC": 1.58
      },
      "sportsbet": {
-      "Draw": 4.0,
-      "Perth Glory": 5.2,
-      "Sydney FC": 1.65
+      "Draw": 4.1,
+      "Perth Glory": 5.25,
+      "Sydney FC": 1.63
      }
     },
     "home": "Sydney FC",
@@ -241,12 +241,12 @@
        [
         "Over",
         2.75,
-        2.04
+        2.01
        ],
        [
         "Under",
         2.75,
-        1.85
+        1.88
        ]
       ]
      },
@@ -255,12 +255,12 @@
        [
         "Over",
         2.5,
-        1.77
+        1.75
        ],
        [
         "Under",
         2.5,
-        2.02
+        2.05
        ]
       ]
      }
@@ -268,7 +268,7 @@
     "start": "2026-12-18T08:40:00Z"
    }
   ],
-  "ts": "2026-12-18T06:30:37.472016+00:00"
+  "ts": "2026-12-18T07:00:35.465753+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
@@ -331,5 +331,67 @@
    }
   ],
   "ts": "2026-12-18T05:30:36.309640+00:00"
+ },
+ "soccer_netherlands_eredivisie": {
+  "events": [
+   {
+    "away": "Willem II",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.0,
+      "SC Telstar": 1.82,
+      "Willem II": 4.6
+     },
+     "pinnacle": {
+      "Draw": 3.95,
+      "SC Telstar": 1.79,
+      "Willem II": 4.42
+     },
+     "playup": {
+      "Draw": 3.85,
+      "SC Telstar": 1.72,
+      "Willem II": 4.2
+     },
+     "sportsbet": {
+      "Draw": 3.75,
+      "SC Telstar": 1.72,
+      "Willem II": 4.4
+     }
+    },
+    "home": "SC Telstar",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.91
+       ],
+       [
+        "Under",
+        2.75,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.7
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T19:00:00Z"
+   }
+  ],
+  "ts": "2026-12-18T07:00:35.465753+00:00"
  }
 }
