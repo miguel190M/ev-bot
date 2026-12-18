@@ -53,23 +53,6 @@
   ],
   "ts": "2026-12-18T05:30:36.309640+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Tasmania JackJumpers",
-    "books": {
-     "pinnacle": {
-      "New Zealand Breakers": 2.08,
-      "Tasmania JackJumpers": 1.77
-     }
-    },
-    "home": "New Zealand Breakers",
-    "lines": {},
-    "start": "2026-12-18T06:30:00Z"
-   }
-  ],
-  "ts": "2026-12-18T06:00:38.012464+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -126,7 +109,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.91,
+      "Adelaide Strikers": 1.9,
       "Melbourne Stars": 2.08
      },
      "pinnacle": {
@@ -138,8 +121,8 @@
       "Melbourne Stars": 1.95
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.8,
-      "Melbourne Stars": 2.0
+      "Adelaide Strikers": 1.76,
+      "Melbourne Stars": 2.05
      }
     },
     "home": "Melbourne Stars",
@@ -147,7 +130,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T06:00:38.012464+00:00"
+  "ts": "2026-12-18T06:30:37.472016+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -165,7 +148,65 @@
     "start": "2026-12-18T08:00:00Z"
    }
   ],
-  "ts": "2026-12-18T06:00:38.012464+00:00"
+  "ts": "2026-12-18T06:30:37.472016+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Chicago Blackhawks",
+    "books": {
+     "betfair_ex_au": {
+      "Chicago Blackhawks": 4.0,
+      "Ottawa Senators": 1.31
+     },
+     "pinnacle": {
+      "Chicago Blackhawks": 3.97,
+      "Ottawa Senators": 1.29
+     },
+     "playup": {
+      "Chicago Blackhawks": 3.6,
+      "Ottawa Senators": 1.3
+     },
+     "sportsbet": {
+      "Chicago Blackhawks": 3.78,
+      "Ottawa Senators": 1.27
+     }
+    },
+    "home": "Ottawa Senators",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.88
+       ],
+       [
+        "Under",
+        5.5,
+        2.01
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.91
+       ],
+       [
+        "Under",
+        5.5,
+        1.89
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T18:10:00Z"
+   }
+  ],
+  "ts": "2026-12-18T06:30:37.472016+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -173,14 +214,14 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.2,
-      "Perth Glory": 5.5,
-      "Sydney FC": 1.7
+      "Draw": 4.3,
+      "Perth Glory": 5.4,
+      "Sydney FC": 1.69
      },
      "pinnacle": {
-      "Draw": 4.12,
-      "Perth Glory": 5.05,
-      "Sydney FC": 1.69
+      "Draw": 4.13,
+      "Perth Glory": 5.1,
+      "Sydney FC": 1.68
      },
      "playup": {
       "Draw": 4.1,
@@ -227,7 +268,7 @@
     "start": "2026-12-18T08:40:00Z"
    }
   ],
-  "ts": "2026-12-18T06:00:38.012464+00:00"
+  "ts": "2026-12-18T06:30:37.472016+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
