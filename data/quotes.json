@@ -83,7 +83,7 @@
     "away": "Charlotte 49ers",
     "books": {
      "pinnacle": {
-      "Charlotte 49ers": 2.06,
+      "Charlotte 49ers": 2.05,
       "UIC Flames": 1.81
      },
      "sportsbet": {
@@ -97,13 +97,13 @@
       "totals": [
        [
         "Over",
-        141.0,
-        1.93
+        142.0,
+        1.91
        ],
        [
         "Under",
-        141.0,
-        1.89
+        142.0,
+        1.91
        ]
       ]
      },
@@ -123,9 +123,58 @@
      }
     },
     "start": "2026-12-18T17:00:00Z"
+   },
+   {
+    "away": "Loyola (Chi) Ramblers",
+    "books": {
+     "betfair_ex_au": {
+      "Florida Atlantic Owls": 2.32,
+      "Loyola (Chi) Ramblers": 1.72
+     },
+     "pinnacle": {
+      "Florida Atlantic Owls": 2.19,
+      "Loyola (Chi) Ramblers": 1.72
+     },
+     "sportsbet": {
+      "Florida Atlantic Owls": 2.1,
+      "Loyola (Chi) Ramblers": 1.68
+     }
+    },
+    "home": "Florida Atlantic Owls",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        149.0,
+        1.89
+       ],
+       [
+        "Under",
+        149.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        149.5,
+        1.83
+       ],
+       [
+        "Under",
+        149.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T19:00:00Z"
    }
   ],
-  "ts": "2026-12-18T05:00:57.487236+00:00"
+  "ts": "2026-12-18T09:00:38.542866+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -133,8 +182,8 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Sydney Sixers": 1.62,
-      "Sydney Thunder": 2.58
+      "Sydney Sixers": 1.58,
+      "Sydney Thunder": 2.66
      },
      "pinnacle": {
       "Sydney Sixers": 1.6,
@@ -154,7 +203,7 @@
     "start": "2026-12-19T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T08:30:28.324686+00:00"
+  "ts": "2026-12-18T09:00:38.542866+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -179,7 +228,7 @@
     "start": "2026-12-19T08:30:00Z"
    }
   ],
-  "ts": "2026-12-18T08:30:28.324686+00:00"
+  "ts": "2026-12-18T09:00:38.542866+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -187,9 +236,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.98,
-      "Draw": 1.83,
-      "New Zealand": 7.2
+      "Australia": 3.0,
+      "Draw": 1.85,
+      "New Zealand": 7.6
      }
     },
     "home": "Australia",
@@ -197,7 +246,7 @@
     "start": "2026-12-19T00:30:00Z"
    }
   ],
-  "ts": "2026-12-18T08:30:28.324686+00:00"
+  "ts": "2026-12-18T09:00:38.542866+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -256,68 +305,6 @@
    }
   ],
   "ts": "2026-12-18T06:30:37.472016+00:00"
- },
- "soccer_australia_aleague": {
-  "events": [
-   {
-    "away": "Perth Glory",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 4.4,
-      "Perth Glory": 7.0,
-      "Sydney FC": 1.57
-     },
-     "pinnacle": {
-      "Draw": 4.43,
-      "Perth Glory": 6.3,
-      "Sydney FC": 1.54
-     },
-     "playup": {
-      "Draw": 4.25,
-      "Perth Glory": 6.0,
-      "Sydney FC": 1.5
-     },
-     "sportsbet": {
-      "Draw": 4.25,
-      "Perth Glory": 6.5,
-      "Sydney FC": 1.52
-     }
-    },
-    "home": "Sydney FC",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.75,
-        2.01
-       ],
-       [
-        "Under",
-        2.75,
-        1.88
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.77
-       ],
-       [
-        "Under",
-        2.5,
-        2.02
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-18T08:40:00Z"
-   }
-  ],
-  "ts": "2026-12-18T08:30:28.324686+00:00"
  },
  "soccer_efl_champ": {
   "events": [
