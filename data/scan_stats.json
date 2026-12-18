@@ -1385,5 +1385,24 @@
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-18T11:00:43.723758+00:00",
+  "markets": 5,
+  "markets_sharp": 2,
+  "outcomes": 30,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.535,
+   "ev_pct": 4.87,
+   "threshold_pct": 5.4,
+   "price": 3.2,
+   "outcome": "Australia",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
