@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-16T11:00:45.843509+00:00",
-  "markets": 7,
-  "markets_sharp": 3,
-  "outcomes": 20,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": -3.252,
-   "ev_pct": -0.57,
-   "threshold_pct": 2.68,
-   "price": 1.84,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "England @ South Africa",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-16T11:30:30.825032+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 12,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.252,
-   "ev_pct": -0.57,
-   "threshold_pct": 2.68,
-   "price": 1.84,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "England @ South Africa",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-16T12:00:52.419651+00:00",
   "markets": 3,
   "markets_sharp": 2,
@@ -1402,6 +1364,25 @@
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-18T11:30:32.054534+00:00",
+  "markets": 5,
+  "markets_sharp": 2,
+  "outcomes": 33,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.578,
+   "ev_pct": -2.0,
+   "threshold_pct": 1.58,
+   "price": 1.29,
+   "outcome": "India",
+   "book": "Betfair",
+   "matchup": "Sri Lanka @ India",
+   "sport_key": "cricket_odi",
    "anchor": "retail_consensus"
   }
  }
