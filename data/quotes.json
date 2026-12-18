@@ -1,12 +1,41 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "UConn Huskies",
+    "books": {
+     "betfair_ex_au": {
+      "Florida Atlantic Owls": 2.1,
+      "UConn Huskies": 1.87
+     },
+     "pinnacle": {
+      "Florida Atlantic Owls": 2.04,
+      "UConn Huskies": 1.85
+     },
+     "playup": {
+      "Florida Atlantic Owls": 2.0,
+      "UConn Huskies": 1.78
+     },
+     "sportsbet": {
+      "Florida Atlantic Owls": 2.0,
+      "UConn Huskies": 1.75
+     }
+    },
+    "home": "Florida Atlantic Owls",
+    "lines": {},
+    "start": "2026-12-18T16:00:00Z"
+   }
+  ],
+  "ts": "2026-12-18T04:00:56.204604+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Tasmania JackJumpers",
     "books": {
      "betfair_ex_au": {
-      "New Zealand Breakers": 2.54,
-      "Tasmania JackJumpers": 1.63
+      "New Zealand Breakers": 2.42,
+      "Tasmania JackJumpers": 1.64
      },
      "pinnacle": {
       "New Zealand Breakers": 2.5,
@@ -17,8 +46,8 @@
       "Tasmania JackJumpers": 1.55
      },
      "sportsbet": {
-      "New Zealand Breakers": 2.46,
-      "Tasmania JackJumpers": 1.55
+      "New Zealand Breakers": 2.45,
+      "Tasmania JackJumpers": 1.56
      }
     },
     "home": "New Zealand Breakers",
@@ -26,7 +55,7 @@
     "start": "2026-12-18T06:30:00Z"
    }
   ],
-  "ts": "2026-12-18T03:30:31.037334+00:00"
+  "ts": "2026-12-18T04:00:56.204604+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -34,7 +63,7 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.95,
+      "Adelaide Strikers": 1.94,
       "Melbourne Stars": 2.04
      },
      "pinnacle": {
@@ -55,7 +84,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T03:30:31.037334+00:00"
+  "ts": "2026-12-18T04:00:56.204604+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -73,7 +102,7 @@
     "start": "2026-12-18T08:00:00Z"
    }
   ],
-  "ts": "2026-12-18T03:30:31.037334+00:00"
+  "ts": "2026-12-18T04:00:56.204604+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
