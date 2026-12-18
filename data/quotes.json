@@ -33,21 +33,13 @@
    {
     "away": "Tasmania JackJumpers",
     "books": {
-     "betfair_ex_au": {
-      "New Zealand Breakers": 2.26,
-      "Tasmania JackJumpers": 1.74
-     },
      "pinnacle": {
-      "New Zealand Breakers": 2.19,
-      "Tasmania JackJumpers": 1.69
+      "New Zealand Breakers": 2.15,
+      "Tasmania JackJumpers": 1.72
      },
      "playup": {
-      "New Zealand Breakers": 2.3,
-      "Tasmania JackJumpers": 1.6
-     },
-     "sportsbet": {
-      "New Zealand Breakers": 2.45,
-      "Tasmania JackJumpers": 1.56
+      "New Zealand Breakers": 2.25,
+      "Tasmania JackJumpers": 1.63
      }
     },
     "home": "New Zealand Breakers",
@@ -55,7 +47,57 @@
     "start": "2026-12-18T06:30:00Z"
    }
   ],
-  "ts": "2026-12-18T04:30:55.670897+00:00"
+  "ts": "2026-12-18T05:00:57.487236+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Charlotte 49ers",
+    "books": {
+     "pinnacle": {
+      "Charlotte 49ers": 2.06,
+      "UIC Flames": 1.81
+     },
+     "sportsbet": {
+      "Charlotte 49ers": 1.98,
+      "UIC Flames": 1.76
+     }
+    },
+    "home": "UIC Flames",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        141.0,
+        1.93
+       ],
+       [
+        "Under",
+        141.0,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        141.5,
+        1.8
+       ],
+       [
+        "Under",
+        141.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-18T05:00:57.487236+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -84,7 +126,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T04:30:55.670897+00:00"
+  "ts": "2026-12-18T05:00:57.487236+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -102,7 +144,7 @@
     "start": "2026-12-18T08:00:00Z"
    }
   ],
-  "ts": "2026-12-18T04:30:55.670897+00:00"
+  "ts": "2026-12-18T05:00:57.487236+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -110,24 +152,24 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.1,
-      "Perth Glory": 5.3,
-      "Sydney FC": 1.7
+      "Draw": 4.2,
+      "Perth Glory": 5.4,
+      "Sydney FC": 1.71
      },
      "pinnacle": {
-      "Draw": 4.13,
-      "Perth Glory": 4.89,
+      "Draw": 4.16,
+      "Perth Glory": 4.84,
       "Sydney FC": 1.7
      },
      "playup": {
       "Draw": 4.0,
-      "Perth Glory": 4.75,
-      "Sydney FC": 1.65
+      "Perth Glory": 4.85,
+      "Sydney FC": 1.63
      },
      "sportsbet": {
       "Draw": 4.0,
-      "Perth Glory": 4.8,
-      "Sydney FC": 1.68
+      "Perth Glory": 4.9,
+      "Sydney FC": 1.66
      }
     },
     "home": "Sydney FC",
@@ -156,7 +198,7 @@
        [
         "Under",
         2.5,
-        2.1
+        2.08
        ]
       ]
      }
@@ -164,6 +206,6 @@
     "start": "2026-12-18T08:40:00Z"
    }
   ],
-  "ts": "2026-12-18T01:00:39.804517+00:00"
+  "ts": "2026-12-18T05:00:57.487236+00:00"
  }
 }
