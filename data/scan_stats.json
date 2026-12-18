@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-16T00:30:33.044950+00:00",
-  "markets": 21,
-  "markets_sharp": 14,
-  "outcomes": 91,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.531,
-   "ev_pct": 2.14,
-   "threshold_pct": 2.67,
-   "price": 2.02,
-   "outcome": "Adelaide Strikers",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-16T01:00:36.411405+00:00",
-  "markets": 25,
-  "markets_sharp": 13,
-  "outcomes": 77,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": -1.521,
-   "ev_pct": 1.15,
-   "threshold_pct": 2.67,
-   "price": 2.0,
-   "outcome": "Adelaide Strikers",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-16T01:30:29.925679+00:00",
   "markets": 10,
   "markets_sharp": 7,
@@ -1402,6 +1364,25 @@
    "book": "SportsBet",
    "matchup": "San Francisco 49ers @ Los Angeles Chargers",
    "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-18T01:00:39.805542+00:00",
+  "markets": 21,
+  "markets_sharp": 11,
+  "outcomes": 70,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 1.026,
+   "ev_pct": 3.72,
+   "threshold_pct": 2.69,
+   "price": 2.08,
+   "outcome": "Melbourne Stars",
+   "book": "SportsBet",
+   "matchup": "Adelaide Strikers @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
