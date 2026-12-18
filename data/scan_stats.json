@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-16T09:30:29.049579+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.582,
-   "ev_pct": 3.08,
-   "threshold_pct": 2.5,
-   "price": 1.45,
-   "outcome": "Melbourne United",
-   "book": "SportsBet",
-   "matchup": "Melbourne United @ Perth Wildcats",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-16T10:00:36.751101+00:00",
   "markets": 4,
   "markets_sharp": 3,
@@ -1383,6 +1364,25 @@
    "book": "Betfair",
    "matchup": "Sydney Sixers @ Sydney Thunder",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-18T09:30:43.055482+00:00",
+  "markets": 13,
+  "markets_sharp": 10,
+  "outcomes": 83,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.871,
+   "ev_pct": -0.37,
+   "threshold_pct": 2.5,
+   "price": 1.2,
+   "outcome": "Olympiacos",
+   "book": "Betfair",
+   "matchup": "KK Partizan NIS @ Olympiacos",
+   "sport_key": "basketball_euroleague",
    "anchor": "pinnacle"
   }
  }

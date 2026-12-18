@@ -58,24 +58,124 @@
     "away": "Pallacanestro Olimpia Milano",
     "books": {
      "betfair_ex_au": {
-      "Anadolu Efes": 1.59,
-      "Pallacanestro Olimpia Milano": 2.58
+      "Anadolu Efes": 1.69,
+      "Pallacanestro Olimpia Milano": 2.38
      },
      "pinnacle": {
-      "Anadolu Efes": 1.56,
-      "Pallacanestro Olimpia Milano": 2.51
+      "Anadolu Efes": 1.67,
+      "Pallacanestro Olimpia Milano": 2.28
      },
      "sportsbet": {
-      "Anadolu Efes": 1.54,
-      "Pallacanestro Olimpia Milano": 2.44
+      "Anadolu Efes": 1.6,
+      "Pallacanestro Olimpia Milano": 2.29
      }
     },
     "home": "Anadolu Efes",
     "lines": {},
     "start": "2026-12-18T17:30:00Z"
+   },
+   {
+    "away": "KK Partizan NIS",
+    "books": {
+     "betfair_ex_au": {
+      "KK Partizan NIS": 5.6,
+      "Olympiacos": 1.2
+     },
+     "pinnacle": {
+      "KK Partizan NIS": 5.38,
+      "Olympiacos": 1.17
+     },
+     "sportsbet": {
+      "KK Partizan NIS": 5.5,
+      "Olympiacos": 1.14
+     }
+    },
+    "home": "Olympiacos",
+    "lines": {},
+    "start": "2026-12-18T18:30:00Z"
+   },
+   {
+    "away": "Panathinaikos",
+    "books": {
+     "betfair_ex_au": {
+      "FC Bayern M\u00fcnchen": 2.98,
+      "Panathinaikos": 1.49
+     },
+     "pinnacle": {
+      "FC Bayern M\u00fcnchen": 2.9,
+      "Panathinaikos": 1.44
+     },
+     "sportsbet": {
+      "FC Bayern M\u00fcnchen": 2.74,
+      "Panathinaikos": 1.44
+     }
+    },
+    "home": "FC Bayern M\u00fcnchen",
+    "lines": {},
+    "start": "2026-12-18T19:00:00Z"
+   },
+   {
+    "away": "Be\u015fikta\u015f J.K.",
+    "books": {
+     "betfair_ex_au": {
+      "Be\u015fikta\u015f J.K.": 5.8,
+      "KK Crvena zvezda": 1.18
+     },
+     "pinnacle": {
+      "Be\u015fikta\u015f J.K.": 5.62,
+      "KK Crvena zvezda": 1.16
+     },
+     "sportsbet": {
+      "Be\u015fikta\u015f J.K.": 5.5,
+      "KK Crvena zvezda": 1.14
+     }
+    },
+    "home": "KK Crvena zvezda",
+    "lines": {},
+    "start": "2026-12-18T19:30:00Z"
+   },
+   {
+    "away": "Paris Basketball",
+    "books": {
+     "betfair_ex_au": {
+      "Paris Basketball": 1.77,
+      "Saski Baskonia": 2.2
+     },
+     "pinnacle": {
+      "Paris Basketball": 1.76,
+      "Saski Baskonia": 2.13
+     },
+     "sportsbet": {
+      "Paris Basketball": 1.72,
+      "Saski Baskonia": 2.09
+     }
+    },
+    "home": "Saski Baskonia",
+    "lines": {},
+    "start": "2026-12-18T19:30:00Z"
+   },
+   {
+    "away": "Virtus Segafredo Bologna",
+    "books": {
+     "betfair_ex_au": {
+      "FC Barcelona B\u00e0squet": 1.56,
+      "Virtus Segafredo Bologna": 2.68
+     },
+     "pinnacle": {
+      "FC Barcelona B\u00e0squet": 1.54,
+      "Virtus Segafredo Bologna": 2.56
+     },
+     "sportsbet": {
+      "FC Barcelona B\u00e0squet": 1.48,
+      "Virtus Segafredo Bologna": 2.59
+     }
+    },
+    "home": "FC Barcelona B\u00e0squet",
+    "lines": {},
+    "start": "2026-12-18T19:45:00Z"
    }
   ],
-  "ts": "2026-12-18T05:30:36.309640+00:00"
+  "ts": "2026-12-18T09:30:43.054696+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -182,8 +282,8 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Sydney Sixers": 1.58,
-      "Sydney Thunder": 2.66
+      "Sydney Sixers": 1.62,
+      "Sydney Thunder": 2.56
      },
      "pinnacle": {
       "Sydney Sixers": 1.6,
@@ -203,7 +303,7 @@
     "start": "2026-12-19T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T09:00:38.542866+00:00"
+  "ts": "2026-12-18T09:30:43.054696+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -228,7 +328,7 @@
     "start": "2026-12-19T08:30:00Z"
    }
   ],
-  "ts": "2026-12-18T09:00:38.542866+00:00"
+  "ts": "2026-12-18T09:30:43.054696+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -238,7 +338,7 @@
      "betfair_ex_au": {
       "Australia": 3.0,
       "Draw": 1.85,
-      "New Zealand": 7.6
+      "New Zealand": 7.4
      }
     },
     "home": "Australia",
@@ -246,7 +346,7 @@
     "start": "2026-12-19T00:30:00Z"
    }
   ],
-  "ts": "2026-12-18T09:00:38.542866+00:00"
+  "ts": "2026-12-18T09:30:43.054696+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -503,18 +603,18 @@
       "Lazio": 2.16
      },
      "pinnacle": {
-      "Draw": 4.03,
-      "Frosinone": 3.25,
-      "Lazio": 2.1
+      "Draw": 3.97,
+      "Frosinone": 3.27,
+      "Lazio": 2.14
      },
      "playup": {
       "Draw": 3.75,
-      "Frosinone": 3.1,
-      "Lazio": 2.02
+      "Frosinone": 3.0,
+      "Lazio": 2.08
      },
      "sportsbet": {
       "Draw": 3.9,
-      "Frosinone": 3.1,
+      "Frosinone": 3.15,
       "Lazio": 2.08
      }
     },
@@ -525,12 +625,12 @@
        [
         "Over",
         3.5,
-        1.85
+        1.99
        ],
        [
         "Under",
         3.5,
-        2.05
+        1.92
        ]
       ]
      },
@@ -539,20 +639,77 @@
        [
         "Over",
         3.5,
-        1.8
+        1.91
        ],
        [
         "Under",
         3.5,
-        1.95
+        1.85
        ]
       ]
      }
     },
     "start": "2026-12-18T17:30:00Z"
+   },
+   {
+    "away": "Inter Milan",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 6.6,
+      "Inter Milan": 1.31,
+      "Lecce": 11.0
+     },
+     "pinnacle": {
+      "Draw": 6.16,
+      "Inter Milan": 1.31,
+      "Lecce": 9.96
+     },
+     "playup": {
+      "Draw": 5.75,
+      "Inter Milan": 1.25,
+      "Lecce": 9.5
+     },
+     "sportsbet": {
+      "Draw": 6.0,
+      "Inter Milan": 1.27,
+      "Lecce": 9.75
+     }
+    },
+    "home": "Lecce",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.98
+       ],
+       [
+        "Under",
+        3.25,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.15
+       ],
+       [
+        "Under",
+        3.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T19:45:00Z"
    }
   ],
-  "ts": "2026-12-18T05:30:36.309640+00:00"
+  "ts": "2026-12-18T09:30:43.054696+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
