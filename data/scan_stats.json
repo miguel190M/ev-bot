@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-16T22:00:33.322621+00:00",
-  "markets": 137,
-  "markets_sharp": 65,
-  "outcomes": 420,
-  "capped": 10,
-  "flagged": 0,
-  "best": {
-   "gap": 1.014,
-   "ev_pct": 4.45,
-   "threshold_pct": 3.44,
-   "price": 2.22,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Vancouver Canucks @ Anaheim Ducks",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-16T22:30:30.126895+00:00",
   "markets": 42,
   "markets_sharp": 28,
@@ -1411,6 +1392,25 @@
   "markets_sharp": 44,
   "outcomes": 359,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.956,
+   "ev_pct": 4.86,
+   "threshold_pct": 2.9,
+   "price": 2.7,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-18T22:00:40.287792+00:00",
+  "markets": 102,
+  "markets_sharp": 68,
+  "outcomes": 499,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 1.956,
