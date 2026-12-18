@@ -1,132 +1,24 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "San Francisco 49ers",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Chargers": 5.2,
-      "San Francisco 49ers": 1.23
-     },
-     "pinnacle": {
-      "Los Angeles Chargers": 4.51,
-      "San Francisco 49ers": 1.24
-     },
-     "playup": {
-      "Los Angeles Chargers": 4.8,
-      "San Francisco 49ers": 1.18
-     },
-     "sportsbet": {
-      "Los Angeles Chargers": 5.1,
-      "San Francisco 49ers": 1.17
-     }
-    },
-    "home": "Los Angeles Chargers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Chargers",
-        10.0,
-        1.86
-       ],
-       [
-        "San Francisco 49ers",
-        -10.0,
-        2.06
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        50.5,
-        1.95
-       ],
-       [
-        "Under",
-        50.5,
-        1.93
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Chargers",
-        9.5,
-        1.94
-       ],
-       [
-        "San Francisco 49ers",
-        -9.5,
-        1.87
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        50.5,
-        1.87
-       ],
-       [
-        "Under",
-        50.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Chargers",
-        9.5,
-        1.91
-       ],
-       [
-        "San Francisco 49ers",
-        -9.5,
-        1.89
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        50.5,
-        1.9
-       ],
-       [
-        "Under",
-        50.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-18T01:15:00Z"
-   }
-  ],
-  "ts": "2026-12-18T00:30:31.113535+00:00"
- },
  "basketball_nba": {
   "events": [
    {
     "away": "Atlanta Hawks",
     "books": {
      "betfair_ex_au": {
-      "Atlanta Hawks": 2.62,
-      "Denver Nuggets": 1.6
+      "Atlanta Hawks": 2.58,
+      "Denver Nuggets": 1.63
      },
      "pinnacle": {
-      "Atlanta Hawks": 2.51,
-      "Denver Nuggets": 1.6
+      "Atlanta Hawks": 2.54,
+      "Denver Nuggets": 1.58
      },
      "playup": {
       "Atlanta Hawks": 2.45,
       "Denver Nuggets": 1.55
      },
      "sportsbet": {
-      "Atlanta Hawks": 2.61,
-      "Denver Nuggets": 1.52
+      "Atlanta Hawks": 2.59,
+      "Denver Nuggets": 1.53
      }
     },
     "home": "Denver Nuggets",
@@ -136,24 +28,24 @@
        [
         "Atlanta Hawks",
         4.5,
-        1.93
+        1.95
        ],
        [
         "Denver Nuggets",
         -4.5,
-        1.97
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
         234.0,
-        1.95
+        1.94
        ],
        [
         "Under",
         234.0,
-        1.93
+        1.94
        ]
       ]
      },
@@ -213,7 +105,7 @@
     "start": "2026-12-18T02:10:00Z"
    }
   ],
-  "ts": "2026-12-18T01:00:39.804517+00:00"
+  "ts": "2026-12-18T01:30:50.729258+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -246,51 +138,6 @@
  },
  "basketball_ncaab": {
   "events": [
-   {
-    "away": "Nicholls St Colonels",
-    "books": {
-     "pinnacle": {
-      "Houston Christian Huskies": 1.21,
-      "Nicholls St Colonels": 4.72
-     },
-     "sportsbet": {
-      "Houston Christian Huskies": 1.2,
-      "Nicholls St Colonels": 4.1
-     }
-    },
-    "home": "Houston Christian Huskies",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        144.5,
-        2.0
-       ],
-       [
-        "Under",
-        144.5,
-        1.83
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        143.5,
-        1.8
-       ],
-       [
-        "Under",
-        143.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-18T01:30:00Z"
-   },
    {
     "away": "Bethune-Cookman Wildcats",
     "books": {
@@ -468,8 +315,8 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.94,
-      "Melbourne Stars": 2.04
+      "Adelaide Strikers": 1.93,
+      "Melbourne Stars": 2.06
      },
      "pinnacle": {
       "Adelaide Strikers": 1.92,
@@ -480,8 +327,8 @@
       "Melbourne Stars": 1.95
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.75,
-      "Melbourne Stars": 2.08
+      "Adelaide Strikers": 1.82,
+      "Melbourne Stars": 1.98
      }
     },
     "home": "Melbourne Stars",
@@ -489,7 +336,7 @@
     "start": "2026-12-18T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T01:00:39.804517+00:00"
+  "ts": "2026-12-18T01:30:50.729258+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -498,8 +345,8 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 7.2,
-      "England": 3.1,
-      "South Africa": 1.83
+      "England": 3.15,
+      "South Africa": 1.82
      }
     },
     "home": "South Africa",
@@ -507,63 +354,10 @@
     "start": "2026-12-18T08:00:00Z"
    }
   ],
-  "ts": "2026-12-18T01:00:39.804517+00:00"
+  "ts": "2026-12-18T01:30:50.729258+00:00"
  },
  "icehockey_nhl": {
   "events": [
-   {
-    "away": "Dallas Stars",
-    "books": {
-     "betfair_ex_au": {
-      "Dallas Stars": 1.99,
-      "Edmonton Oilers": 1.98
-     },
-     "pinnacle": {
-      "Dallas Stars": 1.93,
-      "Edmonton Oilers": 1.98
-     },
-     "playup": {
-      "Dallas Stars": 1.9,
-      "Edmonton Oilers": 1.91
-     },
-     "sportsbet": {
-      "Dallas Stars": 1.89,
-      "Edmonton Oilers": 1.91
-     }
-    },
-    "home": "Edmonton Oilers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        2.04
-       ],
-       [
-        "Under",
-        6.0,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        5.5,
-        1.82
-       ],
-       [
-        "Under",
-        5.5,
-        1.99
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-18T01:10:00Z"
-   },
    {
     "away": "Carolina Hurricanes",
     "books": {
