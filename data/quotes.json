@@ -109,28 +109,77 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.92,
-      "Melbourne Stars": 2.06
+      "Adelaide Strikers": 1.99,
+      "Melbourne Stars": 2.0
      },
      "pinnacle": {
-      "Adelaide Strikers": 1.92,
-      "Melbourne Stars": 1.93
+      "Adelaide Strikers": 1.82,
+      "Melbourne Stars": 2.04
      },
      "playup": {
       "Adelaide Strikers": 1.8,
       "Melbourne Stars": 2.0
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.76,
-      "Melbourne Stars": 2.05
+      "Adelaide Strikers": 1.88,
+      "Melbourne Stars": 1.92
      }
     },
     "home": "Melbourne Stars",
     "lines": {},
     "start": "2026-12-18T08:15:00Z"
+   },
+   {
+    "away": "Sydney Sixers",
+    "books": {
+     "betfair_ex_au": {
+      "Sydney Sixers": 1.61,
+      "Sydney Thunder": 2.6
+     },
+     "pinnacle": {
+      "Sydney Sixers": 1.6,
+      "Sydney Thunder": 2.41
+     },
+     "playup": {
+      "Sydney Sixers": 1.52,
+      "Sydney Thunder": 2.5
+     },
+     "sportsbet": {
+      "Sydney Sixers": 1.6,
+      "Sydney Thunder": 2.3
+     }
+    },
+    "home": "Sydney Thunder",
+    "lines": {},
+    "start": "2026-12-19T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T07:00:35.465753+00:00"
+  "ts": "2026-12-18T07:30:38.283833+00:00"
+ },
+ "cricket_odi": {
+  "events": [
+   {
+    "away": "Sri Lanka",
+    "books": {
+     "betfair_ex_au": {
+      "India": 1.29,
+      "Sri Lanka": 4.3
+     },
+     "playup": {
+      "India": 1.22,
+      "Sri Lanka": 4.3
+     },
+     "sportsbet": {
+      "India": 1.23,
+      "Sri Lanka": 4.05
+     }
+    },
+    "home": "India",
+    "lines": {},
+    "start": "2026-12-19T08:30:00Z"
+   }
+  ],
+  "ts": "2026-12-18T07:30:38.283833+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -138,7 +187,7 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 7.2,
+      "Draw": 7.4,
       "England": 3.15,
       "South Africa": 1.82
      }
@@ -148,7 +197,7 @@
     "start": "2026-12-18T08:00:00Z"
    }
   ],
-  "ts": "2026-12-18T07:00:35.465753+00:00"
+  "ts": "2026-12-18T07:30:38.283833+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -214,24 +263,24 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.4,
-      "Perth Glory": 5.5,
-      "Sydney FC": 1.68
+      "Draw": 4.3,
+      "Perth Glory": 5.7,
+      "Sydney FC": 1.66
      },
      "pinnacle": {
-      "Draw": 4.21,
-      "Perth Glory": 5.28,
-      "Sydney FC": 1.65
+      "Draw": 4.25,
+      "Perth Glory": 5.3,
+      "Sydney FC": 1.64
      },
      "playup": {
-      "Draw": 4.1,
+      "Draw": 4.0,
       "Perth Glory": 5.25,
-      "Sydney FC": 1.58
+      "Sydney FC": 1.6
      },
      "sportsbet": {
       "Draw": 4.1,
-      "Perth Glory": 5.25,
-      "Sydney FC": 1.63
+      "Perth Glory": 5.3,
+      "Sydney FC": 1.6
      }
     },
     "home": "Sydney FC",
@@ -241,12 +290,12 @@
        [
         "Over",
         2.75,
-        2.01
+        1.99
        ],
        [
         "Under",
         2.75,
-        1.88
+        1.9
        ]
       ]
      },
@@ -268,7 +317,69 @@
     "start": "2026-12-18T08:40:00Z"
    }
   ],
-  "ts": "2026-12-18T07:00:35.465753+00:00"
+  "ts": "2026-12-18T07:30:38.283833+00:00"
+ },
+ "soccer_germany_bundesliga": {
+  "events": [
+   {
+    "away": "Werder Bremen",
+    "books": {
+     "betfair_ex_au": {
+      "Bayern Munich": 1.36,
+      "Draw": 6.4,
+      "Werder Bremen": 8.8
+     },
+     "pinnacle": {
+      "Bayern Munich": 1.34,
+      "Draw": 6.22,
+      "Werder Bremen": 7.9
+     },
+     "playup": {
+      "Bayern Munich": 1.3,
+      "Draw": 5.75,
+      "Werder Bremen": 7.25
+     },
+     "sportsbet": {
+      "Bayern Munich": 1.31,
+      "Draw": 6.0,
+      "Werder Bremen": 7.75
+     }
+    },
+    "home": "Bayern Munich",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.75,
+        1.88
+       ],
+       [
+        "Under",
+        3.75,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.68
+       ],
+       [
+        "Under",
+        3.5,
+        2.12
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T19:30:00Z"
+   }
+  ],
+  "ts": "2026-12-18T07:30:38.283833+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [

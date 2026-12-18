@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-16T07:00:52.351055+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.573,
-   "ev_pct": 3.57,
-   "threshold_pct": 4.14,
-   "price": 4.6,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-16T07:30:26.292591+00:00",
-  "markets": 6,
-  "markets_sharp": 5,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.573,
-   "ev_pct": 3.57,
-   "threshold_pct": 4.14,
-   "price": 4.6,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-16T08:00:37.760861+00:00",
   "markets": 6,
   "markets_sharp": 5,
@@ -1419,6 +1381,25 @@
    "price": 2.05,
    "outcome": "Melbourne Stars",
    "book": "SportsBet",
+   "matchup": "Adelaide Strikers @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-18T07:30:38.284617+00:00",
+  "markets": 8,
+  "markets_sharp": 4,
+  "outcomes": 55,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.159,
+   "ev_pct": 3.82,
+   "threshold_pct": 2.66,
+   "price": 1.99,
+   "outcome": "Adelaide Strikers",
+   "book": "Betfair",
    "matchup": "Adelaide Strikers @ Melbourne Stars",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
