@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-16T20:00:39.215634+00:00",
-  "markets": 138,
-  "markets_sharp": 72,
-  "outcomes": 424,
-  "capped": 10,
-  "flagged": 0,
-  "best": {
-   "gap": 1.948,
-   "ev_pct": 4.75,
-   "threshold_pct": 2.8,
-   "price": 2.4,
-   "outcome": "Australia",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-16T20:30:30.755571+00:00",
-  "markets": 4,
-  "markets_sharp": 2,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.587,
-   "ev_pct": 1.2,
-   "threshold_pct": 2.79,
-   "price": 2.36,
-   "outcome": "Australia",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-16T21:00:38.002324+00:00",
   "markets": 90,
   "markets_sharp": 40,
@@ -1440,6 +1402,25 @@
    "book": "SportsBet",
    "matchup": "Brisbane Bullets @ Adelaide 36ers",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-18T20:30:31.864794+00:00",
+  "markets": 8,
+  "markets_sharp": 4,
+  "outcomes": 43,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.463,
+   "ev_pct": 2.96,
+   "threshold_pct": 2.5,
+   "price": 1.17,
+   "outcome": "Reese Lynch",
+   "book": "SportsBet",
+   "matchup": "Paddy Walsh @ Reese Lynch",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
