@@ -5,28 +5,52 @@
     "away": "UConn Huskies",
     "books": {
      "betfair_ex_au": {
-      "Florida Atlantic Owls": 2.1,
-      "UConn Huskies": 1.87
+      "Florida Atlantic Owls": 2.04,
+      "UConn Huskies": 1.89
      },
      "pinnacle": {
-      "Florida Atlantic Owls": 2.04,
-      "UConn Huskies": 1.85
+      "Florida Atlantic Owls": 2.06,
+      "UConn Huskies": 1.84
      },
      "playup": {
       "Florida Atlantic Owls": 2.0,
       "UConn Huskies": 1.78
      },
      "sportsbet": {
-      "Florida Atlantic Owls": 2.0,
-      "UConn Huskies": 1.75
+      "Florida Atlantic Owls": 1.97,
+      "UConn Huskies": 1.77
      }
     },
     "home": "Florida Atlantic Owls",
     "lines": {},
     "start": "2026-12-18T16:00:00Z"
+   },
+   {
+    "away": "Cincinnati Bearcats",
+    "books": {
+     "betfair_ex_au": {
+      "Alabama Crimson Tide": 1.16,
+      "Cincinnati Bearcats": 6.4
+     },
+     "pinnacle": {
+      "Alabama Crimson Tide": 1.16,
+      "Cincinnati Bearcats": 5.64
+     },
+     "playup": {
+      "Alabama Crimson Tide": 1.13,
+      "Cincinnati Bearcats": 5.75
+     },
+     "sportsbet": {
+      "Alabama Crimson Tide": 1.13,
+      "Cincinnati Bearcats": 5.5
+     }
+    },
+    "home": "Alabama Crimson Tide",
+    "lines": {},
+    "start": "2026-12-18T19:30:00Z"
    }
   ],
-  "ts": "2026-12-18T04:00:56.204604+00:00"
+  "ts": "2026-12-18T08:00:40.951926+00:00"
  },
  "basketball_euroleague": {
   "events": [
@@ -109,20 +133,20 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.99,
-      "Melbourne Stars": 2.0
+      "Adelaide Strikers": 2.44,
+      "Melbourne Stars": 1.68
      },
      "pinnacle": {
-      "Adelaide Strikers": 1.82,
-      "Melbourne Stars": 2.04
+      "Adelaide Strikers": 2.09,
+      "Melbourne Stars": 1.79
      },
      "playup": {
-      "Adelaide Strikers": 1.8,
-      "Melbourne Stars": 2.0
+      "Adelaide Strikers": 2.1,
+      "Melbourne Stars": 1.72
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.88,
-      "Melbourne Stars": 1.92
+      "Adelaide Strikers": 2.17,
+      "Melbourne Stars": 1.66
      }
     },
     "home": "Melbourne Stars",
@@ -133,8 +157,8 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Sydney Sixers": 1.61,
-      "Sydney Thunder": 2.6
+      "Sydney Sixers": 1.62,
+      "Sydney Thunder": 2.58
      },
      "pinnacle": {
       "Sydney Sixers": 1.6,
@@ -154,7 +178,7 @@
     "start": "2026-12-19T08:15:00Z"
    }
   ],
-  "ts": "2026-12-18T07:30:38.283833+00:00"
+  "ts": "2026-12-18T08:00:40.951926+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -179,25 +203,7 @@
     "start": "2026-12-19T08:30:00Z"
    }
   ],
-  "ts": "2026-12-18T07:30:38.283833+00:00"
- },
- "cricket_test_match": {
-  "events": [
-   {
-    "away": "England",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 7.4,
-      "England": 3.15,
-      "South Africa": 1.82
-     }
-    },
-    "home": "South Africa",
-    "lines": {},
-    "start": "2026-12-18T08:00:00Z"
-   }
-  ],
-  "ts": "2026-12-18T07:30:38.283833+00:00"
+  "ts": "2026-12-18T08:00:40.951926+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -263,24 +269,24 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.3,
-      "Perth Glory": 5.7,
-      "Sydney FC": 1.66
+      "Draw": 4.5,
+      "Perth Glory": 6.6,
+      "Sydney FC": 1.58
      },
      "pinnacle": {
-      "Draw": 4.25,
-      "Perth Glory": 5.3,
-      "Sydney FC": 1.64
+      "Draw": 4.42,
+      "Perth Glory": 5.72,
+      "Sydney FC": 1.58
      },
      "playup": {
-      "Draw": 4.0,
-      "Perth Glory": 5.25,
-      "Sydney FC": 1.6
+      "Draw": 4.25,
+      "Perth Glory": 6.0,
+      "Sydney FC": 1.5
      },
      "sportsbet": {
-      "Draw": 4.1,
-      "Perth Glory": 5.3,
-      "Sydney FC": 1.6
+      "Draw": 4.3,
+      "Perth Glory": 6.0,
+      "Sydney FC": 1.54
      }
     },
     "home": "Sydney FC",
@@ -290,12 +296,12 @@
        [
         "Over",
         2.75,
-        1.99
+        1.96
        ],
        [
         "Under",
         2.75,
-        1.9
+        1.93
        ]
       ]
      },
@@ -317,7 +323,131 @@
     "start": "2026-12-18T08:40:00Z"
    }
   ],
-  "ts": "2026-12-18T07:30:38.283833+00:00"
+  "ts": "2026-12-18T08:00:40.951926+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Sheffield United",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.45,
+      "Sheffield United": 3.7,
+      "West Bromwich Albion": 2.22
+     },
+     "pinnacle": {
+      "Draw": 3.36,
+      "Sheffield United": 3.6,
+      "West Bromwich Albion": 2.17
+     },
+     "playup": {
+      "Draw": 3.2,
+      "Sheffield United": 3.4,
+      "West Bromwich Albion": 2.1
+     },
+     "sportsbet": {
+      "Draw": 3.35,
+      "Sheffield United": 3.5,
+      "West Bromwich Albion": 2.12
+     }
+    },
+    "home": "West Bromwich Albion",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.86
+       ],
+       [
+        "Under",
+        2.25,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.08
+       ],
+       [
+        "Under",
+        2.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-18T08:00:40.951926+00:00"
+ },
+ "soccer_england_league1": {
+  "events": [
+   {
+    "away": "Stevenage",
+    "books": {
+     "betfair_ex_au": {
+      "Cambridge United": 2.2,
+      "Draw": 3.45,
+      "Stevenage": 3.75
+     },
+     "pinnacle": {
+      "Cambridge United": 2.13,
+      "Draw": 3.48,
+      "Stevenage": 3.58
+     },
+     "playup": {
+      "Cambridge United": 2.1,
+      "Draw": 3.2,
+      "Stevenage": 3.4
+     },
+     "sportsbet": {
+      "Cambridge United": 2.07,
+      "Draw": 3.35,
+      "Stevenage": 3.45
+     }
+    },
+    "home": "Cambridge United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.92
+       ],
+       [
+        "Under",
+        2.25,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.12
+       ],
+       [
+        "Under",
+        2.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-18T19:45:00Z"
+   }
+  ],
+  "ts": "2026-12-18T08:00:40.951926+00:00"
  },
  "soccer_germany_bundesliga": {
   "events": [
