@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-17T02:30:26.748247+00:00",
-  "markets": 5,
-  "markets_sharp": 4,
-  "outcomes": 23,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.093,
-   "ev_pct": 3.73,
-   "threshold_pct": 2.63,
-   "price": 1.9,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "England @ South Africa",
-   "sport_key": "cricket_test_match",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-17T03:00:33.180753+00:00",
   "markets": 6,
   "markets_sharp": 4,
@@ -1411,6 +1392,25 @@
   "markets_sharp": 20,
   "outcomes": 152,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 1.195,
+   "ev_pct": 4.09,
+   "threshold_pct": 2.89,
+   "price": 2.68,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-19T02:35:56.491891+00:00",
+  "markets": 28,
+  "markets_sharp": 19,
+  "outcomes": 166,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 1.195,
