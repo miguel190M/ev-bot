@@ -55,26 +55,30 @@
  "basketball_ncaab": {
   "events": [
    {
-    "away": "Iona Gaels",
+    "away": "Southern Jaguars",
     "books": {
+     "pinnacle": {
+      "Pacific Tigers": 1.08,
+      "Southern Jaguars": 8.7
+     },
      "sportsbet": {
-      "Iona Gaels": 14.0,
-      "Saint Mary's Gaels": 1.01
+      "Pacific Tigers": 1.06,
+      "Southern Jaguars": 7.75
      }
     },
-    "home": "Saint Mary's Gaels",
+    "home": "Pacific Tigers",
     "lines": {
      "pinnacle": {
       "totals": [
        [
         "Over",
-        145.5,
-        1.97
+        146.0,
+        1.93
        ],
        [
         "Under",
-        145.5,
-        1.85
+        146.0,
+        1.88
        ]
       ]
      },
@@ -93,145 +97,10 @@
       ]
      }
     },
-    "start": "2026-12-19T03:00:00Z"
-   },
-   {
-    "away": "New Mexico Lobos",
-    "books": {
-     "pinnacle": {
-      "New Mexico Lobos": 1.49,
-      "UC Irvine Anteaters": 2.74
-     },
-     "sportsbet": {
-      "New Mexico Lobos": 1.41,
-      "UC Irvine Anteaters": 2.77
-     }
-    },
-    "home": "UC Irvine Anteaters",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        149.5,
-        1.88
-       ],
-       [
-        "Under",
-        149.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        149.5,
-        1.83
-       ],
-       [
-        "Under",
-        149.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-19T03:00:00Z"
-   },
-   {
-    "away": "San Jos\u00e9 St Spartans",
-    "books": {
-     "pinnacle": {
-      "San Jos\u00e9 St Spartans": 6.16,
-      "Stanford Cardinal": 1.14
-     },
-     "sportsbet": {
-      "San Jos\u00e9 St Spartans": 5.4,
-      "Stanford Cardinal": 1.13
-     }
-    },
-    "home": "Stanford Cardinal",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        142.5,
-        1.88
-       ],
-       [
-        "Under",
-        142.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        143.5,
-        1.83
-       ],
-       [
-        "Under",
-        143.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-19T03:00:00Z"
-   },
-   {
-    "away": "Southern Jaguars",
-    "books": {
-     "pinnacle": {
-      "Pacific Tigers": 1.08,
-      "Southern Jaguars": 8.75
-     },
-     "sportsbet": {
-      "Pacific Tigers": 1.06,
-      "Southern Jaguars": 7.75
-     }
-    },
-    "home": "Pacific Tigers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        144.5,
-        1.88
-       ],
-       [
-        "Under",
-        144.5,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        144.5,
-        1.83
-       ],
-       [
-        "Under",
-        144.5,
-        1.83
-       ]
-      ]
-     }
-    },
     "start": "2026-12-19T04:00:00Z"
    }
   ],
-  "ts": "2026-12-19T02:00:40.992639+00:00"
+  "ts": "2026-12-19T03:00:33.504949+00:00"
  },
  "boxing_boxing": {
   "events": [
@@ -547,24 +416,24 @@
     "away": "Auckland FC",
     "books": {
      "betfair_ex_au": {
-      "Auckland FC": 3.75,
-      "Draw": 3.6,
-      "Wellington Phoenix FC": 2.12
+      "Auckland FC": 3.9,
+      "Draw": 3.75,
+      "Wellington Phoenix FC": 2.04
      },
      "pinnacle": {
-      "Auckland FC": 3.62,
-      "Draw": 3.61,
-      "Wellington Phoenix FC": 2.09
+      "Auckland FC": 3.82,
+      "Draw": 3.67,
+      "Wellington Phoenix FC": 2.01
      },
      "playup": {
-      "Auckland FC": 3.4,
-      "Draw": 3.4,
-      "Wellington Phoenix FC": 2.08
+      "Auckland FC": 3.6,
+      "Draw": 3.5,
+      "Wellington Phoenix FC": 1.98
      },
      "sportsbet": {
-      "Auckland FC": 3.6,
-      "Draw": 3.45,
-      "Wellington Phoenix FC": 2.07
+      "Auckland FC": 3.7,
+      "Draw": 3.5,
+      "Wellington Phoenix FC": 2.0
      }
     },
     "home": "Wellington Phoenix FC",
@@ -574,12 +443,12 @@
        [
         "Over",
         2.5,
-        1.95
+        1.94
        ],
        [
         "Under",
         2.5,
-        1.93
+        1.94
        ]
       ]
      },
@@ -588,12 +457,12 @@
        [
         "Over",
         2.5,
-        1.87
+        1.9
        ],
        [
         "Under",
         2.5,
-        1.91
+        1.88
        ]
       ]
      }
@@ -604,19 +473,19 @@
     "away": "Western Sydney Wanderers",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Roar": 3.05,
+      "Brisbane Roar": 2.96,
       "Draw": 3.85,
-      "Western Sydney Wanderers": 2.38
+      "Western Sydney Wanderers": 2.4
      },
      "pinnacle": {
-      "Brisbane Roar": 2.97,
-      "Draw": 3.79,
-      "Western Sydney Wanderers": 2.33
+      "Brisbane Roar": 2.91,
+      "Draw": 3.78,
+      "Western Sydney Wanderers": 2.37
      },
      "playup": {
-      "Brisbane Roar": 2.85,
-      "Draw": 3.7,
-      "Western Sydney Wanderers": 2.25
+      "Brisbane Roar": 2.8,
+      "Draw": 3.65,
+      "Western Sydney Wanderers": 2.28
      },
      "sportsbet": {
       "Brisbane Roar": 2.9,
@@ -662,23 +531,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.45,
-      "Melbourne City": 2.72,
-      "Melbourne Victory": 2.78
+      "Melbourne City": 2.64,
+      "Melbourne Victory": 2.9
      },
      "pinnacle": {
       "Draw": 3.39,
-      "Melbourne City": 2.69,
-      "Melbourne Victory": 2.75
+      "Melbourne City": 2.59,
+      "Melbourne Victory": 2.86
      },
      "playup": {
-      "Draw": 3.3,
-      "Melbourne City": 2.6,
-      "Melbourne Victory": 2.6
+      "Draw": 3.35,
+      "Melbourne City": 2.5,
+      "Melbourne Victory": 2.7
      },
      "sportsbet": {
-      "Draw": 3.4,
-      "Melbourne City": 2.6,
-      "Melbourne Victory": 2.65
+      "Draw": 3.35,
+      "Melbourne City": 2.55,
+      "Melbourne Victory": 2.75
      }
     },
     "home": "Melbourne City",
@@ -688,7 +557,7 @@
        [
         "Over",
         2.5,
-        2.01
+        2.0
        ],
        [
         "Under",
@@ -715,7 +584,7 @@
     "start": "2026-12-19T08:40:00Z"
    }
   ],
-  "ts": "2026-12-19T02:35:56.490234+00:00"
+  "ts": "2026-12-19T03:00:33.504949+00:00"
  },
  "soccer_efl_champ": {
   "events": [
