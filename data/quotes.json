@@ -52,6 +52,114 @@
   ],
   "ts": "2026-12-19T09:00:45.329915+00:00"
  },
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Seattle Seahawks",
+    "books": {
+     "betfair_ex_au": {
+      "Philadelphia Eagles": 6.4,
+      "Seattle Seahawks": 1.17
+     },
+     "pinnacle": {
+      "Philadelphia Eagles": 5.27,
+      "Seattle Seahawks": 1.18
+     },
+     "playup": {
+      "Philadelphia Eagles": 5.75,
+      "Seattle Seahawks": 1.14
+     },
+     "sportsbet": {
+      "Philadelphia Eagles": 6.05,
+      "Seattle Seahawks": 1.13
+     }
+    },
+    "home": "Philadelphia Eagles",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Philadelphia Eagles",
+        11.5,
+        1.91
+       ],
+       [
+        "Seattle Seahawks",
+        -11.5,
+        1.98
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.9
+       ],
+       [
+        "Under",
+        39.5,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Philadelphia Eagles",
+        11.5,
+        1.88
+       ],
+       [
+        "Seattle Seahawks",
+        -11.5,
+        1.91
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.91
+       ],
+       [
+        "Under",
+        39.5,
+        1.86
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Philadelphia Eagles",
+        10.5,
+        1.93
+       ],
+       [
+        "Seattle Seahawks",
+        -10.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        39.5,
+        1.95
+       ],
+       [
+        "Under",
+        39.5,
+        1.86
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-19T22:00:00Z"
+   }
+  ],
+  "ts": "2026-12-19T10:00:48.551144+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -1848,7 +1956,7 @@
      "betfair_ex_au": {
       "Anthony Cacace": 1.66,
       "Draw": 19.0,
-      "Nick Ball": 2.72
+      "Nick Ball": 2.7
      },
      "pinnacle": {
       "Anthony Cacace": 1.62,
@@ -1880,23 +1988,6 @@
     "home": "Delante Johnson",
     "lines": {},
     "start": "2026-12-20T00:00:00Z"
-   },
-   {
-    "away": "Lawrence King",
-    "books": {
-     "pinnacle": {
-      "Lawrence King": 3.12,
-      "Paulo Aokuso": 1.38
-     },
-     "sportsbet": {
-      "Draw": 18.0,
-      "Lawrence King": 3.45,
-      "Paulo Aokuso": 1.38
-     }
-    },
-    "home": "Paulo Aokuso",
-    "lines": {},
-    "start": "2026-12-20T00:10:00Z"
    },
    {
     "away": "Francis Hogan",
@@ -1946,9 +2037,9 @@
       "Liam Paro": 9.19
      },
      "sportsbet": {
-      "Devin Haney": 1.09,
+      "Devin Haney": 1.08,
       "Draw": 26.0,
-      "Liam Paro": 8.0
+      "Liam Paro": 8.75
      }
     },
     "home": "Devin Haney",
@@ -1956,7 +2047,7 @@
     "start": "2026-12-20T04:00:00Z"
    }
   ],
-  "ts": "2026-12-19T09:28:27.390375+00:00"
+  "ts": "2026-12-19T10:00:48.551144+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -1964,7 +2055,7 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.5,
+      "Hobart Hurricanes": 2.46,
       "Perth Scorchers": 1.6
      },
      "pinnacle": {
@@ -1985,7 +2076,7 @@
     "start": "2026-12-20T08:15:00Z"
    }
   ],
-  "ts": "2026-12-19T09:28:27.390375+00:00"
+  "ts": "2026-12-19T10:00:48.551144+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1993,9 +2084,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 5.3,
-      "Draw": 1.49,
-      "New Zealand": 6.8
+      "Australia": 5.5,
+      "Draw": 1.5,
+      "New Zealand": 6.4
      }
     },
     "home": "Australia",
@@ -2003,7 +2094,7 @@
     "start": "2026-12-20T00:30:00Z"
    }
   ],
-  "ts": "2026-12-19T09:28:27.390375+00:00"
+  "ts": "2026-12-19T10:00:48.551144+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -4020,13 +4111,13 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.8,
-      "Parma": 4.6,
-      "Sassuolo": 1.89
+      "Parma": 4.8,
+      "Sassuolo": 1.87
      },
      "pinnacle": {
-      "Draw": 3.65,
-      "Parma": 4.51,
-      "Sassuolo": 1.86
+      "Draw": 3.67,
+      "Parma": 4.65,
+      "Sassuolo": 1.85
      },
      "playup": {
       "Draw": 3.55,
@@ -4035,8 +4126,8 @@
      },
      "sportsbet": {
       "Draw": 3.6,
-      "Parma": 4.5,
-      "Sassuolo": 1.8
+      "Parma": 4.6,
+      "Sassuolo": 1.81
      }
     },
     "home": "Sassuolo",
@@ -4045,13 +4136,13 @@
       "totals": [
        [
         "Over",
-        2.75,
-        2.12
+        2.5,
+        1.93
        ],
        [
         "Under",
-        2.75,
-        1.79
+        2.5,
+        1.98
        ]
       ]
      },
@@ -4060,12 +4151,12 @@
        [
         "Over",
         2.5,
-        1.83
+        1.85
        ],
        [
         "Under",
         2.5,
-        1.93
+        1.91
        ]
       ]
      }
@@ -4076,23 +4167,23 @@
     "away": "Como",
     "books": {
      "betfair_ex_au": {
-      "AC Milan": 2.7,
-      "Como": 2.78,
-      "Draw": 3.65
+      "AC Milan": 2.78,
+      "Como": 2.72,
+      "Draw": 3.6
      },
      "pinnacle": {
-      "AC Milan": 2.64,
-      "Como": 2.7,
-      "Draw": 3.55
+      "AC Milan": 2.74,
+      "Como": 2.63,
+      "Draw": 3.57
      },
      "playup": {
-      "AC Milan": 2.55,
-      "Como": 2.55,
+      "AC Milan": 2.6,
+      "Como": 2.5,
       "Draw": 3.35
      },
      "sportsbet": {
-      "AC Milan": 2.6,
-      "Como": 2.6,
+      "AC Milan": 2.65,
+      "Como": 2.55,
       "Draw": 3.45
      }
     },
@@ -4103,12 +4194,12 @@
        [
         "Over",
         2.75,
-        2.04
+        2.05
        ],
        [
         "Under",
         2.75,
-        1.85
+        1.86
        ]
       ]
      },
@@ -4128,9 +4219,66 @@
      }
     },
     "start": "2026-12-19T17:00:00Z"
+   },
+   {
+    "away": "Juventus",
+    "books": {
+     "betfair_ex_au": {
+      "AS Roma": 2.16,
+      "Draw": 3.6,
+      "Juventus": 3.75
+     },
+     "pinnacle": {
+      "AS Roma": 2.11,
+      "Draw": 3.62,
+      "Juventus": 3.62
+     },
+     "playup": {
+      "AS Roma": 2.05,
+      "Draw": 3.35,
+      "Juventus": 3.35
+     },
+     "sportsbet": {
+      "AS Roma": 2.07,
+      "Draw": 3.45,
+      "Juventus": 3.6
+     }
+    },
+    "home": "AS Roma",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.91
+       ],
+       [
+        "Under",
+        2.75,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.68
+       ],
+       [
+        "Under",
+        2.5,
+        2.12
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-19T19:45:00Z"
    }
   ],
-  "ts": "2026-12-19T06:00:36.768844+00:00"
+  "ts": "2026-12-19T10:00:48.551144+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
@@ -4258,11 +4406,11 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 5.2,
-      "Real Racing Club de Santander": 7.6,
+      "Real Racing Club de Santander": 7.4,
       "Sevilla": 1.47
      },
      "pinnacle": {
-      "Draw": 5.18,
+      "Draw": 5.1,
       "Real Racing Club de Santander": 6.83,
       "Sevilla": 1.45
      },
@@ -4272,9 +4420,9 @@
       "Sevilla": 1.4
      },
      "sportsbet": {
-      "Draw": 5.1,
-      "Real Racing Club de Santander": 6.75,
-      "Sevilla": 1.41
+      "Draw": 4.9,
+      "Real Racing Club de Santander": 7.0,
+      "Sevilla": 1.42
      }
     },
     "home": "Sevilla",
@@ -4284,12 +4432,12 @@
        [
         "Over",
         3.25,
-        1.85
+        1.9
        ],
        [
         "Under",
         3.25,
-        2.07
+        2.01
        ]
       ]
      },
@@ -4298,12 +4446,12 @@
        [
         "Over",
         3.5,
-        2.0
+        2.05
        ],
        [
         "Under",
         3.5,
-        1.77
+        1.72
        ]
       ]
      }
@@ -4319,9 +4467,9 @@
       "Valencia": 2.26
      },
      "pinnacle": {
-      "Draw": 3.37,
-      "Espanyol": 3.6,
-      "Valencia": 2.22
+      "Draw": 3.36,
+      "Espanyol": 3.55,
+      "Valencia": 2.24
      },
      "playup": {
       "Draw": 3.2,
@@ -4331,7 +4479,7 @@
      "sportsbet": {
       "Draw": 3.25,
       "Espanyol": 3.5,
-      "Valencia": 2.15
+      "Valencia": 2.2
      }
     },
     "home": "Valencia",
@@ -4355,12 +4503,12 @@
        [
         "Over",
         2.5,
-        2.1
+        2.05
        ],
        [
         "Under",
         2.5,
-        1.7
+        1.72
        ]
       ]
      }
@@ -4372,13 +4520,13 @@
     "books": {
      "betfair_ex_au": {
       "CA Osasuna": 3.45,
-      "Draw": 3.8,
-      "Villarreal": 2.2
+      "Draw": 3.75,
+      "Villarreal": 2.22
      },
      "pinnacle": {
-      "CA Osasuna": 3.43,
-      "Draw": 3.72,
-      "Villarreal": 2.15
+      "CA Osasuna": 3.44,
+      "Draw": 3.69,
+      "Villarreal": 2.16
      },
      "playup": {
       "CA Osasuna": 3.2,
@@ -4387,7 +4535,7 @@
      },
      "sportsbet": {
       "CA Osasuna": 3.3,
-      "Draw": 3.5,
+      "Draw": 3.6,
       "Villarreal": 2.12
      }
     },
@@ -4398,12 +4546,12 @@
        [
         "Over",
         3.0,
-        2.08
+        2.13
        ],
        [
         "Under",
         3.0,
-        1.84
+        1.8
        ]
       ]
      },
@@ -4412,7 +4560,7 @@
        [
         "Over",
         2.5,
-        1.63
+        1.65
        ],
        [
         "Under",
@@ -4429,23 +4577,23 @@
     "books": {
      "betfair_ex_au": {
       "Barcelona": 1.16,
-      "Draw": 11.5,
-      "Real Sociedad": 17.5
+      "Draw": 11.0,
+      "Real Sociedad": 18.5
      },
      "pinnacle": {
       "Barcelona": 1.16,
-      "Draw": 9.91,
-      "Real Sociedad": 14.05
+      "Draw": 9.81,
+      "Real Sociedad": 14.21
      },
      "playup": {
       "Barcelona": 1.13,
-      "Draw": 8.5,
-      "Real Sociedad": 15.0
+      "Draw": 9.0,
+      "Real Sociedad": 14.0
      },
      "sportsbet": {
       "Barcelona": 1.13,
       "Draw": 10.0,
-      "Real Sociedad": 15.0
+      "Real Sociedad": 17.0
      }
     },
     "home": "Barcelona",
@@ -4482,6 +4630,6 @@
     "start": "2026-12-19T20:00:00Z"
    }
   ],
-  "ts": "2026-12-19T09:00:45.329915+00:00"
+  "ts": "2026-12-19T10:00:48.551144+00:00"
  }
 }

@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-17T09:30:34.035699+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -4.633,
-   "ev_pct": -1.55,
-   "threshold_pct": 3.08,
-   "price": 2.04,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-17T10:00:37.168027+00:00",
-  "markets": 6,
-  "markets_sharp": 5,
-  "outcomes": 25,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.267,
-   "ev_pct": -0.54,
-   "threshold_pct": 2.73,
-   "price": 2.18,
-   "outcome": "\u017dalgiris",
-   "book": "Betfair",
-   "matchup": "\u017dalgiris @ Hapoel Tel Aviv",
-   "sport_key": "basketball_euroleague",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-17T10:30:31.340314+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -1459,6 +1421,25 @@
    "book": "Betfair",
    "matchup": "Portsmouth @ Middlesbrough",
    "sport_key": "soccer_efl_champ",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-19T10:00:48.554660+00:00",
+  "markets": 28,
+  "markets_sharp": 20,
+  "outcomes": 168,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 4.152,
+   "ev_pct": 7.05,
+   "threshold_pct": 2.9,
+   "price": 2.7,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
