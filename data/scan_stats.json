@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-17T13:00:33.276346+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.969,
-   "ev_pct": 0.71,
-   "threshold_pct": 2.68,
-   "price": 2.04,
-   "outcome": "Adelaide Strikers",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-17T13:30:32.947825+00:00",
   "markets": 5,
   "markets_sharp": 3,
@@ -1430,6 +1411,25 @@
   "markets_sharp": 21,
   "outcomes": 212,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 5.707,
+   "ev_pct": 8.62,
+   "threshold_pct": 2.91,
+   "price": 2.74,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-19T13:00:41.327446+00:00",
+  "markets": 182,
+  "markets_sharp": 77,
+  "outcomes": 681,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 5.707,
