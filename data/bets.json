@@ -6128,9 +6128,9 @@
     "logged_at": "2026-12-18T22:00:33.804792+00:00",
     "alert_price": 2.68,
     "alert_ev_pct": 4.09,
-    "closing_fair_odds": 2.474,
-    "closing_captured_at": "2026-12-19T13:30:34.072787+00:00",
-    "closing_betfair_odds": 2.778
+    "closing_fair_odds": 2.503,
+    "closing_captured_at": "2026-12-19T20:00:46.945487+00:00",
+    "closing_betfair_odds": 2.845
   },
   "4cd0": {
     "event_id": "4d1792b1827c82c24c4f786a9115cf93",
@@ -6158,9 +6158,9 @@
     "logged_at": "2026-12-19T04:00:56.102841+00:00",
     "alert_price": 1.13,
     "alert_ev_pct": 2.8,
-    "closing_fair_odds": 1.095,
-    "closing_captured_at": "2026-12-19T13:30:34.072787+00:00",
-    "closing_betfair_odds": 1.153
+    "closing_fair_odds": 1.108,
+    "closing_captured_at": "2026-12-19T20:00:46.945487+00:00",
+    "closing_betfair_odds": 1.156
   },
   "7297": {
     "event_id": "4110c9321c852c4ca8cb9797467ff99b",
@@ -6217,7 +6217,35 @@
     "alerted_at": "2026-12-19T09:28:27.395169+00:00",
     "lead_hours": 11.2,
     "logged_at": "2026-12-19T09:30:27.078183+00:00",
-    "closing_fair_odds": 1.716,
-    "closing_captured_at": "2026-12-19T13:30:34.072787+00:00"
+    "closing_fair_odds": 1.713,
+    "closing_captured_at": "2026-12-19T20:00:46.945487+00:00"
+  },
+  "5f45": {
+    "event_id": "4453fea37e575796ab833b75f4c17a39",
+    "sport_key": "boxing_boxing",
+    "commence_time": "2026-12-20T03:00:00Z",
+    "home_team": "Brian Norman Jr",
+    "away_team": "Abel Ramos",
+    "market_key": "h2h",
+    "bookmaker_title": "Betfair",
+    "outcome": "Brian Norman Jr",
+    "price": 1.24,
+    "commission": 0.03,
+    "ev_pct": 3.59,
+    "anchor": "pinnacle",
+    "sharp_disagreement": false,
+    "large_edge": false,
+    "arb_hedge": false,
+    "stake": 35.0,
+    "status": "open",
+    "profit": null,
+    "source": "live",
+    "bookmaker_key": "betfair_ex_au",
+    "alerted_at": "2026-12-19T13:30:33.563268+00:00",
+    "lead_hours": 13.5,
+    "logged_at": "2026-12-19T20:00:36.073694+00:00",
+    "closing_fair_odds": 1.202,
+    "closing_captured_at": "2026-12-19T20:00:46.945487+00:00",
+    "closing_betfair_odds": 1.295
   }
 }
