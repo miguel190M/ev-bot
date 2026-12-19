@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-17T10:30:31.340314+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 9,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.722,
-   "ev_pct": -0.6,
-   "threshold_pct": 3.12,
-   "price": 2.06,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-17T11:00:45.339071+00:00",
   "markets": 4,
   "markets_sharp": 2,
@@ -1429,6 +1410,25 @@
   "markets": 28,
   "markets_sharp": 20,
   "outcomes": 168,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 4.152,
+   "ev_pct": 7.05,
+   "threshold_pct": 2.9,
+   "price": 2.7,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-19T10:30:43.498331+00:00",
+  "markets": 21,
+  "markets_sharp": 14,
+  "outcomes": 123,
   "capped": 0,
   "flagged": 0,
   "best": {
