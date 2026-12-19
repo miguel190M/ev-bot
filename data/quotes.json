@@ -46,8 +46,8 @@
       "Sydney Kings": 1.55
      },
      "sportsbet": {
-      "S.E. Melbourne Phoenix": 2.54,
-      "Sydney Kings": 1.52
+      "S.E. Melbourne Phoenix": 2.64,
+      "Sydney Kings": 1.49
      }
     },
     "home": "S.E. Melbourne Phoenix",
@@ -55,7 +55,7 @@
     "start": "2026-12-19T09:00:00Z"
    }
   ],
-  "ts": "2026-12-19T07:00:50.507063+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -412,7 +412,7 @@
     "start": "2026-12-20T04:00:00Z"
    }
   ],
-  "ts": "2026-12-19T07:00:50.507063+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -439,9 +439,33 @@
     "home": "Sydney Thunder",
     "lines": {},
     "start": "2026-12-19T08:15:00Z"
+   },
+   {
+    "away": "Hobart Hurricanes",
+    "books": {
+     "betfair_ex_au": {
+      "Hobart Hurricanes": 2.3,
+      "Perth Scorchers": 1.6
+     },
+     "pinnacle": {
+      "Hobart Hurricanes": 2.48,
+      "Perth Scorchers": 1.57
+     },
+     "playup": {
+      "Hobart Hurricanes": 2.35,
+      "Perth Scorchers": 1.6
+     },
+     "sportsbet": {
+      "Hobart Hurricanes": 2.52,
+      "Perth Scorchers": 1.51
+     }
+    },
+    "home": "Perth Scorchers",
+    "lines": {},
+    "start": "2026-12-20T08:15:00Z"
    }
   ],
-  "ts": "2026-12-19T07:00:50.507063+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -449,8 +473,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.32,
-      "Sri Lanka": 4.0
+      "India": 1.31,
+      "Sri Lanka": 4.1
      },
      "pinnacle": {
       "India": 1.27,
@@ -470,7 +494,7 @@
     "start": "2026-12-19T08:30:00Z"
    }
   ],
-  "ts": "2026-12-19T07:00:50.507063+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -478,9 +502,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 28.0,
+      "Draw": 25.0,
       "England": 1.12,
-      "South Africa": 12.0
+      "South Africa": 13.5
      }
     },
     "home": "South Africa",
@@ -488,7 +512,7 @@
     "start": "2026-12-19T08:00:00Z"
    }
   ],
-  "ts": "2026-12-19T07:00:50.507063+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -608,7 +632,7 @@
     "start": "2026-12-19T08:40:00Z"
    }
   ],
-  "ts": "2026-12-19T07:00:50.507063+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2524,12 +2548,12 @@
      "betfair_ex_au": {
       "AZ Alkmaar": 1.82,
       "Draw": 4.2,
-      "Excelsior": 4.3
+      "Excelsior": 4.4
      },
      "pinnacle": {
-      "AZ Alkmaar": 1.79,
+      "AZ Alkmaar": 1.78,
       "Draw": 4.14,
-      "Excelsior": 4.2
+      "Excelsior": 4.34
      },
      "playup": {
       "AZ Alkmaar": 1.75,
@@ -2537,9 +2561,9 @@
       "Excelsior": 4.0
      },
      "sportsbet": {
-      "AZ Alkmaar": 1.75,
-      "Draw": 4.0,
-      "Excelsior": 4.1
+      "AZ Alkmaar": 1.73,
+      "Draw": 3.9,
+      "Excelsior": 4.2
      }
     },
     "home": "Excelsior",
@@ -2554,7 +2578,7 @@
        [
         "Under",
         3.0,
-        1.89
+        1.9
        ]
       ]
      },
@@ -2574,9 +2598,66 @@
      }
     },
     "start": "2026-12-19T15:30:00Z"
+   },
+   {
+    "away": "Sparta Rotterdam",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "Fortuna Sittard": 2.86,
+      "Sparta Rotterdam": 2.58
+     },
+     "pinnacle": {
+      "Draw": 3.67,
+      "Fortuna Sittard": 2.74,
+      "Sparta Rotterdam": 2.54
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Fortuna Sittard": 2.65,
+      "Sparta Rotterdam": 2.45
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Fortuna Sittard": 2.6,
+      "Sparta Rotterdam": 2.45
+     }
+    },
+    "home": "Fortuna Sittard",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.92
+       ],
+       [
+        "Under",
+        2.75,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.68
+       ],
+       [
+        "Under",
+        2.5,
+        2.12
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-19T17:45:00Z"
    }
   ],
-  "ts": "2026-12-19T03:30:30.131136+00:00"
+  "ts": "2026-12-19T07:30:54.289865+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
