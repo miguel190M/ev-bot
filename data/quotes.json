@@ -52,35 +52,6 @@
   ],
   "ts": "2026-12-19T09:00:45.329915+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Sydney Kings",
-    "books": {
-     "betfair_ex_au": {
-      "S.E. Melbourne Phoenix": 2.26,
-      "Sydney Kings": 1.76
-     },
-     "pinnacle": {
-      "S.E. Melbourne Phoenix": 2.24,
-      "Sydney Kings": 1.67
-     },
-     "playup": {
-      "S.E. Melbourne Phoenix": 2.3,
-      "Sydney Kings": 1.6
-     },
-     "sportsbet": {
-      "S.E. Melbourne Phoenix": 2.26,
-      "Sydney Kings": 1.64
-     }
-    },
-    "home": "S.E. Melbourne Phoenix",
-    "lines": {},
-    "start": "2026-12-19T09:06:00Z"
-   }
-  ],
-  "ts": "2026-12-19T09:00:45.329915+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -1806,9 +1777,9 @@
     "away": "Josh Blenkiron",
     "books": {
      "sportsbet": {
-      "Draw": 21.0,
-      "Josh Blenkiron": 9.0,
-      "Steven Cairns": 1.1
+      "Draw": 23.0,
+      "Josh Blenkiron": 9.25,
+      "Steven Cairns": 1.09
      }
     },
     "home": "Steven Cairns",
@@ -1876,8 +1847,8 @@
     "books": {
      "betfair_ex_au": {
       "Anthony Cacace": 1.66,
-      "Draw": 21.0,
-      "Nick Ball": 2.7
+      "Draw": 19.0,
+      "Nick Ball": 2.72
      },
      "pinnacle": {
       "Anthony Cacace": 1.62,
@@ -1967,7 +1938,7 @@
     "books": {
      "betfair_ex_au": {
       "Devin Haney": 1.13,
-      "Draw": 15.5,
+      "Draw": 14.5,
       "Liam Paro": 10.0
      },
      "pinnacle": {
@@ -1985,7 +1956,7 @@
     "start": "2026-12-20T04:00:00Z"
    }
   ],
-  "ts": "2026-12-19T09:00:45.329915+00:00"
+  "ts": "2026-12-19T09:28:27.390375+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -1993,7 +1964,7 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.42,
+      "Hobart Hurricanes": 2.5,
       "Perth Scorchers": 1.6
      },
      "pinnacle": {
@@ -2014,7 +1985,7 @@
     "start": "2026-12-20T08:15:00Z"
    }
   ],
-  "ts": "2026-12-19T09:00:45.329915+00:00"
+  "ts": "2026-12-19T09:28:27.390375+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -2023,7 +1994,7 @@
     "books": {
      "betfair_ex_au": {
       "Australia": 5.3,
-      "Draw": 1.48,
+      "Draw": 1.49,
       "New Zealand": 6.8
      }
     },
@@ -2032,7 +2003,7 @@
     "start": "2026-12-20T00:30:00Z"
    }
   ],
-  "ts": "2026-12-19T09:00:45.329915+00:00"
+  "ts": "2026-12-19T09:28:27.390375+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -2041,11 +2012,11 @@
     "books": {
      "betfair_ex_au": {
       "Boston Bruins": 2.9,
-      "New Jersey Devils": 1.49
+      "New Jersey Devils": 1.5
      },
      "pinnacle": {
-      "Boston Bruins": 2.79,
-      "New Jersey Devils": 1.5
+      "Boston Bruins": 2.78,
+      "New Jersey Devils": 1.49
      },
      "playup": {
       "Boston Bruins": 2.6,
@@ -2088,9 +2059,115 @@
      }
     },
     "start": "2026-12-19T17:10:00Z"
+   },
+   {
+    "away": "Calgary Flames",
+    "books": {
+     "betfair_ex_au": {
+      "Calgary Flames": 3.15,
+      "Florida Panthers": 1.43
+     },
+     "pinnacle": {
+      "Calgary Flames": 3.1,
+      "Florida Panthers": 1.41
+     },
+     "playup": {
+      "Calgary Flames": 2.9,
+      "Florida Panthers": 1.42
+     },
+     "sportsbet": {
+      "Calgary Flames": 3.03,
+      "Florida Panthers": 1.39
+     }
+    },
+    "home": "Florida Panthers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.92
+       ],
+       [
+        "Under",
+        6.0,
+        1.95
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.71
+       ],
+       [
+        "Under",
+        5.5,
+        2.15
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-19T18:10:00Z"
+   },
+   {
+    "away": "Utah Mammoth",
+    "books": {
+     "betfair_ex_au": {
+      "Edmonton Oilers": 1.85,
+      "Utah Mammoth": 2.16
+     },
+     "pinnacle": {
+      "Edmonton Oilers": 1.84,
+      "Utah Mammoth": 2.06
+     },
+     "playup": {
+      "Edmonton Oilers": 1.83,
+      "Utah Mammoth": 1.98
+     },
+     "sportsbet": {
+      "Edmonton Oilers": 1.83,
+      "Utah Mammoth": 1.98
+     }
+    },
+    "home": "Edmonton Oilers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.85
+       ],
+       [
+        "Under",
+        6.0,
+        2.02
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.06
+       ],
+       [
+        "Under",
+        6.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-19T20:40:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T09:28:27.390375+00:00"
  },
  "soccer_efl_champ": {
   "events": [
