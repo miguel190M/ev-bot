@@ -34,12 +34,12 @@
     "away": "Brisbane Bullets",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.5,
-      "Brisbane Bullets": 2.84
+      "Adelaide 36ers": 1.48,
+      "Brisbane Bullets": 3.0
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.45,
-      "Brisbane Bullets": 2.8
+      "Adelaide 36ers": 1.43,
+      "Brisbane Bullets": 2.85
      },
      "playup": {
       "Adelaide 36ers": 1.45,
@@ -47,7 +47,7 @@
      },
      "sportsbet": {
       "Adelaide 36ers": 1.44,
-      "Brisbane Bullets": 2.81
+      "Brisbane Bullets": 2.82
      }
     },
     "home": "Adelaide 36ers",
@@ -79,7 +79,7 @@
     "start": "2026-12-19T09:00:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -395,8 +395,8 @@
     "away": "Abel Ramos",
     "books": {
      "betfair_ex_au": {
-      "Abel Ramos": 4.5,
-      "Brian Norman Jr": 1.16,
+      "Abel Ramos": 4.0,
+      "Brian Norman Jr": 1.21,
       "Draw": 17.0
      },
      "pinnacle": {
@@ -404,8 +404,8 @@
       "Brian Norman Jr": 1.16
      },
      "sportsbet": {
-      "Abel Ramos": 7.0,
-      "Brian Norman Jr": 1.12,
+      "Abel Ramos": 6.75,
+      "Brian Norman Jr": 1.13,
       "Draw": 21.0
      }
     },
@@ -436,7 +436,7 @@
     "start": "2026-12-20T04:00:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -444,7 +444,7 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Sydney Sixers": 1.8,
+      "Sydney Sixers": 1.81,
       "Sydney Thunder": 2.22
      },
      "pinnacle": {
@@ -465,7 +465,7 @@
     "start": "2026-12-19T08:15:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -490,7 +490,7 @@
     "start": "2026-12-19T08:30:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -498,7 +498,7 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 30.0,
+      "Draw": 29.0,
       "England": 1.13,
       "South Africa": 11.5
      }
@@ -508,7 +508,7 @@
     "start": "2026-12-19T08:00:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -571,73 +571,16 @@
  "soccer_australia_aleague": {
   "events": [
    {
-    "away": "Western Sydney Wanderers",
-    "books": {
-     "betfair_ex_au": {
-      "Brisbane Roar": 2.82,
-      "Draw": 3.9,
-      "Western Sydney Wanderers": 2.52
-     },
-     "pinnacle": {
-      "Brisbane Roar": 2.74,
-      "Draw": 3.76,
-      "Western Sydney Wanderers": 2.5
-     },
-     "playup": {
-      "Brisbane Roar": 2.65,
-      "Draw": 3.65,
-      "Western Sydney Wanderers": 2.4
-     },
-     "sportsbet": {
-      "Brisbane Roar": 2.7,
-      "Draw": 3.6,
-      "Western Sydney Wanderers": 2.4
-     }
-    },
-    "home": "Brisbane Roar",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.0,
-        1.99
-       ],
-       [
-        "Under",
-        3.0,
-        1.9
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.58
-       ],
-       [
-        "Under",
-        2.5,
-        2.35
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-19T06:00:00Z"
-   },
-   {
     "away": "Melbourne Victory",
     "books": {
      "betfair_ex_au": {
       "Draw": 3.45,
-      "Melbourne City": 2.4,
+      "Melbourne City": 2.38,
       "Melbourne Victory": 3.25
      },
      "pinnacle": {
       "Draw": 3.46,
-      "Melbourne City": 2.33,
+      "Melbourne City": 2.34,
       "Melbourne Victory": 3.19
      },
      "playup": {
@@ -685,7 +628,7 @@
     "start": "2026-12-19T08:40:00Z"
    }
   ],
-  "ts": "2026-12-19T05:30:36.537488+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -2425,22 +2368,22 @@
      "betfair_ex_au": {
       "Draw": 3.8,
       "Parma": 4.6,
-      "Sassuolo": 1.9
+      "Sassuolo": 1.89
      },
      "pinnacle": {
-      "Draw": 3.73,
-      "Parma": 4.39,
+      "Draw": 3.65,
+      "Parma": 4.51,
       "Sassuolo": 1.86
      },
      "playup": {
-      "Draw": 3.5,
-      "Parma": 4.0,
-      "Sassuolo": 1.83
+      "Draw": 3.55,
+      "Parma": 4.1,
+      "Sassuolo": 1.8
      },
      "sportsbet": {
       "Draw": 3.6,
-      "Parma": 4.3,
-      "Sassuolo": 1.82
+      "Parma": 4.5,
+      "Sassuolo": 1.8
      }
     },
     "home": "Sassuolo",
@@ -2450,12 +2393,12 @@
        [
         "Over",
         2.75,
-        2.11
+        2.12
        ],
        [
         "Under",
         2.75,
-        1.8
+        1.79
        ]
       ]
      },
@@ -2475,9 +2418,66 @@
      }
     },
     "start": "2026-12-19T14:00:00Z"
+   },
+   {
+    "away": "Como",
+    "books": {
+     "betfair_ex_au": {
+      "AC Milan": 2.7,
+      "Como": 2.78,
+      "Draw": 3.65
+     },
+     "pinnacle": {
+      "AC Milan": 2.64,
+      "Como": 2.7,
+      "Draw": 3.55
+     },
+     "playup": {
+      "AC Milan": 2.55,
+      "Como": 2.55,
+      "Draw": 3.35
+     },
+     "sportsbet": {
+      "AC Milan": 2.6,
+      "Como": 2.6,
+      "Draw": 3.45
+     }
+    },
+    "home": "AC Milan",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.04
+       ],
+       [
+        "Under",
+        2.75,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.75
+       ],
+       [
+        "Under",
+        2.5,
+        2.02
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-19T17:00:00Z"
    }
   ],
-  "ts": "2026-12-19T02:00:40.992639+00:00"
+  "ts": "2026-12-19T06:00:36.768844+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
