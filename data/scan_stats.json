@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-17T22:18:44.328126+00:00",
-  "markets": 14,
-  "markets_sharp": 7,
-  "outcomes": 62,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.86,
-   "ev_pct": 0.3,
-   "threshold_pct": 3.16,
-   "price": 2.08,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-17T22:30:31.046812+00:00",
-  "markets": 12,
-  "markets_sharp": 7,
-  "outcomes": 54,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.55,
-   "ev_pct": 1.14,
-   "threshold_pct": 2.69,
-   "price": 2.06,
-   "outcome": "Melbourne Stars",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-17T23:00:55.244034+00:00",
   "markets": 53,
   "markets_sharp": 30,
@@ -1448,6 +1410,25 @@
   "markets": 75,
   "markets_sharp": 55,
   "outcomes": 377,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.008,
+   "ev_pct": 5.51,
+   "threshold_pct": 2.5,
+   "price": 1.39,
+   "outcome": "Theophilous Allotey",
+   "book": "Betfair",
+   "matchup": "Charlie Edwards @ Theophilous Allotey",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-19T22:30:40.675707+00:00",
+  "markets": 37,
+  "markets_sharp": 26,
+  "outcomes": 203,
   "capped": 0,
   "flagged": 0,
   "best": {
