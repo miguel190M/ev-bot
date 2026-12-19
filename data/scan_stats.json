@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-17T08:00:38.302528+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 18,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.585,
-   "ev_pct": 0.95,
-   "threshold_pct": 2.53,
-   "price": 1.6,
-   "outcome": "Hobart Hurricanes",
-   "book": "Betfair",
-   "matchup": "Brisbane Heat @ Hobart Hurricanes",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-17T08:30:29.737002+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 15,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.408,
-   "ev_pct": -0.91,
-   "threshold_pct": 2.5,
-   "price": 1.22,
-   "outcome": "Sydney Kings",
-   "book": "Betfair",
-   "matchup": "Cairns Taipans @ Sydney Kings",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-17T09:00:35.375562+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -1429,6 +1391,25 @@
   "markets": 16,
   "markets_sharp": 14,
   "outcomes": 88,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.375,
+   "ev_pct": 6.27,
+   "threshold_pct": 2.89,
+   "price": 2.68,
+   "outcome": "Nick Ball",
+   "book": "Betfair",
+   "matchup": "Nick Ball @ Anthony Cacace",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-19T08:30:33.624731+00:00",
+  "markets": 69,
+  "markets_sharp": 45,
+  "outcomes": 456,
   "capped": 0,
   "flagged": 0,
   "best": {
