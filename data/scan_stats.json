@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-18T12:30:36.598020+00:00",
-  "markets": 15,
-  "markets_sharp": 9,
-  "outcomes": 102,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.634,
-   "ev_pct": 5.26,
-   "threshold_pct": 2.63,
-   "price": 1.88,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Sydney Sixers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T13:00:42.572465+00:00",
   "markets": 53,
   "markets_sharp": 21,
@@ -1459,6 +1440,25 @@
    "book": "SportsBet",
    "matchup": "Brisbane Heat @ Melbourne Stars",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T12:41:32.780719+00:00",
+  "markets": 6,
+  "markets_sharp": 5,
+  "outcomes": 27,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.014,
+   "ev_pct": 5.51,
+   "threshold_pct": 2.5,
+   "price": 1.28,
+   "outcome": "Jerry Lartey",
+   "book": "SportsBet",
+   "matchup": "Rimpassakde Kinda @ Jerry Lartey",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
