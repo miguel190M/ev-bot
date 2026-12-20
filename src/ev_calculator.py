@@ -336,6 +336,69 @@ def find_hedge_arbs(event: dict, held: list) -> list[dict]:
     return out
 
 
+def _arb_pairs(market_key: str, names: set) -> list:
+    """Complementary outcome pairs that can be backed against each other: a 2-way head-to-head, or
+    Over X / Under X for the same line. 3-way (draw) markets and spreads are skipped."""
+    if market_key == "h2h":
+        return [tuple(sorted(names))] if len(names) == 2 else []
+    if market_key == "totals":
+        return [(n, "Under " + n[5:]) for n in sorted(names) if n.startswith("Over ") and "Under " + n[5:] in names]
+    return []
+
+
+def find_cross_arbs(event: dict, outlay: float | None = None) -> list[dict]:
+    """Arbitrage with nothing held: for each 2-way market, take the best commission-adjusted price on
+    each side across the bettable books; if those are at two different books and the implied
+    probabilities sum to under 1 by at least CROSS_ARB_MIN_PROFIT_PCT, return the pair of legs with
+    stakes that pay the same whichever side wins. Each leg is an ordinary opportunity so /bet can log it."""
+    outlay = outlay or config.CROSS_ARB_OUTLAY
+    out = []
+    for market_key in ("h2h", "totals"):
+        book_prices, book_titles = _extract_book_prices(event, market_key)
+        names = {n for prices in book_prices.values() for n in prices}
+        for a, b in _arb_pairs(market_key, names):
+            best = {}
+            for outcome in (a, b):
+                for book_key, prices in book_prices.items():
+                    if book_key not in config.BETTABLE_BOOKS or not prices.get(outcome):
+                        continue
+                    comm = config.get_commission_rate(book_key, event["sport_key"])
+                    eff = _effective_price(prices[outcome], comm)
+                    if outcome not in best or eff > best[outcome][0]:
+                        best[outcome] = (eff, book_key, prices[outcome], comm)
+            if len(best) != 2 or best[a][1] == best[b][1]:
+                continue
+            inv = 1 / best[a][0] + 1 / best[b][0]
+            if inv >= 1:
+                continue
+            stakes = {o: round(outlay * (1 / best[o][0]) / inv, 2) for o in (a, b)}
+            total = sum(stakes.values())
+            payouts = {o: stakes[o] * best[o][0] for o in (a, b)}
+            profit = min(payouts.values()) - total
+            pct = 100 * profit / total
+            if pct < config.CROSS_ARB_MIN_PROFIT_PCT:
+                continue
+            fair = _fair_probabilities(book_prices)
+            legs = []
+            for o in (a, b):
+                eff, book_key, price, comm = best[o]
+                f = fair.get(o)
+                if f:
+                    fp, nb, anchor, sp, cp, dis = f["prob"], f["n_books"], f["anchor"], f["sharp_prob"], f["consensus_prob"], f["disagree"]
+                else:
+                    fp, nb, anchor, sp, cp, dis = (1 / eff) / inv, 0, "retail_consensus", None, None, False
+                leg = _make_opportunity(event, market_key, book_key, book_titles[book_key], price, o, fp, nb, comm,
+                                        eff * fp - 1, anchor=anchor, sharp_prob=sp, consensus_prob=cp, disagree=dis)
+                leg["xarb_stake"] = stakes[o]
+                legs.append(leg)
+            out.append({"event_id": event["id"], "sport_key": event["sport_key"], "market_key": market_key,
+                        "commence_time": event["commence_time"], "home_team": event.get("home_team"),
+                        "away_team": event.get("away_team"), "legs": legs, "outlay": round(total, 2),
+                        "profit": round(profit, 2), "profit_pct": round(pct, 2),
+                        "pair": f"{a}|{b}"})
+    return out
+
+
 def get_reference_fair_odds(event: dict, outcome: str, market_key: str = "h2h") -> float | None:
     """Fair odds for one specific outcome from the current reference
     consensus in the given market - independent of any bettable book's own

@@ -71,6 +71,7 @@ def run_scan(candidates: dict, bet_ledger: dict, odds_cache: dict) -> int:
             open_bets_by_event.setdefault(bet["event_id"], []).append(bet)
             held_by_event.setdefault(bet["event_id"], []).append((bid, bet))
     arb_opportunities = []
+    cross_arbs = []
 
     far_scan_state = _load_far_scan_state()
     run_stats = scan_stats.new_stats()
@@ -165,6 +166,11 @@ def run_scan(candidates: dict, bet_ledger: dict, odds_cache: dict) -> int:
             all_opportunities.extend(ev_calculator.find_positive_ev(event, run_stats))
             if event["id"] in held_by_event:
                 arb_opportunities.extend(ev_calculator.find_hedge_arbs(event, held_by_event[event["id"]]))
+            else:
+                try:
+                    cross_arbs.extend(ev_calculator.find_cross_arbs(event))
+                except Exception as e:
+                    print(f"Cross-book arb check failed for {event.get('id')}: {e}")
 
     _save_far_scan_state(far_scan_state)
     capped_picks = run_stats.pop("capped_picks", [])
@@ -237,8 +243,27 @@ def run_scan(candidates: dict, bet_ledger: dict, odds_cache: dict) -> int:
         telegram_alerts.send_alert(opp, bet_id)
         print(f"  Alerted [{bet_id}]: {opp['bookmaker_title']} {opp['outcome']} @ {opp['price']} ({opp['ev_pct']}% EV)")
 
+    _alert_cross_arbs(cross_arbs, candidates, st)
+
     state.save_state(st)
     return total_credits_used
+
+
+def _alert_cross_arbs(cross_arbs: list, candidates: dict, st: dict):
+    """Arbitrage between two bettable books with no bet held. Re-alerts only if the locked profit
+    improves by MIN_EV_DELTA_TO_REALERT points over the last alert (same rule as +EV alerts)."""
+    if not cross_arbs:
+        return
+    pseudo = [{"event_id": a["event_id"], "bookmaker_key": "xarb", "outcome": f"{a['market_key']}|{a['pair']}",
+               "ev_pct": a["profit_pct"], "commence_time": a["commence_time"], "_arb": a} for a in cross_arbs]
+    for p in state.filter_new_or_changed(pseudo, st):
+        arb = p["_arb"]
+        ids = [bets.register_candidate(leg, candidates) for leg in arb["legs"]]
+        for bid in ids:
+            candidates[bid]["alerted_at"] = datetime.now(timezone.utc).isoformat()
+        telegram_alerts.send_cross_arb(arb, ids)
+        print(f"  CROSS ARB [{', '.join(ids)}]: {arb['pair']} +${arb['profit']} ({arb['profit_pct']}%) "
+              f"{' / '.join(l['bookmaker_title'] + ' ' + str(l['price']) for l in arb['legs'])}")
 
 
 def _clv_line(s: dict) -> str:
