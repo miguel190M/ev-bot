@@ -828,35 +828,6 @@
   ],
   "ts": "2026-12-20T06:00:35.164578+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Perth Wildcats",
-    "books": {
-     "betfair_ex_au": {
-      "Cairns Taipans": 1.92,
-      "Perth Wildcats": 2.04
-     },
-     "pinnacle": {
-      "Cairns Taipans": 1.85,
-      "Perth Wildcats": 1.96
-     },
-     "playup": {
-      "Cairns Taipans": 1.86,
-      "Perth Wildcats": 1.92
-     },
-     "sportsbet": {
-      "Cairns Taipans": 1.83,
-      "Perth Wildcats": 1.98
-     }
-    },
-    "home": "Cairns Taipans",
-    "lines": {},
-    "start": "2026-12-20T06:06:00Z"
-   }
-  ],
-  "ts": "2026-12-20T06:00:35.164578+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -950,7 +921,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 15.0,
-      "Jarrell Miller": 1.42,
+      "Jarrell Miller": 1.41,
       "Tony Yoka": 3.45
      },
      "pinnacle": {
@@ -1059,7 +1030,7 @@
     "start": "2026-12-20T15:00:00Z"
    }
   ],
-  "ts": "2026-12-20T06:00:35.164578+00:00"
+  "ts": "2026-12-20T06:30:30.014353+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -1088,7 +1059,7 @@
     "start": "2026-12-20T08:15:00Z"
    }
   ],
-  "ts": "2026-12-20T06:00:35.164578+00:00"
+  "ts": "2026-12-20T06:30:30.014353+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1096,9 +1067,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 180.0,
-      "England": 1.17,
-      "South Africa": 6.8
+      "Draw": 200.0,
+      "England": 1.18,
+      "South Africa": 6.6
      }
     },
     "home": "South Africa",
@@ -1106,7 +1077,7 @@
     "start": "2026-12-20T08:00:00Z"
    }
   ],
-  "ts": "2026-12-20T06:00:35.164578+00:00"
+  "ts": "2026-12-20T06:30:30.014353+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1172,24 +1143,24 @@
     "away": "Newcastle Jets FC",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 2.36,
-      "Draw": 4.2,
-      "Newcastle Jets FC": 2.9
+      "Adelaide United": 2.32,
+      "Draw": 4.1,
+      "Newcastle Jets FC": 2.98
      },
      "pinnacle": {
-      "Adelaide United": 2.33,
-      "Draw": 4.09,
-      "Newcastle Jets FC": 2.8
+      "Adelaide United": 2.27,
+      "Draw": 4.11,
+      "Newcastle Jets FC": 2.88
      },
      "playup": {
       "Adelaide United": 2.2,
       "Draw": 3.85,
-      "Newcastle Jets FC": 2.8
+      "Newcastle Jets FC": 2.85
      },
      "sportsbet": {
-      "Adelaide United": 2.25,
+      "Adelaide United": 2.2,
       "Draw": 3.9,
-      "Newcastle Jets FC": 2.75
+      "Newcastle Jets FC": 2.85
      }
     },
     "home": "Adelaide United",
@@ -1204,7 +1175,7 @@
        [
         "Under",
         3.5,
-        1.95
+        1.96
        ]
       ]
      },
@@ -1226,7 +1197,7 @@
     "start": "2026-12-20T08:00:00Z"
    }
   ],
-  "ts": "2026-12-20T06:00:35.164578+00:00"
+  "ts": "2026-12-20T06:30:30.014353+00:00"
  },
  "soccer_epl": {
   "events": [
@@ -1467,24 +1438,24 @@
     "away": "VfB Stuttgart",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.8,
+      "Draw": 3.9,
       "SC Freiburg": 2.06,
-      "VfB Stuttgart": 3.85
+      "VfB Stuttgart": 3.75
      },
      "pinnacle": {
-      "Draw": 3.7,
+      "Draw": 3.77,
       "SC Freiburg": 2.03,
-      "VfB Stuttgart": 3.72
+      "VfB Stuttgart": 3.65
      },
      "playup": {
-      "Draw": 3.5,
-      "SC Freiburg": 2.0,
+      "Draw": 3.55,
+      "SC Freiburg": 1.98,
       "VfB Stuttgart": 3.4
      },
      "sportsbet": {
-      "Draw": 3.6,
+      "Draw": 3.7,
       "SC Freiburg": 2.0,
-      "VfB Stuttgart": 3.6
+      "VfB Stuttgart": 3.5
      }
     },
     "home": "SC Freiburg",
@@ -1494,12 +1465,126 @@
        [
         "Over",
         3.0,
-        1.99
+        1.93
        ],
        [
         "Under",
         3.0,
-        1.9
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.35
+       ],
+       [
+        "Under",
+        3.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-20T14:30:00Z"
+   },
+   {
+    "away": "TSG Hoffenheim",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.5,
+      "TSG Hoffenheim": 1.84,
+      "Union Berlin": 4.2
+     },
+     "pinnacle": {
+      "Draw": 4.35,
+      "TSG Hoffenheim": 1.8,
+      "Union Berlin": 4.05
+     },
+     "playup": {
+      "Draw": 4.1,
+      "TSG Hoffenheim": 1.72,
+      "Union Berlin": 3.85
+     },
+     "sportsbet": {
+      "Draw": 4.25,
+      "TSG Hoffenheim": 1.77,
+      "Union Berlin": 4.0
+     }
+    },
+    "home": "Union Berlin",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.85
+       ],
+       [
+        "Under",
+        3.25,
+        2.04
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.02
+       ],
+       [
+        "Under",
+        3.5,
+        1.75
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-20T16:30:00Z"
+   },
+   {
+    "away": "Borussia Monchengladbach",
+    "books": {
+     "betfair_ex_au": {
+      "Borussia Monchengladbach": 3.1,
+      "Draw": 3.9,
+      "FC Schalke 04": 2.34
+     },
+     "pinnacle": {
+      "Borussia Monchengladbach": 3.08,
+      "Draw": 3.72,
+      "FC Schalke 04": 2.29
+     },
+     "playup": {
+      "Borussia Monchengladbach": 2.9,
+      "Draw": 3.55,
+      "FC Schalke 04": 2.2
+     },
+     "sportsbet": {
+      "Borussia Monchengladbach": 2.95,
+      "Draw": 3.7,
+      "FC Schalke 04": 2.2
+     }
+    },
+    "home": "FC Schalke 04",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.01
+       ],
+       [
+        "Under",
+        3.0,
+        1.88
        ]
       ]
      },
@@ -1508,20 +1593,20 @@
        [
         "Over",
         2.5,
-        1.55
+        1.58
        ],
        [
         "Under",
         2.5,
-        2.35
+        2.3
        ]
       ]
      }
     },
-    "start": "2026-12-20T14:30:00Z"
+    "start": "2026-12-20T18:30:00Z"
    }
   ],
-  "ts": "2026-12-20T02:30:43.819517+00:00"
+  "ts": "2026-12-20T06:30:30.014353+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
