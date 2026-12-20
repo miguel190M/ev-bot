@@ -1030,7 +1030,7 @@
     "start": "2026-12-20T15:00:00Z"
    }
   ],
-  "ts": "2026-12-20T07:30:51.658056+00:00"
+  "ts": "2026-12-20T08:00:34.553756+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -1038,20 +1038,20 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.72,
-      "Perth Scorchers": 1.57
+      "Hobart Hurricanes": 3.15,
+      "Perth Scorchers": 1.45
      },
      "pinnacle": {
-      "Hobart Hurricanes": 2.64,
-      "Perth Scorchers": 1.51
+      "Hobart Hurricanes": 2.79,
+      "Perth Scorchers": 1.46
      },
      "playup": {
-      "Hobart Hurricanes": 2.6,
-      "Perth Scorchers": 1.5
+      "Hobart Hurricanes": 2.9,
+      "Perth Scorchers": 1.42
      },
      "sportsbet": {
-      "Hobart Hurricanes": 2.69,
-      "Perth Scorchers": 1.45
+      "Hobart Hurricanes": 2.8,
+      "Perth Scorchers": 1.42
      }
     },
     "home": "Perth Scorchers",
@@ -1062,8 +1062,8 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.0,
-      "Melbourne Stars": 1.84
+      "Brisbane Heat": 2.02,
+      "Melbourne Stars": 1.7
      },
      "pinnacle": {
       "Brisbane Heat": 2.08,
@@ -1083,25 +1083,7 @@
     "start": "2026-12-21T08:15:00Z"
    }
   ],
-  "ts": "2026-12-20T07:30:51.658056+00:00"
- },
- "cricket_test_match": {
-  "events": [
-   {
-    "away": "England",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 160.0,
-      "England": 1.17,
-      "South Africa": 6.6
-     }
-    },
-    "home": "South Africa",
-    "lines": {},
-    "start": "2026-12-20T08:00:00Z"
-   }
-  ],
-  "ts": "2026-12-20T07:30:51.658056+00:00"
+  "ts": "2026-12-20T08:00:34.553756+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1210,68 +1192,6 @@
      }
     },
     "start": "2026-12-20T18:10:00Z"
-   }
-  ],
-  "ts": "2026-12-20T07:30:51.658056+00:00"
- },
- "soccer_australia_aleague": {
-  "events": [
-   {
-    "away": "Newcastle Jets FC",
-    "books": {
-     "betfair_ex_au": {
-      "Adelaide United": 2.26,
-      "Draw": 4.2,
-      "Newcastle Jets FC": 3.05
-     },
-     "pinnacle": {
-      "Adelaide United": 2.23,
-      "Draw": 4.13,
-      "Newcastle Jets FC": 2.93
-     },
-     "playup": {
-      "Adelaide United": 2.15,
-      "Draw": 3.85,
-      "Newcastle Jets FC": 2.9
-     },
-     "sportsbet": {
-      "Adelaide United": 2.2,
-      "Draw": 4.0,
-      "Newcastle Jets FC": 2.85
-     }
-    },
-    "home": "Adelaide United",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.75,
-        2.04
-       ],
-       [
-        "Under",
-        3.75,
-        1.85
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        1.8
-       ],
-       [
-        "Under",
-        3.5,
-        1.98
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-20T08:00:00Z"
    }
   ],
   "ts": "2026-12-20T07:30:51.658056+00:00"
