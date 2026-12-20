@@ -65,6 +65,38 @@ def format_message(opp: dict, bet_id: str | None = None) -> str:
     )
 
 
+def format_cross_arb(arb: dict, ids: list) -> str:
+    """Two-leg arbitrage with nothing held: both legs, the stake for each and the profit locked."""
+    first = arb["legs"][0]
+    matchup = f"{first.get('away_team')} @ {first.get('home_team')}" if first.get("away_team") else first.get("home_team", "")
+    lines = [
+        f"💰 ARBITRAGE (+${arb['profit']:.2f}, +{arb['profit_pct']:.1f}% locked after commission)",
+        f"Sport: {first['sport_key']}   Market: {arb['market_key']}",
+        f"Event: {matchup}",
+        f"Start: {datetime.fromisoformat(first['commence_time'].replace('Z', '+00:00')).astimezone(SYDNEY).strftime('%a %d %b, %I:%M%p %Z')}",
+        "",
+    ]
+    for n, (leg, bid) in enumerate(zip(arb["legs"], ids), 1):
+        lines.append(f"Leg {n}: back {leg['outcome']} @ {leg['price']} on {leg['bookmaker_title']} - stake ${leg['xarb_stake']:.2f}"
+                     + (f"   /bet {bid} {leg['xarb_stake']:.2f}" if bid else ""))
+    lines += [
+        "",
+        f"Outlay ${arb['outlay']:.2f}, same payout whichever side wins.",
+        "Before placing: check both prices and the available size live (place the Betfair leg first if there is one), "
+        "and check how each book settles an abandoned or tied match. If a leg only partly fills, tell me and I'll rebalance.",
+    ]
+    return "\n".join(lines)
+
+
+def send_cross_arb(arb: dict, ids: list):
+    if not config.TELEGRAM_BOT_TOKEN or not config.TELEGRAM_CHAT_ID:
+        print("Telegram not configured - would have sent:\n" + format_cross_arb(arb, ids))
+        return
+    from .telegram_commands import telegram_request
+    url = f"https://api.telegram.org/bot{config.TELEGRAM_BOT_TOKEN}/sendMessage"
+    telegram_request("POST", url, json={"chat_id": config.TELEGRAM_CHAT_ID, "text": format_cross_arb(arb, ids)})
+
+
 def send_alert(opp: dict, bet_id: str | None = None):
     if not config.TELEGRAM_BOT_TOKEN or not config.TELEGRAM_CHAT_ID:
         print("Telegram not configured - would have sent:\n" + format_message(opp, bet_id))

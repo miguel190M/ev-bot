@@ -188,6 +188,9 @@ def suggested_stake(ev_pct: float, price: float, commission: float = 0.0, large_
 # be arbed with two bets; the arb must lock in at least this % of total outlay
 # (guaranteed profit / (what you hold + the hedge stake)), after commission.
 # Smaller arbs do not alert - the other side then stays silent as usual.
+# Cross-book arbitrage (two outcomes of one market, backed at two different bettable books, no bet held yet)
+CROSS_ARB_MIN_PROFIT_PCT = float(os.environ.get("CROSS_ARB_MIN_PROFIT_PCT", "3"))   # locked profit, % of outlay, after commission
+CROSS_ARB_OUTLAY = float(os.environ.get("CROSS_ARB_OUTLAY", "200"))                  # total $ both legs, used to size the stakes shown
 ARB_MIN_PROFIT_PCT = float(os.environ.get("ARB_MIN_PROFIT_PCT", "5"))
 
 # Closing-line capture for CLV: an open bet whose event starts within this
