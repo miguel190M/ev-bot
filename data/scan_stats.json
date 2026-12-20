@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-18T10:30:49.112096+00:00",
-  "markets": 5,
-  "markets_sharp": 3,
-  "outcomes": 29,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.83,
-   "ev_pct": 0.03,
-   "threshold_pct": 2.86,
-   "price": 2.58,
-   "outcome": "Sydney Thunder",
-   "book": "Betfair",
-   "matchup": "Sydney Sixers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T11:00:43.723758+00:00",
   "markets": 5,
   "markets_sharp": 2,
@@ -1448,6 +1429,25 @@
   "markets": 42,
   "markets_sharp": 30,
   "outcomes": 248,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.747,
+   "ev_pct": 6.33,
+   "threshold_pct": 2.59,
+   "price": 1.76,
+   "outcome": "Melbourne Stars",
+   "book": "SportsBet",
+   "matchup": "Brisbane Heat @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T11:00:39.118136+00:00",
+  "markets": 26,
+  "markets_sharp": 17,
+  "outcomes": 167,
   "capped": 0,
   "flagged": 0,
   "best": {
