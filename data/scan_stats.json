@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-18T04:30:55.671183+00:00",
-  "markets": 3,
-  "markets_sharp": 2,
-  "outcomes": 15,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.134,
-   "ev_pct": 5.95,
-   "threshold_pct": 2.82,
-   "price": 2.45,
-   "outcome": "New Zealand Breakers",
-   "book": "SportsBet",
-   "matchup": "Tasmania JackJumpers @ New Zealand Breakers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T05:00:57.487555+00:00",
   "markets": 7,
   "markets_sharp": 4,
@@ -1449,6 +1430,25 @@
   "markets_sharp": 7,
   "outcomes": 49,
   "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 2.289,
+   "ev_pct": 4.79,
+   "threshold_pct": 2.5,
+   "price": 1.47,
+   "outcome": "Samuel Takyi",
+   "book": "SportsBet",
+   "matchup": "Reece Bellotti @ Samuel Takyi",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T05:00:46.133859+00:00",
+  "markets": 21,
+  "markets_sharp": 11,
+  "outcomes": 105,
+  "capped": 2,
   "flagged": 0,
   "best": {
    "gap": 2.289,
