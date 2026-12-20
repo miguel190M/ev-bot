@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-18T09:30:43.055482+00:00",
-  "markets": 13,
-  "markets_sharp": 10,
-  "outcomes": 83,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.871,
-   "ev_pct": -0.37,
-   "threshold_pct": 2.5,
-   "price": 1.2,
-   "outcome": "Olympiacos",
-   "book": "Betfair",
-   "matchup": "KK Partizan NIS @ Olympiacos",
-   "sport_key": "basketball_euroleague",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-18T10:00:39.129571+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 19,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.83,
-   "ev_pct": 0.03,
-   "threshold_pct": 2.86,
-   "price": 2.58,
-   "outcome": "Sydney Thunder",
-   "book": "Betfair",
-   "matchup": "Sydney Sixers @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T10:30:49.112096+00:00",
   "markets": 5,
   "markets_sharp": 3,
@@ -1459,6 +1421,25 @@
    "book": "SportsBet",
    "matchup": "Reece Bellotti @ Samuel Takyi",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T10:00:39.207748+00:00",
+  "markets": 59,
+  "markets_sharp": 42,
+  "outcomes": 385,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.747,
+   "ev_pct": 6.33,
+   "threshold_pct": 2.59,
+   "price": 1.76,
+   "outcome": "Melbourne Stars",
+   "book": "SportsBet",
+   "matchup": "Brisbane Heat @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
