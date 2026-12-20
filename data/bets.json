@@ -6151,8 +6151,8 @@
     "large_edge": false,
     "arb_hedge": false,
     "stake": 20.0,
-    "status": "open",
-    "profit": null,
+    "status": "won",
+    "profit": 2.72,
     "source": "live",
     "bookmaker_key": "betfair_ex_au",
     "alerted_at": "2026-12-19T03:30:30.135331+00:00",
@@ -6163,7 +6163,11 @@
     "closing_fair_odds": 1.153,
     "closing_captured_at": "2026-12-20T03:30:34.739571+00:00",
     "closing_betfair_odds": 1.2,
-    "settle_reminded_at": "2026-12-20T10:00:42.770484+00:00"
+    "settle_reminded_at": "2026-12-20T10:00:42.770484+00:00",
+    "settled_manually": true,
+    "clv_pct": -1.13,
+    "net_clv_pct": -1.49,
+    "resolved_at": "2026-12-20T11:30:30.611649+00:00"
   },
   "7297": {
     "event_id": "4110c9321c852c4ca8cb9797467ff99b",
@@ -6282,7 +6286,7 @@
     "alert_price": 1.39,
     "alert_ev_pct": 5.51,
     "closing_fair_odds": 1.306,
-    "closing_captured_at": "2026-12-20T11:00:39.119354+00:00",
+    "closing_captured_at": "2026-12-20T11:30:35.468708+00:00",
     "closing_betfair_odds": 1.451
   },
   "eb49": {
@@ -6310,7 +6314,7 @@
     "lead_hours": 19.0,
     "logged_at": "2026-12-19T23:00:32.868657+00:00",
     "closing_fair_odds": 1.403,
-    "closing_captured_at": "2026-12-20T11:00:39.119354+00:00",
+    "closing_captured_at": "2026-12-20T11:30:35.468708+00:00",
     "closing_betfair_odds": 1.525
   },
   "6e2a": {
@@ -6490,8 +6494,8 @@
     "alert_price": 2.72,
     "alert_ev_pct": 5.62,
     "closing_fair_odds": 2.526,
-    "closing_captured_at": "2026-12-20T11:00:39.119354+00:00",
-    "closing_betfair_odds": 2.546
+    "closing_captured_at": "2026-12-20T11:30:35.468708+00:00",
+    "closing_betfair_odds": 2.494
   },
   "8ac2": {
     "event_id": "f430f0bfe5dfe8f708829deccbd83eb2",
@@ -6518,7 +6522,7 @@
     "lead_hours": 22.2,
     "logged_at": "2026-12-20T11:00:33.470994+00:00",
     "closing_fair_odds": 1.655,
-    "closing_captured_at": "2026-12-20T11:00:39.119354+00:00",
-    "closing_betfair_odds": 1.647
+    "closing_captured_at": "2026-12-20T11:30:35.468708+00:00",
+    "closing_betfair_odds": 1.669
   }
 }

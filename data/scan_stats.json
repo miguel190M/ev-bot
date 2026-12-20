@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-18T11:00:43.723758+00:00",
-  "markets": 5,
-  "markets_sharp": 2,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.535,
-   "ev_pct": 4.87,
-   "threshold_pct": 5.4,
-   "price": 3.2,
-   "outcome": "Australia",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-18T11:30:32.054534+00:00",
-  "markets": 5,
-  "markets_sharp": 2,
-  "outcomes": 33,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.578,
-   "ev_pct": -2.0,
-   "threshold_pct": 1.58,
-   "price": 1.29,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_odi",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-18T12:00:37.901082+00:00",
   "markets": 9,
   "markets_sharp": 5,
@@ -1448,6 +1410,25 @@
   "markets": 26,
   "markets_sharp": 17,
   "outcomes": 167,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.747,
+   "ev_pct": 6.33,
+   "threshold_pct": 2.59,
+   "price": 1.76,
+   "outcome": "Melbourne Stars",
+   "book": "SportsBet",
+   "matchup": "Brisbane Heat @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T11:30:35.466452+00:00",
+  "markets": 32,
+  "markets_sharp": 20,
+  "outcomes": 187,
   "capped": 0,
   "flagged": 0,
   "best": {
