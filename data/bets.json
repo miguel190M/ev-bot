@@ -6285,7 +6285,7 @@
     "logged_at": "2026-12-19T23:00:28.866119+00:00",
     "alert_price": 1.39,
     "alert_ev_pct": 5.51,
-    "closing_fair_odds": 1.306,
+    "closing_fair_odds": 1.326,
     "closing_captured_at": "2026-12-20T14:30:40.794342+00:00",
     "closing_betfair_odds": 1.458
   },
@@ -6315,7 +6315,7 @@
     "logged_at": "2026-12-19T23:00:32.868657+00:00",
     "closing_fair_odds": 1.403,
     "closing_captured_at": "2026-12-20T14:30:40.794342+00:00",
-    "closing_betfair_odds": 1.529
+    "closing_betfair_odds": 1.521
   },
   "6e2a": {
     "event_id": "2e3d8e58f378a02597904ecadcf3758a",
@@ -6404,7 +6404,8 @@
     "logged_at": "2026-12-20T03:00:31.846468+00:00",
     "closing_fair_odds": 2.97,
     "closing_captured_at": "2026-12-20T08:00:34.560251+00:00",
-    "closing_betfair_odds": 3.172
+    "closing_betfair_odds": 3.172,
+    "settle_reminded_at": "2026-12-20T20:00:36.662154+00:00"
   },
   "ba31": {
     "event_id": "72d0236386de33dbe880be7460ad6d77",
@@ -6493,9 +6494,9 @@
     "logged_at": "2026-12-20T11:00:32.880311+00:00",
     "alert_price": 2.72,
     "alert_ev_pct": 5.62,
-    "closing_fair_odds": 2.526,
-    "closing_captured_at": "2026-12-20T13:30:32.056432+00:00",
-    "closing_betfair_odds": 2.388
+    "closing_fair_odds": 2.232,
+    "closing_captured_at": "2026-12-20T20:00:36.652613+00:00",
+    "closing_betfair_odds": 2.233
   },
   "8ac2": {
     "event_id": "f430f0bfe5dfe8f708829deccbd83eb2",
@@ -6521,9 +6522,9 @@
     "alerted_at": "2026-12-20T10:00:39.209399+00:00",
     "lead_hours": 22.2,
     "logged_at": "2026-12-20T11:00:33.470994+00:00",
-    "closing_fair_odds": 1.655,
-    "closing_captured_at": "2026-12-20T13:30:32.056432+00:00",
-    "closing_betfair_odds": 1.72
+    "closing_fair_odds": 1.811,
+    "closing_captured_at": "2026-12-20T20:00:36.652613+00:00",
+    "closing_betfair_odds": 1.811
   },
   "5aac": {
     "event_id": "d03331c5bffe7c87f9fa7f2076a63600",
@@ -6550,6 +6551,36 @@
     "lead_hours": 2.0,
     "logged_at": "2026-12-20T12:30:30.445910+00:00",
     "closing_fair_odds": 1.213,
-    "closing_captured_at": "2026-12-20T13:30:32.056432+00:00"
+    "closing_captured_at": "2026-12-20T13:30:32.056432+00:00",
+    "settle_reminded_at": "2026-12-20T20:00:36.662154+00:00"
+  },
+  "c571": {
+    "event_id": "cf7260b1436326cc90f35d62a4534fb6",
+    "sport_key": "boxing_boxing",
+    "commence_time": "2026-12-20T14:00:00Z",
+    "home_team": "Jarrell Miller",
+    "away_team": "Tony Yoka",
+    "market_key": "h2h",
+    "bookmaker_title": "Betfair",
+    "outcome": "Jarrell Miller",
+    "price": 1.44,
+    "commission": 0.03,
+    "ev_pct": 2.57,
+    "anchor": "pinnacle",
+    "sharp_disagreement": false,
+    "large_edge": false,
+    "arb_hedge": false,
+    "stake": 11.92,
+    "status": "open",
+    "profit": null,
+    "source": "live",
+    "bookmaker_key": "betfair_ex_au",
+    "alerted_at": "2026-12-20T13:30:31.576849+00:00",
+    "lead_hours": 0.5,
+    "logged_at": "2026-12-20T20:00:32.971977+00:00",
+    "closing_fair_odds": 1.348,
+    "closing_captured_at": "2026-12-20T13:30:30+00:00",
+    "closing_betfair_odds": 1.507,
+    "settle_reminded_at": "2026-12-20T20:00:36.662154+00:00"
   }
 }
