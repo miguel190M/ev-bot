@@ -1,112 +1,4 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Los Angeles Lakers",
-    "books": {
-     "betfair_ex_au": {
-      "Denver Nuggets": 1.45,
-      "Los Angeles Lakers": 3.15
-     },
-     "pinnacle": {
-      "Denver Nuggets": 1.43,
-      "Los Angeles Lakers": 3.08
-     },
-     "playup": {
-      "Denver Nuggets": 1.38,
-      "Los Angeles Lakers": 3.0
-     },
-     "sportsbet": {
-      "Denver Nuggets": 1.44,
-      "Los Angeles Lakers": 2.88
-     }
-    },
-    "home": "Denver Nuggets",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -7.0,
-        2.03
-       ],
-       [
-        "Los Angeles Lakers",
-        7.0,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        232.5,
-        1.92
-       ],
-       [
-        "Under",
-        232.5,
-        1.97
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -6.5,
-        1.88
-       ],
-       [
-        "Los Angeles Lakers",
-        6.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        232.5,
-        1.85
-       ],
-       [
-        "Under",
-        232.5,
-        1.95
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -6.5,
-        1.9
-       ],
-       [
-        "Los Angeles Lakers",
-        6.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        233.5,
-        1.91
-       ],
-       [
-        "Under",
-        233.5,
-        1.89
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-20T02:10:00Z"
-   }
-  ],
-  "ts": "2026-12-20T02:00:33.783688+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
@@ -114,7 +6,7 @@
     "books": {
      "betfair_ex_au": {
       "Illawarra Hawks": 3.0,
-      "Melbourne United": 1.46
+      "Melbourne United": 1.47
      },
      "pinnacle": {
       "Illawarra Hawks": 2.9,
@@ -137,16 +29,16 @@
     "away": "Perth Wildcats",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 2.0,
-      "Perth Wildcats": 1.94
+      "Cairns Taipans": 1.98,
+      "Perth Wildcats": 1.97
      },
      "pinnacle": {
-      "Cairns Taipans": 1.96,
-      "Perth Wildcats": 1.86
+      "Cairns Taipans": 1.88,
+      "Perth Wildcats": 1.93
      },
      "playup": {
       "Cairns Taipans": 1.95,
-      "Perth Wildcats": 1.83
+      "Perth Wildcats": 1.88
      },
      "sportsbet": {
       "Cairns Taipans": 1.83,
@@ -158,7 +50,7 @@
     "start": "2026-12-20T06:00:00Z"
    }
   ],
-  "ts": "2026-12-20T02:00:33.783688+00:00"
+  "ts": "2026-12-20T02:30:43.819517+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -266,25 +158,12 @@
  "boxing_boxing": {
   "events": [
    {
-    "away": "Julio Luna Avila",
-    "books": {
-     "sportsbet": {
-      "Delante Johnson": 1.1,
-      "Draw": 21.0,
-      "Julio Luna Avila": 9.0
-     }
-    },
-    "home": "Delante Johnson",
-    "lines": {},
-    "start": "2026-12-20T02:30:00Z"
-   },
-   {
     "away": "Abel Ramos",
     "books": {
      "betfair_ex_au": {
-      "Abel Ramos": 6.6,
-      "Brian Norman Jr": 1.18,
-      "Draw": 27.0
+      "Abel Ramos": 7.4,
+      "Brian Norman Jr": 1.16,
+      "Draw": 29.0
      },
      "pinnacle": {
       "Abel Ramos": 5.86,
@@ -298,19 +177,19 @@
     },
     "home": "Brian Norman Jr",
     "lines": {},
-    "start": "2026-12-20T03:00:00Z"
+    "start": "2026-12-20T03:20:00Z"
    },
    {
     "away": "Liam Paro",
     "books": {
      "betfair_ex_au": {
-      "Devin Haney": 1.17,
-      "Draw": 25.0,
-      "Liam Paro": 7.2
+      "Devin Haney": 1.16,
+      "Draw": 32.0,
+      "Liam Paro": 7.0
      },
      "pinnacle": {
       "Devin Haney": 1.12,
-      "Liam Paro": 7.78
+      "Liam Paro": 7.51
      },
      "sportsbet": {
       "Devin Haney": 1.1,
@@ -436,7 +315,7 @@
     "start": "2026-12-20T15:00:00Z"
    }
   ],
-  "ts": "2026-12-20T02:00:33.783688+00:00"
+  "ts": "2026-12-20T02:30:43.819517+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -444,8 +323,8 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.74,
-      "Perth Scorchers": 1.56
+      "Hobart Hurricanes": 2.78,
+      "Perth Scorchers": 1.55
      },
      "pinnacle": {
       "Hobart Hurricanes": 2.54,
@@ -456,8 +335,8 @@
       "Perth Scorchers": 1.5
      },
      "sportsbet": {
-      "Hobart Hurricanes": 2.57,
-      "Perth Scorchers": 1.49
+      "Hobart Hurricanes": 2.62,
+      "Perth Scorchers": 1.47
      }
     },
     "home": "Perth Scorchers",
@@ -465,7 +344,7 @@
     "start": "2026-12-20T08:15:00Z"
    }
   ],
-  "ts": "2026-12-20T02:00:33.783688+00:00"
+  "ts": "2026-12-20T02:30:43.819517+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -473,9 +352,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 130.0,
+      "Draw": 160.0,
       "England": 1.16,
-      "South Africa": 7.2
+      "South Africa": 7.0
      }
     },
     "home": "South Africa",
@@ -483,7 +362,7 @@
     "start": "2026-12-20T08:00:00Z"
    }
   ],
-  "ts": "2026-12-20T02:00:33.783688+00:00"
+  "ts": "2026-12-20T02:30:43.819517+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -491,7 +370,7 @@
     "away": "San Jose Sharks",
     "books": {
      "betfair_ex_au": {
-      "San Jose Sharks": 1.64,
+      "San Jose Sharks": 1.63,
       "Vancouver Canucks": 2.52
      },
      "pinnacle": {
@@ -544,7 +423,7 @@
     "away": "Ottawa Senators",
     "books": {
      "betfair_ex_au": {
-      "Chicago Blackhawks": 3.3,
+      "Chicago Blackhawks": 3.25,
       "Ottawa Senators": 1.41
      },
      "pinnacle": {
@@ -594,7 +473,7 @@
     "start": "2026-12-20T13:10:00Z"
    }
   ],
-  "ts": "2026-12-20T02:00:33.783688+00:00"
+  "ts": "2026-12-20T02:30:43.819517+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -833,6 +712,68 @@
    }
   ],
   "ts": "2026-12-20T02:00:33.783688+00:00"
+ },
+ "soccer_germany_bundesliga": {
+  "events": [
+   {
+    "away": "VfB Stuttgart",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.8,
+      "SC Freiburg": 2.06,
+      "VfB Stuttgart": 3.85
+     },
+     "pinnacle": {
+      "Draw": 3.7,
+      "SC Freiburg": 2.03,
+      "VfB Stuttgart": 3.72
+     },
+     "playup": {
+      "Draw": 3.5,
+      "SC Freiburg": 2.0,
+      "VfB Stuttgart": 3.4
+     },
+     "sportsbet": {
+      "Draw": 3.6,
+      "SC Freiburg": 2.0,
+      "VfB Stuttgart": 3.6
+     }
+    },
+    "home": "SC Freiburg",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.99
+       ],
+       [
+        "Under",
+        3.0,
+        1.9
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.55
+       ],
+       [
+        "Under",
+        2.5,
+        2.35
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-20T14:30:00Z"
+   }
+  ],
+  "ts": "2026-12-20T02:30:43.819517+00:00"
  },
  "soccer_italy_serie_a": {
   "events": [
