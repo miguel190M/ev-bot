@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-18T21:30:34.030244+00:00",
-  "markets": 59,
-  "markets_sharp": 44,
-  "outcomes": 359,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.956,
-   "ev_pct": 4.86,
-   "threshold_pct": 2.9,
-   "price": 2.7,
-   "outcome": "Nick Ball",
-   "book": "Betfair",
-   "matchup": "Nick Ball @ Anthony Cacace",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T22:00:40.287792+00:00",
   "markets": 102,
   "markets_sharp": 68,
@@ -1458,6 +1439,25 @@
    "outcome": "Theophilous Allotey",
    "book": "SportsBet",
    "matchup": "Charlie Edwards @ Theophilous Allotey",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T21:30:58.349685+00:00",
+  "markets": 27,
+  "markets_sharp": 18,
+  "outcomes": 180,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.207,
+   "ev_pct": 2.71,
+   "threshold_pct": 2.5,
+   "price": 1.43,
+   "outcome": "Jarrell Miller",
+   "book": "Betfair",
+   "matchup": "Tony Yoka @ Jarrell Miller",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
