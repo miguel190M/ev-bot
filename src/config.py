@@ -288,6 +288,15 @@ def get_near_interval_minutes(sport_key: str) -> float:
 SLEEP_START_HOUR = int(os.environ.get("SLEEP_START_HOUR", "1"))   # inclusive
 SLEEP_END_HOUR = int(os.environ.get("SLEEP_END_HOUR", "7"))       # exclusive
 
+# Slow mode: between these Sydney-local dates (inclusive, YYYY-MM-DD) a full scan runs at most once per
+# SLOW_MODE_INTERVAL_MINUTES, even though cron-job.org still triggers every 30 min (the in-between
+# triggers just exit; closing-line capture still runs). Set SLOW_MODE_START="" to turn it off.
+# Default: the Philippines trip, 22 Dec 2026 - 12 Jan 2027 (Australian books geo-block overseas).
+SLOW_MODE_START = os.environ.get("SLOW_MODE_START", "2026-12-22")
+SLOW_MODE_END = os.environ.get("SLOW_MODE_END", "2027-01-12")
+SLOW_MODE_INTERVAL_MINUTES = int(os.environ.get("SLOW_MODE_INTERVAL_MINUTES", "60"))
+SLOW_MODE_FILE = os.environ.get("SLOW_MODE_FILE", "data/slow_mode.json")  # when the last full scan started
+
 # Daily digest (see src/daily_digest.py): sent by the first run on or after
 # this Sydney hour. Keep it outside the sleep window. The slate covers
 # events starting in the next DAILY_SLATE_HOURS; only the top

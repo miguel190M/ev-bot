@@ -18,6 +18,7 @@ Optional env vars: EV_THRESHOLD_SLOPE / EV_THRESHOLD_INTERCEPT (defaults
                     12 / 4, sparse outer-zone checking - see scheduling.py),
                     ODDS_REGION (default au)
 """
+import os
 import sys
 from datetime import datetime, timedelta, timezone
 import json
@@ -515,6 +516,20 @@ def send_monthly_digest_if_due(bet_ledger: dict):
     print(f"Sent monthly digest for {current_month}: {s}")
 
 
+def _read_json(path: str) -> dict:
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _write_json(path: str, data: dict):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(data, f)
+
+
 def main():
     if scheduling.is_sleep_window(config.SLEEP_START_HOUR, config.SLEEP_END_HOUR):
         local_now = datetime.now(timezone.utc).astimezone(scheduling.SYDNEY)
@@ -530,6 +545,20 @@ def main():
             bets.save_bets(ledger)
             print(f"Credits used: {used}")
         return
+
+    if scheduling.in_slow_mode(config.SLOW_MODE_START, config.SLOW_MODE_END):
+        last = _read_json(config.SLOW_MODE_FILE).get("last_full_scan")
+        if scheduling.slow_mode_skip(last, config.SLOW_MODE_INTERVAL_MINUTES):
+            print(f"Slow mode ({config.SLOW_MODE_START} to {config.SLOW_MODE_END}): last full scan {last}, "
+                  f"next one at least {config.SLOW_MODE_INTERVAL_MINUTES} min after it - skipping.")
+            if config.ODDS_API_KEY:
+                ledger = bets.load_bets()
+                cache = {"events": {}, "remaining": None, "credits_used": 0}
+                used = clv.capture_closing(ledger, cache)
+                bets.save_bets(ledger)
+                print(f"Credits used: {used}")
+            return
+        _write_json(config.SLOW_MODE_FILE, {"last_full_scan": datetime.now(timezone.utc).isoformat()})
 
     if not config.ODDS_API_KEY:
         print("ERROR: ODDS_API_KEY not set.")
