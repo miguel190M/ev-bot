@@ -55,11 +55,15 @@ def is_sleep_window(start_hour: int, end_hour: int, now: datetime | None = None)
 
 
 def in_slow_mode(start: str, end: str, now: datetime | None = None) -> bool:
-    """True if today's Sydney date is within [start, end] (YYYY-MM-DD, inclusive). Blank start = off."""
+    """True if the current Sydney local time is within [start, end]. Each is "YYYY-MM-DD" or
+    "YYYY-MM-DD HH:MM" (a bare start date means 00:00, a bare end date means the end of that day).
+    Blank start = off."""
     if not start or not end:
         return False
     now = now or datetime.now(timezone.utc)
-    return start <= now.astimezone(SYDNEY).strftime("%Y-%m-%d") <= end
+    start = start if " " in start else start + " 00:00"
+    end = end if " " in end else end + " 23:59"
+    return start <= now.astimezone(SYDNEY).strftime("%Y-%m-%d %H:%M") <= end
 
 
 def slow_mode_skip(last_run_iso: str | None, interval_minutes: int, now: datetime | None = None) -> bool:
