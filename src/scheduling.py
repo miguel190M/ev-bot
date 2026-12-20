@@ -54,6 +54,28 @@ def is_sleep_window(start_hour: int, end_hour: int, now: datetime | None = None)
     return start_hour <= local.hour < end_hour
 
 
+def in_slow_mode(start: str, end: str, now: datetime | None = None) -> bool:
+    """True if today's Sydney date is within [start, end] (YYYY-MM-DD, inclusive). Blank start = off."""
+    if not start or not end:
+        return False
+    now = now or datetime.now(timezone.utc)
+    return start <= now.astimezone(SYDNEY).strftime("%Y-%m-%d") <= end
+
+
+def slow_mode_skip(last_run_iso: str | None, interval_minutes: int, now: datetime | None = None) -> bool:
+    """True if the last full scan was too recent. Triggers arrive every ~30 min and a run starts a
+    little late or early, so 10 minutes of slack stops a 59-minute gap being skipped (which would
+    stretch an hourly scan to 90 minutes)."""
+    if not last_run_iso:
+        return False
+    now = now or datetime.now(timezone.utc)
+    try:
+        last = datetime.fromisoformat(last_run_iso.replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return (now - last).total_seconds() < (interval_minutes - 10) * 60
+
+
 def is_monthly_digest_due(last_sent_month: str, now: datetime | None = None) -> tuple[bool, str]:
     """True (with the current 'YYYY-MM' label) if today is the 1st of the
     month in Sydney local time and a digest hasn't already gone out this
