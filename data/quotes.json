@@ -828,6 +828,114 @@
   ],
   "ts": "2026-12-20T06:00:35.164578+00:00"
  },
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "Washington Wizards",
+    "books": {
+     "betfair_ex_au": {
+      "Brooklyn Nets": 1.73,
+      "Washington Wizards": 2.3
+     },
+     "pinnacle": {
+      "Brooklyn Nets": 1.67,
+      "Washington Wizards": 2.32
+     },
+     "playup": {
+      "Brooklyn Nets": 1.62,
+      "Washington Wizards": 2.25
+     },
+     "sportsbet": {
+      "Brooklyn Nets": 1.71,
+      "Washington Wizards": 2.2
+     }
+    },
+    "home": "Brooklyn Nets",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Brooklyn Nets",
+        -3.5,
+        1.99
+       ],
+       [
+        "Washington Wizards",
+        3.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        223.5,
+        1.93
+       ],
+       [
+        "Under",
+        223.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Brooklyn Nets",
+        -3.5,
+        1.9
+       ],
+       [
+        "Washington Wizards",
+        3.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        223.5,
+        1.9
+       ],
+       [
+        "Under",
+        223.5,
+        1.95
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Brooklyn Nets",
+        -3.5,
+        1.92
+       ],
+       [
+        "Washington Wizards",
+        3.5,
+        1.88
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        223.5,
+        1.9
+       ],
+       [
+        "Under",
+        223.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-20T20:10:00Z"
+   }
+  ],
+  "ts": "2026-12-20T08:30:36.752441+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -921,7 +1029,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 15.0,
-      "Jarrell Miller": 1.41,
+      "Jarrell Miller": 1.42,
       "Tony Yoka": 3.5
      },
      "pinnacle": {
@@ -1030,44 +1138,20 @@
     "start": "2026-12-20T15:00:00Z"
    }
   ],
-  "ts": "2026-12-20T08:00:34.553756+00:00"
+  "ts": "2026-12-20T08:30:36.752441+00:00"
  },
  "cricket_big_bash": {
   "events": [
    {
-    "away": "Hobart Hurricanes",
-    "books": {
-     "betfair_ex_au": {
-      "Hobart Hurricanes": 3.15,
-      "Perth Scorchers": 1.45
-     },
-     "pinnacle": {
-      "Hobart Hurricanes": 2.79,
-      "Perth Scorchers": 1.46
-     },
-     "playup": {
-      "Hobart Hurricanes": 2.9,
-      "Perth Scorchers": 1.42
-     },
-     "sportsbet": {
-      "Hobart Hurricanes": 2.8,
-      "Perth Scorchers": 1.42
-     }
-    },
-    "home": "Perth Scorchers",
-    "lines": {},
-    "start": "2026-12-20T08:15:00Z"
-   },
-   {
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.02,
+      "Brisbane Heat": 2.04,
       "Melbourne Stars": 1.7
      },
      "pinnacle": {
-      "Brisbane Heat": 2.08,
-      "Melbourne Stars": 1.79
+      "Brisbane Heat": 2.2,
+      "Melbourne Stars": 1.71
      },
      "playup": {
       "Brisbane Heat": 2.1,
@@ -1083,7 +1167,25 @@
     "start": "2026-12-21T08:15:00Z"
    }
   ],
-  "ts": "2026-12-20T08:00:34.553756+00:00"
+  "ts": "2026-12-20T08:30:36.752441+00:00"
+ },
+ "cricket_test_match": {
+  "events": [
+   {
+    "away": "New Zealand",
+    "books": {
+     "betfair_ex_au": {
+      "Australia": 6.0,
+      "Draw": 1.73,
+      "New Zealand": 3.85
+     }
+    },
+    "home": "Australia",
+    "lines": {},
+    "start": "2026-12-21T00:30:00Z"
+   }
+  ],
+  "ts": "2026-12-20T08:30:36.752441+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1611,14 +1713,14 @@
     "away": "Bologna",
     "books": {
      "betfair_ex_au": {
-      "Bologna": 3.75,
+      "Bologna": 3.8,
       "Draw": 3.5,
       "Fiorentina": 2.2
      },
      "pinnacle": {
-      "Bologna": 3.7,
-      "Draw": 3.43,
-      "Fiorentina": 2.13
+      "Bologna": 3.67,
+      "Draw": 3.37,
+      "Fiorentina": 2.17
      },
      "playup": {
       "Bologna": 3.35,
@@ -1626,7 +1728,7 @@
       "Fiorentina": 2.1
      },
      "sportsbet": {
-      "Bologna": 3.5,
+      "Bologna": 3.6,
       "Draw": 3.35,
       "Fiorentina": 2.12
      }
@@ -1638,7 +1740,7 @@
        [
         "Over",
         2.5,
-        1.91
+        1.92
        ],
        [
         "Under",
@@ -1673,7 +1775,7 @@
       "Torino": 2.14
      },
      "pinnacle": {
-      "Cagliari": 4.05,
+      "Cagliari": 4.06,
       "Draw": 3.24,
       "Torino": 2.1
      },
@@ -1725,22 +1827,22 @@
     "away": "Monza",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.55,
+      "Draw": 3.45,
       "Monza": 3.15,
-      "Venezia": 2.46
+      "Venezia": 2.5
      },
      "pinnacle": {
-      "Draw": 3.38,
-      "Monza": 3.1,
-      "Venezia": 2.43
+      "Draw": 3.32,
+      "Monza": 3.11,
+      "Venezia": 2.46
      },
      "playup": {
-      "Draw": 3.3,
-      "Monza": 2.9,
-      "Venezia": 2.3
+      "Draw": 3.2,
+      "Monza": 2.85,
+      "Venezia": 2.4
      },
      "sportsbet": {
-      "Draw": 3.4,
+      "Draw": 3.35,
       "Monza": 3.05,
       "Venezia": 2.35
      }
@@ -1752,12 +1854,12 @@
        [
         "Over",
         2.75,
-        1.99
+        2.07
        ],
        [
         "Under",
         2.75,
-        1.9
+        1.83
        ]
       ]
      },
@@ -1766,12 +1868,12 @@
        [
         "Over",
         2.5,
-        1.72
+        1.8
        ],
        [
         "Under",
         2.5,
-        2.05
+        1.95
        ]
       ]
      }
@@ -1834,9 +1936,66 @@
      }
     },
     "start": "2026-12-20T17:00:00Z"
+   },
+   {
+    "away": "Napoli",
+    "books": {
+     "betfair_ex_au": {
+      "Atalanta BC": 2.56,
+      "Draw": 3.95,
+      "Napoli": 2.74
+     },
+     "pinnacle": {
+      "Atalanta BC": 2.45,
+      "Draw": 3.91,
+      "Napoli": 2.72
+     },
+     "playup": {
+      "Atalanta BC": 2.4,
+      "Draw": 3.7,
+      "Napoli": 2.55
+     },
+     "sportsbet": {
+      "Atalanta BC": 2.45,
+      "Draw": 3.8,
+      "Napoli": 2.6
+     }
+    },
+    "home": "Atalanta BC",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.85
+       ],
+       [
+        "Under",
+        3.25,
+        2.05
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.0
+       ],
+       [
+        "Under",
+        3.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-20T19:45:00Z"
    }
   ],
-  "ts": "2026-12-20T07:30:51.658056+00:00"
+  "ts": "2026-12-20T08:30:36.752441+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
@@ -1845,13 +2004,13 @@
     "books": {
      "betfair_ex_au": {
       "ADO Den Haag": 6.2,
-      "Draw": 5.2,
-      "NEC Nijmegen": 1.51
+      "Draw": 5.1,
+      "NEC Nijmegen": 1.53
      },
      "pinnacle": {
-      "ADO Den Haag": 5.97,
-      "Draw": 4.89,
-      "NEC Nijmegen": 1.51
+      "ADO Den Haag": 6.05,
+      "Draw": 4.95,
+      "NEC Nijmegen": 1.5
      },
      "playup": {
       "ADO Den Haag": 5.75,
@@ -1860,7 +2019,7 @@
      },
      "sportsbet": {
       "ADO Den Haag": 5.9,
-      "Draw": 4.8,
+      "Draw": 4.75,
       "NEC Nijmegen": 1.46
      }
     },
@@ -1871,12 +2030,12 @@
        [
         "Over",
         3.5,
-        2.04
+        2.03
        ],
        [
         "Under",
         3.5,
-        1.85
+        1.86
        ]
       ]
      },
@@ -1902,23 +2061,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.2,
-      "FC Twente Enschede": 3.25,
-      "Feyenoord": 2.18
+      "FC Twente Enschede": 3.4,
+      "Feyenoord": 2.1
      },
      "pinnacle": {
-      "Draw": 4.06,
-      "FC Twente Enschede": 3.12,
-      "Feyenoord": 2.15
+      "Draw": 4.04,
+      "FC Twente Enschede": 3.24,
+      "Feyenoord": 2.1
      },
      "playup": {
       "Draw": 3.75,
-      "FC Twente Enschede": 2.9,
-      "Feyenoord": 2.1
+      "FC Twente Enschede": 3.1,
+      "Feyenoord": 2.02
      },
      "sportsbet": {
       "Draw": 3.9,
-      "FC Twente Enschede": 3.1,
-      "Feyenoord": 2.05
+      "FC Twente Enschede": 3.2,
+      "Feyenoord": 2.0
      }
     },
     "home": "Feyenoord",
@@ -1928,12 +2087,12 @@
        [
         "Over",
         3.5,
-        1.98
+        1.97
        ],
        [
         "Under",
         3.5,
-        1.91
+        1.92
        ]
       ]
      },
@@ -1963,9 +2122,9 @@
       "SC Cambuur": 2.72
      },
      "pinnacle": {
-      "Draw": 3.86,
+      "Draw": 3.87,
       "Groningen": 2.49,
-      "SC Cambuur": 2.71
+      "SC Cambuur": 2.7
      },
      "playup": {
       "Draw": 3.65,
@@ -2015,24 +2174,24 @@
     "away": "Ajax",
     "books": {
      "betfair_ex_au": {
-      "Ajax": 1.61,
-      "Draw": 4.8,
-      "Go Ahead Eagles": 5.3
+      "Ajax": 1.55,
+      "Draw": 5.1,
+      "Go Ahead Eagles": 5.8
      },
      "pinnacle": {
-      "Ajax": 1.6,
-      "Draw": 4.69,
-      "Go Ahead Eagles": 5.16
+      "Ajax": 1.53,
+      "Draw": 4.93,
+      "Go Ahead Eagles": 5.64
      },
      "playup": {
-      "Ajax": 1.55,
-      "Draw": 4.4,
-      "Go Ahead Eagles": 4.75
+      "Ajax": 1.48,
+      "Draw": 4.6,
+      "Go Ahead Eagles": 5.25
      },
      "sportsbet": {
-      "Ajax": 1.58,
-      "Draw": 4.4,
-      "Go Ahead Eagles": 4.8
+      "Ajax": 1.49,
+      "Draw": 4.75,
+      "Go Ahead Eagles": 5.4
      }
     },
     "home": "Go Ahead Eagles",
@@ -2042,12 +2201,12 @@
        [
         "Over",
         3.5,
-        1.94
+        1.89
        ],
        [
         "Under",
         3.5,
-        1.94
+        2.0
        ]
       ]
      },
@@ -2056,12 +2215,12 @@
        [
         "Over",
         3.5,
-        1.9
+        1.88
        ],
        [
         "Under",
         3.5,
-        1.85
+        1.88
        ]
       ]
      }
@@ -2077,8 +2236,8 @@
       "PSV Eindhoven": 1.13
      },
      "pinnacle": {
-      "Draw": 12.17,
-      "FC Zwolle": 19.82,
+      "Draw": 12.09,
+      "FC Zwolle": 19.6,
       "PSV Eindhoven": 1.11
      },
      "playup": {
@@ -2126,7 +2285,7 @@
     "start": "2026-12-20T19:00:00Z"
    }
   ],
-  "ts": "2026-12-20T07:30:51.658056+00:00"
+  "ts": "2026-12-20T08:30:36.752441+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
