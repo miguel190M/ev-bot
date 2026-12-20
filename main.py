@@ -407,6 +407,9 @@ def process_commands(candidates: dict, bet_ledger: dict, offer_store: dict | Non
         elif telegram_commands.parse_quotes_command(text) is not None:
             telegram_commands.send_message(quotes.report(telegram_commands.parse_quotes_command(text) or None))
             print("    -> Replied with latest feed prices")
+        elif telegram_commands.is_prompt_command(text):
+            telegram_commands.send_message(telegram_commands.ARB_PROMPT)
+            print("    -> Replied with the arb prompt")
         elif telegram_commands.is_help_command(text):
             telegram_commands.send_message(telegram_commands.HELP_TEXT)
             print("    -> Replied with help")

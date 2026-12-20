@@ -164,9 +164,22 @@ HELP_TEXT = (
     "/breakdown [price|book|sport|market|flag] - results by slice\n"
     "/suppressed - picks I skipped   ·   /books - book coverage   ·   /bookquality - margins vs Pinnacle\n"
     "/quotes <team> - current prices for a team\n"
+    "/prompt - a ready-to-paste prompt for asking Claude to sweep for arbs\n"
     "\n"
     "/help - this list"
 )
+
+
+ARB_PROMPT = (
+    "Pull the latest ev-bot repo and run `python scripts/arb_sweep.py`. List any cross-book arbs and "
+    "near misses (best price per side across Betfair, Sportsbet, NextBet and TAB, after Betfair commission). "
+    "For anything above 2%, give the stakes for a $250 outlay and the /bet commands. "
+    "Tell me how old the scan is and whether the price has moved since the last alert."
+)
+
+
+def is_prompt_command(text: str) -> bool:
+    return text.strip().lower().split("@")[0] == "/prompt"
 
 
 def is_help_command(text: str) -> bool:

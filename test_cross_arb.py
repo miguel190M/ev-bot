@@ -74,6 +74,12 @@ def test_alert_text_and_candidates_and_dedupe():
     assert len(state.filter_new_or_changed(pseudo(6.5), st)) == 1
 
 
+def test_prompt_command():
+    from src import telegram_commands as tc
+    assert tc.is_prompt_command("/prompt") and tc.is_prompt_command("/Prompt@my_bot") and not tc.is_prompt_command("prompt")
+    assert "scripts/arb_sweep.py" in tc.ARB_PROMPT and "/prompt" in tc.HELP_TEXT
+
+
 if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):
