@@ -1808,7 +1808,7 @@
     "start": "2026-12-20T15:00:00Z"
    }
   ],
-  "ts": "2026-12-20T09:00:34.678493+00:00"
+  "ts": "2026-12-20T09:30:38.164951+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -1837,7 +1837,7 @@
     "start": "2026-12-21T08:15:00Z"
    }
   ],
-  "ts": "2026-12-20T09:00:34.678493+00:00"
+  "ts": "2026-12-20T09:30:38.164951+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1845,9 +1845,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 6.0,
+      "Australia": 5.9,
       "Draw": 1.73,
-      "New Zealand": 3.8
+      "New Zealand": 3.9
      }
     },
     "home": "Australia",
@@ -1855,7 +1855,7 @@
     "start": "2026-12-21T00:30:00Z"
    }
   ],
-  "ts": "2026-12-20T09:00:34.678493+00:00"
+  "ts": "2026-12-20T09:30:38.164951+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -2383,19 +2383,19 @@
     "away": "Bologna",
     "books": {
      "betfair_ex_au": {
-      "Bologna": 3.8,
+      "Bologna": 3.75,
       "Draw": 3.5,
       "Fiorentina": 2.2
      },
      "pinnacle": {
-      "Bologna": 3.67,
-      "Draw": 3.37,
+      "Bologna": 3.69,
+      "Draw": 3.4,
       "Fiorentina": 2.17
      },
      "playup": {
       "Bologna": 3.35,
-      "Draw": 3.25,
-      "Fiorentina": 2.1
+      "Draw": 3.2,
+      "Fiorentina": 2.12
      },
      "sportsbet": {
       "Bologna": 3.6,
@@ -2410,12 +2410,12 @@
        [
         "Over",
         2.5,
-        1.92
+        1.91
        ],
        [
         "Under",
         2.5,
-        1.97
+        2.0
        ]
       ]
      },
@@ -2441,13 +2441,13 @@
     "books": {
      "betfair_ex_au": {
       "Cagliari": 4.2,
-      "Draw": 3.35,
+      "Draw": 3.3,
       "Torino": 2.14
      },
      "pinnacle": {
-      "Cagliari": 4.06,
-      "Draw": 3.24,
-      "Torino": 2.1
+      "Cagliari": 4.08,
+      "Draw": 3.27,
+      "Torino": 2.11
      },
      "playup": {
       "Cagliari": 3.7,
@@ -2472,7 +2472,7 @@
        [
         "Under",
         2.25,
-        2.0
+        2.02
        ]
       ]
      },
@@ -2497,14 +2497,14 @@
     "away": "Monza",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.45,
+      "Draw": 3.5,
       "Monza": 3.15,
-      "Venezia": 2.5
+      "Venezia": 2.48
      },
      "pinnacle": {
-      "Draw": 3.32,
+      "Draw": 3.33,
       "Monza": 3.11,
-      "Venezia": 2.46
+      "Venezia": 2.48
      },
      "playup": {
       "Draw": 3.2,
@@ -2524,7 +2524,7 @@
        [
         "Over",
         2.75,
-        2.07
+        2.09
        ],
        [
         "Under",
@@ -2556,12 +2556,12 @@
      "betfair_ex_au": {
       "Draw": 3.2,
       "Genoa": 2.28,
-      "Udinese": 3.9
+      "Udinese": 3.85
      },
      "pinnacle": {
-      "Draw": 3.16,
-      "Genoa": 2.24,
-      "Udinese": 3.72
+      "Draw": 3.17,
+      "Genoa": 2.26,
+      "Udinese": 3.75
      },
      "playup": {
       "Draw": 3.0,
@@ -2581,12 +2581,12 @@
        [
         "Over",
         2.25,
-        2.0
+        2.01
        ],
        [
         "Under",
         2.25,
-        1.88
+        1.9
        ]
       ]
      },
@@ -2611,18 +2611,18 @@
     "away": "Napoli",
     "books": {
      "betfair_ex_au": {
-      "Atalanta BC": 2.56,
-      "Draw": 3.95,
-      "Napoli": 2.74
+      "Atalanta BC": 2.6,
+      "Draw": 4.0,
+      "Napoli": 2.68
      },
      "pinnacle": {
-      "Atalanta BC": 2.45,
-      "Draw": 3.91,
-      "Napoli": 2.72
+      "Atalanta BC": 2.52,
+      "Draw": 3.89,
+      "Napoli": 2.7
      },
      "playup": {
       "Atalanta BC": 2.4,
-      "Draw": 3.7,
+      "Draw": 3.65,
       "Napoli": 2.55
      },
      "sportsbet": {
@@ -2638,12 +2638,12 @@
        [
         "Over",
         3.25,
-        1.85
+        1.91
        ],
        [
         "Under",
         3.25,
-        2.05
+        2.0
        ]
       ]
      },
@@ -2652,12 +2652,12 @@
        [
         "Over",
         3.5,
-        2.0
+        2.05
        ],
        [
         "Under",
         3.5,
-        1.77
+        1.72
        ]
       ]
      }
@@ -2665,7 +2665,7 @@
     "start": "2026-12-20T19:45:00Z"
    }
   ],
-  "ts": "2026-12-20T08:30:36.752441+00:00"
+  "ts": "2026-12-20T09:30:38.164951+00:00"
  },
  "soccer_netherlands_eredivisie": {
   "events": [
