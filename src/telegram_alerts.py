@@ -83,7 +83,7 @@ def format_cross_arb(arb: dict, ids: list) -> str:
         "",
         f"Outlay ${arb['outlay']:.2f}, same payout whichever side wins.",
         "Before placing: check both prices and the available size live (place the Betfair leg first if there is one), "
-        "and check how each book settles an abandoned or tied match. If a leg only partly fills, tell me and I'll rebalance.",
+        "and check how each book settles an abandoned or tied match. If a leg only partly fills, scale the other leg down to match (payout = stake x price, after commission on Betfair).",
     ]
     return "\n".join(lines)
 
