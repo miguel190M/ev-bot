@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-18T05:00:57.487555+00:00",
-  "markets": 7,
-  "markets_sharp": 4,
-  "outcomes": 28,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.422,
-   "ev_pct": 3.29,
-   "threshold_pct": 4.71,
-   "price": 5.4,
-   "outcome": "Perth Glory",
-   "book": "Betfair",
-   "matchup": "Perth Glory @ Sydney FC",
-   "sport_key": "soccer_australia_aleague",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T05:30:36.310222+00:00",
   "markets": 6,
   "markets_sharp": 5,
@@ -1460,6 +1441,25 @@
    "matchup": "Reece Bellotti @ Samuel Takyi",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T05:23:32.663780+00:00",
+  "markets": 5,
+  "markets_sharp": 4,
+  "outcomes": 36,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.132,
+   "ev_pct": 0.21,
+   "threshold_pct": 1.34,
+   "price": 1.17,
+   "outcome": "England",
+   "book": "Betfair",
+   "matchup": "England @ South Africa",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]
