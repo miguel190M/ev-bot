@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-18T01:00:39.805542+00:00",
-  "markets": 21,
-  "markets_sharp": 11,
-  "outcomes": 70,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 1.026,
-   "ev_pct": 3.72,
-   "threshold_pct": 2.69,
-   "price": 2.08,
-   "outcome": "Melbourne Stars",
-   "book": "SportsBet",
-   "matchup": "Adelaide Strikers @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-18T01:30:50.729780+00:00",
   "markets": 5,
   "markets_sharp": 3,
@@ -1448,6 +1429,25 @@
   "markets": 39,
   "markets_sharp": 28,
   "outcomes": 215,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 2.289,
+   "ev_pct": 4.79,
+   "threshold_pct": 2.5,
+   "price": 1.47,
+   "outcome": "Samuel Takyi",
+   "book": "SportsBet",
+   "matchup": "Reece Bellotti @ Samuel Takyi",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-20T01:30:45.008703+00:00",
+  "markets": 20,
+  "markets_sharp": 16,
+  "outcomes": 112,
   "capped": 0,
   "flagged": 0,
   "best": {
