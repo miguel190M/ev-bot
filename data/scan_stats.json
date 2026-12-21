@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T20:00:42.661246+00:00",
-  "markets": 149,
-  "markets_sharp": 104,
-  "outcomes": 707,
-  "capped": 3,
-  "flagged": 0,
-  "best": {
-   "gap": 6.776,
-   "ev_pct": 9.71,
-   "threshold_pct": 2.93,
-   "price": 2.8,
-   "outcome": "Nick Ball",
-   "book": "Betfair",
-   "matchup": "Nick Ball @ Anthony Cacace",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T20:30:32.191496+00:00",
   "markets": 41,
   "markets_sharp": 30,
@@ -1440,6 +1421,25 @@
    "book": "Betfair",
    "matchup": "Sri Lanka @ India",
    "sport_key": "cricket_international_t20",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T20:00:44.699302+00:00",
+  "markets": 120,
+  "markets_sharp": 80,
+  "outcomes": 548,
+  "capped": 8,
+  "flagged": 0,
+  "best": {
+   "gap": -1.623,
+   "ev_pct": 1.0,
+   "threshold_pct": 2.62,
+   "price": 1.86,
+   "outcome": "New Zealand Breakers",
+   "book": "SportsBet",
+   "matchup": "Brisbane Bullets @ New Zealand Breakers",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
