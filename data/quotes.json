@@ -5,20 +5,20 @@
     "away": "Indiana Pacers",
     "books": {
      "betfair_ex_au": {
-      "Indiana Pacers": 1.58,
-      "Los Angeles Clippers": 2.7
+      "Indiana Pacers": 1.55,
+      "Los Angeles Clippers": 2.76
      },
      "pinnacle": {
-      "Indiana Pacers": 1.57,
-      "Los Angeles Clippers": 2.61
+      "Indiana Pacers": 1.55,
+      "Los Angeles Clippers": 2.67
      },
      "playup": {
       "Indiana Pacers": 1.5,
       "Los Angeles Clippers": 2.5
      },
      "sportsbet": {
-      "Indiana Pacers": 1.53,
-      "Los Angeles Clippers": 2.59
+      "Indiana Pacers": 1.52,
+      "Los Angeles Clippers": 2.61
      }
     },
     "home": "Los Angeles Clippers",
@@ -27,25 +27,25 @@
       "spreads": [
        [
         "Indiana Pacers",
-        -4.5,
-        1.91
+        -5.0,
+        1.96
        ],
        [
         "Los Angeles Clippers",
-        4.5,
-        1.99
+        5.0,
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
-        225.0,
-        1.88
+        225.5,
+        1.89
        ],
        [
         "Under",
-        225.0,
-        2.01
+        225.5,
+        2.0
        ]
       ]
      },
@@ -71,7 +71,7 @@
        [
         "Under",
         225.5,
-        1.9
+        1.95
        ]
       ]
      },
@@ -80,24 +80,24 @@
        [
         "Indiana Pacers",
         -4.5,
-        1.86
+        1.84
        ],
        [
         "Los Angeles Clippers",
         4.5,
-        1.94
+        1.96
        ]
       ],
       "totals": [
        [
         "Over",
         225.5,
-        1.9
+        1.86
        ],
        [
         "Under",
         225.5,
-        1.9
+        1.94
        ]
       ]
      }
@@ -105,7 +105,7 @@
     "start": "2026-12-21T03:10:00Z"
    }
   ],
-  "ts": "2026-12-21T02:30:35.999644+00:00"
+  "ts": "2026-12-21T03:00:35.396642+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -136,56 +136,6 @@
   ],
   "ts": "2026-12-21T00:30:56.928490+00:00"
  },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "UC Irvine Anteaters",
-    "books": {
-     "pinnacle": {
-      "Hawai'i Rainbow Warriors": 1.75,
-      "UC Irvine Anteaters": 2.14
-     },
-     "sportsbet": {
-      "Hawai'i Rainbow Warriors": 1.76,
-      "UC Irvine Anteaters": 1.99
-     }
-    },
-    "home": "Hawai'i Rainbow Warriors",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        141.0,
-        1.92
-       ],
-       [
-        "Under",
-        141.0,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        140.5,
-        1.8
-       ],
-       [
-        "Under",
-        140.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-21T03:00:00Z"
-   }
-  ],
-  "ts": "2026-12-21T02:00:37.505224+00:00"
- },
  "cricket_big_bash": {
   "events": [
    {
@@ -196,8 +146,8 @@
       "Melbourne Stars": 1.77
      },
      "pinnacle": {
-      "Brisbane Heat": 2.14,
-      "Melbourne Stars": 1.75
+      "Brisbane Heat": 2.16,
+      "Melbourne Stars": 1.74
      },
      "playup": {
       "Brisbane Heat": 2.28,
@@ -213,7 +163,7 @@
     "start": "2026-12-21T08:15:00Z"
    }
   ],
-  "ts": "2026-12-21T02:30:35.999644+00:00"
+  "ts": "2026-12-21T03:00:35.396642+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
