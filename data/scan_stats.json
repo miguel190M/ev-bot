@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T02:00:40.994499+00:00",
-  "markets": 30,
-  "markets_sharp": 20,
-  "outcomes": 152,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 1.195,
-   "ev_pct": 4.09,
-   "threshold_pct": 2.89,
-   "price": 2.68,
-   "outcome": "Nick Ball",
-   "book": "Betfair",
-   "matchup": "Nick Ball @ Anthony Cacace",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T02:35:56.491891+00:00",
   "markets": 28,
   "markets_sharp": 19,
@@ -1467,6 +1448,25 @@
   "markets": 6,
   "markets_sharp": 4,
   "outcomes": 36,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.632,
+   "ev_pct": 2.13,
+   "threshold_pct": 2.76,
+   "price": 2.28,
+   "outcome": "Brisbane Heat",
+   "book": "NextBet",
+   "matchup": "Brisbane Heat @ Melbourne Stars",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T02:30:36.000055+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 28,
   "capped": 0,
   "flagged": 0,
   "best": {
