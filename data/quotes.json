@@ -38,16 +38,16 @@
       "Tasmania JackJumpers": 1.68
      },
      "pinnacle": {
-      "Adelaide 36ers": 2.31,
-      "Tasmania JackJumpers": 1.62
+      "Adelaide 36ers": 2.47,
+      "Tasmania JackJumpers": 1.56
      },
      "playup": {
-      "Adelaide 36ers": 2.25,
-      "Tasmania JackJumpers": 1.62
+      "Adelaide 36ers": 2.3,
+      "Tasmania JackJumpers": 1.58
      },
      "sportsbet": {
-      "Adelaide 36ers": 2.19,
-      "Tasmania JackJumpers": 1.68
+      "Adelaide 36ers": 2.31,
+      "Tasmania JackJumpers": 1.62
      }
     },
     "home": "Tasmania JackJumpers",
@@ -55,7 +55,7 @@
     "start": "2026-12-21T08:30:00Z"
    }
   ],
-  "ts": "2026-12-21T07:00:35.268135+00:00"
+  "ts": "2026-12-21T07:30:49.262560+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -95,8 +95,8 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.3,
-      "Melbourne Stars": 1.75
+      "Brisbane Heat": 2.32,
+      "Melbourne Stars": 1.73
      },
      "pinnacle": {
       "Brisbane Heat": 2.16,
@@ -107,16 +107,98 @@
       "Melbourne Stars": 1.63
      },
      "sportsbet": {
-      "Brisbane Heat": 2.18,
-      "Melbourne Stars": 1.66
+      "Brisbane Heat": 2.2,
+      "Melbourne Stars": 1.65
      }
     },
     "home": "Melbourne Stars",
     "lines": {},
     "start": "2026-12-21T08:15:00Z"
+   },
+   {
+    "away": "Melbourne Renegades",
+    "books": {
+     "betfair_ex_au": {
+      "Melbourne Renegades": 2.42,
+      "Sydney Sixers": 1.68
+     },
+     "pinnacle": {
+      "Melbourne Renegades": 2.45,
+      "Sydney Sixers": 1.58
+     },
+     "playup": {
+      "Melbourne Renegades": 2.35,
+      "Sydney Sixers": 1.6
+     },
+     "sportsbet": {
+      "Melbourne Renegades": 2.28,
+      "Sydney Sixers": 1.61
+     }
+    },
+    "home": "Sydney Sixers",
+    "lines": {},
+    "start": "2026-12-22T08:15:00Z"
    }
   ],
-  "ts": "2026-12-21T07:00:35.268135+00:00"
+  "ts": "2026-12-21T07:30:49.262560+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Washington Capitals",
+    "books": {
+     "betfair_ex_au": {
+      "Toronto Maple Leafs": 2.32,
+      "Washington Capitals": 1.7
+     },
+     "pinnacle": {
+      "Toronto Maple Leafs": 2.31,
+      "Washington Capitals": 1.69
+     },
+     "playup": {
+      "Toronto Maple Leafs": 2.2,
+      "Washington Capitals": 1.68
+     },
+     "sportsbet": {
+      "Toronto Maple Leafs": 2.19,
+      "Washington Capitals": 1.68
+     }
+    },
+    "home": "Toronto Maple Leafs",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.01
+       ],
+       [
+        "Under",
+        6.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.0
+       ],
+       [
+        "Under",
+        6.5,
+        1.81
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-21T19:10:00Z"
+   }
+  ],
+  "ts": "2026-12-21T07:30:49.262560+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -124,24 +206,24 @@
     "away": "Central Coast Mariners",
     "books": {
      "betfair_ex_au": {
-      "Central Coast Mariners": 4.7,
-      "Draw": 4.2,
-      "Macarthur FC": 1.79
+      "Central Coast Mariners": 4.6,
+      "Draw": 4.0,
+      "Macarthur FC": 1.85
      },
      "pinnacle": {
-      "Central Coast Mariners": 4.5,
-      "Draw": 4.04,
-      "Macarthur FC": 1.78
+      "Central Coast Mariners": 4.34,
+      "Draw": 3.91,
+      "Macarthur FC": 1.83
      },
      "playup": {
-      "Central Coast Mariners": 4.35,
+      "Central Coast Mariners": 4.1,
       "Draw": 3.85,
-      "Macarthur FC": 1.72
+      "Macarthur FC": 1.77
      },
      "sportsbet": {
-      "Central Coast Mariners": 4.4,
-      "Draw": 4.0,
-      "Macarthur FC": 1.73
+      "Central Coast Mariners": 4.3,
+      "Draw": 3.8,
+      "Macarthur FC": 1.79
      }
     },
     "home": "Macarthur FC",
@@ -150,13 +232,13 @@
       "totals": [
        [
         "Over",
-        3.0,
-        2.07
+        2.75,
+        1.91
        ],
        [
         "Under",
-        3.0,
-        1.83
+        2.75,
+        1.97
        ]
       ]
      },
@@ -165,12 +247,12 @@
        [
         "Over",
         2.5,
-        1.6
+        1.65
        ],
        [
         "Under",
         2.5,
-        2.3
+        2.2
        ]
       ]
      }
@@ -178,6 +260,6 @@
     "start": "2026-12-21T08:00:00Z"
    }
   ],
-  "ts": "2026-12-21T07:00:35.268135+00:00"
+  "ts": "2026-12-21T07:30:49.262560+00:00"
  }
 }
