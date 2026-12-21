@@ -6,7 +6,7 @@
     "books": {
      "betfair_ex_au": {
       "Appalachian State Mountaineers": 1.39,
-      "Middle Tennessee Blue Raiders": 3.3
+      "Middle Tennessee Blue Raiders": 3.35
      },
      "pinnacle": {
       "Appalachian State Mountaineers": 1.38,
@@ -18,15 +18,39 @@
      },
      "sportsbet": {
       "Appalachian State Mountaineers": 1.34,
-      "Middle Tennessee Blue Raiders": 3.1
+      "Middle Tennessee Blue Raiders": 3.11
      }
     },
     "home": "Middle Tennessee Blue Raiders",
     "lines": {},
     "start": "2026-12-21T16:00:00Z"
+   },
+   {
+    "away": "Western Michigan Broncos",
+    "books": {
+     "betfair_ex_au": {
+      "Texas State Bobcats": 1.19,
+      "Western Michigan Broncos": 5.7
+     },
+     "pinnacle": {
+      "Texas State Bobcats": 1.18,
+      "Western Michigan Broncos": 5.17
+     },
+     "playup": {
+      "Texas State Bobcats": 1.18,
+      "Western Michigan Broncos": 4.9
+     },
+     "sportsbet": {
+      "Texas State Bobcats": 1.17,
+      "Western Michigan Broncos": 4.65
+     }
+    },
+    "home": "Texas State Bobcats",
+    "lines": {},
+    "start": "2026-12-21T19:30:00Z"
    }
   ],
-  "ts": "2026-12-21T04:00:35.266654+00:00"
+  "ts": "2026-12-21T08:00:39.945235+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -34,19 +58,19 @@
     "away": "Adelaide 36ers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 2.44,
-      "Tasmania JackJumpers": 1.68
+      "Adelaide 36ers": 2.3,
+      "Tasmania JackJumpers": 1.73
      },
      "pinnacle": {
-      "Adelaide 36ers": 2.47,
-      "Tasmania JackJumpers": 1.56
+      "Adelaide 36ers": 2.32,
+      "Tasmania JackJumpers": 1.62
      },
      "playup": {
       "Adelaide 36ers": 2.3,
       "Tasmania JackJumpers": 1.58
      },
      "sportsbet": {
-      "Adelaide 36ers": 2.31,
+      "Adelaide 36ers": 2.3,
       "Tasmania JackJumpers": 1.62
      }
     },
@@ -55,7 +79,7 @@
     "start": "2026-12-21T08:30:00Z"
    }
   ],
-  "ts": "2026-12-21T07:30:49.262560+00:00"
+  "ts": "2026-12-21T08:00:39.945235+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -95,20 +119,20 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.32,
-      "Melbourne Stars": 1.73
+      "Brisbane Heat": 2.24,
+      "Melbourne Stars": 1.79
      },
      "pinnacle": {
-      "Brisbane Heat": 2.16,
-      "Melbourne Stars": 1.74
+      "Brisbane Heat": 2.17,
+      "Melbourne Stars": 1.73
      },
      "playup": {
-      "Brisbane Heat": 2.28,
-      "Melbourne Stars": 1.63
+      "Brisbane Heat": 2.15,
+      "Melbourne Stars": 1.7
      },
      "sportsbet": {
-      "Brisbane Heat": 2.2,
-      "Melbourne Stars": 1.65
+      "Brisbane Heat": 2.1,
+      "Melbourne Stars": 1.72
      }
     },
     "home": "Melbourne Stars",
@@ -119,12 +143,12 @@
     "away": "Melbourne Renegades",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.42,
-      "Sydney Sixers": 1.68
+      "Melbourne Renegades": 2.32,
+      "Sydney Sixers": 1.73
      },
      "pinnacle": {
-      "Melbourne Renegades": 2.45,
-      "Sydney Sixers": 1.58
+      "Melbourne Renegades": 2.34,
+      "Sydney Sixers": 1.63
      },
      "playup": {
       "Melbourne Renegades": 2.35,
@@ -140,7 +164,7 @@
     "start": "2026-12-22T08:15:00Z"
    }
   ],
-  "ts": "2026-12-21T07:30:49.262560+00:00"
+  "ts": "2026-12-21T08:00:39.945235+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -200,45 +224,107 @@
   ],
   "ts": "2026-12-21T07:30:49.262560+00:00"
  },
- "soccer_australia_aleague": {
+ "soccer_epl": {
   "events": [
    {
-    "away": "Central Coast Mariners",
+    "away": "Aston Villa",
     "books": {
      "betfair_ex_au": {
-      "Central Coast Mariners": 4.6,
-      "Draw": 4.0,
-      "Macarthur FC": 1.85
+      "Aston Villa": 3.45,
+      "Chelsea": 2.16,
+      "Draw": 3.95
      },
      "pinnacle": {
-      "Central Coast Mariners": 4.34,
-      "Draw": 3.91,
-      "Macarthur FC": 1.83
+      "Aston Villa": 3.37,
+      "Chelsea": 2.11,
+      "Draw": 3.85
      },
      "playup": {
-      "Central Coast Mariners": 4.1,
-      "Draw": 3.85,
-      "Macarthur FC": 1.77
+      "Aston Villa": 3.2,
+      "Chelsea": 2.05,
+      "Draw": 3.75
      },
      "sportsbet": {
-      "Central Coast Mariners": 4.3,
-      "Draw": 3.8,
-      "Macarthur FC": 1.79
+      "Aston Villa": 3.25,
+      "Chelsea": 2.08,
+      "Draw": 3.8
      }
     },
-    "home": "Macarthur FC",
+    "home": "Chelsea",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.84
+       ],
+       [
+        "Under",
+        3.0,
+        2.06
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.28
+       ],
+       [
+        "Under",
+        3.5,
+        1.6
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-21T20:00:00Z"
+   }
+  ],
+  "ts": "2026-12-21T08:00:39.945235+00:00"
+ },
+ "soccer_spain_la_liga": {
+  "events": [
+   {
+    "away": "Real Betis",
+    "books": {
+     "betfair_ex_au": {
+      "Athletic Bilbao": 1.97,
+      "Draw": 4.0,
+      "Real Betis": 3.95
+     },
+     "pinnacle": {
+      "Athletic Bilbao": 1.92,
+      "Draw": 3.91,
+      "Real Betis": 3.94
+     },
+     "playup": {
+      "Athletic Bilbao": 1.85,
+      "Draw": 3.7,
+      "Real Betis": 3.7
+     },
+     "sportsbet": {
+      "Athletic Bilbao": 1.9,
+      "Draw": 3.8,
+      "Real Betis": 3.75
+     }
+    },
+    "home": "Athletic Bilbao",
     "lines": {
      "pinnacle": {
       "totals": [
        [
         "Over",
         2.75,
-        1.91
+        1.85
        ],
        [
         "Under",
         2.75,
-        1.97
+        2.04
        ]
       ]
      },
@@ -247,7 +333,7 @@
        [
         "Over",
         2.5,
-        1.65
+        1.63
        ],
        [
         "Under",
@@ -257,9 +343,9 @@
       ]
      }
     },
-    "start": "2026-12-21T08:00:00Z"
+    "start": "2026-12-21T20:00:00Z"
    }
   ],
-  "ts": "2026-12-21T07:30:49.262560+00:00"
+  "ts": "2026-12-21T08:00:39.945235+00:00"
  }
 }
