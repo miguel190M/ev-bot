@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T00:30:32.578978+00:00",
-  "markets": 61,
-  "markets_sharp": 39,
-  "outcomes": 380,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.479,
-   "ev_pct": 6.39,
-   "threshold_pct": 2.91,
-   "price": 2.74,
-   "outcome": "Nick Ball",
-   "book": "Betfair",
-   "matchup": "Nick Ball @ Anthony Cacace",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T00:44:02.684403+00:00",
   "markets": 18,
   "markets_sharp": 10,
@@ -1453,6 +1434,25 @@
   "best": {
    "gap": 0.629,
    "ev_pct": 3.87,
+   "threshold_pct": 3.24,
+   "price": 2.12,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Seattle Kraken @ Colorado Avalanche",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-21T00:30:56.929269+00:00",
+  "markets": 16,
+  "markets_sharp": 12,
+  "outcomes": 106,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.767,
+   "ev_pct": 4.01,
    "threshold_pct": 3.24,
    "price": 2.12,
    "outcome": "Under 6.5",
