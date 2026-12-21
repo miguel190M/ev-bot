@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T08:30:33.624731+00:00",
-  "markets": 69,
-  "markets_sharp": 45,
-  "outcomes": 456,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.375,
-   "ev_pct": 6.27,
-   "threshold_pct": 2.89,
-   "price": 2.68,
-   "outcome": "Nick Ball",
-   "book": "Betfair",
-   "matchup": "Nick Ball @ Anthony Cacace",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T09:00:45.334015+00:00",
   "markets": 114,
   "markets_sharp": 50,
@@ -1459,6 +1440,25 @@
    "book": "Betfair",
    "matchup": "Adelaide 36ers @ Tasmania JackJumpers",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T08:30:39.176411+00:00",
+  "markets": 2,
+  "markets_sharp": 2,
+  "outcomes": 16,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.846,
+   "ev_pct": 0.73,
+   "threshold_pct": 2.57,
+   "price": 1.72,
+   "outcome": "Sydney Sixers",
+   "book": "Betfair",
+   "matchup": "Melbourne Renegades @ Sydney Sixers",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
