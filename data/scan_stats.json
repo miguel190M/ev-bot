@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T21:30:29.958805+00:00",
-  "markets": 39,
-  "markets_sharp": 29,
-  "outcomes": 215,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.891,
-   "ev_pct": 11.61,
-   "threshold_pct": 5.71,
-   "price": 6.8,
-   "outcome": "Owen Cooper",
-   "book": "Betfair",
-   "matchup": "Owen Cooper @ Lewis Crocker",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T21:31:17.171891+00:00",
   "markets": 26,
   "markets_sharp": 20,
@@ -1459,6 +1440,25 @@
    "book": "SportsBet",
    "matchup": "Denver Nuggets @ Los Angeles Clippers",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T21:30:33.621158+00:00",
+  "markets": 32,
+  "markets_sharp": 25,
+  "outcomes": 214,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.392,
+   "ev_pct": 0.75,
+   "threshold_pct": 4.14,
+   "price": 4.6,
+   "outcome": "Sri Lanka",
+   "book": "NextBet",
+   "matchup": "Sri Lanka @ India",
+   "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
   }
  }
