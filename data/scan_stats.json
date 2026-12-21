@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T21:31:17.171891+00:00",
-  "markets": 26,
-  "markets_sharp": 20,
-  "outcomes": 149,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.891,
-   "ev_pct": 11.61,
-   "threshold_pct": 5.71,
-   "price": 6.8,
-   "outcome": "Owen Cooper",
-   "book": "Betfair",
-   "matchup": "Owen Cooper @ Lewis Crocker",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T22:00:57.017783+00:00",
   "markets": 75,
   "markets_sharp": 55,
@@ -1459,6 +1440,25 @@
    "book": "NextBet",
    "matchup": "Sri Lanka @ India",
    "sport_key": "cricket_international_t20",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T22:00:38.185497+00:00",
+  "markets": 102,
+  "markets_sharp": 68,
+  "outcomes": 450,
+  "capped": 8,
+  "flagged": 0,
+  "best": {
+   "gap": -1.44,
+   "ev_pct": 1.06,
+   "threshold_pct": 2.5,
+   "price": 1.25,
+   "outcome": "Utah State Aggies",
+   "book": "Betfair",
+   "matchup": "GW Revolutionaries @ Utah State Aggies",
+   "sport_key": "basketball_ncaab",
    "anchor": "pinnacle"
   }
  }
