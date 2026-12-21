@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-19T09:28:27.393797+00:00",
-  "markets": 18,
-  "markets_sharp": 13,
-  "outcomes": 86,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 4.93,
-   "ev_pct": 7.84,
-   "threshold_pct": 2.91,
-   "price": 2.72,
-   "outcome": "Nick Ball",
-   "book": "Betfair",
-   "matchup": "Nick Ball @ Anthony Cacace",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-19T09:30:31.981251+00:00",
-  "markets": 54,
-  "markets_sharp": 33,
-  "outcomes": 378,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.794,
-   "ev_pct": 8.37,
-   "threshold_pct": 7.57,
-   "price": 9.4,
-   "outcome": "Portsmouth",
-   "book": "Betfair",
-   "matchup": "Portsmouth @ Middlesbrough",
-   "sport_key": "soccer_efl_champ",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T10:00:48.554660+00:00",
   "markets": 28,
   "markets_sharp": 20,
@@ -1449,6 +1411,25 @@
   "markets_sharp": 9,
   "outcomes": 72,
   "capped": 4,
+  "flagged": 0,
+  "best": {
+   "gap": -1.274,
+   "ev_pct": 1.3,
+   "threshold_pct": 2.58,
+   "price": 1.73,
+   "outcome": "Sydney Sixers",
+   "book": "Betfair",
+   "matchup": "Melbourne Renegades @ Sydney Sixers",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T09:30:35.437936+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 8,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": -1.274,
