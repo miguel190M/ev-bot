@@ -1,4 +1,33 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "Appalachian State Mountaineers",
+    "books": {
+     "betfair_ex_au": {
+      "Appalachian State Mountaineers": 1.39,
+      "Middle Tennessee Blue Raiders": 3.3
+     },
+     "pinnacle": {
+      "Appalachian State Mountaineers": 1.38,
+      "Middle Tennessee Blue Raiders": 3.26
+     },
+     "playup": {
+      "Appalachian State Mountaineers": 1.35,
+      "Middle Tennessee Blue Raiders": 3.2
+     },
+     "sportsbet": {
+      "Appalachian State Mountaineers": 1.34,
+      "Middle Tennessee Blue Raiders": 3.1
+     }
+    },
+    "home": "Middle Tennessee Blue Raiders",
+    "lines": {},
+    "start": "2026-12-21T16:00:00Z"
+   }
+  ],
+  "ts": "2026-12-21T04:00:35.266654+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
@@ -55,7 +84,7 @@
     "start": "2026-12-21T08:15:00Z"
    }
   ],
-  "ts": "2026-12-21T03:30:30.900001+00:00"
+  "ts": "2026-12-21T04:00:35.266654+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -63,24 +92,24 @@
     "away": "Central Coast Mariners",
     "books": {
      "betfair_ex_au": {
-      "Central Coast Mariners": 4.4,
+      "Central Coast Mariners": 4.7,
       "Draw": 4.1,
-      "Macarthur FC": 1.83
+      "Macarthur FC": 1.8
      },
      "pinnacle": {
-      "Central Coast Mariners": 4.39,
-      "Draw": 3.93,
-      "Macarthur FC": 1.81
+      "Central Coast Mariners": 4.58,
+      "Draw": 4.05,
+      "Macarthur FC": 1.76
      },
      "playup": {
-      "Central Coast Mariners": 4.2,
-      "Draw": 3.85,
-      "Macarthur FC": 1.75
+      "Central Coast Mariners": 4.4,
+      "Draw": 4.0,
+      "Macarthur FC": 1.7
      },
      "sportsbet": {
-      "Central Coast Mariners": 4.3,
+      "Central Coast Mariners": 4.4,
       "Draw": 3.9,
-      "Macarthur FC": 1.77
+      "Macarthur FC": 1.75
      }
     },
     "home": "Macarthur FC",
@@ -90,12 +119,12 @@
        [
         "Over",
         3.0,
-        2.08
+        2.05
        ],
        [
         "Under",
         3.0,
-        1.82
+        1.85
        ]
       ]
      },
@@ -104,12 +133,12 @@
        [
         "Over",
         2.5,
-        1.63
+        1.6
        ],
        [
         "Under",
         2.5,
-        2.25
+        2.3
        ]
       ]
      }
@@ -117,6 +146,6 @@
     "start": "2026-12-21T08:00:00Z"
    }
   ],
-  "ts": "2026-12-21T00:00:55.257910+00:00"
+  "ts": "2026-12-21T04:00:35.266654+00:00"
  }
 }
