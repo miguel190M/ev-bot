@@ -52,6 +52,114 @@
   ],
   "ts": "2026-12-21T13:00:38.395035+00:00"
  },
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "New England Patriots",
+    "books": {
+     "betfair_ex_au": {
+      "Kansas City Chiefs": 1.18,
+      "New England Patriots": 6.2
+     },
+     "pinnacle": {
+      "Kansas City Chiefs": 1.17,
+      "New England Patriots": 5.66
+     },
+     "playup": {
+      "Kansas City Chiefs": 1.15,
+      "New England Patriots": 5.25
+     },
+     "sportsbet": {
+      "Kansas City Chiefs": 1.14,
+      "New England Patriots": 5.75
+     }
+    },
+    "home": "Kansas City Chiefs",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        -10.5,
+        1.95
+       ],
+       [
+        "New England Patriots",
+        10.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        37.0,
+        1.93
+       ],
+       [
+        "Under",
+        37.0,
+        1.95
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        -10.5,
+        1.88
+       ],
+       [
+        "New England Patriots",
+        10.5,
+        1.91
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        36.5,
+        1.8
+       ],
+       [
+        "Under",
+        36.5,
+        1.98
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        -10.5,
+        1.89
+       ],
+       [
+        "New England Patriots",
+        10.5,
+        1.91
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        36.5,
+        1.85
+       ],
+       [
+        "Under",
+        36.5,
+        1.96
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-22T01:15:00Z"
+   }
+  ],
+  "ts": "2026-12-21T13:30:47.374967+00:00"
+ },
  "basketball_nba": {
   "events": [
    {
@@ -1940,7 +2048,7 @@
     "start": "2026-12-22T08:15:00Z"
    }
   ],
-  "ts": "2026-12-21T13:00:38.395035+00:00"
+  "ts": "2026-12-21T13:30:47.374967+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -1965,7 +2073,7 @@
     "start": "2026-12-22T13:30:00Z"
    }
   ],
-  "ts": "2026-12-21T13:00:38.395035+00:00"
+  "ts": "2026-12-21T13:30:47.374967+00:00"
  },
  "icehockey_nhl": {
   "events": [
