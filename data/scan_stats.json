@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-19T22:30:40.675707+00:00",
-  "markets": 37,
-  "markets_sharp": 26,
-  "outcomes": 203,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.008,
-   "ev_pct": 5.51,
-   "threshold_pct": 2.5,
-   "price": 1.39,
-   "outcome": "Theophilous Allotey",
-   "book": "Betfair",
-   "matchup": "Charlie Edwards @ Theophilous Allotey",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-19T23:00:37.966564+00:00",
-  "markets": 56,
-  "markets_sharp": 42,
-  "outcomes": 291,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T23:30:32.564942+00:00",
   "markets": 38,
   "markets_sharp": 23,
@@ -1459,6 +1421,25 @@
    "book": "SportsBet",
    "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T23:00:39.390706+00:00",
+  "markets": 94,
+  "markets_sharp": 64,
+  "outcomes": 420,
+  "capped": 6,
+  "flagged": 0,
+  "best": {
+   "gap": -2.82,
+   "ev_pct": -0.32,
+   "threshold_pct": 2.5,
+   "price": 1.09,
+   "outcome": "Pepperdine Waves",
+   "book": "TAB",
+   "matchup": "Quinnipiac Bobcats @ Pepperdine Waves",
+   "sport_key": "basketball_ncaab",
    "anchor": "pinnacle"
   }
  }
