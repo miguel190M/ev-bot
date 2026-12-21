@@ -57,6 +57,38 @@
   ],
   "ts": "2026-12-21T04:30:33.437777+00:00"
  },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "New Orleans Privateers",
+    "books": {
+     "sportsbet": {
+      "Incarnate Word Cardinals": 1.69,
+      "New Orleans Privateers": 2.08
+     }
+    },
+    "home": "Incarnate Word Cardinals",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        144.5,
+        1.83
+       ],
+       [
+        "Under",
+        144.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-21T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-21T05:00:39.099655+00:00"
+ },
  "cricket_big_bash": {
   "events": [
    {
@@ -75,8 +107,8 @@
       "Melbourne Stars": 1.63
      },
      "sportsbet": {
-      "Brisbane Heat": 2.18,
-      "Melbourne Stars": 1.66
+      "Brisbane Heat": 2.2,
+      "Melbourne Stars": 1.65
      }
     },
     "home": "Melbourne Stars",
@@ -84,7 +116,7 @@
     "start": "2026-12-21T08:15:00Z"
    }
   ],
-  "ts": "2026-12-21T04:30:33.437777+00:00"
+  "ts": "2026-12-21T05:00:39.099655+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -92,24 +124,24 @@
     "away": "Central Coast Mariners",
     "books": {
      "betfair_ex_au": {
-      "Central Coast Mariners": 4.7,
-      "Draw": 4.1,
-      "Macarthur FC": 1.8
+      "Central Coast Mariners": 4.8,
+      "Draw": 4.2,
+      "Macarthur FC": 1.77
      },
      "pinnacle": {
-      "Central Coast Mariners": 4.58,
-      "Draw": 4.05,
-      "Macarthur FC": 1.76
+      "Central Coast Mariners": 4.6,
+      "Draw": 4.07,
+      "Macarthur FC": 1.75
      },
      "playup": {
-      "Central Coast Mariners": 4.4,
-      "Draw": 4.0,
-      "Macarthur FC": 1.7
+      "Central Coast Mariners": 4.35,
+      "Draw": 3.85,
+      "Macarthur FC": 1.72
      },
      "sportsbet": {
-      "Central Coast Mariners": 4.4,
-      "Draw": 3.9,
-      "Macarthur FC": 1.75
+      "Central Coast Mariners": 4.6,
+      "Draw": 4.0,
+      "Macarthur FC": 1.72
      }
     },
     "home": "Macarthur FC",
@@ -119,12 +151,12 @@
        [
         "Over",
         3.0,
-        2.05
+        2.03
        ],
        [
         "Under",
         3.0,
-        1.85
+        1.86
        ]
       ]
      },
@@ -146,6 +178,6 @@
     "start": "2026-12-21T08:00:00Z"
    }
   ],
-  "ts": "2026-12-21T04:00:35.266654+00:00"
+  "ts": "2026-12-21T05:00:39.099655+00:00"
  }
 }
