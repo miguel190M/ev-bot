@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-19T22:00:57.017783+00:00",
-  "markets": 75,
-  "markets_sharp": 55,
-  "outcomes": 377,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.008,
-   "ev_pct": 5.51,
-   "threshold_pct": 2.5,
-   "price": 1.39,
-   "outcome": "Theophilous Allotey",
-   "book": "Betfair",
-   "matchup": "Charlie Edwards @ Theophilous Allotey",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-19T22:30:40.675707+00:00",
   "markets": 37,
   "markets_sharp": 26,
@@ -1459,6 +1440,25 @@
    "book": "Betfair",
    "matchup": "GW Revolutionaries @ Utah State Aggies",
    "sport_key": "basketball_ncaab",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-21T22:30:33.220359+00:00",
+  "markets": 43,
+  "markets_sharp": 34,
+  "outcomes": 272,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.068,
+   "ev_pct": -0.42,
+   "threshold_pct": 2.65,
+   "price": 1.94,
+   "outcome": "New Orleans Pelicans 4.5",
+   "book": "SportsBet",
+   "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
