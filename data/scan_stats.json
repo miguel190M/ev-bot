@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-20T08:30:36.755166+00:00",
-  "markets": 31,
-  "markets_sharp": 24,
-  "outcomes": 186,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T09:00:34.681831+00:00",
   "markets": 64,
   "markets_sharp": 20,
@@ -1303,6 +1284,25 @@
    "ev_pct": -0.25,
    "threshold_pct": 2.59,
    "price": 1.78,
+   "outcome": "Adelaide Strikers",
+   "book": "Betfair",
+   "matchup": "Sydney Thunder @ Adelaide Strikers",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T09:00:34.617261+00:00",
+  "markets": 51,
+  "markets_sharp": 17,
+  "outcomes": 160,
+  "capped": 8,
+  "flagged": 0,
+  "best": {
+   "gap": -2.293,
+   "ev_pct": 0.3,
+   "threshold_pct": 2.6,
+   "price": 1.79,
    "outcome": "Adelaide Strikers",
    "book": "Betfair",
    "matchup": "Sydney Thunder @ Adelaide Strikers",
