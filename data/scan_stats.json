@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-12-20T22:00:36.246495+00:00",
-  "markets": 54,
-  "markets_sharp": 38,
-  "outcomes": 300,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.398,
-   "ev_pct": 2.84,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-20T22:30:32.116032+00:00",
-  "markets": 36,
-  "markets_sharp": 26,
-  "outcomes": 222,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.398,
-   "ev_pct": 2.84,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-20T23:00:38.353131+00:00",
-  "markets": 45,
-  "markets_sharp": 31,
-  "outcomes": 256,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.629,
-   "ev_pct": 3.87,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-20T23:30:28.971834+00:00",
   "markets": 28,
   "markets_sharp": 18,
@@ -1155,6 +1098,25 @@
    "book": "SportsBet",
    "matchup": "Boston Bruins @ New York Islanders",
    "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-22T23:00:43.981653+00:00",
+  "markets": 110,
+  "markets_sharp": 64,
+  "outcomes": 450,
+  "capped": 7,
+  "flagged": 0,
+  "best": {
+   "gap": -1.767,
+   "ev_pct": -0.65,
+   "threshold_pct": 1.12,
+   "price": 1.06,
+   "outcome": "Memphis Tigers",
+   "book": "TAB",
+   "matchup": "Arkansas-Little Rock Trojans @ Memphis Tigers",
+   "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
   }
  }
