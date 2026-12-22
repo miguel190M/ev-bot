@@ -154,28 +154,52 @@
     "away": "Melbourne Renegades",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.62,
-      "Sydney Sixers": 1.6
-     },
-     "pinnacle": {
-      "Melbourne Renegades": 2.49,
-      "Sydney Sixers": 1.56
-     },
-     "playup": {
-      "Melbourne Renegades": 2.5,
+      "Melbourne Renegades": 2.84,
       "Sydney Sixers": 1.53
      },
+     "pinnacle": {
+      "Melbourne Renegades": 2.68,
+      "Sydney Sixers": 1.5
+     },
+     "playup": {
+      "Melbourne Renegades": 2.65,
+      "Sydney Sixers": 1.48
+     },
      "sportsbet": {
-      "Melbourne Renegades": 2.51,
-      "Sydney Sixers": 1.51
+      "Melbourne Renegades": 2.56,
+      "Sydney Sixers": 1.5
      }
     },
     "home": "Sydney Sixers",
     "lines": {},
     "start": "2026-12-22T08:15:00Z"
+   },
+   {
+    "away": "Sydney Thunder",
+    "books": {
+     "betfair_ex_au": {
+      "Adelaide Strikers": 1.78,
+      "Sydney Thunder": 2.26
+     },
+     "pinnacle": {
+      "Adelaide Strikers": 1.7,
+      "Sydney Thunder": 2.21
+     },
+     "playup": {
+      "Adelaide Strikers": 1.72,
+      "Sydney Thunder": 2.12
+     },
+     "sportsbet": {
+      "Adelaide Strikers": 1.68,
+      "Sydney Thunder": 2.15
+     }
+    },
+    "home": "Adelaide Strikers",
+    "lines": {},
+    "start": "2026-12-23T08:15:00Z"
    }
   ],
-  "ts": "2026-12-22T07:00:50.463725+00:00"
+  "ts": "2026-12-22T08:00:42.338330+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -183,8 +207,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.27,
-      "Sri Lanka": 4.6
+      "India": 1.26,
+      "Sri Lanka": 4.7
      },
      "pinnacle": {
       "India": 1.24,
@@ -200,6 +224,68 @@
     "start": "2026-12-22T13:30:00Z"
    }
   ],
-  "ts": "2026-12-22T07:00:50.463725+00:00"
+  "ts": "2026-12-22T08:00:42.338330+00:00"
+ },
+ "soccer_england_league1": {
+  "events": [
+   {
+    "away": "Leyton Orient",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.75,
+      "Leyton Orient": 3.55,
+      "Mansfield Town": 2.16
+     },
+     "pinnacle": {
+      "Draw": 3.74,
+      "Leyton Orient": 3.47,
+      "Mansfield Town": 2.07
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Leyton Orient": 3.35,
+      "Mansfield Town": 2.05
+     },
+     "sportsbet": {
+      "Draw": 3.6,
+      "Leyton Orient": 3.35,
+      "Mansfield Town": 2.0
+     }
+    },
+    "home": "Mansfield Town",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.85
+       ],
+       [
+        "Under",
+        2.75,
+        2.03
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.65
+       ],
+       [
+        "Under",
+        2.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-22T19:45:00Z"
+   }
+  ],
+  "ts": "2026-12-22T08:00:42.338330+00:00"
  }
 }
