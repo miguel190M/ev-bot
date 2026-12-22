@@ -1,231 +1,20 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Indiana Pacers",
-    "books": {
-     "betfair_ex_au": {
-      "Indiana Pacers": 4.4,
-      "Los Angeles Lakers": 1.27
-     },
-     "pinnacle": {
-      "Indiana Pacers": 4.3,
-      "Los Angeles Lakers": 1.26
-     },
-     "playup": {
-      "Indiana Pacers": 4.1,
-      "Los Angeles Lakers": 1.23
-     },
-     "sportsbet": {
-      "Indiana Pacers": 4.3,
-      "Los Angeles Lakers": 1.24
-     }
-    },
-    "home": "Los Angeles Lakers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Indiana Pacers",
-        10.0,
-        1.97
-       ],
-       [
-        "Los Angeles Lakers",
-        -10.0,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        230.5,
-        1.89
-       ],
-       [
-        "Under",
-        230.5,
-        2.0
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Indiana Pacers",
-        10.5,
-        1.88
-       ],
-       [
-        "Los Angeles Lakers",
-        -10.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        231.5,
-        1.92
-       ],
-       [
-        "Under",
-        231.5,
-        1.88
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Indiana Pacers",
-        9.5,
-        1.95
-       ],
-       [
-        "Los Angeles Lakers",
-        -9.5,
-        1.85
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        231.5,
-        1.9
-       ],
-       [
-        "Under",
-        231.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-22T03:10:00Z"
-   },
-   {
-    "away": "Denver Nuggets",
-    "books": {
-     "betfair_ex_au": {
-      "Denver Nuggets": 1.25,
-      "Los Angeles Clippers": 4.7
-     },
-     "pinnacle": {
-      "Denver Nuggets": 1.24,
-      "Los Angeles Clippers": 4.4
-     },
-     "playup": {
-      "Denver Nuggets": 1.2,
-      "Los Angeles Clippers": 4.5
-     },
-     "sportsbet": {
-      "Denver Nuggets": 1.23,
-      "Los Angeles Clippers": 4.35
-     }
-    },
-    "home": "Los Angeles Clippers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -11.0,
-        2.04
-       ],
-       [
-        "Los Angeles Clippers",
-        11.0,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        230.0,
-        1.9
-       ],
-       [
-        "Under",
-        230.0,
-        1.98
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -10.5,
-        1.9
-       ],
-       [
-        "Los Angeles Clippers",
-        10.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        229.5,
-        1.87
-       ],
-       [
-        "Under",
-        229.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -10.5,
-        1.9
-       ],
-       [
-        "Los Angeles Clippers",
-        10.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        230.5,
-        1.9
-       ],
-       [
-        "Under",
-        230.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-22T03:40:00Z"
-   }
-  ],
-  "ts": "2026-12-22T03:00:38.018382+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
     "away": "Brisbane Bullets",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Bullets": 2.12,
-      "New Zealand Breakers": 1.76
+      "Brisbane Bullets": 2.22,
+      "New Zealand Breakers": 1.74
      },
      "pinnacle": {
-      "Brisbane Bullets": 2.05,
-      "New Zealand Breakers": 1.76
+      "Brisbane Bullets": 2.22,
+      "New Zealand Breakers": 1.68
      },
      "playup": {
-      "Brisbane Bullets": 2.05,
-      "New Zealand Breakers": 1.75
+      "Brisbane Bullets": 2.1,
+      "New Zealand Breakers": 1.72
      },
      "sportsbet": {
       "Brisbane Bullets": 2.06,
@@ -237,7 +26,7 @@
     "start": "2026-12-22T06:30:00Z"
    }
   ],
-  "ts": "2026-12-22T00:00:42.311988+00:00"
+  "ts": "2026-12-22T04:00:38.238462+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -249,8 +38,8 @@
       "Sydney Sixers": 1.62
      },
      "pinnacle": {
-      "Melbourne Renegades": 2.38,
-      "Sydney Sixers": 1.61
+      "Melbourne Renegades": 2.46,
+      "Sydney Sixers": 1.57
      },
      "playup": {
       "Melbourne Renegades": 2.35,
@@ -266,7 +55,7 @@
     "start": "2026-12-22T08:15:00Z"
    }
   ],
-  "ts": "2026-12-22T03:00:38.018382+00:00"
+  "ts": "2026-12-22T04:00:38.238462+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -291,64 +80,6 @@
     "start": "2026-12-22T13:30:00Z"
    }
   ],
-  "ts": "2026-12-22T03:00:38.018382+00:00"
- },
- "icehockey_nhl": {
-  "events": [
-   {
-    "away": "Carolina Hurricanes",
-    "books": {
-     "betfair_ex_au": {
-      "Carolina Hurricanes": 1.65,
-      "Vegas Golden Knights": 2.46
-     },
-     "pinnacle": {
-      "Carolina Hurricanes": 1.63,
-      "Vegas Golden Knights": 2.43
-     },
-     "playup": {
-      "Carolina Hurricanes": 1.6,
-      "Vegas Golden Knights": 2.35
-     },
-     "sportsbet": {
-      "Carolina Hurricanes": 1.6,
-      "Vegas Golden Knights": 2.36
-     }
-    },
-    "home": "Vegas Golden Knights",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.85
-       ],
-       [
-        "Under",
-        6.0,
-        2.04
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.03
-       ],
-       [
-        "Under",
-        6.5,
-        1.79
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-22T03:10:00Z"
-   }
-  ],
-  "ts": "2026-12-22T03:00:38.018382+00:00"
+  "ts": "2026-12-22T04:00:38.238462+00:00"
  }
 }
