@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-20T21:00:40.624127+00:00",
-  "markets": 74,
-  "markets_sharp": 50,
-  "outcomes": 412,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 4.572,
-   "ev_pct": 7.07,
-   "threshold_pct": 2.5,
-   "price": 1.35,
-   "outcome": "Theophilous Allotey",
-   "book": "SportsBet",
-   "matchup": "Charlie Edwards @ Theophilous Allotey",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-20T21:30:58.349685+00:00",
-  "markets": 27,
-  "markets_sharp": 18,
-  "outcomes": 180,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.207,
-   "ev_pct": 2.71,
-   "threshold_pct": 2.5,
-   "price": 1.43,
-   "outcome": "Jarrell Miller",
-   "book": "Betfair",
-   "matchup": "Tony Yoka @ Jarrell Miller",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T22:00:36.246495+00:00",
   "markets": 54,
   "markets_sharp": 38,
@@ -1175,6 +1137,25 @@
    "matchup": "Sydney Thunder @ Adelaide Strikers",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T22:00:32.504228+00:00",
+  "markets": 137,
+  "markets_sharp": 82,
+  "outcomes": 554,
+  "capped": 11,
+  "flagged": 0,
+  "best": {
+   "gap": 4.393,
+   "ev_pct": 7.01,
+   "threshold_pct": 2.62,
+   "price": 1.81,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Boston Bruins @ New York Islanders",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
   }
  }
 ]
