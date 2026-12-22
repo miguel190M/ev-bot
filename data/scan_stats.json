@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-20T00:30:36.225851+00:00",
-  "markets": 20,
-  "markets_sharp": 14,
-  "outcomes": 109,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-20T01:00:35.212436+00:00",
-  "markets": 39,
-  "markets_sharp": 28,
-  "outcomes": 215,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T01:30:45.008703+00:00",
   "markets": 20,
   "markets_sharp": 16,
@@ -1459,6 +1421,25 @@
    "book": "Betfair",
    "matchup": "New England Patriots @ Kansas City Chiefs",
    "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T01:00:40.776349+00:00",
+  "markets": 23,
+  "markets_sharp": 17,
+  "outcomes": 136,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -3.22,
+   "ev_pct": -0.72,
+   "threshold_pct": 2.5,
+   "price": 1.35,
+   "outcome": "Minnesota Timberwolves",
+   "book": "Betfair",
+   "matchup": "Phoenix Suns @ Minnesota Timberwolves",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
