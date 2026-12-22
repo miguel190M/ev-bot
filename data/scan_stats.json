@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-20T06:30:30.016657+00:00",
-  "markets": 16,
-  "markets_sharp": 11,
-  "outcomes": 97,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-20T07:00:40.039474+00:00",
-  "markets": 10,
-  "markets_sharp": 7,
-  "outcomes": 55,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T07:30:51.660000+00:00",
   "markets": 33,
   "markets_sharp": 24,
@@ -1345,6 +1307,25 @@
    "book": "Betfair",
    "matchup": "Melbourne Renegades @ Sydney Sixers",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T07:00:50.464025+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 22,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.392,
+   "ev_pct": 0.75,
+   "threshold_pct": 4.14,
+   "price": 4.6,
+   "outcome": "Sri Lanka",
+   "book": "NextBet",
+   "matchup": "Sri Lanka @ India",
+   "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
   }
  }
