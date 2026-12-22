@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-12-20T12:30:35.028496+00:00",
-  "markets": 67,
-  "markets_sharp": 46,
-  "outcomes": 399,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.747,
-   "ev_pct": 6.33,
-   "threshold_pct": 2.59,
-   "price": 1.76,
-   "outcome": "Melbourne Stars",
-   "book": "SportsBet",
-   "matchup": "Brisbane Heat @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-20T12:41:32.780719+00:00",
-  "markets": 6,
-  "markets_sharp": 5,
-  "outcomes": 27,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.014,
-   "ev_pct": 5.51,
-   "threshold_pct": 2.5,
-   "price": 1.28,
-   "outcome": "Jerry Lartey",
-   "book": "SportsBet",
-   "matchup": "Rimpassakde Kinda @ Jerry Lartey",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-20T13:00:32.307918+00:00",
-  "markets": 86,
-  "markets_sharp": 33,
-  "outcomes": 369,
-  "capped": 7,
-  "flagged": 0,
-  "best": {
-   "gap": 3.747,
-   "ev_pct": 6.33,
-   "threshold_pct": 2.59,
-   "price": 1.76,
-   "outcome": "Melbourne Stars",
-   "book": "SportsBet",
-   "matchup": "Brisbane Heat @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T13:30:31.574747+00:00",
   "markets": 38,
   "markets_sharp": 26,
@@ -1231,6 +1174,25 @@
    "book": "Betfair",
    "matchup": "Sydney Thunder @ Adelaide Strikers",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T13:00:45.144630+00:00",
+  "markets": 142,
+  "markets_sharp": 48,
+  "outcomes": 460,
+  "capped": 20,
+  "flagged": 0,
+  "best": {
+   "gap": 4.508,
+   "ev_pct": 9.01,
+   "threshold_pct": 4.5,
+   "price": 5.1,
+   "outcome": "Sri Lanka",
+   "book": "Betfair",
+   "matchup": "Sri Lanka @ India",
+   "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
   }
  }
