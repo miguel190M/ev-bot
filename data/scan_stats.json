@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-20T13:30:31.574747+00:00",
-  "markets": 38,
-  "markets_sharp": 26,
-  "outcomes": 217,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 3.747,
-   "ev_pct": 6.33,
-   "threshold_pct": 2.59,
-   "price": 1.76,
-   "outcome": "Melbourne Stars",
-   "book": "SportsBet",
-   "matchup": "Brisbane Heat @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-20T20:00:36.650805+00:00",
-  "markets": 92,
-  "markets_sharp": 62,
-  "outcomes": 514,
-  "capped": 3,
-  "flagged": 0,
-  "best": {
-   "gap": 4.703,
-   "ev_pct": 7.5,
-   "threshold_pct": 2.8,
-   "price": 2.4,
-   "outcome": "Brisbane Heat",
-   "book": "TAB",
-   "matchup": "Brisbane Heat @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T20:30:31.370250+00:00",
   "markets": 32,
   "markets_sharp": 24,
@@ -1194,6 +1156,25 @@
    "matchup": "Sri Lanka @ India",
    "sport_key": "cricket_international_t20",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T20:00:40.143892+00:00",
+  "markets": 155,
+  "markets_sharp": 86,
+  "outcomes": 612,
+  "capped": 17,
+  "flagged": 0,
+  "best": {
+   "gap": 4.329,
+   "ev_pct": 6.93,
+   "threshold_pct": 2.6,
+   "price": 1.8,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Boston Bruins @ New York Islanders",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
   }
  }
 ]
