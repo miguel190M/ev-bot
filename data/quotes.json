@@ -1,24 +1,49 @@
 {
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "Fenerbahce SK",
+    "books": {
+     "betfair_ex_au": {
+      "Be\u015fikta\u015f J.K.": 3.25,
+      "Fenerbahce SK": 1.4
+     },
+     "pinnacle": {
+      "Be\u015fikta\u015f J.K.": 3.06,
+      "Fenerbahce SK": 1.4
+     },
+     "sportsbet": {
+      "Be\u015fikta\u015f J.K.": 3.12,
+      "Fenerbahce SK": 1.36
+     }
+    },
+    "home": "Be\u015fikta\u015f J.K.",
+    "lines": {},
+    "start": "2026-12-22T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-22T05:00:36.488371+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Brisbane Bullets",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Bullets": 2.22,
-      "New Zealand Breakers": 1.74
+      "Brisbane Bullets": 2.3,
+      "New Zealand Breakers": 1.72
      },
      "pinnacle": {
       "Brisbane Bullets": 2.22,
       "New Zealand Breakers": 1.68
      },
      "playup": {
-      "Brisbane Bullets": 2.1,
-      "New Zealand Breakers": 1.72
+      "Brisbane Bullets": 2.15,
+      "New Zealand Breakers": 1.68
      },
      "sportsbet": {
-      "Brisbane Bullets": 2.06,
-      "New Zealand Breakers": 1.77
+      "Brisbane Bullets": 2.12,
+      "New Zealand Breakers": 1.73
      }
     },
     "home": "New Zealand Breakers",
@@ -26,7 +51,102 @@
     "start": "2026-12-22T06:30:00Z"
    }
   ],
-  "ts": "2026-12-22T04:00:38.238462+00:00"
+  "ts": "2026-12-22T05:00:36.488371+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Coastal Carolina Chanticleers",
+    "books": {
+     "pinnacle": {
+      "Coastal Carolina Chanticleers": 3.59,
+      "William & Mary Tribe": 1.32
+     },
+     "sportsbet": {
+      "Coastal Carolina Chanticleers": 3.35,
+      "William & Mary Tribe": 1.3
+     }
+    },
+    "home": "William & Mary Tribe",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        157.5,
+        1.83
+       ],
+       [
+        "Under",
+        157.5,
+        1.99
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        158.5,
+        1.8
+       ],
+       [
+        "Under",
+        158.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-22T17:00:00Z"
+   },
+   {
+    "away": "Western Kentucky Hilltoppers",
+    "books": {
+     "pinnacle": {
+      "Tulane Green Wave": 4.73,
+      "Western Kentucky Hilltoppers": 1.21
+     },
+     "sportsbet": {
+      "Tulane Green Wave": 4.65,
+      "Western Kentucky Hilltoppers": 1.17
+     }
+    },
+    "home": "Tulane Green Wave",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        151.5,
+        1.91
+       ],
+       [
+        "Under",
+        151.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        151.5,
+        1.83
+       ],
+       [
+        "Under",
+        151.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-22T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-22T05:00:36.488371+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -34,8 +154,8 @@
     "away": "Melbourne Renegades",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.58,
-      "Sydney Sixers": 1.62
+      "Melbourne Renegades": 2.6,
+      "Sydney Sixers": 1.61
      },
      "pinnacle": {
       "Melbourne Renegades": 2.46,
@@ -46,8 +166,8 @@
       "Sydney Sixers": 1.6
      },
      "sportsbet": {
-      "Melbourne Renegades": 2.4,
-      "Sydney Sixers": 1.55
+      "Melbourne Renegades": 2.43,
+      "Sydney Sixers": 1.54
      }
     },
     "home": "Sydney Sixers",
@@ -55,7 +175,7 @@
     "start": "2026-12-22T08:15:00Z"
    }
   ],
-  "ts": "2026-12-22T04:00:38.238462+00:00"
+  "ts": "2026-12-22T05:00:36.488371+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -64,7 +184,7 @@
     "books": {
      "betfair_ex_au": {
       "India": 1.27,
-      "Sri Lanka": 4.5
+      "Sri Lanka": 4.6
      },
      "pinnacle": {
       "India": 1.24,
@@ -80,6 +200,6 @@
     "start": "2026-12-22T13:30:00Z"
    }
   ],
-  "ts": "2026-12-22T04:00:38.238462+00:00"
+  "ts": "2026-12-22T05:00:36.488371+00:00"
  }
 }
