@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-20T00:00:41.298403+00:00",
-  "markets": 50,
-  "markets_sharp": 38,
-  "outcomes": 273,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.289,
-   "ev_pct": 4.79,
-   "threshold_pct": 2.5,
-   "price": 1.47,
-   "outcome": "Samuel Takyi",
-   "book": "SportsBet",
-   "matchup": "Reece Bellotti @ Samuel Takyi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T00:30:36.225851+00:00",
   "markets": 20,
   "markets_sharp": 14,
@@ -1439,6 +1420,25 @@
    "outcome": "Minnesota Timberwolves",
    "book": "Betfair",
    "matchup": "Phoenix Suns @ Minnesota Timberwolves",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T00:00:42.314373+00:00",
+  "markets": 59,
+  "markets_sharp": 42,
+  "outcomes": 306,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -2.586,
+   "ev_pct": 0.06,
+   "threshold_pct": 2.64,
+   "price": 1.93,
+   "outcome": "New Orleans Pelicans 4.5",
+   "book": "NextBet",
+   "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
    "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
