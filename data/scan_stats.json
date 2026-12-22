@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-20T02:30:43.820499+00:00",
-  "markets": 18,
-  "markets_sharp": 14,
-  "outcomes": 103,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 2.368,
-   "ev_pct": 8.51,
-   "threshold_pct": 6.14,
-   "price": 7.4,
-   "outcome": "Abel Ramos",
-   "book": "Betfair",
-   "matchup": "Abel Ramos @ Brian Norman Jr",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-20T03:00:38.327295+00:00",
   "markets": 15,
   "markets_sharp": 12,
@@ -1436,6 +1417,25 @@
    "ev_pct": 1.96,
    "threshold_pct": 2.87,
    "price": 2.6,
+   "outcome": "Melbourne Renegades",
+   "book": "Betfair",
+   "matchup": "Melbourne Renegades @ Sydney Sixers",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-22T03:00:38.019078+00:00",
+  "markets": 10,
+  "markets_sharp": 8,
+  "outcomes": 64,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.676,
+   "ev_pct": 1.18,
+   "threshold_pct": 2.86,
+   "price": 2.58,
    "outcome": "Melbourne Renegades",
    "book": "Betfair",
    "matchup": "Melbourne Renegades @ Sydney Sixers",
