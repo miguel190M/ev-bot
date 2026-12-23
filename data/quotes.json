@@ -30,24 +30,100 @@
     "away": "Panathinaikos",
     "books": {
      "betfair_ex_au": {
-      "Dubai Basketball": 1.88,
-      "Panathinaikos": 2.06
+      "Dubai Basketball": 1.81,
+      "Panathinaikos": 2.2
      },
      "pinnacle": {
-      "Dubai Basketball": 1.84,
-      "Panathinaikos": 2.02
+      "Dubai Basketball": 1.76,
+      "Panathinaikos": 2.13
      },
      "sportsbet": {
-      "Dubai Basketball": 1.86,
-      "Panathinaikos": 1.9
+      "Dubai Basketball": 1.71,
+      "Panathinaikos": 2.11
      }
     },
     "home": "Dubai Basketball",
     "lines": {},
     "start": "2026-12-23T16:00:00Z"
+   },
+   {
+    "away": "Valencia Basket",
+    "books": {
+     "pinnacle": {
+      "Valencia Basket": 1.95,
+      "\u017dalgiris": 1.9
+     },
+     "sportsbet": {
+      "Valencia Basket": 1.98,
+      "\u017dalgiris": 1.8
+     }
+    },
+    "home": "\u017dalgiris",
+    "lines": {},
+    "start": "2026-12-23T18:00:00Z"
+   },
+   {
+    "away": "Saski Baskonia",
+    "books": {
+     "betfair_ex_au": {
+      "KK Crvena zvezda": 1.31,
+      "Saski Baskonia": 4.1
+     },
+     "pinnacle": {
+      "KK Crvena zvezda": 1.28,
+      "Saski Baskonia": 3.91
+     },
+     "sportsbet": {
+      "KK Crvena zvezda": 1.22,
+      "Saski Baskonia": 4.15
+     }
+    },
+    "home": "KK Crvena zvezda",
+    "lines": {},
+    "start": "2026-12-23T19:00:00Z"
+   },
+   {
+    "away": "Anadolu Efes",
+    "books": {
+     "betfair_ex_au": {
+      "Anadolu Efes": 1.74,
+      "Maccabi Tel Aviv": 2.28
+     },
+     "pinnacle": {
+      "Anadolu Efes": 1.72,
+      "Maccabi Tel Aviv": 2.18
+     },
+     "sportsbet": {
+      "Anadolu Efes": 1.68,
+      "Maccabi Tel Aviv": 2.14
+     }
+    },
+    "home": "Maccabi Tel Aviv",
+    "lines": {},
+    "start": "2026-12-23T19:05:00Z"
+   },
+   {
+    "away": "Paris Basketball",
+    "books": {
+     "betfair_ex_au": {
+      "Pallacanestro Olimpia Milano": 1.58,
+      "Paris Basketball": 2.6
+     },
+     "pinnacle": {
+      "Pallacanestro Olimpia Milano": 1.54,
+      "Paris Basketball": 2.57
+     },
+     "sportsbet": {
+      "Pallacanestro Olimpia Milano": 1.51,
+      "Paris Basketball": 2.5
+     }
+    },
+    "home": "Pallacanestro Olimpia Milano",
+    "lines": {},
+    "start": "2026-12-23T19:30:00Z"
    }
   ],
-  "ts": "2026-12-23T04:00:40.049496+00:00"
+  "ts": "2026-12-23T08:00:38.315714+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -55,20 +131,20 @@
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 4.8,
-      "Melbourne United": 1.25
+      "Cairns Taipans": 4.2,
+      "Melbourne United": 1.3
      },
      "pinnacle": {
-      "Cairns Taipans": 4.6,
-      "Melbourne United": 1.2
+      "Cairns Taipans": 4.04,
+      "Melbourne United": 1.25
      },
      "playup": {
-      "Cairns Taipans": 4.2,
-      "Melbourne United": 1.2
+      "Cairns Taipans": 4.0,
+      "Melbourne United": 1.24
      },
      "sportsbet": {
-      "Cairns Taipans": 4.45,
-      "Melbourne United": 1.21
+      "Cairns Taipans": 3.7,
+      "Melbourne United": 1.28
      }
     },
     "home": "Melbourne United",
@@ -76,7 +152,7 @@
     "start": "2026-12-23T09:06:00Z"
    }
   ],
-  "ts": "2026-12-23T07:00:57.695730+00:00"
+  "ts": "2026-12-23T08:00:38.315714+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -116,27 +192,51 @@
     "away": "Sydney Thunder",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 1.98,
-      "Sydney Thunder": 2.0
+      "Adelaide Strikers": 1.77,
+      "Sydney Thunder": 2.28
      },
      "pinnacle": {
-      "Adelaide Strikers": 1.88,
-      "Sydney Thunder": 1.98
+      "Adelaide Strikers": 1.76,
+      "Sydney Thunder": 2.13
      },
      "playup": {
-      "Adelaide Strikers": 1.9,
-      "Sydney Thunder": 1.9
+      "Adelaide Strikers": 1.7,
+      "Sydney Thunder": 2.15
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.85,
-      "Sydney Thunder": 1.95
+      "Adelaide Strikers": 1.72,
+      "Sydney Thunder": 2.1
      }
     },
     "home": "Adelaide Strikers",
     "lines": {},
     "start": "2026-12-23T08:15:00Z"
+   },
+   {
+    "away": "Hobart Hurricanes",
+    "books": {
+     "betfair_ex_au": {
+      "Hobart Hurricanes": 2.06,
+      "Melbourne Renegades": 1.91
+     },
+     "pinnacle": {
+      "Hobart Hurricanes": 1.95,
+      "Melbourne Renegades": 1.9
+     },
+     "playup": {
+      "Hobart Hurricanes": 1.93,
+      "Melbourne Renegades": 1.87
+     },
+     "sportsbet": {
+      "Hobart Hurricanes": 1.92,
+      "Melbourne Renegades": 1.88
+     }
+    },
+    "home": "Melbourne Renegades",
+    "lines": {},
+    "start": "2026-12-24T08:15:00Z"
    }
   ],
-  "ts": "2026-12-23T07:00:57.695730+00:00"
+  "ts": "2026-12-23T08:00:38.315714+00:00"
  }
 }
