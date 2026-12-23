@@ -1,81 +1,5 @@
 [
  {
-  "ts": "2026-12-21T00:00:55.258990+00:00",
-  "markets": 35,
-  "markets_sharp": 21,
-  "outcomes": 202,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 0.629,
-   "ev_pct": 3.87,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-21T00:30:56.929269+00:00",
-  "markets": 16,
-  "markets_sharp": 12,
-  "outcomes": 106,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.767,
-   "ev_pct": 4.01,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-21T00:31:43.474699+00:00",
-  "markets": 11,
-  "markets_sharp": 8,
-  "outcomes": 70,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.767,
-   "ev_pct": 4.01,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-21T01:00:39.822498+00:00",
-  "markets": 18,
-  "markets_sharp": 13,
-  "outcomes": 106,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.434,
-   "ev_pct": 3.67,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-21T01:30:30.696974+00:00",
   "markets": 4,
   "markets_sharp": 3,
@@ -1111,6 +1035,25 @@
   "best": {
    "gap": 3.953,
    "ev_pct": 7.21,
+   "threshold_pct": 3.26,
+   "price": 2.13,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "San Jose Sharks @ Seattle Kraken",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-23T01:00:40.592383+00:00",
+  "markets": 47,
+  "markets_sharp": 24,
+  "outcomes": 212,
+  "capped": 4,
+  "flagged": 0,
+  "best": {
+   "gap": 3.659,
+   "ev_pct": 6.92,
    "threshold_pct": 3.26,
    "price": 2.13,
    "outcome": "Under 6.5",
