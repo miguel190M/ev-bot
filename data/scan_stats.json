@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-21T12:30:34.682562+00:00",
-  "markets": 11,
-  "markets_sharp": 7,
-  "outcomes": 72,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.151,
-   "ev_pct": 2.65,
-   "threshold_pct": 2.5,
-   "price": 1.28,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-21T13:00:38.396974+00:00",
-  "markets": 89,
-  "markets_sharp": 22,
-  "outcomes": 266,
-  "capped": 11,
-  "flagged": 0,
-  "best": {
-   "gap": 0.151,
-   "ev_pct": 2.65,
-   "threshold_pct": 2.5,
-   "price": 1.28,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-21T13:30:47.376716+00:00",
   "markets": 5,
   "markets_sharp": 4,
@@ -847,6 +809,25 @@
    "ev_pct": 3.82,
    "threshold_pct": 2.66,
    "price": 1.99,
+   "outcome": "Melbourne Renegades",
+   "book": "Betfair",
+   "matchup": "Hobart Hurricanes @ Melbourne Renegades",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-23T13:00:41.693639+00:00",
+  "markets": 31,
+  "markets_sharp": 24,
+  "outcomes": 204,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.136,
+   "ev_pct": 3.8,
+   "threshold_pct": 2.67,
+   "price": 2.0,
    "outcome": "Melbourne Renegades",
    "book": "Betfair",
    "matchup": "Hobart Hurricanes @ Melbourne Renegades",
