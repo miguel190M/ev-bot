@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-12-21T10:00:44.966133+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.846,
-   "ev_pct": 0.73,
-   "threshold_pct": 2.57,
-   "price": 1.72,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Melbourne Renegades @ Sydney Sixers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-21T10:30:32.110579+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.418,
-   "ev_pct": 0.15,
-   "threshold_pct": 2.57,
-   "price": 1.71,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Melbourne Renegades @ Sydney Sixers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-21T10:56:29.317868+00:00",
-  "markets": 1,
-  "markets_sharp": 1,
-  "outcomes": 8,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.418,
-   "ev_pct": 0.15,
-   "threshold_pct": 2.57,
-   "price": 1.71,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Melbourne Renegades @ Sydney Sixers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-21T11:30:42.097720+00:00",
   "markets": 3,
   "markets_sharp": 3,
@@ -908,6 +851,25 @@
    "book": "Betfair",
    "matchup": "Georgetown Hoyas @ UConn Huskies",
    "sport_key": "basketball_ncaab",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-23T11:00:43.029323+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 20,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.057,
+   "ev_pct": -0.43,
+   "threshold_pct": 2.63,
+   "price": 1.88,
+   "outcome": "Melbourne Renegades",
+   "book": "SportsBet",
+   "matchup": "Hobart Hurricanes @ Melbourne Renegades",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
