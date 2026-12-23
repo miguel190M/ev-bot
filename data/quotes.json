@@ -1,111 +1,28 @@
 {
- "basketball_nba": {
+ "basketball_euroleague": {
   "events": [
    {
-    "away": "Dallas Mavericks",
+    "away": "Panathinaikos",
     "books": {
      "betfair_ex_au": {
-      "Dallas Mavericks": 1.72,
-      "Golden State Warriors": 2.36
+      "Dubai Basketball": 1.88,
+      "Panathinaikos": 2.06
      },
      "pinnacle": {
-      "Dallas Mavericks": 1.69,
-      "Golden State Warriors": 2.34
-     },
-     "playup": {
-      "Dallas Mavericks": 1.63,
-      "Golden State Warriors": 2.25
+      "Dubai Basketball": 1.84,
+      "Panathinaikos": 2.02
      },
      "sportsbet": {
-      "Dallas Mavericks": 1.66,
-      "Golden State Warriors": 2.28
+      "Dubai Basketball": 1.86,
+      "Panathinaikos": 1.9
      }
     },
-    "home": "Golden State Warriors",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Dallas Mavericks",
-        -3.0,
-        1.95
-       ],
-       [
-        "Golden State Warriors",
-        3.0,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        221.5,
-        1.88
-       ],
-       [
-        "Under",
-        221.5,
-        2.02
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Dallas Mavericks",
-        -3.5,
-        1.95
-       ],
-       [
-        "Golden State Warriors",
-        3.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.92
-       ],
-       [
-        "Under",
-        222.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Dallas Mavericks",
-        -3.5,
-        1.92
-       ],
-       [
-        "Golden State Warriors",
-        3.5,
-        1.88
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        221.5,
-        1.89
-       ],
-       [
-        "Under",
-        221.5,
-        1.91
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-23T03:40:00Z"
+    "home": "Dubai Basketball",
+    "lines": {},
+    "start": "2026-12-23T16:00:00Z"
    }
   ],
-  "ts": "2026-12-23T03:01:00.663322+00:00"
+  "ts": "2026-12-23T04:00:40.049496+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -153,12 +70,12 @@
        [
         "Over",
         136.0,
-        1.93
+        1.85
        ],
        [
         "Under",
         136.0,
-        1.89
+        1.96
        ]
       ]
      },
@@ -180,7 +97,7 @@
     "start": "2026-12-23T04:59:00Z"
    }
   ],
-  "ts": "2026-12-23T03:01:00.663322+00:00"
+  "ts": "2026-12-23T04:00:40.049496+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -196,8 +113,8 @@
       "Sydney Thunder": 1.98
      },
      "playup": {
-      "Adelaide Strikers": 1.87,
-      "Sydney Thunder": 1.93
+      "Adelaide Strikers": 1.9,
+      "Sydney Thunder": 1.9
      },
      "sportsbet": {
       "Adelaide Strikers": 1.84,
@@ -209,6 +126,6 @@
     "start": "2026-12-23T08:15:00Z"
    }
   ],
-  "ts": "2026-12-23T03:01:00.663322+00:00"
+  "ts": "2026-12-23T04:00:40.049496+00:00"
  }
 }
