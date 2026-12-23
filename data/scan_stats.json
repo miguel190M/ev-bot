@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-20T23:30:28.971834+00:00",
-  "markets": 28,
-  "markets_sharp": 18,
-  "outcomes": 174,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.629,
-   "ev_pct": 3.87,
-   "threshold_pct": 3.24,
-   "price": 2.12,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Seattle Kraken @ Colorado Avalanche",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-21T00:00:55.258990+00:00",
   "markets": 35,
   "markets_sharp": 21,
@@ -1117,6 +1098,25 @@
    "book": "TAB",
    "matchup": "Arkansas-Little Rock Trojans @ Memphis Tigers",
    "sport_key": "basketball_ncaab",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-23T00:00:39.805505+00:00",
+  "markets": 78,
+  "markets_sharp": 46,
+  "outcomes": 360,
+  "capped": 5,
+  "flagged": 0,
+  "best": {
+   "gap": 3.953,
+   "ev_pct": 7.21,
+   "threshold_pct": 3.26,
+   "price": 2.13,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "San Jose Sharks @ Seattle Kraken",
+   "sport_key": "icehockey_nhl",
    "anchor": "retail_consensus"
   }
  }
