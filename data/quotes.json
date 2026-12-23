@@ -125,35 +125,6 @@
   ],
   "ts": "2026-12-23T08:00:38.315714+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Cairns Taipans",
-    "books": {
-     "betfair_ex_au": {
-      "Cairns Taipans": 3.55,
-      "Melbourne United": 1.35
-     },
-     "pinnacle": {
-      "Cairns Taipans": 3.63,
-      "Melbourne United": 1.29
-     },
-     "playup": {
-      "Cairns Taipans": 3.4,
-      "Melbourne United": 1.28
-     },
-     "sportsbet": {
-      "Cairns Taipans": 3.37,
-      "Melbourne United": 1.33
-     }
-    },
-    "home": "Melbourne United",
-    "lines": {},
-    "start": "2026-12-23T09:06:00Z"
-   }
-  ],
-  "ts": "2026-12-23T09:00:37.347266+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
@@ -182,9 +153,130 @@
      }
     },
     "start": "2026-12-23T18:00:00Z"
+   },
+   {
+    "away": "Ohio Bobcats",
+    "books": {
+     "pinnacle": {
+      "Ohio Bobcats": 1.39,
+      "Robert Morris Colonials": 3.12
+     },
+     "sportsbet": {
+      "Ohio Bobcats": 1.36,
+      "Robert Morris Colonials": 2.98
+     }
+    },
+    "home": "Robert Morris Colonials",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        148.0,
+        1.89
+       ],
+       [
+        "Under",
+        148.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        147.5,
+        1.8
+       ],
+       [
+        "Under",
+        147.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-23T19:00:00Z"
+   },
+   {
+    "away": "Georgetown Hoyas",
+    "books": {
+     "betfair_ex_au": {
+      "Georgetown Hoyas": 10.5,
+      "UConn Huskies": 1.09
+     },
+     "pinnacle": {
+      "Georgetown Hoyas": 10.26,
+      "UConn Huskies": 1.06
+     },
+     "sportsbet": {
+      "Georgetown Hoyas": 8.5,
+      "UConn Huskies": 1.05
+     }
+    },
+    "home": "UConn Huskies",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        148.5,
+        1.9
+       ],
+       [
+        "Under",
+        148.5,
+        1.92
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        148.5,
+        1.83
+       ],
+       [
+        "Under",
+        148.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-23T20:00:00Z"
+   },
+   {
+    "away": "Boise State Broncos",
+    "books": {
+     "sportsbet": {
+      "Boise State Broncos": 2.22,
+      "New Mexico Lobos": 1.61
+     }
+    },
+    "home": "New Mexico Lobos",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        163.5,
+        1.83
+       ],
+       [
+        "Under",
+        163.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-23T20:30:00Z"
    }
   ],
-  "ts": "2026-12-23T06:01:00.315910+00:00"
+  "ts": "2026-12-23T10:00:35.677664+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -192,7 +284,7 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.06,
+      "Hobart Hurricanes": 2.02,
       "Melbourne Renegades": 1.9
      },
      "pinnacle": {
@@ -213,6 +305,6 @@
     "start": "2026-12-24T08:15:00Z"
    }
   ],
-  "ts": "2026-12-23T09:00:37.347266+00:00"
+  "ts": "2026-12-23T10:00:35.677664+00:00"
  }
 }
