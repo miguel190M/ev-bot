@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-21T08:00:39.945833+00:00",
-  "markets": 9,
-  "markets_sharp": 7,
-  "outcomes": 68,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.265,
-   "ev_pct": 1.31,
-   "threshold_pct": 2.58,
-   "price": 1.73,
-   "outcome": "Tasmania JackJumpers",
-   "book": "Betfair",
-   "matchup": "Adelaide 36ers @ Tasmania JackJumpers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-21T08:30:39.176411+00:00",
-  "markets": 2,
-  "markets_sharp": 2,
-  "outcomes": 16,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.846,
-   "ev_pct": 0.73,
-   "threshold_pct": 2.57,
-   "price": 1.72,
-   "outcome": "Sydney Sixers",
-   "book": "Betfair",
-   "matchup": "Melbourne Renegades @ Sydney Sixers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-21T09:00:57.573664+00:00",
   "markets": 25,
   "markets_sharp": 9,
@@ -946,6 +908,25 @@
    "book": "Betfair",
    "matchup": "Sydney Thunder @ Adelaide Strikers",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-23T09:00:37.347627+00:00",
+  "markets": 2,
+  "markets_sharp": 2,
+  "outcomes": 16,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.057,
+   "ev_pct": 0.44,
+   "threshold_pct": 2.5,
+   "price": 1.35,
+   "outcome": "Melbourne United",
+   "book": "Betfair",
+   "matchup": "Cairns Taipans @ Melbourne United",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
