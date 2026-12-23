@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-21T06:30:34.044154+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.499,
-   "ev_pct": 1.26,
-   "threshold_pct": 2.76,
-   "price": 2.28,
-   "outcome": "Brisbane Heat",
-   "book": "NextBet",
-   "matchup": "Brisbane Heat @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-21T07:00:35.268559+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.499,
-   "ev_pct": 1.26,
-   "threshold_pct": 2.76,
-   "price": 2.28,
-   "outcome": "Brisbane Heat",
-   "book": "NextBet",
-   "matchup": "Brisbane Heat @ Melbourne Stars",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-21T07:30:49.262940+00:00",
   "markets": 7,
   "markets_sharp": 6,
@@ -965,6 +927,25 @@
    "book": "Betfair",
    "matchup": "Cairns Taipans @ Melbourne United",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-23T07:00:57.695990+00:00",
+  "markets": 3,
+  "markets_sharp": 3,
+  "outcomes": 22,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 10.733,
+   "ev_pct": 13.37,
+   "threshold_pct": 2.63,
+   "price": 1.9,
+   "outcome": "Louisiana Ragin Cajuns",
+   "book": "TAB",
+   "matchup": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
+   "sport_key": "americanfootball_ncaaf",
    "anchor": "pinnacle"
   }
  }
