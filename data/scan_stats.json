@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-22T03:00:38.019078+00:00",
-  "markets": 10,
-  "markets_sharp": 8,
-  "outcomes": 64,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.676,
-   "ev_pct": 1.18,
-   "threshold_pct": 2.86,
-   "price": 2.58,
-   "outcome": "Melbourne Renegades",
-   "book": "Betfair",
-   "matchup": "Melbourne Renegades @ Sydney Sixers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-22T04:00:38.238770+00:00",
-  "markets": 3,
-  "markets_sharp": 3,
-  "outcomes": 22,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.276,
-   "ev_pct": 1.31,
-   "threshold_pct": 2.59,
-   "price": 1.77,
-   "outcome": "New Zealand Breakers",
-   "book": "SportsBet",
-   "matchup": "Brisbane Bullets @ New Zealand Breakers",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-22T05:00:36.488679+00:00",
   "markets": 9,
   "markets_sharp": 7,
@@ -693,6 +655,25 @@
   "best": {
    "gap": 2.682,
    "ev_pct": 6.97,
+   "threshold_pct": 4.29,
+   "price": 4.8,
+   "outcome": "Errol Zimmerman",
+   "book": "SportsBet",
+   "matchup": "Errol Zimmerman @ Alistair Overeem",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-24T04:00:38.567454+00:00",
+  "markets": 10,
+  "markets_sharp": 10,
+  "outcomes": 49,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 11.539,
+   "ev_pct": 15.82,
    "threshold_pct": 4.29,
    "price": 4.8,
    "outcome": "Errol Zimmerman",
