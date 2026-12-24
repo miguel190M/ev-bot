@@ -5,20 +5,20 @@
     "away": "San Diego State Aztecs",
     "books": {
      "betfair_ex_au": {
-      "San Diego State Aztecs": 2.96,
-      "UNLV Rebels": 1.49
+      "San Diego State Aztecs": 3.05,
+      "UNLV Rebels": 1.47
      },
      "pinnacle": {
-      "San Diego State Aztecs": 2.82,
-      "UNLV Rebels": 1.49
+      "San Diego State Aztecs": 2.89,
+      "UNLV Rebels": 1.47
      },
      "playup": {
       "San Diego State Aztecs": 2.75,
-      "UNLV Rebels": 1.45
+      "UNLV Rebels": 1.44
      },
      "sportsbet": {
-      "San Diego State Aztecs": 2.78,
-      "UNLV Rebels": 1.41
+      "San Diego State Aztecs": 2.72,
+      "UNLV Rebels": 1.42
      }
     },
     "home": "UNLV Rebels",
@@ -26,7 +26,7 @@
     "start": "2026-12-25T00:00:00Z"
    }
   ],
-  "ts": "2026-12-24T20:00:50.526783+00:00"
+  "ts": "2026-12-24T21:00:39.945912+00:00"
  },
  "americanfootball_nfl": {
   "events": [
@@ -136,36 +136,43 @@
   ],
   "ts": "2026-12-24T20:00:50.526783+00:00"
  },
- "boxing_boxing": {
+ "basketball_nbl": {
   "events": [
    {
-    "away": "Errol Zimmerman",
+    "away": "Illawarra Hawks",
     "books": {
      "betfair_ex_au": {
-      "Alistair Overeem": 1.34,
-      "Draw": 13.0,
-      "Errol Zimmerman": 3.8
+      "Illawarra Hawks": 2.98,
+      "Sydney Kings": 1.45
      },
      "pinnacle": {
-      "Alistair Overeem": 1.35,
-      "Errol Zimmerman": 3.4
+      "Illawarra Hawks": 2.97,
+      "Sydney Kings": 1.39
+     },
+     "playup": {
+      "Illawarra Hawks": 2.7,
+      "Sydney Kings": 1.44
      },
      "sportsbet": {
-      "Alistair Overeem": 1.3,
-      "Draw": 18.0,
-      "Errol Zimmerman": 4.1
+      "Illawarra Hawks": 2.54,
+      "Sydney Kings": 1.52
      }
     },
-    "home": "Alistair Overeem",
+    "home": "Sydney Kings",
     "lines": {},
-    "start": "2026-12-24T20:30:00Z"
-   },
+    "start": "2026-12-25T08:36:00Z"
+   }
+  ],
+  "ts": "2026-12-24T21:00:39.945912+00:00"
+ },
+ "boxing_boxing": {
+  "events": [
    {
     "away": "Mikaela Mayer",
     "books": {
      "betfair_ex_au": {
-      "Chantelle Cameron": 1.55,
-      "Draw": 24.0,
+      "Chantelle Cameron": 1.56,
+      "Draw": 22.0,
       "Mikaela Mayer": 3.0
      },
      "pinnacle": {
@@ -180,18 +187,18 @@
     },
     "home": "Chantelle Cameron",
     "lines": {},
-    "start": "2026-12-24T21:00:00Z"
+    "start": "2026-12-24T21:20:00Z"
    },
    {
     "away": "C\u00e9dric Doumb\u00e9",
     "books": {
      "betfair_ex_au": {
-      "C\u00e9dric Doumb\u00e9": 3.95,
-      "Draw": 27.0,
+      "C\u00e9dric Doumb\u00e9": 3.9,
+      "Draw": 32.0,
       "Jake Paul": 1.38
      },
      "pinnacle": {
-      "C\u00e9dric Doumb\u00e9": 3.94,
+      "C\u00e9dric Doumb\u00e9": 3.92,
       "Jake Paul": 1.31
      },
      "sportsbet": {
@@ -202,9 +209,9 @@
     },
     "home": "Jake Paul",
     "lines": {},
-    "start": "2026-12-24T22:00:00Z"
+    "start": "2026-12-24T22:15:00Z"
    }
   ],
-  "ts": "2026-12-24T20:00:50.526783+00:00"
+  "ts": "2026-12-24T21:00:39.945912+00:00"
  }
 }
