@@ -2,47 +2,23 @@
  "americanfootball_ncaaf": {
   "events": [
    {
-    "away": "Wyoming Cowboys",
-    "books": {
-     "betfair_ex_au": {
-      "Tulane Green Wave": 2.0,
-      "Wyoming Cowboys": 1.95
-     },
-     "pinnacle": {
-      "Tulane Green Wave": 1.97,
-      "Wyoming Cowboys": 1.92
-     },
-     "playup": {
-      "Tulane Green Wave": 1.95,
-      "Wyoming Cowboys": 1.82
-     },
-     "sportsbet": {
-      "Tulane Green Wave": 1.9,
-      "Wyoming Cowboys": 1.83
-     }
-    },
-    "home": "Tulane Green Wave",
-    "lines": {},
-    "start": "2026-12-24T19:30:00Z"
-   },
-   {
     "away": "San Diego State Aztecs",
     "books": {
      "betfair_ex_au": {
-      "San Diego State Aztecs": 2.48,
-      "UNLV Rebels": 1.64
+      "San Diego State Aztecs": 2.96,
+      "UNLV Rebels": 1.49
      },
      "pinnacle": {
-      "San Diego State Aztecs": 2.39,
-      "UNLV Rebels": 1.63
+      "San Diego State Aztecs": 2.82,
+      "UNLV Rebels": 1.49
      },
      "playup": {
-      "San Diego State Aztecs": 2.25,
-      "UNLV Rebels": 1.63
+      "San Diego State Aztecs": 2.75,
+      "UNLV Rebels": 1.45
      },
      "sportsbet": {
-      "San Diego State Aztecs": 2.23,
-      "UNLV Rebels": 1.61
+      "San Diego State Aztecs": 2.78,
+      "UNLV Rebels": 1.41
      }
     },
     "home": "UNLV Rebels",
@@ -50,90 +26,151 @@
     "start": "2026-12-25T00:00:00Z"
    }
   ],
-  "ts": "2026-12-24T12:00:37.479997+00:00"
+  "ts": "2026-12-24T20:00:50.526783+00:00"
+ },
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Houston Texans",
+    "books": {
+     "betfair_ex_au": {
+      "Houston Texans": 1.37,
+      "Philadelphia Eagles": 3.65
+     },
+     "pinnacle": {
+      "Houston Texans": 1.35,
+      "Philadelphia Eagles": 3.48
+     },
+     "playup": {
+      "Houston Texans": 1.3,
+      "Philadelphia Eagles": 3.4
+     },
+     "sportsbet": {
+      "Houston Texans": 1.3,
+      "Philadelphia Eagles": 3.56
+     }
+    },
+    "home": "Philadelphia Eagles",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Houston Texans",
+        -6.5,
+        1.97
+       ],
+       [
+        "Philadelphia Eagles",
+        6.5,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        36.0,
+        1.97
+       ],
+       [
+        "Under",
+        36.0,
+        1.92
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Houston Texans",
+        -6.5,
+        1.9
+       ],
+       [
+        "Philadelphia Eagles",
+        6.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        35.5,
+        1.87
+       ],
+       [
+        "Under",
+        35.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Houston Texans",
+        -6.5,
+        1.9
+       ],
+       [
+        "Philadelphia Eagles",
+        6.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        35.5,
+        1.89
+       ],
+       [
+        "Under",
+        35.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-25T01:15:00Z"
+   }
+  ],
+  "ts": "2026-12-24T20:00:50.526783+00:00"
  },
  "boxing_boxing": {
   "events": [
    {
-    "away": "Brook Sibrian",
-    "books": {
-     "sportsbet": {
-      "Brook Sibrian": 5.1,
-      "Draw": 18.0,
-      "Yokasta Valle": 1.22
-     }
-    },
-    "home": "Yokasta Valle",
-    "lines": {},
-    "start": "2026-12-24T15:10:00Z"
-   },
-   {
-    "away": "Stephanie Silva",
-    "books": {
-     "pinnacle": {
-      "Mizuki Hiruta": 1.02,
-      "Stephanie Silva": 17.22
-     },
-     "sportsbet": {
-      "Draw": 29.0,
-      "Mizuki Hiruta": 1.06,
-      "Stephanie Silva": 12.5
-     }
-    },
-    "home": "Mizuki Hiruta",
-    "lines": {},
-    "start": "2026-12-24T17:00:00Z"
-   },
-   {
-    "away": "Narymane Benloucif",
-    "books": {
-     "pinnacle": {
-      "Narymane Benloucif": 20.68,
-      "Skye Nicolson": 1.01
-     },
-     "sportsbet": {
-      "Draw": 51.0,
-      "Narymane Benloucif": 21.0,
-      "Skye Nicolson": 1.02
-     }
-    },
-    "home": "Skye Nicolson",
-    "lines": {},
-    "start": "2026-12-24T18:00:00Z"
-   },
-   {
     "away": "Errol Zimmerman",
     "books": {
      "betfair_ex_au": {
-      "Alistair Overeem": 1.29,
+      "Alistair Overeem": 1.34,
       "Draw": 13.0,
-      "Errol Zimmerman": 3.85
+      "Errol Zimmerman": 3.8
      },
      "pinnacle": {
-      "Alistair Overeem": 1.27,
-      "Errol Zimmerman": 4.06
+      "Alistair Overeem": 1.35,
+      "Errol Zimmerman": 3.4
      },
      "sportsbet": {
-      "Alistair Overeem": 1.25,
+      "Alistair Overeem": 1.3,
       "Draw": 18.0,
-      "Errol Zimmerman": 4.7
+      "Errol Zimmerman": 4.1
      }
     },
     "home": "Alistair Overeem",
     "lines": {},
-    "start": "2026-12-24T19:00:00Z"
+    "start": "2026-12-24T20:30:00Z"
    },
    {
     "away": "Mikaela Mayer",
     "books": {
      "betfair_ex_au": {
-      "Chantelle Cameron": 1.57,
-      "Draw": 21.0,
-      "Mikaela Mayer": 2.92
+      "Chantelle Cameron": 1.55,
+      "Draw": 24.0,
+      "Mikaela Mayer": 3.0
      },
      "pinnacle": {
       "Chantelle Cameron": 1.47,
-      "Mikaela Mayer": 2.86
+      "Mikaela Mayer": 2.85
      },
      "sportsbet": {
       "Chantelle Cameron": 1.49,
@@ -143,94 +180,31 @@
     },
     "home": "Chantelle Cameron",
     "lines": {},
-    "start": "2026-12-24T19:00:00Z"
-   },
-   {
-    "away": "Craig Morgan",
-    "books": {
-     "pinnacle": {
-      "Craig Morgan": 20.68,
-      "Jahmal Harvey": 1.01
-     },
-     "sportsbet": {
-      "Craig Morgan": 18.0,
-      "Draw": 51.0,
-      "Jahmal Harvey": 1.03
-     }
-    },
-    "home": "Jahmal Harvey",
-    "lines": {},
-    "start": "2026-12-24T19:00:00Z"
-   },
-   {
-    "away": "Melinda Watpool",
-    "books": {
-     "pinnacle": {
-      "Melinda Watpool": 17.22,
-      "Tammara Thibeault": 1.02
-     },
-     "sportsbet": {
-      "Draw": 31.0,
-      "Melinda Watpool": 14.0,
-      "Tammara Thibeault": 1.05
-     }
-    },
-    "home": "Tammara Thibeault",
-    "lines": {},
-    "start": "2026-12-24T19:45:00Z"
+    "start": "2026-12-24T21:00:00Z"
    },
    {
     "away": "C\u00e9dric Doumb\u00e9",
     "books": {
      "betfair_ex_au": {
-      "C\u00e9dric Doumb\u00e9": 3.85,
-      "Draw": 26.0,
-      "Jake Paul": 1.4
+      "C\u00e9dric Doumb\u00e9": 3.95,
+      "Draw": 27.0,
+      "Jake Paul": 1.38
      },
      "pinnacle": {
-      "C\u00e9dric Doumb\u00e9": 3.5,
-      "Jake Paul": 1.36
+      "C\u00e9dric Doumb\u00e9": 3.94,
+      "Jake Paul": 1.31
      },
      "sportsbet": {
-      "C\u00e9dric Doumb\u00e9": 3.35,
-      "Draw": 15.0,
-      "Jake Paul": 1.39
+      "C\u00e9dric Doumb\u00e9": 3.75,
+      "Draw": 17.0,
+      "Jake Paul": 1.32
      }
     },
     "home": "Jake Paul",
     "lines": {},
-    "start": "2026-12-24T22:30:00Z"
+    "start": "2026-12-24T22:00:00Z"
    }
   ],
-  "ts": "2026-12-24T13:00:44.448904+00:00"
- },
- "cricket_international_t20": {
-  "events": [
-   {
-    "away": "Sri Lanka",
-    "books": {
-     "betfair_ex_au": {
-      "India": 1.26,
-      "Sri Lanka": 4.7
-     },
-     "pinnacle": {
-      "India": 1.18,
-      "Sri Lanka": 4.9
-     },
-     "playup": {
-      "India": 1.2,
-      "Sri Lanka": 4.6
-     },
-     "sportsbet": {
-      "India": 1.17,
-      "Sri Lanka": 4.85
-     }
-    },
-    "home": "India",
-    "lines": {},
-    "start": "2026-12-24T13:30:00Z"
-   }
-  ],
-  "ts": "2026-12-24T13:00:44.448904+00:00"
+  "ts": "2026-12-24T20:00:50.526783+00:00"
  }
 }
