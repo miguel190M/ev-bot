@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-22T05:00:36.488679+00:00",
-  "markets": 9,
-  "markets_sharp": 7,
-  "outcomes": 42,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.392,
-   "ev_pct": 0.75,
-   "threshold_pct": 4.14,
-   "price": 4.6,
-   "outcome": "Sri Lanka",
-   "book": "NextBet",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-22T06:00:39.041456+00:00",
   "markets": 3,
   "markets_sharp": 3,
@@ -669,6 +650,25 @@
   "markets": 10,
   "markets_sharp": 10,
   "outcomes": 49,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 11.539,
+   "ev_pct": 15.82,
+   "threshold_pct": 4.29,
+   "price": 4.8,
+   "outcome": "Errol Zimmerman",
+   "book": "SportsBet",
+   "matchup": "Errol Zimmerman @ Alistair Overeem",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-24T05:00:40.305033+00:00",
+  "markets": 11,
+  "markets_sharp": 11,
+  "outcomes": 57,
   "capped": 1,
   "flagged": 0,
   "best": {
