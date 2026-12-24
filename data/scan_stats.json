@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-22T23:00:43.981653+00:00",
-  "markets": 110,
-  "markets_sharp": 64,
-  "outcomes": 450,
-  "capped": 7,
-  "flagged": 0,
-  "best": {
-   "gap": -1.767,
-   "ev_pct": -0.65,
-   "threshold_pct": 1.12,
-   "price": 1.06,
-   "outcome": "Memphis Tigers",
-   "book": "TAB",
-   "matchup": "Arkansas-Little Rock Trojans @ Memphis Tigers",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-23T00:00:39.805505+00:00",
   "markets": 78,
   "markets_sharp": 46,
@@ -681,6 +662,25 @@
    "matchup": "C\u00e9dric Doumb\u00e9 @ Jake Paul",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-24T23:00:45.319949+00:00",
+  "markets": 5,
+  "markets_sharp": 3,
+  "outcomes": 34,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.629,
+   "ev_pct": 2.69,
+   "threshold_pct": 4.32,
+   "price": 2.66,
+   "outcome": "Australia",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]

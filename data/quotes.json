@@ -5,20 +5,20 @@
     "away": "San Diego State Aztecs",
     "books": {
      "betfair_ex_au": {
-      "San Diego State Aztecs": 3.05,
-      "UNLV Rebels": 1.47
+      "San Diego State Aztecs": 3.2,
+      "UNLV Rebels": 1.43
      },
      "pinnacle": {
-      "San Diego State Aztecs": 2.89,
-      "UNLV Rebels": 1.47
-     },
-     "playup": {
-      "San Diego State Aztecs": 2.75,
+      "San Diego State Aztecs": 3.02,
       "UNLV Rebels": 1.44
      },
-     "sportsbet": {
-      "San Diego State Aztecs": 2.72,
+     "playup": {
+      "San Diego State Aztecs": 2.85,
       "UNLV Rebels": 1.42
+     },
+     "sportsbet": {
+      "San Diego State Aztecs": 2.9,
+      "UNLV Rebels": 1.38
      }
     },
     "home": "UNLV Rebels",
@@ -26,7 +26,7 @@
     "start": "2026-12-25T00:00:00Z"
    }
   ],
-  "ts": "2026-12-24T21:00:39.945912+00:00"
+  "ts": "2026-12-24T23:00:45.319594+00:00"
  },
  "americanfootball_nfl": {
   "events": [
@@ -35,19 +35,19 @@
     "books": {
      "betfair_ex_au": {
       "Houston Texans": 1.37,
-      "Philadelphia Eagles": 3.65
+      "Philadelphia Eagles": 3.6
      },
      "pinnacle": {
       "Houston Texans": 1.35,
-      "Philadelphia Eagles": 3.48
+      "Philadelphia Eagles": 3.47
      },
      "playup": {
       "Houston Texans": 1.3,
       "Philadelphia Eagles": 3.4
      },
      "sportsbet": {
-      "Houston Texans": 1.3,
-      "Philadelphia Eagles": 3.56
+      "Houston Texans": 1.31,
+      "Philadelphia Eagles": 3.5
      }
     },
     "home": "Philadelphia Eagles",
@@ -69,12 +69,12 @@
        [
         "Over",
         36.0,
-        1.97
+        1.98
        ],
        [
         "Under",
         36.0,
-        1.92
+        1.91
        ]
       ]
      },
@@ -109,12 +109,12 @@
        [
         "Houston Texans",
         -6.5,
-        1.9
+        1.91
        ],
        [
         "Philadelphia Eagles",
         6.5,
-        1.9
+        1.89
        ]
       ],
       "totals": [
@@ -134,7 +134,7 @@
     "start": "2026-12-25T01:15:00Z"
    }
   ],
-  "ts": "2026-12-24T20:00:50.526783+00:00"
+  "ts": "2026-12-24T23:00:45.319594+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -165,31 +165,22 @@
   ],
   "ts": "2026-12-24T21:00:39.945912+00:00"
  },
- "boxing_boxing": {
+ "cricket_test_match": {
   "events": [
    {
-    "away": "C\u00e9dric Doumb\u00e9",
+    "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "C\u00e9dric Doumb\u00e9": 3.85,
-      "Draw": 32.0,
-      "Jake Paul": 1.37
-     },
-     "pinnacle": {
-      "C\u00e9dric Doumb\u00e9": 3.92,
-      "Jake Paul": 1.31
-     },
-     "sportsbet": {
-      "C\u00e9dric Doumb\u00e9": 3.8,
-      "Draw": 17.0,
-      "Jake Paul": 1.32
+      "Australia": 2.66,
+      "Draw": 2.94,
+      "New Zealand": 3.5
      }
     },
-    "home": "Jake Paul",
+    "home": "Australia",
     "lines": {},
-    "start": "2026-12-24T22:15:00Z"
+    "start": "2026-12-25T23:30:00Z"
    }
   ],
-  "ts": "2026-12-24T22:00:37.245216+00:00"
+  "ts": "2026-12-24T23:00:45.319594+00:00"
  }
 }
