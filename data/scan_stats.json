@@ -1,62 +1,5 @@
 [
  {
-  "ts": "2026-12-22T00:00:42.314373+00:00",
-  "markets": 59,
-  "markets_sharp": 42,
-  "outcomes": 306,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": -2.586,
-   "ev_pct": 0.06,
-   "threshold_pct": 2.64,
-   "price": 1.93,
-   "outcome": "New Orleans Pelicans 4.5",
-   "book": "NextBet",
-   "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-22T00:30:35.389302+00:00",
-  "markets": 30,
-  "markets_sharp": 20,
-  "outcomes": 192,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.142,
-   "ev_pct": 4.29,
-   "threshold_pct": 5.43,
-   "price": 6.4,
-   "outcome": "New England Patriots",
-   "book": "Betfair",
-   "matchup": "New England Patriots @ Kansas City Chiefs",
-   "sport_key": "americanfootball_nfl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-22T01:00:40.776349+00:00",
-  "markets": 23,
-  "markets_sharp": 17,
-  "outcomes": 136,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": -3.22,
-   "ev_pct": -0.72,
-   "threshold_pct": 2.5,
-   "price": 1.35,
-   "outcome": "Minnesota Timberwolves",
-   "book": "Betfair",
-   "matchup": "Phoenix Suns @ Minnesota Timberwolves",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-22T01:30:31.544712+00:00",
   "markets": 12,
   "markets_sharp": 10,
@@ -736,6 +679,25 @@
    "outcome": "Chantelle Cameron",
    "book": "Betfair",
    "matchup": "Mikaela Mayer @ Chantelle Cameron",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-24T01:00:43.998934+00:00",
+  "markets": 32,
+  "markets_sharp": 25,
+  "outcomes": 197,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 2.682,
+   "ev_pct": 6.97,
+   "threshold_pct": 4.29,
+   "price": 4.8,
+   "outcome": "Errol Zimmerman",
+   "book": "SportsBet",
+   "matchup": "Errol Zimmerman @ Alistair Overeem",
    "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
