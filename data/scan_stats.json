@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-22T22:00:32.504228+00:00",
-  "markets": 137,
-  "markets_sharp": 82,
-  "outcomes": 554,
-  "capped": 11,
-  "flagged": 0,
-  "best": {
-   "gap": 4.393,
-   "ev_pct": 7.01,
-   "threshold_pct": 2.62,
-   "price": 1.81,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Boston Bruins @ New York Islanders",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-22T23:00:43.981653+00:00",
   "markets": 110,
   "markets_sharp": 64,
@@ -680,6 +661,25 @@
    "book": "SportsBet",
    "matchup": "Illawarra Hawks @ Sydney Kings",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-24T22:00:37.245564+00:00",
+  "markets": 1,
+  "markets_sharp": 1,
+  "outcomes": 6,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -0.021,
+   "ev_pct": 2.48,
+   "threshold_pct": 2.5,
+   "price": 1.37,
+   "outcome": "Jake Paul",
+   "book": "Betfair",
+   "matchup": "C\u00e9dric Doumb\u00e9 @ Jake Paul",
+   "sport_key": "boxing_boxing",
    "anchor": "pinnacle"
   }
  }
