@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-22T09:00:34.617261+00:00",
-  "markets": 51,
-  "markets_sharp": 17,
-  "outcomes": 160,
-  "capped": 8,
-  "flagged": 0,
-  "best": {
-   "gap": -2.293,
-   "ev_pct": 0.3,
-   "threshold_pct": 2.6,
-   "price": 1.79,
-   "outcome": "Adelaide Strikers",
-   "book": "Betfair",
-   "matchup": "Sydney Thunder @ Adelaide Strikers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-22T10:00:39.256155+00:00",
   "markets": 2,
   "markets_sharp": 2,
@@ -669,6 +650,25 @@
   "markets": 12,
   "markets_sharp": 12,
   "outcomes": 65,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 5.088,
+   "ev_pct": 9.37,
+   "threshold_pct": 4.29,
+   "price": 4.8,
+   "outcome": "Errol Zimmerman",
+   "book": "SportsBet",
+   "matchup": "Errol Zimmerman @ Alistair Overeem",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-24T09:00:35.621225+00:00",
+  "markets": 9,
+  "markets_sharp": 9,
+  "outcomes": 41,
   "capped": 1,
   "flagged": 0,
   "best": {
