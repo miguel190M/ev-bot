@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-23T20:00:34.872223+00:00",
-  "markets": 69,
-  "markets_sharp": 49,
-  "outcomes": 419,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.508,
-   "ev_pct": 4.04,
-   "threshold_pct": 2.53,
-   "price": 1.6,
-   "outcome": "Chantelle Cameron",
-   "book": "Betfair",
-   "matchup": "Mikaela Mayer @ Chantelle Cameron",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-23T21:00:43.738048+00:00",
   "markets": 20,
   "markets_sharp": 14,
@@ -681,6 +662,25 @@
    "matchup": "Brisbane Heat @ Sydney Sixers",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-25T20:00:41.652524+00:00",
+  "markets": 19,
+  "markets_sharp": 13,
+  "outcomes": 128,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 6.595,
+   "ev_pct": 14.4,
+   "threshold_pct": 7.8,
+   "price": 4.4,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]
