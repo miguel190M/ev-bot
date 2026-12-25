@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-23T03:01:00.663651+00:00",
-  "markets": 6,
-  "markets_sharp": 4,
-  "outcomes": 34,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.695,
-   "ev_pct": -1.12,
-   "threshold_pct": 2.57,
-   "price": 1.72,
-   "outcome": "Dallas Mavericks",
-   "book": "Betfair",
-   "matchup": "Dallas Mavericks @ Golden State Warriors",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-23T04:00:40.049793+00:00",
   "markets": 4,
   "markets_sharp": 2,
@@ -685,6 +666,25 @@
  },
  {
   "ts": "2026-12-25T03:00:39.042180+00:00",
+  "markets": 1,
+  "markets_sharp": 0,
+  "outcomes": 6,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -4.232,
+   "ev_pct": -0.03,
+   "threshold_pct": 4.2,
+   "price": 2.6,
+   "outcome": "Australia",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-25T04:00:33.427294+00:00",
   "markets": 1,
   "markets_sharp": 0,
   "outcomes": 6,
