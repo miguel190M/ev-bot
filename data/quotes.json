@@ -113,20 +113,20 @@
     "away": "San Antonio Spurs",
     "books": {
      "betfair_ex_au": {
-      "New York Knicks": 2.84,
-      "San Antonio Spurs": 1.53
+      "New York Knicks": 2.9,
+      "San Antonio Spurs": 1.51
      },
      "pinnacle": {
-      "New York Knicks": 2.74,
-      "San Antonio Spurs": 1.5
+      "New York Knicks": 2.78,
+      "San Antonio Spurs": 1.49
      },
      "playup": {
       "New York Knicks": 2.7,
       "San Antonio Spurs": 1.45
      },
      "sportsbet": {
-      "New York Knicks": 2.7,
-      "San Antonio Spurs": 1.49
+      "New York Knicks": 2.81,
+      "San Antonio Spurs": 1.46
      }
     },
     "home": "New York Knicks",
@@ -136,24 +136,24 @@
        [
         "New York Knicks",
         5.5,
-        1.88
+        1.91
        ],
        [
         "San Antonio Spurs",
         -5.5,
-        2.0
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
         213.5,
-        1.87
+        1.98
        ],
        [
         "Under",
         213.5,
-        2.01
+        1.89
        ]
       ]
      },
@@ -174,12 +174,12 @@
        [
         "Over",
         213.5,
-        1.9
+        1.95
        ],
        [
         "Under",
         213.5,
-        1.91
+        1.83
        ]
       ]
      },
@@ -187,62 +187,136 @@
       "spreads": [
        [
         "New York Knicks",
-        4.5,
-        1.94
+        5.5,
+        1.85
        ],
        [
         "San Antonio Spurs",
-        -4.5,
-        1.86
+        -5.5,
+        1.95
        ]
       ],
       "totals": [
        [
         "Over",
-        214.5,
-        1.95
+        213.5,
+        1.93
        ],
        [
         "Under",
-        214.5,
-        1.86
+        213.5,
+        1.87
        ]
       ]
      }
     },
     "start": "2026-12-25T17:00:00Z"
-   }
-  ],
-  "ts": "2026-12-25T05:00:59.514204+00:00"
- },
- "basketball_nbl": {
-  "events": [
+   },
    {
-    "away": "Illawarra Hawks",
+    "away": "Miami Heat",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 3.7,
-      "Sydney Kings": 1.35
+      "Boston Celtics": 1.47,
+      "Miami Heat": 3.05
      },
      "pinnacle": {
-      "Illawarra Hawks": 3.43,
-      "Sydney Kings": 1.32
+      "Boston Celtics": 1.45,
+      "Miami Heat": 2.9
      },
      "playup": {
-      "Illawarra Hawks": 3.25,
-      "Sydney Kings": 1.32
+      "Boston Celtics": 1.45,
+      "Miami Heat": 2.8
      },
      "sportsbet": {
-      "Illawarra Hawks": 3.41,
-      "Sydney Kings": 1.32
+      "Boston Celtics": 1.44,
+      "Miami Heat": 2.87
      }
     },
-    "home": "Sydney Kings",
-    "lines": {},
-    "start": "2026-12-25T08:36:00Z"
+    "home": "Boston Celtics",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Boston Celtics",
+        -6.0,
+        1.9
+       ],
+       [
+        "Miami Heat",
+        6.0,
+        1.99
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.91
+       ],
+       [
+        "Under",
+        226.5,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Boston Celtics",
+        -6.5,
+        1.93
+       ],
+       [
+        "Miami Heat",
+        6.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        226.5,
+        1.87
+       ],
+       [
+        "Under",
+        226.5,
+        1.92
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Boston Celtics",
+        -6.5,
+        1.9
+       ],
+       [
+        "Miami Heat",
+        6.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        227.5,
+        1.9
+       ],
+       [
+        "Under",
+        227.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-25T19:30:00Z"
    }
   ],
-  "ts": "2026-12-25T08:00:34.859067+00:00"
+  "ts": "2026-12-25T09:00:45.285608+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -250,7 +324,7 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.38,
+      "Brisbane Heat": 2.4,
       "Sydney Sixers": 1.69
      },
      "pinnacle": {
@@ -271,7 +345,7 @@
     "start": "2026-12-26T07:05:00Z"
    }
   ],
-  "ts": "2026-12-25T08:00:34.859067+00:00"
+  "ts": "2026-12-25T09:00:45.285608+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -279,9 +353,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.56,
+      "Australia": 2.52,
       "Draw": 2.84,
-      "New Zealand": 3.8
+      "New Zealand": 3.85
      }
     },
     "home": "Australia",
@@ -292,9 +366,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.5,
-      "England": 2.6,
-      "South Africa": 2.24
+      "Draw": 6.0,
+      "England": 2.58,
+      "South Africa": 2.2
      }
     },
     "home": "South Africa",
@@ -302,6 +376,6 @@
     "start": "2026-12-26T08:00:00Z"
    }
   ],
-  "ts": "2026-12-25T08:00:34.859067+00:00"
+  "ts": "2026-12-25T09:00:45.285608+00:00"
  }
 }
