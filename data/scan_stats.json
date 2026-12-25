@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-23T10:00:35.678189+00:00",
-  "markets": 9,
-  "markets_sharp": 4,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.146,
-   "ev_pct": 0.35,
-   "threshold_pct": 2.5,
-   "price": 1.09,
-   "outcome": "UConn Huskies",
-   "book": "Betfair",
-   "matchup": "Georgetown Hoyas @ UConn Huskies",
-   "sport_key": "basketball_ncaab",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-23T11:00:43.029323+00:00",
   "markets": 3,
   "markets_sharp": 3,
@@ -678,6 +659,25 @@
    "price": 1.69,
    "outcome": "Sydney Sixers",
    "book": "Betfair",
+   "matchup": "Brisbane Heat @ Sydney Sixers",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-25T10:00:43.244391+00:00",
+  "markets": 10,
+  "markets_sharp": 8,
+  "outcomes": 68,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.899,
+   "ev_pct": 1.65,
+   "threshold_pct": 2.55,
+   "price": 1.66,
+   "outcome": "Sydney Sixers",
+   "book": "SportsBet",
    "matchup": "Brisbane Heat @ Sydney Sixers",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"

@@ -5,12 +5,12 @@
     "away": "Green Bay Packers",
     "books": {
      "betfair_ex_au": {
-      "Chicago Bears": 1.59,
+      "Chicago Bears": 1.6,
       "Green Bay Packers": 2.66
      },
      "pinnacle": {
-      "Chicago Bears": 1.55,
-      "Green Bay Packers": 2.6
+      "Chicago Bears": 1.53,
+      "Green Bay Packers": 2.65
      },
      "playup": {
       "Chicago Bears": 1.53,
@@ -28,12 +28,12 @@
        [
         "Chicago Bears",
         -3.5,
-        2.07
+        2.04
        ],
        [
         "Green Bay Packers",
         3.5,
-        1.83
+        1.85
        ]
       ],
       "totals": [
@@ -103,9 +103,112 @@
      }
     },
     "start": "2026-12-25T18:00:00Z"
+   },
+   {
+    "away": "Buffalo Bills",
+    "books": {
+     "betfair_ex_au": {
+      "Buffalo Bills": 1.6,
+      "Denver Broncos": 2.62
+     },
+     "pinnacle": {
+      "Buffalo Bills": 1.57,
+      "Denver Broncos": 2.53
+     },
+     "playup": {
+      "Buffalo Bills": 1.55,
+      "Denver Broncos": 2.4
+     },
+     "sportsbet": {
+      "Buffalo Bills": 1.55,
+      "Denver Broncos": 2.47
+     }
+    },
+    "home": "Denver Broncos",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Buffalo Bills",
+        -3.0,
+        1.89
+       ],
+       [
+        "Denver Broncos",
+        3.0,
+        2.0
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        52.5,
+        1.93
+       ],
+       [
+        "Under",
+        52.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Buffalo Bills",
+        -3.5,
+        2.0
+       ],
+       [
+        "Denver Broncos",
+        3.5,
+        1.8
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        52.5,
+        1.88
+       ],
+       [
+        "Under",
+        52.5,
+        1.87
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Buffalo Bills",
+        -3.5,
+        2.0
+       ],
+       [
+        "Denver Broncos",
+        3.5,
+        1.81
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        52.5,
+        1.9
+       ],
+       [
+        "Under",
+        52.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-25T21:30:00Z"
    }
   ],
-  "ts": "2026-12-25T06:00:45.575640+00:00"
+  "ts": "2026-12-25T10:00:43.243693+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -324,8 +427,8 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.4,
-      "Sydney Sixers": 1.69
+      "Brisbane Heat": 2.44,
+      "Sydney Sixers": 1.68
      },
      "pinnacle": {
       "Brisbane Heat": 2.45,
@@ -343,9 +446,33 @@
     "home": "Sydney Sixers",
     "lines": {},
     "start": "2026-12-26T07:05:00Z"
+   },
+   {
+    "away": "Melbourne Stars",
+    "books": {
+     "betfair_ex_au": {
+      "Melbourne Stars": 2.68,
+      "Perth Scorchers": 1.57
+     },
+     "pinnacle": {
+      "Melbourne Stars": 2.66,
+      "Perth Scorchers": 1.5
+     },
+     "playup": {
+      "Melbourne Stars": 2.55,
+      "Perth Scorchers": 1.52
+     },
+     "sportsbet": {
+      "Melbourne Stars": 2.41,
+      "Perth Scorchers": 1.55
+     }
+    },
+    "home": "Perth Scorchers",
+    "lines": {},
+    "start": "2026-12-26T10:15:00Z"
    }
   ],
-  "ts": "2026-12-25T09:00:45.285608+00:00"
+  "ts": "2026-12-25T10:00:43.243693+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -353,9 +480,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.52,
-      "Draw": 2.84,
-      "New Zealand": 3.85
+      "Australia": 2.56,
+      "Draw": 2.78,
+      "New Zealand": 3.9
      }
     },
     "home": "Australia",
@@ -366,9 +493,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.0,
+      "Draw": 6.2,
       "England": 2.58,
-      "South Africa": 2.2
+      "South Africa": 2.18
      }
     },
     "home": "South Africa",
@@ -376,6 +503,6 @@
     "start": "2026-12-26T08:00:00Z"
    }
   ],
-  "ts": "2026-12-25T09:00:45.285608+00:00"
+  "ts": "2026-12-25T10:00:43.243693+00:00"
  }
 }
