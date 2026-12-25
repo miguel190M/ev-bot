@@ -1,33 +1,4 @@
 {
- "americanfootball_ncaaf": {
-  "events": [
-   {
-    "away": "San Diego State Aztecs",
-    "books": {
-     "betfair_ex_au": {
-      "San Diego State Aztecs": 3.2,
-      "UNLV Rebels": 1.43
-     },
-     "pinnacle": {
-      "San Diego State Aztecs": 3.02,
-      "UNLV Rebels": 1.44
-     },
-     "playup": {
-      "San Diego State Aztecs": 2.85,
-      "UNLV Rebels": 1.42
-     },
-     "sportsbet": {
-      "San Diego State Aztecs": 2.9,
-      "UNLV Rebels": 1.38
-     }
-    },
-    "home": "UNLV Rebels",
-    "lines": {},
-    "start": "2026-12-25T00:00:00Z"
-   }
-  ],
-  "ts": "2026-12-24T23:00:45.319594+00:00"
- },
  "americanfootball_nfl": {
   "events": [
    {
@@ -38,8 +9,8 @@
       "Philadelphia Eagles": 3.6
      },
      "pinnacle": {
-      "Houston Texans": 1.35,
-      "Philadelphia Eagles": 3.47
+      "Houston Texans": 1.37,
+      "Philadelphia Eagles": 3.35
      },
      "playup": {
       "Houston Texans": 1.3,
@@ -57,24 +28,24 @@
        [
         "Houston Texans",
         -6.5,
-        1.97
+        2.02
        ],
        [
         "Philadelphia Eagles",
         6.5,
-        1.93
+        1.89
        ]
       ],
       "totals": [
        [
         "Over",
         36.0,
-        1.98
+        1.99
        ],
        [
         "Under",
         36.0,
-        1.91
+        1.89
        ]
       ]
      },
@@ -134,7 +105,7 @@
     "start": "2026-12-25T01:15:00Z"
    }
   ],
-  "ts": "2026-12-24T23:00:45.319594+00:00"
+  "ts": "2026-12-25T00:00:44.500597+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -171,8 +142,8 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.66,
-      "Draw": 2.94,
+      "Australia": 2.62,
+      "Draw": 2.96,
       "New Zealand": 3.5
      }
     },
@@ -181,6 +152,6 @@
     "start": "2026-12-25T23:30:00Z"
    }
   ],
-  "ts": "2026-12-24T23:00:45.319594+00:00"
+  "ts": "2026-12-25T00:00:44.500597+00:00"
  }
 }
