@@ -682,5 +682,24 @@
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-12-25T21:00:36.004768+00:00",
+  "markets": 22,
+  "markets_sharp": 16,
+  "outcomes": 150,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.832,
+   "ev_pct": 9.23,
+   "threshold_pct": 7.4,
+   "price": 4.2,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
