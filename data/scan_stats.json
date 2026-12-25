@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-23T01:00:40.592383+00:00",
-  "markets": 47,
-  "markets_sharp": 24,
-  "outcomes": 212,
-  "capped": 4,
-  "flagged": 0,
-  "best": {
-   "gap": 3.659,
-   "ev_pct": 6.92,
-   "threshold_pct": 3.26,
-   "price": 2.13,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "San Jose Sharks @ Seattle Kraken",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-23T02:00:38.687521+00:00",
   "markets": 23,
   "markets_sharp": 14,
@@ -677,6 +658,25 @@
    "threshold_pct": 3.43,
    "price": 3.6,
    "outcome": "Philadelphia Eagles",
+   "book": "Betfair",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-25T01:00:42.990691+00:00",
+  "markets": 5,
+  "markets_sharp": 3,
+  "outcomes": 34,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.821,
+   "ev_pct": -1.32,
+   "threshold_pct": 2.5,
+   "price": 1.38,
+   "outcome": "Houston Texans",
    "book": "Betfair",
    "matchup": "Houston Texans @ Philadelphia Eagles",
    "sport_key": "americanfootball_nfl",
