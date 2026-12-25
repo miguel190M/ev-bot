@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-23T06:01:00.316130+00:00",
-  "markets": 3,
-  "markets_sharp": 1,
-  "outcomes": 14,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.626,
-   "ev_pct": -0.13,
-   "threshold_pct": 2.5,
-   "price": 1.25,
-   "outcome": "Melbourne United",
-   "book": "Betfair",
-   "matchup": "Cairns Taipans @ Melbourne United",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-23T07:00:57.695990+00:00",
   "markets": 3,
   "markets_sharp": 3,
@@ -695,6 +676,25 @@
    "ev_pct": 1.53,
    "threshold_pct": 3.36,
    "price": 3.5,
+   "outcome": "Illawarra Hawks",
+   "book": "TAB",
+   "matchup": "Illawarra Hawks @ Sydney Kings",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-25T07:00:41.186656+00:00",
+  "markets": 4,
+  "markets_sharp": 2,
+  "outcomes": 28,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.687,
+   "ev_pct": 1.78,
+   "threshold_pct": 3.46,
+   "price": 3.65,
    "outcome": "Illawarra Hawks",
    "book": "TAB",
    "matchup": "Illawarra Hawks @ Sydney Kings",

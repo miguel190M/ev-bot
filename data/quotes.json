@@ -221,20 +221,20 @@
     "away": "Illawarra Hawks",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 3.55,
-      "Sydney Kings": 1.37
+      "Illawarra Hawks": 3.7,
+      "Sydney Kings": 1.36
      },
      "pinnacle": {
-      "Illawarra Hawks": 3.17,
-      "Sydney Kings": 1.36
+      "Illawarra Hawks": 3.29,
+      "Sydney Kings": 1.34
      },
      "playup": {
-      "Illawarra Hawks": 3.0,
-      "Sydney Kings": 1.36
+      "Illawarra Hawks": 3.25,
+      "Sydney Kings": 1.32
      },
      "sportsbet": {
-      "Illawarra Hawks": 3.04,
-      "Sydney Kings": 1.39
+      "Illawarra Hawks": 3.4,
+      "Sydney Kings": 1.32
      }
     },
     "home": "Sydney Kings",
@@ -242,7 +242,36 @@
     "start": "2026-12-25T08:36:00Z"
    }
   ],
-  "ts": "2026-12-25T06:00:45.575640+00:00"
+  "ts": "2026-12-25T07:00:41.186131+00:00"
+ },
+ "cricket_big_bash": {
+  "events": [
+   {
+    "away": "Brisbane Heat",
+    "books": {
+     "betfair_ex_au": {
+      "Brisbane Heat": 2.4,
+      "Sydney Sixers": 1.66
+     },
+     "pinnacle": {
+      "Brisbane Heat": 2.29,
+      "Sydney Sixers": 1.66
+     },
+     "playup": {
+      "Brisbane Heat": 2.25,
+      "Sydney Sixers": 1.65
+     },
+     "sportsbet": {
+      "Brisbane Heat": 2.18,
+      "Sydney Sixers": 1.66
+     }
+    },
+    "home": "Sydney Sixers",
+    "lines": {},
+    "start": "2026-12-26T07:05:00Z"
+   }
+  ],
+  "ts": "2026-12-25T07:00:41.186131+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -250,16 +279,29 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.6,
+      "Australia": 2.56,
       "Draw": 2.9,
-      "New Zealand": 3.6
+      "New Zealand": 3.75
      }
     },
     "home": "Australia",
     "lines": {},
     "start": "2026-12-25T23:30:00Z"
+   },
+   {
+    "away": "England",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 5.2,
+      "England": 2.64,
+      "South Africa": 2.22
+     }
+    },
+    "home": "South Africa",
+    "lines": {},
+    "start": "2026-12-26T08:00:00Z"
    }
   ],
-  "ts": "2026-12-25T06:00:45.575640+00:00"
+  "ts": "2026-12-25T07:00:41.186131+00:00"
  }
 }
