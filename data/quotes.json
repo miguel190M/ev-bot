@@ -1,20 +1,128 @@
 {
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "San Antonio Spurs",
+    "books": {
+     "betfair_ex_au": {
+      "New York Knicks": 2.84,
+      "San Antonio Spurs": 1.53
+     },
+     "pinnacle": {
+      "New York Knicks": 2.74,
+      "San Antonio Spurs": 1.5
+     },
+     "playup": {
+      "New York Knicks": 2.7,
+      "San Antonio Spurs": 1.45
+     },
+     "sportsbet": {
+      "New York Knicks": 2.7,
+      "San Antonio Spurs": 1.49
+     }
+    },
+    "home": "New York Knicks",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "New York Knicks",
+        5.5,
+        1.88
+       ],
+       [
+        "San Antonio Spurs",
+        -5.5,
+        2.0
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        213.5,
+        1.87
+       ],
+       [
+        "Under",
+        213.5,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "New York Knicks",
+        5.5,
+        1.9
+       ],
+       [
+        "San Antonio Spurs",
+        -5.5,
+        1.93
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        213.5,
+        1.9
+       ],
+       [
+        "Under",
+        213.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "New York Knicks",
+        4.5,
+        1.94
+       ],
+       [
+        "San Antonio Spurs",
+        -4.5,
+        1.86
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        214.5,
+        1.95
+       ],
+       [
+        "Under",
+        214.5,
+        1.86
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-25T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-25T05:00:59.514204+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Illawarra Hawks",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 3.05,
-      "Sydney Kings": 1.46
+      "Illawarra Hawks": 3.4,
+      "Sydney Kings": 1.4
      },
      "pinnacle": {
-      "Illawarra Hawks": 2.88,
-      "Sydney Kings": 1.41
+      "Illawarra Hawks": 3.14,
+      "Sydney Kings": 1.37
      },
      "playup": {
-      "Illawarra Hawks": 2.8,
-      "Sydney Kings": 1.42
+      "Illawarra Hawks": 3.0,
+      "Sydney Kings": 1.36
      },
      "sportsbet": {
       "Illawarra Hawks": 3.03,
@@ -26,7 +134,7 @@
     "start": "2026-12-25T08:36:00Z"
    }
   ],
-  "ts": "2026-12-25T01:00:42.990368+00:00"
+  "ts": "2026-12-25T05:00:59.514204+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -34,9 +142,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 2.6,
-      "Draw": 2.92,
-      "New Zealand": 3.55
+      "Australia": 2.62,
+      "Draw": 2.9,
+      "New Zealand": 3.6
      }
     },
     "home": "Australia",
@@ -44,6 +152,6 @@
     "start": "2026-12-25T23:30:00Z"
    }
   ],
-  "ts": "2026-12-25T04:00:33.427073+00:00"
+  "ts": "2026-12-25T05:00:59.514204+00:00"
  }
 }
