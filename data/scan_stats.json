@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-24T00:00:39.813691+00:00",
-  "markets": 61,
-  "markets_sharp": 46,
-  "outcomes": 383,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 2.542,
-   "ev_pct": 5.07,
-   "threshold_pct": 2.53,
-   "price": 1.58,
-   "outcome": "Chantelle Cameron",
-   "book": "Betfair",
-   "matchup": "Mikaela Mayer @ Chantelle Cameron",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-24T01:00:43.998934+00:00",
   "markets": 32,
   "markets_sharp": 25,
@@ -697,6 +678,25 @@
    "price": 1.66,
    "outcome": "Sydney Sixers",
    "book": "SportsBet",
+   "matchup": "Brisbane Heat @ Sydney Sixers",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-26T01:00:39.304967+00:00",
+  "markets": 21,
+  "markets_sharp": 19,
+  "outcomes": 146,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.298,
+   "ev_pct": 2.25,
+   "threshold_pct": 2.55,
+   "price": 1.65,
+   "outcome": "Sydney Sixers",
+   "book": "NextBet",
    "matchup": "Brisbane Heat @ Sydney Sixers",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
