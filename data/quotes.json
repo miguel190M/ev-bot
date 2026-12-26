@@ -1,112 +1,4 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Denver Nuggets",
-    "books": {
-     "betfair_ex_au": {
-      "Denver Nuggets": 1.7,
-      "Golden State Warriors": 2.4
-     },
-     "pinnacle": {
-      "Denver Nuggets": 1.67,
-      "Golden State Warriors": 2.37
-     },
-     "playup": {
-      "Denver Nuggets": 1.58,
-      "Golden State Warriors": 2.35
-     },
-     "sportsbet": {
-      "Denver Nuggets": 1.64,
-      "Golden State Warriors": 2.32
-     }
-    },
-    "home": "Golden State Warriors",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -3.5,
-        1.95
-       ],
-       [
-        "Golden State Warriors",
-        3.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        236.0,
-        1.92
-       ],
-       [
-        "Under",
-        236.0,
-        1.97
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -3.5,
-        1.91
-       ],
-       [
-        "Golden State Warriors",
-        3.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        236.5,
-        1.9
-       ],
-       [
-        "Under",
-        236.5,
-        1.93
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Denver Nuggets",
-        -3.5,
-        1.9
-       ],
-       [
-        "Golden State Warriors",
-        3.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        236.5,
-        1.9
-       ],
-       [
-        "Under",
-        236.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-26T03:40:00Z"
-   }
-  ],
-  "ts": "2026-12-26T03:00:47.124127+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
@@ -154,8 +46,8 @@
       "Sydney Sixers": 1.6
      },
      "sportsbet": {
-      "Brisbane Heat": 2.28,
-      "Sydney Sixers": 1.6
+      "Brisbane Heat": 2.32,
+      "Sydney Sixers": 1.59
      }
     },
     "home": "Sydney Sixers",
@@ -170,8 +62,8 @@
       "Perth Scorchers": 1.56
      },
      "pinnacle": {
-      "Melbourne Stars": 2.66,
-      "Perth Scorchers": 1.5
+      "Melbourne Stars": 2.69,
+      "Perth Scorchers": 1.49
      },
      "playup": {
       "Melbourne Stars": 2.55,
@@ -187,7 +79,7 @@
     "start": "2026-12-26T10:15:00Z"
    }
   ],
-  "ts": "2026-12-26T03:00:47.124127+00:00"
+  "ts": "2026-12-26T04:00:38.616485+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -195,9 +87,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 7.2,
-      "England": 2.44,
-      "South Africa": 2.16
+      "Draw": 7.0,
+      "England": 2.48,
+      "South Africa": 2.18
      },
      "pinnacle": {
       "Draw": 6.6,
@@ -210,7 +102,7 @@
     "start": "2026-12-26T08:00:00Z"
    }
   ],
-  "ts": "2026-12-26T03:00:47.124127+00:00"
+  "ts": "2026-12-26T04:00:38.616485+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
