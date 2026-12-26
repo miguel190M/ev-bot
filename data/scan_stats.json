@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-24T08:00:51.684135+00:00",
-  "markets": 12,
-  "markets_sharp": 12,
-  "outcomes": 65,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 5.088,
-   "ev_pct": 9.37,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Errol Zimmerman",
-   "book": "SportsBet",
-   "matchup": "Errol Zimmerman @ Alistair Overeem",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-24T09:00:35.621225+00:00",
-  "markets": 9,
-  "markets_sharp": 9,
-  "outcomes": 41,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 5.088,
-   "ev_pct": 9.37,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Errol Zimmerman",
-   "book": "SportsBet",
-   "matchup": "Errol Zimmerman @ Alistair Overeem",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-24T10:00:38.822038+00:00",
   "markets": 9,
   "markets_sharp": 9,
@@ -700,6 +662,25 @@
    "matchup": "Newcastle Jets FC @ Western Sydney Wanderers",
    "sport_key": "soccer_australia_aleague",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-26T09:00:47.924851+00:00",
+  "markets": 44,
+  "markets_sharp": 30,
+  "outcomes": 312,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.493,
+   "ev_pct": 1.01,
+   "threshold_pct": 2.51,
+   "price": 1.52,
+   "outcome": "Liverpool",
+   "book": "Betfair",
+   "matchup": "Liverpool @ Hull City",
+   "sport_key": "soccer_epl",
+   "anchor": "pinnacle"
   }
  }
 ]
