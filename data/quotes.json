@@ -5,8 +5,8 @@
     "away": "Los Angeles Rams",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Rams": 2.86,
-      "Seattle Seahawks": 1.53
+      "Los Angeles Rams": 2.88,
+      "Seattle Seahawks": 1.52
      },
      "pinnacle": {
       "Los Angeles Rams": 2.75,
@@ -40,12 +40,12 @@
        [
         "Over",
         38.0,
-        1.92
+        1.9
        ],
        [
         "Under",
         38.0,
-        1.97
+        1.98
        ]
       ]
      },
@@ -105,7 +105,7 @@
     "start": "2026-12-26T01:15:00Z"
    }
   ],
-  "ts": "2026-12-25T23:00:57.730710+00:00"
+  "ts": "2026-12-26T00:00:36.750422+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -113,8 +113,8 @@
     "away": "Oklahoma City Thunder",
     "books": {
      "betfair_ex_au": {
-      "Minnesota Timberwolves": 1.62,
-      "Oklahoma City Thunder": 2.58
+      "Minnesota Timberwolves": 1.63,
+      "Oklahoma City Thunder": 2.56
      },
      "pinnacle": {
       "Minnesota Timberwolves": 1.62,
@@ -125,8 +125,8 @@
       "Oklahoma City Thunder": 2.5
      },
      "sportsbet": {
-      "Minnesota Timberwolves": 1.53,
-      "Oklahoma City Thunder": 2.57
+      "Minnesota Timberwolves": 1.54,
+      "Oklahoma City Thunder": 2.55
      }
     },
     "home": "Minnesota Timberwolves",
@@ -148,12 +148,12 @@
        [
         "Over",
         223.5,
-        1.91
+        1.96
        ],
        [
         "Under",
         223.5,
-        1.97
+        1.93
        ]
       ]
      },
@@ -199,13 +199,13 @@
       "totals": [
        [
         "Over",
-        223.5,
-        1.97
+        222.5,
+        1.86
        ],
        [
         "Under",
-        223.5,
-        1.84
+        222.5,
+        1.94
        ]
       ]
      }
@@ -216,8 +216,8 @@
     "away": "Denver Nuggets",
     "books": {
      "betfair_ex_au": {
-      "Denver Nuggets": 1.59,
-      "Golden State Warriors": 2.62
+      "Denver Nuggets": 1.6,
+      "Golden State Warriors": 2.66
      },
      "pinnacle": {
       "Denver Nuggets": 1.58,
@@ -229,7 +229,7 @@
      },
      "sportsbet": {
       "Denver Nuggets": 1.52,
-      "Golden State Warriors": 2.6
+      "Golden State Warriors": 2.59
      }
     },
     "home": "Golden State Warriors",
@@ -251,12 +251,12 @@
        [
         "Over",
         236.5,
-        2.0
+        1.99
        ],
        [
         "Under",
         236.5,
-        1.87
+        1.88
        ]
       ]
      },
@@ -316,7 +316,7 @@
     "start": "2026-12-26T03:40:00Z"
    }
   ],
-  "ts": "2026-12-25T23:00:57.730710+00:00"
+  "ts": "2026-12-26T00:00:36.750422+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -357,8 +357,8 @@
       "Sydney Sixers": 1.67
      },
      "pinnacle": {
-      "Brisbane Heat": 2.45,
-      "Sydney Sixers": 1.58
+      "Brisbane Heat": 2.49,
+      "Sydney Sixers": 1.56
      },
      "playup": {
       "Brisbane Heat": 2.25,
@@ -378,7 +378,7 @@
     "books": {
      "betfair_ex_au": {
       "Melbourne Stars": 2.72,
-      "Perth Scorchers": 1.57
+      "Perth Scorchers": 1.56
      },
      "pinnacle": {
       "Melbourne Stars": 2.66,
@@ -389,8 +389,8 @@
       "Perth Scorchers": 1.52
      },
      "sportsbet": {
-      "Melbourne Stars": 2.41,
-      "Perth Scorchers": 1.55
+      "Melbourne Stars": 2.5,
+      "Perth Scorchers": 1.51
      }
     },
     "home": "Perth Scorchers",
@@ -398,30 +398,22 @@
     "start": "2026-12-26T10:15:00Z"
    }
   ],
-  "ts": "2026-12-25T23:00:57.730710+00:00"
+  "ts": "2026-12-26T00:00:36.750422+00:00"
  },
  "cricket_test_match": {
   "events": [
-   {
-    "away": "New Zealand",
-    "books": {
-     "betfair_ex_au": {
-      "Australia": 2.24,
-      "Draw": 3.4,
-      "New Zealand": 3.75
-     }
-    },
-    "home": "Australia",
-    "lines": {},
-    "start": "2026-12-25T23:30:00Z"
-   },
    {
     "away": "England",
     "books": {
      "betfair_ex_au": {
       "Draw": 7.0,
-      "England": 2.46,
+      "England": 2.48,
       "South Africa": 2.18
+     },
+     "pinnacle": {
+      "Draw": 6.6,
+      "England": 2.38,
+      "South Africa": 2.13
      }
     },
     "home": "South Africa",
@@ -429,7 +421,7 @@
     "start": "2026-12-26T08:00:00Z"
    }
   ],
-  "ts": "2026-12-25T23:00:57.730710+00:00"
+  "ts": "2026-12-26T00:00:36.750422+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
