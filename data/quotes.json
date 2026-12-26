@@ -1,4 +1,33 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "Virginia Cavaliers",
+    "books": {
+     "betfair_ex_au": {
+      "Northwestern Wildcats": 1.75,
+      "Virginia Cavaliers": 2.26
+     },
+     "pinnacle": {
+      "Northwestern Wildcats": 1.72,
+      "Virginia Cavaliers": 2.23
+     },
+     "playup": {
+      "Northwestern Wildcats": 1.7,
+      "Virginia Cavaliers": 2.15
+     },
+     "sportsbet": {
+      "Northwestern Wildcats": 1.6,
+      "Virginia Cavaliers": 2.25
+     }
+    },
+    "home": "Northwestern Wildcats",
+    "lines": {},
+    "start": "2026-12-26T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-26T05:00:43.077819+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
@@ -6,19 +35,19 @@
     "books": {
      "betfair_ex_au": {
       "S.E. Melbourne Phoenix": 2.06,
-      "Tasmania JackJumpers": 1.85
+      "Tasmania JackJumpers": 1.91
      },
      "pinnacle": {
-      "S.E. Melbourne Phoenix": 2.01,
-      "Tasmania JackJumpers": 1.79
+      "S.E. Melbourne Phoenix": 2.02,
+      "Tasmania JackJumpers": 1.81
      },
      "playup": {
       "S.E. Melbourne Phoenix": 1.95,
-      "Tasmania JackJumpers": 1.82
+      "Tasmania JackJumpers": 1.78
      },
      "sportsbet": {
-      "S.E. Melbourne Phoenix": 1.9,
-      "Tasmania JackJumpers": 1.9
+      "S.E. Melbourne Phoenix": 1.97,
+      "Tasmania JackJumpers": 1.84
      }
     },
     "home": "Tasmania JackJumpers",
@@ -26,7 +55,7 @@
     "start": "2026-12-26T08:36:00Z"
    }
   ],
-  "ts": "2026-12-26T01:00:39.304147+00:00"
+  "ts": "2026-12-26T05:00:43.077819+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -34,20 +63,20 @@
     "away": "Brisbane Heat",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 2.5,
-      "Sydney Sixers": 1.65
+      "Brisbane Heat": 2.46,
+      "Sydney Sixers": 1.67
      },
      "pinnacle": {
-      "Brisbane Heat": 2.49,
-      "Sydney Sixers": 1.56
+      "Brisbane Heat": 2.45,
+      "Sydney Sixers": 1.58
      },
      "playup": {
       "Brisbane Heat": 2.35,
       "Sydney Sixers": 1.6
      },
      "sportsbet": {
-      "Brisbane Heat": 2.32,
-      "Sydney Sixers": 1.59
+      "Brisbane Heat": 2.35,
+      "Sydney Sixers": 1.57
      }
     },
     "home": "Sydney Sixers",
@@ -58,7 +87,7 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Stars": 2.76,
+      "Melbourne Stars": 2.74,
       "Perth Scorchers": 1.56
      },
      "pinnacle": {
@@ -70,8 +99,8 @@
       "Perth Scorchers": 1.52
      },
      "sportsbet": {
-      "Melbourne Stars": 2.5,
-      "Perth Scorchers": 1.51
+      "Melbourne Stars": 2.55,
+      "Perth Scorchers": 1.5
      }
     },
     "home": "Perth Scorchers",
@@ -79,7 +108,7 @@
     "start": "2026-12-26T10:15:00Z"
    }
   ],
-  "ts": "2026-12-26T04:00:38.616485+00:00"
+  "ts": "2026-12-26T05:00:43.077819+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -102,7 +131,7 @@
     "start": "2026-12-26T08:00:00Z"
    }
   ],
-  "ts": "2026-12-26T04:00:38.616485+00:00"
+  "ts": "2026-12-26T05:00:43.077819+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -111,23 +140,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.6,
-      "Newcastle Jets FC": 4.4,
-      "Western Sydney Wanderers": 1.75
+      "Newcastle Jets FC": 4.1,
+      "Western Sydney Wanderers": 1.83
      },
      "pinnacle": {
-      "Draw": 4.58,
-      "Newcastle Jets FC": 4.19,
-      "Western Sydney Wanderers": 1.74
+      "Draw": 4.48,
+      "Newcastle Jets FC": 3.81,
+      "Western Sydney Wanderers": 1.83
      },
      "playup": {
       "Draw": 4.25,
-      "Newcastle Jets FC": 4.1,
-      "Western Sydney Wanderers": 1.7
+      "Newcastle Jets FC": 3.75,
+      "Western Sydney Wanderers": 1.77
      },
      "sportsbet": {
       "Draw": 4.3,
-      "Newcastle Jets FC": 4.3,
-      "Western Sydney Wanderers": 1.71
+      "Newcastle Jets FC": 3.9,
+      "Western Sydney Wanderers": 1.76
      }
     },
     "home": "Western Sydney Wanderers",
@@ -137,12 +166,12 @@
        [
         "Over",
         3.5,
-        1.86
+        1.85
        ],
        [
         "Under",
         3.5,
-        2.03
+        2.05
        ]
       ]
      },
@@ -164,7 +193,7 @@
     "start": "2026-12-26T08:40:00Z"
    }
   ],
-  "ts": "2026-12-26T01:00:39.304147+00:00"
+  "ts": "2026-12-26T05:00:43.077819+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -172,14 +201,14 @@
     "away": "Burnley",
     "books": {
      "betfair_ex_au": {
-      "Bolton Wanderers": 2.46,
-      "Burnley": 2.96,
+      "Bolton Wanderers": 2.44,
+      "Burnley": 3.0,
       "Draw": 3.85
      },
      "pinnacle": {
-      "Bolton Wanderers": 2.43,
-      "Burnley": 2.82,
-      "Draw": 3.8
+      "Bolton Wanderers": 2.36,
+      "Burnley": 2.9,
+      "Draw": 3.81
      },
      "playup": {
       "Bolton Wanderers": 2.25,
@@ -187,9 +216,9 @@
       "Draw": 3.55
      },
      "sportsbet": {
-      "Bolton Wanderers": 2.35,
+      "Bolton Wanderers": 2.3,
       "Burnley": 2.8,
-      "Draw": 3.6
+      "Draw": 3.7
      }
     },
     "home": "Bolton Wanderers",
@@ -199,12 +228,12 @@
        [
         "Over",
         3.0,
-        2.02
+        1.99
        ],
        [
         "Under",
         3.0,
-        1.87
+        1.9
        ]
       ]
      },
@@ -230,18 +259,18 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.65,
-      "Middlesbrough": 2.26,
-      "Sheffield United": 3.45
+      "Middlesbrough": 2.24,
+      "Sheffield United": 3.5
      },
      "pinnacle": {
-      "Draw": 3.6,
-      "Middlesbrough": 2.24,
-      "Sheffield United": 3.27
+      "Draw": 3.62,
+      "Middlesbrough": 2.18,
+      "Sheffield United": 3.38
      },
      "playup": {
-      "Draw": 3.4,
-      "Middlesbrough": 2.15,
-      "Sheffield United": 3.1
+      "Draw": 3.35,
+      "Middlesbrough": 2.12,
+      "Sheffield United": 3.2
      },
      "sportsbet": {
       "Draw": 3.5,
@@ -256,7 +285,7 @@
        [
         "Over",
         2.5,
-        1.96
+        1.95
        ],
        [
         "Under",
@@ -270,20 +299,590 @@
        [
         "Over",
         2.5,
-        1.85
+        1.88
        ],
        [
         "Under",
         2.5,
-        1.91
+        1.88
        ]
       ]
      }
     },
     "start": "2026-12-26T12:30:00Z"
+   },
+   {
+    "away": "Birmingham City",
+    "books": {
+     "betfair_ex_au": {
+      "Birmingham City": 2.2,
+      "Blackburn Rovers": 3.6,
+      "Draw": 3.65
+     },
+     "pinnacle": {
+      "Birmingham City": 2.15,
+      "Blackburn Rovers": 3.44,
+      "Draw": 3.64
+     },
+     "playup": {
+      "Birmingham City": 2.08,
+      "Blackburn Rovers": 3.25,
+      "Draw": 3.4
+     },
+     "sportsbet": {
+      "Birmingham City": 2.12,
+      "Blackburn Rovers": 3.35,
+      "Draw": 3.5
+     }
+    },
+    "home": "Blackburn Rovers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.83
+       ],
+       [
+        "Under",
+        2.5,
+        1.93
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Bristol City",
+    "books": {
+     "betfair_ex_au": {
+      "Bristol City": 5.7,
+      "Draw": 4.3,
+      "Queens Park Rangers": 1.67
+     },
+     "pinnacle": {
+      "Bristol City": 5.28,
+      "Draw": 4.2,
+      "Queens Park Rangers": 1.65
+     },
+     "playup": {
+      "Bristol City": 4.85,
+      "Draw": 4.0,
+      "Queens Park Rangers": 1.6
+     },
+     "sportsbet": {
+      "Bristol City": 5.25,
+      "Draw": 4.0,
+      "Queens Park Rangers": 1.63
+     }
+    },
+    "home": "Queens Park Rangers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.94
+       ],
+       [
+        "Under",
+        2.75,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.7
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Millwall",
+    "books": {
+     "betfair_ex_au": {
+      "Cardiff City": 2.12,
+      "Draw": 4.1,
+      "Millwall": 3.4
+     },
+     "pinnacle": {
+      "Cardiff City": 2.04,
+      "Draw": 4.08,
+      "Millwall": 3.37
+     },
+     "playup": {
+      "Cardiff City": 1.98,
+      "Draw": 3.75,
+      "Millwall": 3.2
+     },
+     "sportsbet": {
+      "Cardiff City": 2.07,
+      "Draw": 3.9,
+      "Millwall": 3.2
+     }
+    },
+    "home": "Cardiff City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.85
+       ],
+       [
+        "Under",
+        3.25,
+        2.04
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.02
+       ],
+       [
+        "Under",
+        3.5,
+        1.75
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Southampton",
+    "books": {
+     "betfair_ex_au": {
+      "Charlton Athletic": 4.0,
+      "Draw": 4.1,
+      "Southampton": 1.95
+     },
+     "pinnacle": {
+      "Charlton Athletic": 3.89,
+      "Draw": 3.93,
+      "Southampton": 1.92
+     },
+     "playup": {
+      "Charlton Athletic": 3.65,
+      "Draw": 3.75,
+      "Southampton": 1.85
+     },
+     "sportsbet": {
+      "Charlton Athletic": 3.8,
+      "Draw": 3.8,
+      "Southampton": 1.89
+     }
+    },
+    "home": "Charlton Athletic",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.06
+       ],
+       [
+        "Under",
+        3.0,
+        1.84
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.28
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Derby County",
+    "books": {
+     "betfair_ex_au": {
+      "Derby County": 2.86,
+      "Draw": 3.45,
+      "Preston North End": 2.72
+     },
+     "pinnacle": {
+      "Derby County": 2.75,
+      "Draw": 3.4,
+      "Preston North End": 2.69
+     },
+     "playup": {
+      "Derby County": 2.6,
+      "Draw": 3.3,
+      "Preston North End": 2.55
+     },
+     "sportsbet": {
+      "Derby County": 2.7,
+      "Draw": 3.35,
+      "Preston North End": 2.6
+     }
+    },
+    "home": "Preston North End",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.03
+       ],
+       [
+        "Under",
+        2.5,
+        1.86
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.95
+       ],
+       [
+        "Under",
+        2.5,
+        1.82
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "West Bromwich Albion",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.5,
+      "Lincoln City": 4.4,
+      "West Bromwich Albion": 2.02
+     },
+     "pinnacle": {
+      "Draw": 3.43,
+      "Lincoln City": 4.14,
+      "West Bromwich Albion": 2.01
+     },
+     "playup": {
+      "Draw": 3.25,
+      "Lincoln City": 3.85,
+      "West Bromwich Albion": 1.95
+     },
+     "sportsbet": {
+      "Draw": 3.4,
+      "Lincoln City": 4.2,
+      "West Bromwich Albion": 1.93
+     }
+    },
+    "home": "Lincoln City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        2.01
+       ],
+       [
+        "Under",
+        2.25,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.2
+       ],
+       [
+        "Under",
+        2.5,
+        1.63
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Norwich City",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.2,
+      "Norwich City": 4.8,
+      "West Ham United": 1.78
+     },
+     "pinnacle": {
+      "Draw": 4.12,
+      "Norwich City": 4.56,
+      "West Ham United": 1.75
+     },
+     "playup": {
+      "Draw": 3.85,
+      "Norwich City": 4.35,
+      "West Ham United": 1.68
+     },
+     "sportsbet": {
+      "Draw": 4.0,
+      "Norwich City": 4.4,
+      "West Ham United": 1.72
+     }
+    },
+    "home": "West Ham United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.06
+       ],
+       [
+        "Under",
+        3.0,
+        1.84
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.28
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Watford",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.6,
+      "Portsmouth": 1.97,
+      "Watford": 4.4
+     },
+     "pinnacle": {
+      "Draw": 3.64,
+      "Portsmouth": 1.94,
+      "Watford": 4.12
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Portsmouth": 1.9,
+      "Watford": 3.85
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Portsmouth": 1.91,
+      "Watford": 4.2
+     }
+    },
+    "home": "Portsmouth",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.08
+       ],
+       [
+        "Under",
+        2.5,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.0
+       ],
+       [
+        "Under",
+        2.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Wrexham AFC",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.15,
+      "Stoke City": 2.32,
+      "Wrexham AFC": 3.8
+     },
+     "pinnacle": {
+      "Draw": 3.08,
+      "Stoke City": 2.29,
+      "Wrexham AFC": 3.71
+     },
+     "playup": {
+      "Draw": 3.0,
+      "Stoke City": 2.2,
+      "Wrexham AFC": 3.4
+     },
+     "sportsbet": {
+      "Draw": 3.0,
+      "Stoke City": 2.2,
+      "Wrexham AFC": 3.6
+     }
+    },
+    "home": "Stoke City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.0,
+        1.89
+       ],
+       [
+        "Under",
+        2.0,
+        2.0
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.45
+       ],
+       [
+        "Under",
+        2.5,
+        1.52
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Swansea City",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.6,
+      "Swansea City": 6.0,
+      "Wolverhampton Wanderers": 1.6
+     },
+     "pinnacle": {
+      "Draw": 4.45,
+      "Swansea City": 5.67,
+      "Wolverhampton Wanderers": 1.58
+     },
+     "playup": {
+      "Draw": 4.3,
+      "Swansea City": 5.25,
+      "Wolverhampton Wanderers": 1.52
+     },
+     "sportsbet": {
+      "Draw": 4.4,
+      "Swansea City": 5.7,
+      "Wolverhampton Wanderers": 1.54
+     }
+    },
+    "home": "Wolverhampton Wanderers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.04
+       ],
+       [
+        "Under",
+        3.0,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.58
+       ],
+       [
+        "Under",
+        2.5,
+        2.3
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
    }
   ],
-  "ts": "2026-12-26T01:00:39.304147+00:00"
+  "ts": "2026-12-26T05:00:43.077819+00:00"
  },
  "soccer_england_league1": {
   "events": [
@@ -981,18 +1580,18 @@
     "books": {
      "betfair_ex_au": {
       "Aston Villa": 2.22,
-      "Draw": 3.65,
+      "Draw": 3.6,
       "Leeds United": 3.6
      },
      "pinnacle": {
       "Aston Villa": 2.18,
-      "Draw": 3.52,
+      "Draw": 3.54,
       "Leeds United": 3.46
      },
      "playup": {
-      "Aston Villa": 2.12,
-      "Draw": 3.35,
-      "Leeds United": 3.35
+      "Aston Villa": 2.15,
+      "Draw": 3.4,
+      "Leeds United": 3.25
      },
      "sportsbet": {
       "Aston Villa": 2.12,
@@ -1007,12 +1606,12 @@
        [
         "Over",
         2.5,
-        1.88
+        1.86
        ],
        [
         "Under",
         2.5,
-        2.01
+        2.03
        ]
       ]
      },
@@ -1021,19 +1620,247 @@
        [
         "Over",
         2.5,
-        1.83
+        1.8
        ],
        [
         "Under",
         2.5,
-        1.95
+        1.98
        ]
       ]
      }
     },
     "start": "2026-12-26T12:30:00Z"
+   },
+   {
+    "away": "Bournemouth",
+    "books": {
+     "betfair_ex_au": {
+      "Bournemouth": 3.35,
+      "Draw": 3.65,
+      "Tottenham Hotspur": 2.32
+     },
+     "pinnacle": {
+      "Bournemouth": 3.26,
+      "Draw": 3.55,
+      "Tottenham Hotspur": 2.26
+     },
+     "playup": {
+      "Bournemouth": 3.0,
+      "Draw": 3.4,
+      "Tottenham Hotspur": 2.25
+     },
+     "sportsbet": {
+      "Bournemouth": 3.15,
+      "Draw": 3.45,
+      "Tottenham Hotspur": 2.2
+     }
+    },
+    "home": "Tottenham Hotspur",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.95
+       ],
+       [
+        "Under",
+        2.75,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.72
+       ],
+       [
+        "Under",
+        2.5,
+        2.1
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Brentford",
+    "books": {
+     "betfair_ex_au": {
+      "Brentford": 1.71,
+      "Draw": 4.4,
+      "Ipswich Town": 5.2
+     },
+     "pinnacle": {
+      "Brentford": 1.68,
+      "Draw": 4.3,
+      "Ipswich Town": 4.87
+     },
+     "playup": {
+      "Brentford": 1.65,
+      "Draw": 4.1,
+      "Ipswich Town": 4.6
+     },
+     "sportsbet": {
+      "Brentford": 1.66,
+      "Draw": 4.1,
+      "Ipswich Town": 4.8
+     }
+    },
+    "home": "Ipswich Town",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.95
+       ],
+       [
+        "Under",
+        3.0,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.55
+       ],
+       [
+        "Under",
+        2.5,
+        2.4
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Brighton and Hove Albion",
+    "books": {
+     "betfair_ex_au": {
+      "Brighton and Hove Albion": 1.9,
+      "Draw": 3.85,
+      "Fulham": 4.6
+     },
+     "pinnacle": {
+      "Brighton and Hove Albion": 1.85,
+      "Draw": 3.84,
+      "Fulham": 4.34
+     },
+     "playup": {
+      "Brighton and Hove Albion": 1.82,
+      "Draw": 3.65,
+      "Fulham": 4.1
+     },
+     "sportsbet": {
+      "Brighton and Hove Albion": 1.85,
+      "Draw": 3.6,
+      "Fulham": 4.3
+     }
+    },
+    "home": "Fulham",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        2.05
+       ],
+       [
+        "Under",
+        2.75,
+        1.85
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
+   },
+   {
+    "away": "Sunderland",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.55,
+      "Everton": 1.97,
+      "Sunderland": 4.6
+     },
+     "pinnacle": {
+      "Draw": 3.47,
+      "Everton": 1.93,
+      "Sunderland": 4.42
+     },
+     "playup": {
+      "Draw": 3.3,
+      "Everton": 1.92,
+      "Sunderland": 4.1
+     },
+     "sportsbet": {
+      "Draw": 3.35,
+      "Everton": 1.92,
+      "Sunderland": 4.3
+     }
+    },
+    "home": "Everton",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.93
+       ],
+       [
+        "Under",
+        2.25,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.2
+       ],
+       [
+        "Under",
+        2.5,
+        1.65
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-26T15:00:00Z"
    }
   ],
-  "ts": "2026-12-26T01:00:39.304147+00:00"
+  "ts": "2026-12-26T05:00:43.077819+00:00"
  }
 }
