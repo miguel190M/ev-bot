@@ -682,5 +682,24 @@
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-26T08:00:35.138314+00:00",
+  "markets": 6,
+  "markets_sharp": 4,
+  "outcomes": 44,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.298,
+   "ev_pct": 1.2,
+   "threshold_pct": 3.5,
+   "price": 2.25,
+   "outcome": "Under 3.5",
+   "book": "NextBet",
+   "matchup": "Newcastle Jets FC @ Western Sydney Wanderers",
+   "sport_key": "soccer_australia_aleague",
+   "anchor": "retail_consensus"
+  }
  }
 ]

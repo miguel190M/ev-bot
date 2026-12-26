@@ -142,20 +142,20 @@
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "S.E. Melbourne Phoenix": 2.08,
-      "Tasmania JackJumpers": 1.9
+      "S.E. Melbourne Phoenix": 2.1,
+      "Tasmania JackJumpers": 1.84
      },
      "pinnacle": {
-      "S.E. Melbourne Phoenix": 2.0,
-      "Tasmania JackJumpers": 1.83
+      "S.E. Melbourne Phoenix": 2.02,
+      "Tasmania JackJumpers": 1.81
      },
      "playup": {
-      "S.E. Melbourne Phoenix": 2.0,
-      "Tasmania JackJumpers": 1.78
+      "S.E. Melbourne Phoenix": 1.95,
+      "Tasmania JackJumpers": 1.82
      },
      "sportsbet": {
-      "S.E. Melbourne Phoenix": 1.89,
-      "Tasmania JackJumpers": 1.91
+      "S.E. Melbourne Phoenix": 2.03,
+      "Tasmania JackJumpers": 1.79
      }
     },
     "home": "Tasmania JackJumpers",
@@ -163,40 +163,16 @@
     "start": "2026-12-26T08:36:00Z"
    }
   ],
-  "ts": "2026-12-26T07:00:38.986777+00:00"
+  "ts": "2026-12-26T08:00:35.136572+00:00"
  },
  "cricket_big_bash": {
   "events": [
    {
-    "away": "Brisbane Heat",
-    "books": {
-     "betfair_ex_au": {
-      "Brisbane Heat": 2.3,
-      "Sydney Sixers": 1.76
-     },
-     "pinnacle": {
-      "Brisbane Heat": 2.37,
-      "Sydney Sixers": 1.62
-     },
-     "playup": {
-      "Brisbane Heat": 2.2,
-      "Sydney Sixers": 1.68
-     },
-     "sportsbet": {
-      "Brisbane Heat": 2.1,
-      "Sydney Sixers": 1.72
-     }
-    },
-    "home": "Sydney Sixers",
-    "lines": {},
-    "start": "2026-12-26T07:05:00Z"
-   },
-   {
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Stars": 2.78,
-      "Perth Scorchers": 1.55
+      "Melbourne Stars": 2.8,
+      "Perth Scorchers": 1.54
      },
      "pinnacle": {
       "Melbourne Stars": 2.62,
@@ -207,37 +183,43 @@
       "Perth Scorchers": 1.5
      },
      "sportsbet": {
-      "Melbourne Stars": 2.59,
-      "Perth Scorchers": 1.48
+      "Melbourne Stars": 2.66,
+      "Perth Scorchers": 1.46
      }
     },
     "home": "Perth Scorchers",
     "lines": {},
     "start": "2026-12-26T10:15:00Z"
+   },
+   {
+    "away": "Melbourne Renegades",
+    "books": {
+     "betfair_ex_au": {
+      "Melbourne Renegades": 1.75,
+      "Sydney Thunder": 2.0
+     },
+     "pinnacle": {
+      "Melbourne Renegades": 1.83,
+      "Sydney Thunder": 2.04
+     },
+     "playup": {
+      "Melbourne Renegades": 1.77,
+      "Sydney Thunder": 2.05
+     },
+     "sportsbet": {
+      "Melbourne Renegades": 1.8,
+      "Sydney Thunder": 2.0
+     }
+    },
+    "home": "Sydney Thunder",
+    "lines": {},
+    "start": "2026-12-27T08:15:00Z"
    }
   ],
-  "ts": "2026-12-26T07:00:38.986777+00:00"
+  "ts": "2026-12-26T08:00:35.136572+00:00"
  },
  "cricket_test_match": {
   "events": [
-   {
-    "away": "England",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 6.4,
-      "England": 2.58,
-      "South Africa": 2.14
-     },
-     "pinnacle": {
-      "Draw": 6.26,
-      "England": 2.37,
-      "South Africa": 2.12
-     }
-    },
-    "home": "South Africa",
-    "lines": {},
-    "start": "2026-12-26T08:00:00Z"
-   },
    {
     "away": "New Zealand",
     "books": {
@@ -252,7 +234,7 @@
     "start": "2026-12-26T23:30:00Z"
    }
   ],
-  "ts": "2026-12-26T07:00:38.986777+00:00"
+  "ts": "2026-12-26T08:00:35.136572+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -261,23 +243,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.8,
-      "Newcastle Jets FC": 4.1,
-      "Western Sydney Wanderers": 1.79
+      "Newcastle Jets FC": 4.0,
+      "Western Sydney Wanderers": 1.81
      },
      "pinnacle": {
-      "Draw": 4.58,
-      "Newcastle Jets FC": 3.98,
-      "Western Sydney Wanderers": 1.78
+      "Draw": 4.6,
+      "Newcastle Jets FC": 3.87,
+      "Western Sydney Wanderers": 1.79
      },
      "playup": {
-      "Draw": 4.3,
-      "Newcastle Jets FC": 3.85,
+      "Draw": 4.35,
+      "Newcastle Jets FC": 3.75,
       "Western Sydney Wanderers": 1.75
      },
      "sportsbet": {
-      "Draw": 4.5,
-      "Newcastle Jets FC": 3.9,
-      "Western Sydney Wanderers": 1.74
+      "Draw": 4.4,
+      "Newcastle Jets FC": 3.8,
+      "Western Sydney Wanderers": 1.76
      }
     },
     "home": "Western Sydney Wanderers",
@@ -287,12 +269,12 @@
        [
         "Over",
         3.75,
-        2.04
+        2.0
        ],
        [
         "Under",
         3.75,
-        1.85
+        1.89
        ]
       ]
      },
@@ -301,12 +283,12 @@
        [
         "Over",
         3.5,
-        1.8
+        1.63
        ],
        [
         "Under",
         3.5,
-        2.0
+        2.25
        ]
       ]
      }
@@ -314,7 +296,7 @@
     "start": "2026-12-26T08:40:00Z"
    }
   ],
-  "ts": "2026-12-26T07:00:38.986777+00:00"
+  "ts": "2026-12-26T08:00:35.136572+00:00"
  },
  "soccer_efl_champ": {
   "events": [
