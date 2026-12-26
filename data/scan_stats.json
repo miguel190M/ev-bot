@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-24T11:00:38.673662+00:00",
-  "markets": 9,
-  "markets_sharp": 9,
-  "outcomes": 41,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.088,
-   "ev_pct": 9.37,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Errol Zimmerman",
-   "book": "SportsBet",
-   "matchup": "Errol Zimmerman @ Alistair Overeem",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-24T12:00:37.480568+00:00",
-  "markets": 11,
-  "markets_sharp": 11,
-  "outcomes": 57,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 5.851,
-   "ev_pct": 10.14,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Errol Zimmerman",
-   "book": "SportsBet",
-   "matchup": "Errol Zimmerman @ Alistair Overeem",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-24T13:00:44.449429+00:00",
   "markets": 9,
   "markets_sharp": 8,
@@ -699,6 +661,25 @@
    "book": "Betfair",
    "matchup": "Plymouth Argyle @ Oxford United",
    "sport_key": "soccer_england_league1",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-26T12:00:37.672804+00:00",
+  "markets": 64,
+  "markets_sharp": 39,
+  "outcomes": 448,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -2.736,
+   "ev_pct": -0.14,
+   "threshold_pct": 2.6,
+   "price": 1.8,
+   "outcome": "Melbourne Renegades",
+   "book": "SportsBet",
+   "matchup": "Melbourne Renegades @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
