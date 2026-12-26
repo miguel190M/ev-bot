@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-24T10:00:38.822038+00:00",
-  "markets": 9,
-  "markets_sharp": 9,
-  "outcomes": 41,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 5.088,
-   "ev_pct": 9.37,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Errol Zimmerman",
-   "book": "SportsBet",
-   "matchup": "Errol Zimmerman @ Alistair Overeem",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-24T11:00:38.673662+00:00",
   "markets": 9,
   "markets_sharp": 9,
@@ -679,6 +660,25 @@
    "outcome": "Liverpool",
    "book": "Betfair",
    "matchup": "Liverpool @ Hull City",
+   "sport_key": "soccer_epl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-26T10:00:39.486225+00:00",
+  "markets": 44,
+  "markets_sharp": 29,
+  "outcomes": 308,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.914,
+   "ev_pct": 2.51,
+   "threshold_pct": 4.43,
+   "price": 5.0,
+   "outcome": "Ipswich Town",
+   "book": "Betfair",
+   "matchup": "Brentford @ Ipswich Town",
    "sport_key": "soccer_epl",
    "anchor": "pinnacle"
   }
