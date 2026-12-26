@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-24T07:00:37.276253+00:00",
-  "markets": 11,
-  "markets_sharp": 11,
-  "outcomes": 57,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": 8.119,
-   "ev_pct": 12.4,
-   "threshold_pct": 4.29,
-   "price": 4.8,
-   "outcome": "Errol Zimmerman",
-   "book": "SportsBet",
-   "matchup": "Errol Zimmerman @ Alistair Overeem",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-24T08:00:51.684135+00:00",
   "markets": 12,
   "markets_sharp": 12,
@@ -679,6 +660,25 @@
    "outcome": "Perth Scorchers",
    "book": "Betfair",
    "matchup": "Melbourne Stars @ Perth Scorchers",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-26T07:00:38.988578+00:00",
+  "markets": 34,
+  "markets_sharp": 23,
+  "outcomes": 238,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.241,
+   "ev_pct": 3.83,
+   "threshold_pct": 2.59,
+   "price": 1.76,
+   "outcome": "Sydney Sixers",
+   "book": "Betfair",
+   "matchup": "Brisbane Heat @ Sydney Sixers",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
