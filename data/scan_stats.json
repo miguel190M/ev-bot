@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-25T20:00:41.652524+00:00",
-  "markets": 19,
-  "markets_sharp": 13,
-  "outcomes": 128,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 6.595,
-   "ev_pct": 14.4,
-   "threshold_pct": 7.8,
-   "price": 4.4,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-25T21:00:36.004768+00:00",
-  "markets": 22,
-  "markets_sharp": 16,
-  "outcomes": 150,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.832,
-   "ev_pct": 9.23,
-   "threshold_pct": 7.4,
-   "price": 4.2,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-25T22:00:40.059118+00:00",
   "markets": 16,
   "markets_sharp": 11,
@@ -688,6 +650,25 @@
   "markets": 64,
   "markets_sharp": 53,
   "outcomes": 399,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.509,
+   "ev_pct": 3.56,
+   "threshold_pct": 4.07,
+   "price": 4.5,
+   "outcome": "Los Angeles Clippers",
+   "book": "Betfair",
+   "matchup": "Philadelphia 76ers @ Los Angeles Clippers",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-27T21:00:40.380346+00:00",
+  "markets": 57,
+  "markets_sharp": 50,
+  "outcomes": 358,
   "capped": 0,
   "flagged": 0,
   "best": {
