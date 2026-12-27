@@ -2,47 +2,23 @@
  "basketball_nbl": {
   "events": [
    {
-    "away": "New Zealand Breakers",
-    "books": {
-     "betfair_ex_au": {
-      "Illawarra Hawks": 1.66,
-      "New Zealand Breakers": 2.46
-     },
-     "pinnacle": {
-      "Illawarra Hawks": 1.57,
-      "New Zealand Breakers": 2.42
-     },
-     "playup": {
-      "Illawarra Hawks": 1.53,
-      "New Zealand Breakers": 2.4
-     },
-     "sportsbet": {
-      "Illawarra Hawks": 1.53,
-      "New Zealand Breakers": 2.52
-     }
-    },
-    "home": "Illawarra Hawks",
-    "lines": {},
-    "start": "2026-12-27T04:06:00Z"
-   },
-   {
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Bullets": 2.12,
+      "Brisbane Bullets": 2.1,
       "Cairns Taipans": 1.86
      },
      "pinnacle": {
-      "Brisbane Bullets": 2.09,
-      "Cairns Taipans": 1.75
+      "Brisbane Bullets": 2.06,
+      "Cairns Taipans": 1.78
      },
      "playup": {
       "Brisbane Bullets": 1.98,
-      "Cairns Taipans": 1.8
+      "Cairns Taipans": 1.75
      },
      "sportsbet": {
-      "Brisbane Bullets": 1.96,
-      "Cairns Taipans": 1.85
+      "Brisbane Bullets": 1.97,
+      "Cairns Taipans": 1.84
      }
     },
     "home": "Brisbane Bullets",
@@ -50,7 +26,7 @@
     "start": "2026-12-27T06:06:00Z"
    }
   ],
-  "ts": "2026-12-27T04:00:40.910796+00:00"
+  "ts": "2026-12-27T05:00:41.214385+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -58,12 +34,12 @@
     "away": "Melbourne Renegades",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 1.87,
+      "Melbourne Renegades": 1.88,
       "Sydney Thunder": 2.12
      },
      "pinnacle": {
-      "Melbourne Renegades": 1.74,
-      "Sydney Thunder": 2.15
+      "Melbourne Renegades": 1.78,
+      "Sydney Thunder": 2.1
      },
      "playup": {
       "Melbourne Renegades": 1.77,
@@ -79,7 +55,7 @@
     "start": "2026-12-27T08:15:00Z"
    }
   ],
-  "ts": "2026-12-27T04:00:40.910796+00:00"
+  "ts": "2026-12-27T05:00:41.214385+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -91,8 +67,8 @@
       "Sri Lanka": 4.7
      },
      "pinnacle": {
-      "India": 1.22,
-      "Sri Lanka": 4.34
+      "India": 1.21,
+      "Sri Lanka": 4.42
      },
      "playup": {
       "India": 1.2,
@@ -108,7 +84,7 @@
     "start": "2026-12-27T13:30:00Z"
    }
   ],
-  "ts": "2026-12-27T04:00:40.910796+00:00"
+  "ts": "2026-12-27T05:00:41.214385+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -116,9 +92,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 6.0,
+      "Draw": 5.9,
       "England": 1.96,
-      "South Africa": 3.0
+      "South Africa": 3.1
      }
     },
     "home": "South Africa",
@@ -126,7 +102,7 @@
     "start": "2026-12-27T08:00:00Z"
    }
   ],
-  "ts": "2026-12-27T04:00:40.910796+00:00"
+  "ts": "2026-12-27T05:00:41.214385+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -134,17 +110,17 @@
     "away": "Auckland FC",
     "books": {
      "betfair_ex_au": {
-      "Auckland FC": 3.9,
-      "Draw": 3.7,
+      "Auckland FC": 3.95,
+      "Draw": 3.75,
       "Melbourne City": 2.06
      },
      "pinnacle": {
       "Auckland FC": 3.73,
-      "Draw": 3.69,
+      "Draw": 3.7,
       "Melbourne City": 2.03
      },
      "playup": {
-      "Auckland FC": 3.65,
+      "Auckland FC": 3.6,
       "Draw": 3.4,
       "Melbourne City": 2.0
      },
@@ -166,7 +142,7 @@
        [
         "Under",
         2.5,
-        2.04
+        2.05
        ]
       ]
      },
@@ -180,7 +156,7 @@
        [
         "Under",
         2.5,
-        1.98
+        2.0
        ]
       ]
      }
@@ -191,24 +167,24 @@
     "away": "Central Coast Mariners",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 1.85,
-      "Central Coast Mariners": 4.0,
-      "Draw": 4.4
+      "Adelaide United": 1.76,
+      "Central Coast Mariners": 4.5,
+      "Draw": 4.6
      },
      "pinnacle": {
-      "Adelaide United": 1.84,
-      "Central Coast Mariners": 3.77,
-      "Draw": 4.46
+      "Adelaide United": 1.71,
+      "Central Coast Mariners": 4.34,
+      "Draw": 4.57
      },
      "playup": {
-      "Adelaide United": 1.77,
-      "Central Coast Mariners": 3.75,
-      "Draw": 4.2
+      "Adelaide United": 1.68,
+      "Central Coast Mariners": 4.25,
+      "Draw": 4.25
      },
      "sportsbet": {
-      "Adelaide United": 1.79,
-      "Central Coast Mariners": 3.9,
-      "Draw": 4.25
+      "Adelaide United": 1.7,
+      "Central Coast Mariners": 4.3,
+      "Draw": 4.3
      }
     },
     "home": "Adelaide United",
@@ -218,12 +194,12 @@
        [
         "Over",
         3.25,
-        1.93
+        1.92
        ],
        [
         "Under",
         3.25,
-        1.95
+        1.97
        ]
       ]
      },
@@ -232,12 +208,12 @@
        [
         "Over",
         3.5,
-        2.12
+        2.08
        ],
        [
         "Under",
         3.5,
-        1.7
+        1.72
        ]
       ]
      }
@@ -245,7 +221,7 @@
     "start": "2026-12-27T09:00:00Z"
    }
   ],
-  "ts": "2026-12-27T04:00:40.910796+00:00"
+  "ts": "2026-12-27T05:00:41.214385+00:00"
  },
  "soccer_epl": {
   "events": [
