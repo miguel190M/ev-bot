@@ -622,46 +622,130 @@
   ],
   "ts": "2026-12-27T06:00:34.904998+00:00"
  },
- "cricket_big_bash": {
+ "basketball_nba": {
   "events": [
    {
-    "away": "Melbourne Renegades",
+    "away": "Oklahoma City Thunder",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 1.82,
-      "Sydney Thunder": 2.2
+      "Houston Rockets": 1.11,
+      "Oklahoma City Thunder": 9.4
      },
      "pinnacle": {
-      "Melbourne Renegades": 1.74,
-      "Sydney Thunder": 2.15
+      "Houston Rockets": 1.1,
+      "Oklahoma City Thunder": 7.65
      },
      "playup": {
-      "Melbourne Renegades": 1.75,
-      "Sydney Thunder": 2.1
+      "Houston Rockets": 1.09,
+      "Oklahoma City Thunder": 8.0
      },
      "sportsbet": {
-      "Melbourne Renegades": 1.75,
-      "Sydney Thunder": 2.08
+      "Houston Rockets": 1.07,
+      "Oklahoma City Thunder": 9.3
      }
     },
-    "home": "Sydney Thunder",
-    "lines": {},
-    "start": "2026-12-27T08:15:00Z"
-   },
+    "home": "Houston Rockets",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Houston Rockets",
+        -16.0,
+        1.92
+       ],
+       [
+        "Oklahoma City Thunder",
+        16.0,
+        1.97
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        218.0,
+        1.9
+       ],
+       [
+        "Under",
+        218.0,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Houston Rockets",
+        -16.5,
+        1.92
+       ],
+       [
+        "Oklahoma City Thunder",
+        16.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        217.5,
+        1.85
+       ],
+       [
+        "Under",
+        217.5,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Houston Rockets",
+        -15.5,
+        1.85
+       ],
+       [
+        "Oklahoma City Thunder",
+        15.5,
+        1.95
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        217.5,
+        1.89
+       ],
+       [
+        "Under",
+        217.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-27T20:40:00Z"
+   }
+  ],
+  "ts": "2026-12-27T09:00:38.563113+00:00"
+ },
+ "cricket_big_bash": {
+  "events": [
    {
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.02,
-      "Brisbane Heat": 1.85
+      "Adelaide Strikers": 2.0,
+      "Brisbane Heat": 1.83
      },
      "pinnacle": {
-      "Adelaide Strikers": 1.91,
-      "Brisbane Heat": 1.94
+      "Adelaide Strikers": 2.01,
+      "Brisbane Heat": 1.85
      },
      "playup": {
-      "Adelaide Strikers": 1.85,
-      "Brisbane Heat": 1.95
+      "Adelaide Strikers": 1.95,
+      "Brisbane Heat": 1.85
      },
      "sportsbet": {
       "Adelaide Strikers": 1.92,
@@ -673,7 +757,7 @@
     "start": "2026-12-28T08:15:00Z"
    }
   ],
-  "ts": "2026-12-27T08:00:34.233822+00:00"
+  "ts": "2026-12-27T09:00:38.563113+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -702,7 +786,7 @@
     "start": "2026-12-27T13:30:00Z"
    }
   ],
-  "ts": "2026-12-27T08:00:34.233822+00:00"
+  "ts": "2026-12-27T09:00:38.563113+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -710,7 +794,7 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 3.95,
+      "Australia": 4.0,
       "Draw": 3.2,
       "New Zealand": 2.26
      }
@@ -720,7 +804,65 @@
     "start": "2026-12-27T23:30:00Z"
    }
   ],
-  "ts": "2026-12-27T08:00:34.233822+00:00"
+  "ts": "2026-12-27T09:00:38.563113+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Philadelphia Flyers",
+    "books": {
+     "betfair_ex_au": {
+      "Chicago Blackhawks": 2.42,
+      "Philadelphia Flyers": 1.69
+     },
+     "pinnacle": {
+      "Chicago Blackhawks": 2.35,
+      "Philadelphia Flyers": 1.67
+     },
+     "playup": {
+      "Chicago Blackhawks": 2.25,
+      "Philadelphia Flyers": 1.65
+     },
+     "sportsbet": {
+      "Chicago Blackhawks": 2.24,
+      "Philadelphia Flyers": 1.65
+     }
+    },
+    "home": "Chicago Blackhawks",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        2.02
+       ],
+       [
+        "Under",
+        6.0,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.76
+       ],
+       [
+        "Under",
+        5.5,
+        2.07
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-27T20:10:00Z"
+   }
+  ],
+  "ts": "2026-12-27T09:00:38.563113+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -730,21 +872,21 @@
      "betfair_ex_au": {
       "Adelaide United": 1.84,
       "Central Coast Mariners": 4.1,
-      "Draw": 4.5
+      "Draw": 4.6
      },
      "pinnacle": {
       "Adelaide United": 1.79,
-      "Central Coast Mariners": 4.01,
-      "Draw": 4.46
+      "Central Coast Mariners": 4.08,
+      "Draw": 4.33
      },
      "playup": {
-      "Adelaide United": 1.72,
-      "Central Coast Mariners": 4.0,
-      "Draw": 4.25
+      "Adelaide United": 1.75,
+      "Central Coast Mariners": 3.85,
+      "Draw": 4.2
      },
      "sportsbet": {
-      "Adelaide United": 1.75,
-      "Central Coast Mariners": 4.1,
+      "Adelaide United": 1.77,
+      "Central Coast Mariners": 4.0,
       "Draw": 4.25
      }
     },
@@ -755,12 +897,12 @@
        [
         "Over",
         3.25,
-        1.91
+        1.94
        ],
        [
         "Under",
         3.25,
-        1.97
+        1.94
        ]
       ]
      },
@@ -769,20 +911,20 @@
        [
         "Over",
         3.5,
-        2.08
+        2.12
        ],
        [
         "Under",
         3.5,
-        1.72
+        1.7
        ]
       ]
      }
     },
-    "start": "2026-12-27T09:00:00Z"
+    "start": "2026-12-27T09:02:00Z"
    }
   ],
-  "ts": "2026-12-27T08:00:34.233822+00:00"
+  "ts": "2026-12-27T09:00:38.563113+00:00"
  },
  "soccer_epl": {
   "events": [
