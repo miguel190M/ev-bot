@@ -1,124 +1,16 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Memphis Grizzlies",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Clippers": 4.4,
-      "Memphis Grizzlies": 1.28
-     },
-     "pinnacle": {
-      "Los Angeles Clippers": 4.2,
-      "Memphis Grizzlies": 1.27
-     },
-     "playup": {
-      "Los Angeles Clippers": 4.0,
-      "Memphis Grizzlies": 1.25
-     },
-     "sportsbet": {
-      "Los Angeles Clippers": 4.05,
-      "Memphis Grizzlies": 1.26
-     }
-    },
-    "home": "Los Angeles Clippers",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Clippers",
-        9.5,
-        1.93
-       ],
-       [
-        "Memphis Grizzlies",
-        -9.5,
-        1.98
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.99
-       ],
-       [
-        "Under",
-        222.5,
-        1.9
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Clippers",
-        9.5,
-        1.9
-       ],
-       [
-        "Memphis Grizzlies",
-        -9.5,
-        1.95
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.92
-       ],
-       [
-        "Under",
-        222.5,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Clippers",
-        9.5,
-        1.88
-       ],
-       [
-        "Memphis Grizzlies",
-        -9.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        222.5,
-        1.9
-       ],
-       [
-        "Under",
-        222.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-27T03:40:00Z"
-   }
-  ],
-  "ts": "2026-12-27T03:00:36.326382+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
     "away": "New Zealand Breakers",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 1.61,
-      "New Zealand Breakers": 2.6
+      "Illawarra Hawks": 1.66,
+      "New Zealand Breakers": 2.46
      },
      "pinnacle": {
-      "Illawarra Hawks": 1.51,
-      "New Zealand Breakers": 2.6
+      "Illawarra Hawks": 1.57,
+      "New Zealand Breakers": 2.42
      },
      "playup": {
       "Illawarra Hawks": 1.53,
@@ -137,8 +29,8 @@
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Bullets": 2.14,
-      "Cairns Taipans": 1.83
+      "Brisbane Bullets": 2.12,
+      "Cairns Taipans": 1.86
      },
      "pinnacle": {
       "Brisbane Bullets": 2.09,
@@ -158,7 +50,7 @@
     "start": "2026-12-27T06:06:00Z"
    }
   ],
-  "ts": "2026-12-27T03:00:36.326382+00:00"
+  "ts": "2026-12-27T04:00:40.910796+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -166,7 +58,7 @@
     "away": "Melbourne Renegades",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 1.88,
+      "Melbourne Renegades": 1.87,
       "Sydney Thunder": 2.12
      },
      "pinnacle": {
@@ -187,7 +79,7 @@
     "start": "2026-12-27T08:15:00Z"
    }
   ],
-  "ts": "2026-12-27T03:00:36.326382+00:00"
+  "ts": "2026-12-27T04:00:40.910796+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -216,7 +108,7 @@
     "start": "2026-12-27T13:30:00Z"
    }
   ],
-  "ts": "2026-12-27T03:00:36.326382+00:00"
+  "ts": "2026-12-27T04:00:40.910796+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -224,9 +116,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 5.9,
-      "England": 1.95,
-      "South Africa": 3.05
+      "Draw": 6.0,
+      "England": 1.96,
+      "South Africa": 3.0
      }
     },
     "home": "South Africa",
@@ -234,171 +126,7 @@
     "start": "2026-12-27T08:00:00Z"
    }
   ],
-  "ts": "2026-12-27T03:00:36.326382+00:00"
- },
- "icehockey_nhl": {
-  "events": [
-   {
-    "away": "Vancouver Canucks",
-    "books": {
-     "betfair_ex_au": {
-      "Calgary Flames": 1.63,
-      "Vancouver Canucks": 2.5
-     },
-     "pinnacle": {
-      "Calgary Flames": 1.6,
-      "Vancouver Canucks": 2.51
-     },
-     "playup": {
-      "Calgary Flames": 1.58,
-      "Vancouver Canucks": 2.4
-     },
-     "sportsbet": {
-      "Calgary Flames": 1.54,
-      "Vancouver Canucks": 2.49
-     }
-    },
-    "home": "Calgary Flames",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.93
-       ],
-       [
-        "Under",
-        6.5,
-        1.96
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        1.9
-       ],
-       [
-        "Under",
-        6.5,
-        1.9
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-27T03:04:00Z"
-   },
-   {
-    "away": "Utah Mammoth",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Kings": 2.08,
-      "Utah Mammoth": 1.88
-     },
-     "pinnacle": {
-      "Los Angeles Kings": 2.05,
-      "Utah Mammoth": 1.86
-     },
-     "playup": {
-      "Los Angeles Kings": 1.98,
-      "Utah Mammoth": 1.83
-     },
-     "sportsbet": {
-      "Los Angeles Kings": 2.02,
-      "Utah Mammoth": 1.8
-     }
-    },
-    "home": "Los Angeles Kings",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.9
-       ],
-       [
-        "Under",
-        6.0,
-        1.99
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.06
-       ],
-       [
-        "Under",
-        6.5,
-        1.77
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-27T03:04:00Z"
-   },
-   {
-    "away": "Vegas Golden Knights",
-    "books": {
-     "betfair_ex_au": {
-      "San Jose Sharks": 2.54,
-      "Vegas Golden Knights": 1.62
-     },
-     "pinnacle": {
-      "San Jose Sharks": 2.46,
-      "Vegas Golden Knights": 1.62
-     },
-     "playup": {
-      "San Jose Sharks": 2.35,
-      "Vegas Golden Knights": 1.6
-     },
-     "sportsbet": {
-      "San Jose Sharks": 2.38,
-      "Vegas Golden Knights": 1.59
-     }
-    },
-    "home": "San Jose Sharks",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.03
-       ],
-       [
-        "Under",
-        6.5,
-        1.86
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.04
-       ],
-       [
-        "Under",
-        6.5,
-        1.78
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-27T03:04:00Z"
-   }
-  ],
-  "ts": "2026-12-27T03:00:36.326382+00:00"
+  "ts": "2026-12-27T04:00:40.910796+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -406,24 +134,24 @@
     "away": "Auckland FC",
     "books": {
      "betfair_ex_au": {
-      "Auckland FC": 3.7,
-      "Draw": 3.75,
-      "Melbourne City": 2.12
+      "Auckland FC": 3.9,
+      "Draw": 3.7,
+      "Melbourne City": 2.06
      },
      "pinnacle": {
-      "Auckland FC": 3.57,
-      "Draw": 3.67,
-      "Melbourne City": 2.09
+      "Auckland FC": 3.73,
+      "Draw": 3.69,
+      "Melbourne City": 2.03
      },
      "playup": {
-      "Auckland FC": 3.5,
-      "Draw": 3.5,
-      "Melbourne City": 2.02
+      "Auckland FC": 3.65,
+      "Draw": 3.4,
+      "Melbourne City": 2.0
      },
      "sportsbet": {
-      "Auckland FC": 3.5,
-      "Draw": 3.6,
-      "Melbourne City": 2.05
+      "Auckland FC": 3.75,
+      "Draw": 3.5,
+      "Melbourne City": 2.0
      }
     },
     "home": "Melbourne City",
@@ -433,12 +161,12 @@
        [
         "Over",
         2.5,
-        1.86
+        1.85
        ],
        [
         "Under",
         2.5,
-        2.03
+        2.04
        ]
       ]
      },
@@ -447,12 +175,12 @@
        [
         "Over",
         2.5,
-        1.83
+        1.8
        ],
        [
         "Under",
         2.5,
-        1.95
+        1.98
        ]
       ]
      }
@@ -463,24 +191,24 @@
     "away": "Central Coast Mariners",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 1.84,
+      "Adelaide United": 1.85,
       "Central Coast Mariners": 4.0,
-      "Draw": 4.5
+      "Draw": 4.4
      },
      "pinnacle": {
-      "Adelaide United": 1.83,
-      "Central Coast Mariners": 3.8,
-      "Draw": 4.45
+      "Adelaide United": 1.84,
+      "Central Coast Mariners": 3.77,
+      "Draw": 4.46
      },
      "playup": {
-      "Adelaide United": 1.75,
-      "Central Coast Mariners": 3.85,
-      "Draw": 4.25
+      "Adelaide United": 1.77,
+      "Central Coast Mariners": 3.75,
+      "Draw": 4.2
      },
      "sportsbet": {
       "Adelaide United": 1.79,
-      "Central Coast Mariners": 3.8,
-      "Draw": 4.3
+      "Central Coast Mariners": 3.9,
+      "Draw": 4.25
      }
     },
     "home": "Adelaide United",
@@ -490,12 +218,12 @@
        [
         "Over",
         3.25,
-        1.94
+        1.93
        ],
        [
         "Under",
         3.25,
-        1.94
+        1.95
        ]
       ]
      },
@@ -517,7 +245,7 @@
     "start": "2026-12-27T09:00:00Z"
    }
   ],
-  "ts": "2026-12-27T00:00:39.807045+00:00"
+  "ts": "2026-12-27T04:00:40.910796+00:00"
  },
  "soccer_epl": {
   "events": [
