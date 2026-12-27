@@ -622,55 +622,26 @@
   ],
   "ts": "2026-12-27T06:00:34.904998+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Cairns Taipans",
-    "books": {
-     "betfair_ex_au": {
-      "Brisbane Bullets": 2.0,
-      "Cairns Taipans": 1.98
-     },
-     "pinnacle": {
-      "Brisbane Bullets": 1.93,
-      "Cairns Taipans": 1.89
-     },
-     "playup": {
-      "Brisbane Bullets": 1.93,
-      "Cairns Taipans": 1.86
-     },
-     "sportsbet": {
-      "Brisbane Bullets": 1.97,
-      "Cairns Taipans": 1.84
-     }
-    },
-    "home": "Brisbane Bullets",
-    "lines": {},
-    "start": "2026-12-27T06:06:00Z"
-   }
-  ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
- },
  "cricket_big_bash": {
   "events": [
    {
     "away": "Melbourne Renegades",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 1.95,
-      "Sydney Thunder": 2.04
+      "Melbourne Renegades": 1.93,
+      "Sydney Thunder": 2.06
      },
      "pinnacle": {
-      "Melbourne Renegades": 1.8,
-      "Sydney Thunder": 2.07
+      "Melbourne Renegades": 1.81,
+      "Sydney Thunder": 2.05
      },
      "playup": {
       "Melbourne Renegades": 1.8,
       "Sydney Thunder": 2.0
      },
      "sportsbet": {
-      "Melbourne Renegades": 1.86,
-      "Sydney Thunder": 1.94
+      "Melbourne Renegades": 1.78,
+      "Sydney Thunder": 2.03
      }
     },
     "home": "Sydney Thunder",
@@ -678,7 +649,7 @@
     "start": "2026-12-27T08:15:00Z"
    }
   ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
+  "ts": "2026-12-27T07:00:40.194272+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -707,7 +678,7 @@
     "start": "2026-12-27T13:30:00Z"
    }
   ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
+  "ts": "2026-12-27T07:00:40.194272+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -717,7 +688,7 @@
      "betfair_ex_au": {
       "Draw": 6.0,
       "England": 1.98,
-      "South Africa": 2.98
+      "South Africa": 2.96
      }
     },
     "home": "South Africa",
@@ -725,79 +696,22 @@
     "start": "2026-12-27T08:00:00Z"
    }
   ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
+  "ts": "2026-12-27T07:00:40.194272+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
    {
-    "away": "Auckland FC",
-    "books": {
-     "betfair_ex_au": {
-      "Auckland FC": 3.85,
-      "Draw": 3.7,
-      "Melbourne City": 2.08
-     },
-     "pinnacle": {
-      "Auckland FC": 3.69,
-      "Draw": 3.71,
-      "Melbourne City": 2.04
-     },
-     "playup": {
-      "Auckland FC": 3.6,
-      "Draw": 3.5,
-      "Melbourne City": 1.98
-     },
-     "sportsbet": {
-      "Auckland FC": 3.7,
-      "Draw": 3.5,
-      "Melbourne City": 2.0
-     }
-    },
-    "home": "Melbourne City",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.75,
-        2.05
-       ],
-       [
-        "Under",
-        2.75,
-        1.85
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.77
-       ],
-       [
-        "Under",
-        2.5,
-        2.02
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-27T07:00:00Z"
-   },
-   {
     "away": "Central Coast Mariners",
     "books": {
      "betfair_ex_au": {
-      "Adelaide United": 1.76,
-      "Central Coast Mariners": 4.4,
+      "Adelaide United": 1.77,
+      "Central Coast Mariners": 4.5,
       "Draw": 4.6
      },
      "pinnacle": {
-      "Adelaide United": 1.73,
-      "Central Coast Mariners": 4.27,
-      "Draw": 4.54
+      "Adelaide United": 1.72,
+      "Central Coast Mariners": 4.26,
+      "Draw": 4.56
      },
      "playup": {
       "Adelaide United": 1.68,
@@ -817,12 +731,12 @@
        [
         "Over",
         3.25,
-        1.92
+        1.91
        ],
        [
         "Under",
         3.25,
-        1.97
+        1.98
        ]
       ]
      },
@@ -844,7 +758,7 @@
     "start": "2026-12-27T09:00:00Z"
    }
   ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
+  "ts": "2026-12-27T07:00:40.194272+00:00"
  },
  "soccer_epl": {
   "events": [

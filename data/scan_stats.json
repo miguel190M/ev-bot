@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-25T06:00:45.575964+00:00",
-  "markets": 5,
-  "markets_sharp": 4,
-  "outcomes": 34,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.829,
-   "ev_pct": 1.53,
-   "threshold_pct": 3.36,
-   "price": 3.5,
-   "outcome": "Illawarra Hawks",
-   "book": "TAB",
-   "matchup": "Illawarra Hawks @ Sydney Kings",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-25T07:00:41.186656+00:00",
   "markets": 4,
   "markets_sharp": 2,
@@ -695,6 +676,25 @@
    "ev_pct": 3.04,
    "threshold_pct": 2.65,
    "price": 1.95,
+   "outcome": "Melbourne Renegades",
+   "book": "Betfair",
+   "matchup": "Melbourne Renegades @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-27T07:00:40.195442+00:00",
+  "markets": 5,
+  "markets_sharp": 3,
+  "outcomes": 36,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.387,
+   "ev_pct": 1.26,
+   "threshold_pct": 2.64,
+   "price": 1.93,
    "outcome": "Melbourne Renegades",
    "book": "Betfair",
    "matchup": "Melbourne Renegades @ Sydney Thunder",
