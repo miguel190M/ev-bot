@@ -5,8 +5,8 @@
     "away": "Arizona Cardinals",
     "books": {
      "betfair_ex_au": {
-      "Arizona Cardinals": 3.75,
-      "New Orleans Saints": 1.35
+      "Arizona Cardinals": 3.85,
+      "New Orleans Saints": 1.34
      },
      "pinnacle": {
       "Arizona Cardinals": 3.47,
@@ -108,8 +108,8 @@
     "away": "Tampa Bay Buccaneers",
     "books": {
      "betfair_ex_au": {
-      "Atlanta Falcons": 2.62,
-      "Tampa Bay Buccaneers": 1.6
+      "Atlanta Falcons": 2.58,
+      "Tampa Bay Buccaneers": 1.61
      },
      "pinnacle": {
       "Atlanta Falcons": 2.58,
@@ -120,8 +120,8 @@
       "Tampa Bay Buccaneers": 1.55
      },
      "sportsbet": {
-      "Atlanta Falcons": 2.46,
-      "Tampa Bay Buccaneers": 1.55
+      "Atlanta Falcons": 2.49,
+      "Tampa Bay Buccaneers": 1.54
      }
     },
     "home": "Atlanta Falcons",
@@ -143,7 +143,7 @@
        [
         "Over",
         41.0,
-        1.93
+        1.94
        ],
        [
         "Under",
@@ -188,19 +188,19 @@
        [
         "Tampa Bay Buccaneers",
         -3.5,
-        1.95
+        1.94
        ]
       ],
       "totals": [
        [
         "Over",
         41.5,
-        1.9
+        1.93
        ],
        [
         "Under",
         41.5,
-        1.9
+        1.87
        ]
       ]
      }
@@ -212,7 +212,7 @@
     "books": {
      "betfair_ex_au": {
       "Baltimore Ravens": 1.67,
-      "Cleveland Browns": 2.46
+      "Cleveland Browns": 2.44
      },
      "pinnacle": {
       "Baltimore Ravens": 1.62,
@@ -259,25 +259,25 @@
       "spreads": [
        [
         "Baltimore Ravens",
-        -2.5,
-        1.78
+        -3.5,
+        1.95
        ],
        [
         "Cleveland Browns",
-        2.5,
-        2.0
+        3.5,
+        1.83
        ]
       ],
       "totals": [
        [
         "Over",
         41.5,
-        1.92
+        1.88
        ],
        [
         "Under",
         41.5,
-        1.83
+        1.88
        ]
       ]
      },
@@ -318,7 +318,7 @@
       "Pittsburgh Steelers": 2.42
      },
      "pinnacle": {
-      "Carolina Panthers": 1.65,
+      "Carolina Panthers": 1.64,
       "Pittsburgh Steelers": 2.37
      },
      "playup": {
@@ -349,12 +349,12 @@
        [
         "Over",
         43.0,
-        1.94
+        1.96
        ],
        [
         "Under",
         43.0,
-        1.93
+        1.91
        ]
       ]
      },
@@ -417,7 +417,7 @@
     "away": "Los Angeles Chargers",
     "books": {
      "betfair_ex_au": {
-      "Los Angeles Chargers": 1.49,
+      "Los Angeles Chargers": 1.48,
       "Miami Dolphins": 3.0
      },
      "pinnacle": {
@@ -520,8 +520,8 @@
     "away": "New England Patriots",
     "books": {
      "betfair_ex_au": {
-      "New England Patriots": 2.3,
-      "New York Jets": 1.75
+      "New England Patriots": 2.28,
+      "New York Jets": 1.76
      },
      "pinnacle": {
       "New England Patriots": 2.25,
@@ -618,9 +618,215 @@
      }
     },
     "start": "2026-12-27T18:00:00Z"
+   },
+   {
+    "away": "Tennessee Titans",
+    "books": {
+     "betfair_ex_au": {
+      "Las Vegas Raiders": 1.67,
+      "Tennessee Titans": 2.46
+     },
+     "pinnacle": {
+      "Las Vegas Raiders": 1.64,
+      "Tennessee Titans": 2.38
+     },
+     "playup": {
+      "Las Vegas Raiders": 1.63,
+      "Tennessee Titans": 2.25
+     },
+     "sportsbet": {
+      "Las Vegas Raiders": 1.62,
+      "Tennessee Titans": 2.3
+     }
+    },
+    "home": "Las Vegas Raiders",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Las Vegas Raiders",
+        -2.5,
+        1.8
+       ],
+       [
+        "Tennessee Titans",
+        2.5,
+        2.11
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        51.5,
+        1.96
+       ],
+       [
+        "Under",
+        51.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Las Vegas Raiders",
+        -2.5,
+        1.78
+       ],
+       [
+        "Tennessee Titans",
+        2.5,
+        2.0
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        51.5,
+        1.83
+       ],
+       [
+        "Under",
+        51.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Las Vegas Raiders",
+        -2.5,
+        1.77
+       ],
+       [
+        "Tennessee Titans",
+        2.5,
+        2.06
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        51.5,
+        1.9
+       ],
+       [
+        "Under",
+        51.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-27T21:05:00Z"
+   },
+   {
+    "away": "San Francisco 49ers",
+    "books": {
+     "betfair_ex_au": {
+      "Kansas City Chiefs": 2.38,
+      "San Francisco 49ers": 1.7
+     },
+     "pinnacle": {
+      "Kansas City Chiefs": 2.35,
+      "San Francisco 49ers": 1.65
+     },
+     "playup": {
+      "Kansas City Chiefs": 2.3,
+      "San Francisco 49ers": 1.63
+     },
+     "sportsbet": {
+      "Kansas City Chiefs": 2.31,
+      "San Francisco 49ers": 1.62
+     }
+    },
+    "home": "Kansas City Chiefs",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        3.0,
+        1.83
+       ],
+       [
+        "San Francisco 49ers",
+        -3.0,
+        2.06
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        47.0,
+        1.94
+       ],
+       [
+        "Under",
+        47.0,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        2.5,
+        1.95
+       ],
+       [
+        "San Francisco 49ers",
+        -2.5,
+        1.86
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        47.5,
+        1.9
+       ],
+       [
+        "Under",
+        47.5,
+        1.83
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Kansas City Chiefs",
+        2.5,
+        1.98
+       ],
+       [
+        "San Francisco 49ers",
+        -2.5,
+        1.83
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        47.5,
+        1.97
+       ],
+       [
+        "Under",
+        47.5,
+        1.84
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-27T21:25:00Z"
    }
   ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
+  "ts": "2026-12-27T10:00:53.014234+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -757,7 +963,7 @@
     "start": "2026-12-28T08:15:00Z"
    }
   ],
-  "ts": "2026-12-27T09:00:38.563113+00:00"
+  "ts": "2026-12-27T10:00:53.014234+00:00"
  },
  "cricket_international_t20": {
   "events": [
@@ -765,8 +971,8 @@
     "away": "Sri Lanka",
     "books": {
      "betfair_ex_au": {
-      "India": 1.26,
-      "Sri Lanka": 4.7
+      "India": 1.27,
+      "Sri Lanka": 4.6
      },
      "pinnacle": {
       "India": 1.21,
@@ -786,7 +992,7 @@
     "start": "2026-12-27T13:30:00Z"
    }
   ],
-  "ts": "2026-12-27T09:00:38.563113+00:00"
+  "ts": "2026-12-27T10:00:53.014234+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -794,9 +1000,9 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 4.0,
-      "Draw": 3.2,
-      "New Zealand": 2.26
+      "Australia": 3.95,
+      "Draw": 3.25,
+      "New Zealand": 2.24
      }
     },
     "home": "Australia",
@@ -804,7 +1010,7 @@
     "start": "2026-12-27T23:30:00Z"
    }
   ],
-  "ts": "2026-12-27T09:00:38.563113+00:00"
+  "ts": "2026-12-27T10:00:53.014234+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -864,91 +1070,29 @@
   ],
   "ts": "2026-12-27T09:00:38.563113+00:00"
  },
- "soccer_australia_aleague": {
-  "events": [
-   {
-    "away": "Central Coast Mariners",
-    "books": {
-     "betfair_ex_au": {
-      "Adelaide United": 1.84,
-      "Central Coast Mariners": 4.1,
-      "Draw": 4.6
-     },
-     "pinnacle": {
-      "Adelaide United": 1.79,
-      "Central Coast Mariners": 4.08,
-      "Draw": 4.33
-     },
-     "playup": {
-      "Adelaide United": 1.75,
-      "Central Coast Mariners": 3.85,
-      "Draw": 4.2
-     },
-     "sportsbet": {
-      "Adelaide United": 1.77,
-      "Central Coast Mariners": 4.0,
-      "Draw": 4.25
-     }
-    },
-    "home": "Adelaide United",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        1.94
-       ],
-       [
-        "Under",
-        3.25,
-        1.94
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.12
-       ],
-       [
-        "Under",
-        3.5,
-        1.7
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-27T09:02:00Z"
-   }
-  ],
-  "ts": "2026-12-27T09:00:38.563113+00:00"
- },
  "soccer_epl": {
   "events": [
    {
     "away": "Chelsea",
     "books": {
      "betfair_ex_au": {
-      "Chelsea": 1.71,
-      "Coventry City": 5.2,
+      "Chelsea": 1.7,
+      "Coventry City": 5.5,
       "Draw": 4.3
      },
      "pinnacle": {
-      "Chelsea": 1.71,
-      "Coventry City": 4.9,
-      "Draw": 4.09
+      "Chelsea": 1.67,
+      "Coventry City": 5.12,
+      "Draw": 4.22
      },
      "playup": {
-      "Chelsea": 1.65,
-      "Coventry City": 4.75,
+      "Chelsea": 1.63,
+      "Coventry City": 4.85,
       "Draw": 4.0
      },
      "sportsbet": {
-      "Chelsea": 1.66,
-      "Coventry City": 4.8,
+      "Chelsea": 1.63,
+      "Coventry City": 5.1,
       "Draw": 4.1
      }
     },
@@ -959,12 +1103,12 @@
        [
         "Over",
         2.75,
-        1.94
+        1.86
        ],
        [
         "Under",
         2.75,
-        1.94
+        2.06
        ]
       ]
      },
@@ -973,12 +1117,12 @@
        [
         "Over",
         2.5,
-        1.72
+        1.65
        ],
        [
         "Under",
         2.5,
-        2.1
+        2.2
        ]
       ]
      }
@@ -989,24 +1133,24 @@
     "away": "Nottingham Forest",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.85,
+      "Draw": 3.8,
       "Manchester United": 2.14,
-      "Nottingham Forest": 3.55
+      "Nottingham Forest": 3.65
      },
      "pinnacle": {
-      "Draw": 3.73,
-      "Manchester United": 2.12,
-      "Nottingham Forest": 3.42
+      "Draw": 3.68,
+      "Manchester United": 2.11,
+      "Nottingham Forest": 3.58
      },
      "playup": {
       "Draw": 3.6,
-      "Manchester United": 2.1,
-      "Nottingham Forest": 3.2
+      "Manchester United": 2.05,
+      "Nottingham Forest": 3.3
      },
      "sportsbet": {
-      "Draw": 3.7,
-      "Manchester United": 2.07,
-      "Nottingham Forest": 3.35
+      "Draw": 3.6,
+      "Manchester United": 2.05,
+      "Nottingham Forest": 3.45
      }
     },
     "home": "Manchester United",
@@ -1015,13 +1159,70 @@
       "totals": [
        [
         "Over",
+        2.75,
+        1.9
+       ],
+       [
+        "Under",
+        2.75,
+        2.01
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.65
+       ],
+       [
+        "Under",
+        2.5,
+        2.2
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-27T16:30:00Z"
+   },
+   {
+    "away": "Arsenal",
+    "books": {
+     "betfair_ex_au": {
+      "Arsenal": 1.42,
+      "Crystal Palace": 8.8,
+      "Draw": 5.3
+     },
+     "pinnacle": {
+      "Arsenal": 1.39,
+      "Crystal Palace": 8.59,
+      "Draw": 5.06
+     },
+     "playup": {
+      "Arsenal": 1.38,
+      "Crystal Palace": 7.5,
+      "Draw": 4.75
+     },
+     "sportsbet": {
+      "Arsenal": 1.37,
+      "Crystal Palace": 8.0,
+      "Draw": 5.0
+     }
+    },
+    "home": "Crystal Palace",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
         3.0,
-        1.98
+        2.03
        ],
        [
         "Under",
         3.0,
-        1.9
+        1.88
        ]
       ]
      },
@@ -1040,9 +1241,9 @@
       ]
      }
     },
-    "start": "2026-12-27T16:30:00Z"
+    "start": "2026-12-27T19:00:00Z"
    }
   ],
-  "ts": "2026-12-27T06:00:34.904998+00:00"
+  "ts": "2026-12-27T10:00:53.014234+00:00"
  }
 }
