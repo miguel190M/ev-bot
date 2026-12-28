@@ -682,5 +682,24 @@
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-28T01:00:38.331981+00:00",
+  "markets": 19,
+  "markets_sharp": 13,
+  "outcomes": 124,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -1.488,
+   "ev_pct": 1.77,
+   "threshold_pct": 3.26,
+   "price": 2.13,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Colorado Avalanche @ Anaheim Ducks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
  }
 ]
