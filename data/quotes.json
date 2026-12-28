@@ -553,18 +553,47 @@
   ],
   "ts": "2026-12-28T20:00:40.326361+00:00"
  },
+ "basketball_nbl": {
+  "events": [
+   {
+    "away": "Melbourne United",
+    "books": {
+     "betfair_ex_au": {
+      "Melbourne United": 2.18,
+      "Sydney Kings": 1.75
+     },
+     "pinnacle": {
+      "Melbourne United": 2.12,
+      "Sydney Kings": 1.71
+     },
+     "playup": {
+      "Melbourne United": 2.1,
+      "Sydney Kings": 1.7
+     },
+     "sportsbet": {
+      "Melbourne United": 2.06,
+      "Sydney Kings": 1.77
+     }
+    },
+    "home": "Sydney Kings",
+    "lines": {},
+    "start": "2026-12-29T08:36:00Z"
+   }
+  ],
+  "ts": "2026-12-28T21:00:37.327443+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
     "away": "Charleston Southern Buccaneers",
     "books": {
      "pinnacle": {
-      "Charleston Southern Buccaneers": 6.94,
-      "Old Dominion Monarchs": 1.12
+      "Charleston Southern Buccaneers": 6.32,
+      "Old Dominion Monarchs": 1.14
      },
      "sportsbet": {
-      "Charleston Southern Buccaneers": 6.0,
-      "Old Dominion Monarchs": 1.11
+      "Charleston Southern Buccaneers": 5.4,
+      "Old Dominion Monarchs": 1.13
      }
     },
     "home": "Old Dominion Monarchs",
@@ -574,12 +603,12 @@
        [
         "Over",
         146.0,
-        1.97
+        1.98
        ],
        [
         "Under",
         146.0,
-        1.85
+        1.84
        ]
       ]
      },
@@ -604,7 +633,7 @@
     "away": "Gardner-Webb Bulldogs",
     "books": {
      "betfair_ex_au": {
-      "Gardner-Webb Bulldogs": 1.08,
+      "Gardner-Webb Bulldogs": 32.0,
       "Kentucky Wildcats": 1.01
      }
     },
@@ -615,12 +644,12 @@
        [
         "Over",
         146.5,
-        1.91
+        1.96
        ],
        [
         "Under",
         146.5,
-        1.91
+        1.85
        ]
       ]
      },
@@ -814,7 +843,7 @@
     "books": {
      "betfair_ex_au": {
       "LSU Tigers": 1.02,
-      "Washington St Cougars": 23.0
+      "Washington St Cougars": 1.09
      },
      "sportsbet": {
       "LSU Tigers": 1.02,
@@ -857,10 +886,6 @@
    {
     "away": "UL Monroe Warhawks",
     "books": {
-     "betfair_ex_au": {
-      "Oklahoma Sooners": 1.01,
-      "UL Monroe Warhawks": 1.03
-     },
      "sportsbet": {
       "Oklahoma Sooners": 1.0,
       "UL Monroe Warhawks": 67.0
@@ -873,7 +898,7 @@
        [
         "Over",
         143.5,
-        1.93
+        1.94
        ],
        [
         "Under",
@@ -959,12 +984,12 @@
        [
         "Over",
         153.5,
-        1.93
+        1.92
        ],
        [
         "Under",
         153.5,
-        1.89
+        1.9
        ]
       ]
      },
@@ -1031,7 +1056,7 @@
     "start": "2026-12-29T03:00:00Z"
    }
   ],
-  "ts": "2026-12-28T20:00:40.326361+00:00"
+  "ts": "2026-12-28T21:00:37.327443+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -1039,7 +1064,7 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 1.98,
+      "Hobart Hurricanes": 2.0,
       "Melbourne Stars": 1.99
      },
      "pinnacle": {
@@ -1060,7 +1085,7 @@
     "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-28T20:00:40.326361+00:00"
+  "ts": "2026-12-28T21:00:37.327443+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -1081,9 +1106,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 11.0,
-      "England": 7.6,
-      "South Africa": 1.27
+      "Draw": 13.0,
+      "England": 7.2,
+      "South Africa": 1.26
      }
     },
     "home": "South Africa",
@@ -1091,7 +1116,7 @@
     "start": "2026-12-29T08:00:00Z"
    }
   ],
-  "ts": "2026-12-28T20:00:40.326361+00:00"
+  "ts": "2026-12-28T21:00:37.327443+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -1415,5 +1440,67 @@
    }
   ],
   "ts": "2026-12-28T20:00:40.326361+00:00"
+ },
+ "soccer_australia_aleague": {
+  "events": [
+   {
+    "away": "Wellington Phoenix FC",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.6,
+      "Melbourne Victory": 2.4,
+      "Wellington Phoenix FC": 3.15
+     },
+     "pinnacle": {
+      "Draw": 3.51,
+      "Melbourne Victory": 2.38,
+      "Wellington Phoenix FC": 3.08
+     },
+     "playup": {
+      "Draw": 3.5,
+      "Melbourne Victory": 2.3,
+      "Wellington Phoenix FC": 2.9
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Melbourne Victory": 2.3,
+      "Wellington Phoenix FC": 2.95
+     }
+    },
+    "home": "Melbourne Victory",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        2.04
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T08:45:00Z"
+   }
+  ],
+  "ts": "2026-12-28T21:00:37.327443+00:00"
  }
 }

@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-26T21:00:37.318960+00:00",
-  "markets": 50,
-  "markets_sharp": 38,
-  "outcomes": 296,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.495,
-   "ev_pct": 3.0,
-   "threshold_pct": 2.5,
-   "price": 1.26,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-26T22:00:40.405425+00:00",
   "markets": 49,
   "markets_sharp": 38,
@@ -670,6 +651,25 @@
   "markets_sharp": 38,
   "outcomes": 261,
   "capped": 4,
+  "flagged": 0,
+  "best": {
+   "gap": 0.629,
+   "ev_pct": 3.29,
+   "threshold_pct": 2.66,
+   "price": 1.99,
+   "outcome": "Melbourne Stars",
+   "book": "Betfair",
+   "matchup": "Melbourne Stars @ Hobart Hurricanes",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-28T21:00:37.328880+00:00",
+  "markets": 28,
+  "markets_sharp": 14,
+  "outcomes": 113,
+  "capped": 5,
   "flagged": 0,
   "best": {
    "gap": 0.629,
