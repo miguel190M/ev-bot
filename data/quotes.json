@@ -1,12 +1,41 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "Army Black Knights",
+    "books": {
+     "betfair_ex_au": {
+      "Army Black Knights": 1.57,
+      "Virginia Tech Hokies": 2.68
+     },
+     "pinnacle": {
+      "Army Black Knights": 1.56,
+      "Virginia Tech Hokies": 2.58
+     },
+     "playup": {
+      "Army Black Knights": 1.53,
+      "Virginia Tech Hokies": 2.45
+     },
+     "sportsbet": {
+      "Army Black Knights": 1.54,
+      "Virginia Tech Hokies": 2.37
+     }
+    },
+    "home": "Virginia Tech Hokies",
+    "lines": {},
+    "start": "2026-12-28T19:00:00Z"
+   }
+  ],
+  "ts": "2026-12-28T07:00:46.962088+00:00"
+ },
  "cricket_big_bash": {
   "events": [
    {
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.1,
-      "Brisbane Heat": 1.89
+      "Adelaide Strikers": 2.02,
+      "Brisbane Heat": 1.95
      },
      "pinnacle": {
       "Adelaide Strikers": 2.0,
@@ -17,8 +46,8 @@
       "Brisbane Heat": 1.85
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.94,
-      "Brisbane Heat": 1.85
+      "Adelaide Strikers": 1.9,
+      "Brisbane Heat": 1.9
      }
     },
     "home": "Brisbane Heat",
@@ -26,7 +55,7 @@
     "start": "2026-12-28T08:15:00Z"
    }
   ],
-  "ts": "2026-12-28T06:00:36.732057+00:00"
+  "ts": "2026-12-28T07:00:46.962088+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -44,7 +73,7 @@
     "start": "2026-12-28T08:00:00Z"
    }
   ],
-  "ts": "2026-12-28T06:00:36.732057+00:00"
+  "ts": "2026-12-28T07:00:46.962088+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -52,24 +81,24 @@
     "away": "Macarthur FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.2,
-      "Macarthur FC": 4.6,
-      "Sydney FC": 1.8
+      "Draw": 4.0,
+      "Macarthur FC": 4.4,
+      "Sydney FC": 1.89
      },
      "pinnacle": {
-      "Draw": 4.11,
-      "Macarthur FC": 4.47,
-      "Sydney FC": 1.77
+      "Draw": 3.98,
+      "Macarthur FC": 4.04,
+      "Sydney FC": 1.88
      },
      "playup": {
-      "Draw": 3.85,
-      "Macarthur FC": 4.35,
-      "Sydney FC": 1.72
+      "Draw": 3.75,
+      "Macarthur FC": 3.85,
+      "Sydney FC": 1.85
      },
      "sportsbet": {
       "Draw": 3.9,
-      "Macarthur FC": 4.4,
-      "Sydney FC": 1.74
+      "Macarthur FC": 4.1,
+      "Sydney FC": 1.81
      }
     },
     "home": "Sydney FC",
@@ -98,7 +127,7 @@
        [
         "Under",
         2.5,
-        2.2
+        2.3
        ]
       ]
      }
@@ -106,6 +135,6 @@
     "start": "2026-12-28T08:00:00Z"
    }
   ],
-  "ts": "2026-12-28T06:00:36.732057+00:00"
+  "ts": "2026-12-28T07:00:46.962088+00:00"
  }
 }
