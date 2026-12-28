@@ -34,107 +34,127 @@
     "away": "Adelaide Strikers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.02,
-      "Brisbane Heat": 1.95
+      "Adelaide Strikers": 1.85,
+      "Brisbane Heat": 2.16
      },
      "pinnacle": {
-      "Adelaide Strikers": 2.0,
-      "Brisbane Heat": 1.86
+      "Adelaide Strikers": 1.83,
+      "Brisbane Heat": 2.04
      },
      "playup": {
-      "Adelaide Strikers": 1.95,
-      "Brisbane Heat": 1.85
+      "Adelaide Strikers": 1.8,
+      "Brisbane Heat": 2.02
      },
      "sportsbet": {
-      "Adelaide Strikers": 1.9,
-      "Brisbane Heat": 1.9
+      "Adelaide Strikers": 1.72,
+      "Brisbane Heat": 2.1
      }
     },
     "home": "Brisbane Heat",
     "lines": {},
     "start": "2026-12-28T08:15:00Z"
+   },
+   {
+    "away": "Melbourne Stars",
+    "books": {
+     "betfair_ex_au": {
+      "Hobart Hurricanes": 2.0,
+      "Melbourne Stars": 1.81
+     },
+     "pinnacle": {
+      "Hobart Hurricanes": 2.07,
+      "Melbourne Stars": 1.8
+     },
+     "playup": {
+      "Hobart Hurricanes": 2.05,
+      "Melbourne Stars": 1.77
+     },
+     "sportsbet": {
+      "Hobart Hurricanes": 2.1,
+      "Melbourne Stars": 1.72
+     }
+    },
+    "home": "Hobart Hurricanes",
+    "lines": {},
+    "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-28T07:00:46.962088+00:00"
+  "ts": "2026-12-28T08:00:39.017665+00:00"
  },
  "cricket_test_match": {
   "events": [
    {
-    "away": "England",
+    "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Draw": 11.0,
-      "England": 2.7,
-      "South Africa": 1.84
+      "Australia": 24.0,
+      "Draw": 2.34,
+      "New Zealand": 1.85
      }
     },
-    "home": "South Africa",
+    "home": "Australia",
     "lines": {},
-    "start": "2026-12-28T08:00:00Z"
+    "start": "2026-12-28T23:30:00Z"
    }
   ],
-  "ts": "2026-12-28T07:00:46.962088+00:00"
+  "ts": "2026-12-28T08:00:39.017665+00:00"
  },
- "soccer_australia_aleague": {
+ "icehockey_nhl": {
   "events": [
    {
-    "away": "Macarthur FC",
+    "away": "Vegas Golden Knights",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.0,
-      "Macarthur FC": 4.4,
-      "Sydney FC": 1.89
+      "Minnesota Wild": 1.73,
+      "Vegas Golden Knights": 2.3
      },
      "pinnacle": {
-      "Draw": 3.98,
-      "Macarthur FC": 4.04,
-      "Sydney FC": 1.88
+      "Minnesota Wild": 1.68,
+      "Vegas Golden Knights": 2.32
      },
      "playup": {
-      "Draw": 3.75,
-      "Macarthur FC": 3.85,
-      "Sydney FC": 1.85
+      "Minnesota Wild": 1.7,
+      "Vegas Golden Knights": 2.15
      },
      "sportsbet": {
-      "Draw": 3.9,
-      "Macarthur FC": 4.1,
-      "Sydney FC": 1.81
+      "Minnesota Wild": 1.7,
+      "Vegas Golden Knights": 2.16
      }
     },
-    "home": "Sydney FC",
+    "home": "Minnesota Wild",
     "lines": {
      "pinnacle": {
       "totals": [
        [
         "Over",
-        3.0,
-        2.06
+        6.0,
+        1.88
        ],
        [
         "Under",
-        3.0,
-        1.84
+        6.0,
+        2.01
        ]
       ]
      },
-     "playup": {
+     "sportsbet": {
       "totals": [
        [
         "Over",
-        2.5,
-        1.65
+        6.5,
+        1.95
        ],
        [
         "Under",
-        2.5,
-        2.3
+        6.5,
+        1.86
        ]
       ]
      }
     },
-    "start": "2026-12-28T08:00:00Z"
+    "start": "2026-12-28T19:10:00Z"
    }
   ],
-  "ts": "2026-12-28T07:00:46.962088+00:00"
+  "ts": "2026-12-28T08:00:39.017665+00:00"
  }
 }

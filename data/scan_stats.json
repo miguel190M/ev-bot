@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-26T08:00:35.138314+00:00",
-  "markets": 6,
-  "markets_sharp": 4,
-  "outcomes": 44,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.298,
-   "ev_pct": 1.2,
-   "threshold_pct": 3.5,
-   "price": 2.25,
-   "outcome": "Under 3.5",
-   "book": "NextBet",
-   "matchup": "Newcastle Jets FC @ Western Sydney Wanderers",
-   "sport_key": "soccer_australia_aleague",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-26T09:00:47.924851+00:00",
   "markets": 44,
   "markets_sharp": 30,
@@ -681,6 +662,25 @@
    "matchup": "Macarthur FC @ Sydney FC",
    "sport_key": "soccer_australia_aleague",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-28T08:00:39.017955+00:00",
+  "markets": 5,
+  "markets_sharp": 3,
+  "outcomes": 32,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.225,
+   "ev_pct": 2.47,
+   "threshold_pct": 2.7,
+   "price": 1.85,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]
