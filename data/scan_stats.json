@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-26T12:00:37.672804+00:00",
-  "markets": 64,
-  "markets_sharp": 39,
-  "outcomes": 448,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.736,
-   "ev_pct": -0.14,
-   "threshold_pct": 2.6,
-   "price": 1.8,
-   "outcome": "Melbourne Renegades",
-   "book": "SportsBet",
-   "matchup": "Melbourne Renegades @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-26T13:00:56.209162+00:00",
   "markets": 20,
   "markets_sharp": 14,
@@ -688,6 +669,25 @@
   "markets": 4,
   "markets_sharp": 2,
   "outcomes": 24,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.296,
+   "ev_pct": 3.06,
+   "threshold_pct": 2.76,
+   "price": 1.88,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-28T13:00:40.639619+00:00",
+  "markets": 5,
+  "markets_sharp": 4,
+  "outcomes": 34,
   "capped": 0,
   "flagged": 0,
   "best": {

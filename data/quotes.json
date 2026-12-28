@@ -52,6 +52,114 @@
   ],
   "ts": "2026-12-28T11:00:53.664529+00:00"
  },
+ "basketball_nba": {
+  "events": [
+   {
+    "away": "New Orleans Pelicans",
+    "books": {
+     "betfair_ex_au": {
+      "New Orleans Pelicans": 2.66,
+      "Toronto Raptors": 1.59
+     },
+     "pinnacle": {
+      "New Orleans Pelicans": 2.53,
+      "Toronto Raptors": 1.58
+     },
+     "playup": {
+      "New Orleans Pelicans": 2.5,
+      "Toronto Raptors": 1.52
+     },
+     "sportsbet": {
+      "New Orleans Pelicans": 2.55,
+      "Toronto Raptors": 1.54
+     }
+    },
+    "home": "Toronto Raptors",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "New Orleans Pelicans",
+        4.5,
+        1.92
+       ],
+       [
+        "Toronto Raptors",
+        -4.5,
+        1.99
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        223.5,
+        1.98
+       ],
+       [
+        "Under",
+        223.5,
+        1.91
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "New Orleans Pelicans",
+        4.5,
+        1.93
+       ],
+       [
+        "Toronto Raptors",
+        -4.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        223.5,
+        1.9
+       ],
+       [
+        "Under",
+        223.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "New Orleans Pelicans",
+        4.5,
+        1.92
+       ],
+       [
+        "Toronto Raptors",
+        -4.5,
+        1.88
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        223.5,
+        1.9
+       ],
+       [
+        "Under",
+        223.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T00:40:00Z"
+   }
+  ],
+  "ts": "2026-12-28T13:00:40.639238+00:00"
+ },
  "basketball_ncaab": {
   "events": [
    {
@@ -111,7 +219,7 @@
     "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-28T11:58:21.318989+00:00"
+  "ts": "2026-12-28T13:00:40.639238+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -119,8 +227,8 @@
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
-      "Australia": 24.0,
-      "Draw": 2.32,
+      "Australia": 25.0,
+      "Draw": 2.3,
       "New Zealand": 1.88
      }
     },
@@ -129,7 +237,7 @@
     "start": "2026-12-28T23:00:00Z"
    }
   ],
-  "ts": "2026-12-28T11:58:21.318989+00:00"
+  "ts": "2026-12-28T13:00:40.639238+00:00"
  },
  "icehockey_nhl": {
   "events": [
