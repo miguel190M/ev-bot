@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-26T11:00:35.793097+00:00",
-  "markets": 51,
-  "markets_sharp": 32,
-  "outcomes": 350,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.409,
-   "ev_pct": 1.22,
-   "threshold_pct": 2.63,
-   "price": 1.9,
-   "outcome": "Oxford United",
-   "book": "Betfair",
-   "matchup": "Plymouth Argyle @ Oxford United",
-   "sport_key": "soccer_england_league1",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-26T12:00:37.672804+00:00",
   "markets": 64,
   "markets_sharp": 39,
@@ -669,6 +650,25 @@
   "markets": 4,
   "markets_sharp": 1,
   "outcomes": 20,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.223,
+   "ev_pct": 2.52,
+   "threshold_pct": 2.74,
+   "price": 1.87,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-28T11:00:53.664829+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 30,
   "capped": 0,
   "flagged": 0,
   "best": {
