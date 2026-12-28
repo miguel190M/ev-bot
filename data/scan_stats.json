@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-25T23:00:57.731266+00:00",
-  "markets": 13,
-  "markets_sharp": 9,
-  "outcomes": 88,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.779,
-   "ev_pct": 1.92,
-   "threshold_pct": 2.7,
-   "price": 1.85,
-   "outcome": "Over 37.5",
-   "book": "TAB",
-   "matchup": "Los Angeles Rams @ Seattle Seahawks",
-   "sport_key": "americanfootball_nfl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-26T00:00:36.750923+00:00",
-  "markets": 12,
-  "markets_sharp": 10,
-  "outcomes": 82,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.318,
-   "ev_pct": 2.87,
-   "threshold_pct": 2.55,
-   "price": 1.66,
-   "outcome": "Sydney Sixers",
-   "book": "SportsBet",
-   "matchup": "Brisbane Heat @ Sydney Sixers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-26T01:00:39.304967+00:00",
   "markets": 21,
   "markets_sharp": 19,
@@ -695,6 +657,25 @@
    "ev_pct": 2.78,
    "threshold_pct": 2.66,
    "price": 1.98,
+   "outcome": "Brisbane Heat",
+   "book": "Betfair",
+   "matchup": "Adelaide Strikers @ Brisbane Heat",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-28T00:00:40.638003+00:00",
+  "markets": 33,
+  "markets_sharp": 28,
+  "outcomes": 208,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 1.077,
+   "ev_pct": 3.75,
+   "threshold_pct": 2.67,
+   "price": 2.02,
    "outcome": "Brisbane Heat",
    "book": "Betfair",
    "matchup": "Adelaide Strikers @ Brisbane Heat",
