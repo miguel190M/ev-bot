@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-26T09:00:47.924851+00:00",
-  "markets": 44,
-  "markets_sharp": 30,
-  "outcomes": 312,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.493,
-   "ev_pct": 1.01,
-   "threshold_pct": 2.51,
-   "price": 1.52,
-   "outcome": "Liverpool",
-   "book": "Betfair",
-   "matchup": "Liverpool @ Hull City",
-   "sport_key": "soccer_epl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-26T10:00:39.486225+00:00",
-  "markets": 44,
-  "markets_sharp": 29,
-  "outcomes": 308,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.914,
-   "ev_pct": 2.51,
-   "threshold_pct": 4.43,
-   "price": 5.0,
-   "outcome": "Ipswich Town",
-   "book": "Betfair",
-   "matchup": "Brentford @ Ipswich Town",
-   "sport_key": "soccer_epl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-26T11:00:35.793097+00:00",
   "markets": 51,
   "markets_sharp": 32,
@@ -700,6 +662,25 @@
    "matchup": "Melbourne Stars @ Hobart Hurricanes",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-28T10:00:41.223087+00:00",
+  "markets": 4,
+  "markets_sharp": 1,
+  "outcomes": 20,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.223,
+   "ev_pct": 2.52,
+   "threshold_pct": 2.74,
+   "price": 1.87,
+   "outcome": "New Zealand",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
   }
  }
 ]

@@ -28,18 +28,50 @@
   ],
   "ts": "2026-12-28T07:00:46.962088+00:00"
  },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Charleston Southern Buccaneers",
+    "books": {
+     "sportsbet": {
+      "Charleston Southern Buccaneers": 6.0,
+      "Old Dominion Monarchs": 1.1
+     }
+    },
+    "home": "Old Dominion Monarchs",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        144.5,
+        1.83
+       ],
+       [
+        "Under",
+        144.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-28T22:00:00Z"
+   }
+  ],
+  "ts": "2026-12-28T10:00:41.222774+00:00"
+ },
  "cricket_big_bash": {
   "events": [
    {
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.02,
+      "Hobart Hurricanes": 2.06,
       "Melbourne Stars": 1.86
      },
      "pinnacle": {
-      "Hobart Hurricanes": 2.19,
-      "Melbourne Stars": 1.72
+      "Hobart Hurricanes": 2.04,
+      "Melbourne Stars": 1.83
      },
      "playup": {
       "Hobart Hurricanes": 2.05,
@@ -55,7 +87,7 @@
     "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-28T09:00:39.664411+00:00"
+  "ts": "2026-12-28T10:00:41.222774+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -65,7 +97,7 @@
      "betfair_ex_au": {
       "Australia": 24.0,
       "Draw": 2.34,
-      "New Zealand": 1.86
+      "New Zealand": 1.87
      }
     },
     "home": "Australia",
@@ -73,7 +105,7 @@
     "start": "2026-12-28T23:30:00Z"
    }
   ],
-  "ts": "2026-12-28T09:00:39.664411+00:00"
+  "ts": "2026-12-28T10:00:41.222774+00:00"
  },
  "icehockey_nhl": {
   "events": [
