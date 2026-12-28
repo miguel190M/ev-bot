@@ -682,5 +682,24 @@
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
   }
+ },
+ {
+  "ts": "2026-12-28T09:00:39.664622+00:00",
+  "markets": 2,
+  "markets_sharp": 1,
+  "outcomes": 14,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.533,
+   "ev_pct": 3.15,
+   "threshold_pct": 2.62,
+   "price": 1.86,
+   "outcome": "Melbourne Stars",
+   "book": "Betfair",
+   "matchup": "Melbourne Stars @ Hobart Hurricanes",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
  }
 ]
