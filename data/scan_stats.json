@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-27T11:00:47.520885+00:00",
-  "markets": 9,
-  "markets_sharp": 5,
-  "outcomes": 64,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.759,
-   "ev_pct": 1.74,
-   "threshold_pct": 2.5,
-   "price": 1.28,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-27T12:00:41.886540+00:00",
   "markets": 9,
   "markets_sharp": 5,
@@ -688,6 +669,25 @@
   "markets": 4,
   "markets_sharp": 3,
   "outcomes": 30,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.863,
+   "ev_pct": -0.38,
+   "threshold_pct": 1.48,
+   "price": 1.24,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-29T12:00:37.966308+00:00",
+  "markets": 32,
+  "markets_sharp": 19,
+  "outcomes": 224,
   "capped": 0,
   "flagged": 0,
   "best": {
