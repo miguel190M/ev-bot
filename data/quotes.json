@@ -1,4 +1,33 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "East Carolina Pirates",
+    "books": {
+     "betfair_ex_au": {
+      "East Carolina Pirates": 6.0,
+      "South Carolina Gamecocks": 1.18
+     },
+     "pinnacle": {
+      "East Carolina Pirates": 5.46,
+      "South Carolina Gamecocks": 1.16
+     },
+     "playup": {
+      "East Carolina Pirates": 5.25,
+      "South Carolina Gamecocks": 1.16
+     },
+     "sportsbet": {
+      "East Carolina Pirates": 5.2,
+      "South Carolina Gamecocks": 1.14
+     }
+    },
+    "home": "South Carolina Gamecocks",
+    "lines": {},
+    "start": "2026-12-29T19:00:00Z"
+   }
+  ],
+  "ts": "2026-12-29T07:00:56.650261+00:00"
+ },
  "basketball_euroleague": {
   "events": [
    {
@@ -30,16 +59,16 @@
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 2.0,
-      "Sydney Kings": 1.98
+      "Melbourne United": 1.98,
+      "Sydney Kings": 2.0
      },
      "pinnacle": {
-      "Melbourne United": 1.85,
-      "Sydney Kings": 1.96
+      "Melbourne United": 1.86,
+      "Sydney Kings": 1.95
      },
      "playup": {
-      "Melbourne United": 1.95,
-      "Sydney Kings": 1.83
+      "Melbourne United": 1.91,
+      "Sydney Kings": 1.88
      },
      "sportsbet": {
       "Melbourne United": 1.97,
@@ -51,7 +80,7 @@
     "start": "2026-12-29T08:36:00Z"
    }
   ],
-  "ts": "2026-12-29T06:00:38.220081+00:00"
+  "ts": "2026-12-29T07:00:56.650261+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -113,20 +142,20 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 2.02,
-      "Melbourne Stars": 1.97
+      "Hobart Hurricanes": 1.93,
+      "Melbourne Stars": 2.06
      },
      "pinnacle": {
-      "Hobart Hurricanes": 1.93,
-      "Melbourne Stars": 1.93
+      "Hobart Hurricanes": 1.9,
+      "Melbourne Stars": 1.95
      },
      "playup": {
       "Hobart Hurricanes": 1.9,
       "Melbourne Stars": 1.9
      },
      "sportsbet": {
-      "Hobart Hurricanes": 1.95,
-      "Melbourne Stars": 1.85
+      "Hobart Hurricanes": 1.85,
+      "Melbourne Stars": 1.95
      }
     },
     "home": "Hobart Hurricanes",
@@ -134,7 +163,7 @@
     "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-29T06:00:38.220081+00:00"
+  "ts": "2026-12-29T07:00:56.650261+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -142,9 +171,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 14.0,
-      "England": 6.8,
-      "South Africa": 1.27
+      "Draw": 18.5,
+      "England": 7.0,
+      "South Africa": 1.23
      }
     },
     "home": "South Africa",
@@ -152,7 +181,7 @@
     "start": "2026-12-29T08:00:00Z"
    }
   ],
-  "ts": "2026-12-29T06:00:38.220081+00:00"
+  "ts": "2026-12-29T07:00:56.650261+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -160,24 +189,24 @@
     "away": "Wellington Phoenix FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.65,
-      "Melbourne Victory": 2.48,
-      "Wellington Phoenix FC": 3.0
+      "Draw": 3.6,
+      "Melbourne Victory": 2.6,
+      "Wellington Phoenix FC": 2.9
      },
      "pinnacle": {
-      "Draw": 3.59,
-      "Melbourne Victory": 2.41,
-      "Wellington Phoenix FC": 2.97
+      "Draw": 3.54,
+      "Melbourne Victory": 2.5,
+      "Wellington Phoenix FC": 2.88
      },
      "playup": {
-      "Draw": 3.5,
-      "Melbourne Victory": 2.3,
-      "Wellington Phoenix FC": 2.9
+      "Draw": 3.4,
+      "Melbourne Victory": 2.4,
+      "Wellington Phoenix FC": 2.8
      },
      "sportsbet": {
-      "Draw": 3.5,
-      "Melbourne Victory": 2.35,
-      "Wellington Phoenix FC": 2.9
+      "Draw": 3.45,
+      "Melbourne Victory": 2.5,
+      "Wellington Phoenix FC": 2.75
      }
     },
     "home": "Melbourne Victory",
@@ -187,12 +216,12 @@
        [
         "Over",
         2.75,
-        1.97
+        2.03
        ],
        [
         "Under",
         2.75,
-        1.92
+        1.86
        ]
       ]
      },
@@ -201,12 +230,12 @@
        [
         "Over",
         2.5,
-        1.72
+        1.77
        ],
        [
         "Under",
         2.5,
-        2.08
+        2.02
        ]
       ]
      }
@@ -214,7 +243,7 @@
     "start": "2026-12-29T08:45:00Z"
    }
   ],
-  "ts": "2026-12-29T06:00:38.220081+00:00"
+  "ts": "2026-12-29T07:00:56.650261+00:00"
  },
  "soccer_efl_champ": {
   "events": [
