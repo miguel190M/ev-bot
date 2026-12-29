@@ -5,20 +5,20 @@
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 2.06,
-      "Sydney Kings": 1.86
+      "Melbourne United": 1.98,
+      "Sydney Kings": 2.0
      },
      "pinnacle": {
       "Melbourne United": 1.97,
-      "Sydney Kings": 1.82
+      "Sydney Kings": 1.85
      },
      "playup": {
       "Melbourne United": 2.0,
       "Sydney Kings": 1.75
      },
      "sportsbet": {
-      "Melbourne United": 1.97,
-      "Sydney Kings": 1.84
+      "Melbourne United": 1.98,
+      "Sydney Kings": 1.83
      }
     },
     "home": "Sydney Kings",
@@ -26,7 +26,61 @@
     "start": "2026-12-29T08:36:00Z"
    }
   ],
-  "ts": "2026-12-29T01:00:36.994829+00:00"
+  "ts": "2026-12-29T05:00:45.731773+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Virginia Cavaliers",
+    "books": {
+     "betfair_ex_au": {
+      "Clemson Tigers": 5.4,
+      "Virginia Cavaliers": 1.2
+     },
+     "pinnacle": {
+      "Clemson Tigers": 5.32,
+      "Virginia Cavaliers": 1.18
+     },
+     "sportsbet": {
+      "Clemson Tigers": 4.65,
+      "Virginia Cavaliers": 1.17
+     }
+    },
+    "home": "Clemson Tigers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        140.5,
+        1.93
+       ],
+       [
+        "Under",
+        140.5,
+        1.88
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        141.5,
+        1.83
+       ],
+       [
+        "Under",
+        141.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T17:00:00Z"
+   }
+  ],
+  "ts": "2026-12-29T05:00:45.731773+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -34,7 +88,7 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 1.98,
+      "Hobart Hurricanes": 1.97,
       "Melbourne Stars": 2.0
      },
      "pinnacle": {
@@ -46,8 +100,8 @@
       "Melbourne Stars": 1.9
      },
      "sportsbet": {
-      "Hobart Hurricanes": 1.95,
-      "Melbourne Stars": 1.85
+      "Hobart Hurricanes": 1.9,
+      "Melbourne Stars": 1.9
      }
     },
     "home": "Hobart Hurricanes",
@@ -55,7 +109,7 @@
     "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-29T04:00:44.170153+00:00"
+  "ts": "2026-12-29T05:00:45.731773+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -63,9 +117,9 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 14.0,
-      "England": 6.4,
-      "South Africa": 1.28
+      "Draw": 13.5,
+      "England": 6.8,
+      "South Africa": 1.27
      }
     },
     "home": "South Africa",
@@ -73,7 +127,7 @@
     "start": "2026-12-29T08:00:00Z"
    }
   ],
-  "ts": "2026-12-29T04:00:44.170153+00:00"
+  "ts": "2026-12-29T05:00:45.731773+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -82,22 +136,22 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.6,
-      "Melbourne Victory": 2.42,
-      "Wellington Phoenix FC": 3.1
+      "Melbourne Victory": 2.46,
+      "Wellington Phoenix FC": 3.05
      },
      "pinnacle": {
-      "Draw": 3.5,
-      "Melbourne Victory": 2.39,
-      "Wellington Phoenix FC": 3.07
+      "Draw": 3.54,
+      "Melbourne Victory": 2.41,
+      "Wellington Phoenix FC": 3.0
      },
      "playup": {
-      "Draw": 3.5,
-      "Melbourne Victory": 2.3,
+      "Draw": 3.4,
+      "Melbourne Victory": 2.35,
       "Wellington Phoenix FC": 2.9
      },
      "sportsbet": {
       "Draw": 3.5,
-      "Melbourne Victory": 2.3,
+      "Melbourne Victory": 2.35,
       "Wellington Phoenix FC": 2.95
      }
     },
@@ -107,13 +161,13 @@
       "totals": [
        [
         "Over",
-        2.5,
-        1.85
+        2.75,
+        2.05
        ],
        [
         "Under",
-        2.5,
-        2.04
+        2.75,
+        1.85
        ]
       ]
      },
@@ -122,12 +176,12 @@
        [
         "Over",
         2.5,
-        1.8
+        1.77
        ],
        [
         "Under",
         2.5,
-        1.98
+        2.02
        ]
       ]
      }
@@ -135,6 +189,6 @@
     "start": "2026-12-29T08:45:00Z"
    }
   ],
-  "ts": "2026-12-29T01:00:36.994829+00:00"
+  "ts": "2026-12-29T05:00:45.731773+00:00"
  }
 }
