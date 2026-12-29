@@ -682,5 +682,24 @@
    "sport_key": "soccer_australia_aleague",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-29T09:00:37.515375+00:00",
+  "markets": 12,
+  "markets_sharp": 2,
+  "outcomes": 40,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": -1.211,
+   "ev_pct": 0.27,
+   "threshold_pct": 1.48,
+   "price": 1.24,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]

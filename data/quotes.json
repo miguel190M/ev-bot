@@ -53,51 +53,22 @@
   ],
   "ts": "2026-12-29T06:00:38.220081+00:00"
  },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "Melbourne United",
-    "books": {
-     "betfair_ex_au": {
-      "Melbourne United": 2.08,
-      "Sydney Kings": 1.9
-     },
-     "pinnacle": {
-      "Melbourne United": 1.96,
-      "Sydney Kings": 1.85
-     },
-     "playup": {
-      "Melbourne United": 1.91,
-      "Sydney Kings": 1.83
-     },
-     "sportsbet": {
-      "Melbourne United": 1.97,
-      "Sydney Kings": 1.84
-     }
-    },
-    "home": "Sydney Kings",
-    "lines": {},
-    "start": "2026-12-29T08:36:00Z"
-   }
-  ],
-  "ts": "2026-12-29T08:00:40.550805+00:00"
- },
  "basketball_ncaab": {
   "events": [
    {
     "away": "Virginia Cavaliers",
     "books": {
      "betfair_ex_au": {
-      "Clemson Tigers": 5.4,
-      "Virginia Cavaliers": 1.2
-     },
-     "pinnacle": {
-      "Clemson Tigers": 5.32,
+      "Clemson Tigers": 5.7,
       "Virginia Cavaliers": 1.18
      },
-     "sportsbet": {
-      "Clemson Tigers": 4.65,
+     "pinnacle": {
+      "Clemson Tigers": 5.34,
       "Virginia Cavaliers": 1.17
+     },
+     "sportsbet": {
+      "Clemson Tigers": 5.2,
+      "Virginia Cavaliers": 1.14
      }
     },
     "home": "Clemson Tigers",
@@ -106,13 +77,13 @@
       "totals": [
        [
         "Over",
-        140.5,
-        1.93
+        141.5,
+        1.88
        ],
        [
         "Under",
-        140.5,
-        1.88
+        141.5,
+        1.93
        ]
       ]
      },
@@ -120,58 +91,142 @@
       "totals": [
        [
         "Over",
-        141.5,
+        140.5,
         1.83
        ],
        [
         "Under",
-        141.5,
-        1.8
+        140.5,
+        1.83
        ]
       ]
      }
     },
     "start": "2026-12-29T17:00:00Z"
+   },
+   {
+    "away": "Harvard Crimson",
+    "books": {
+     "sportsbet": {
+      "Bryant Bulldogs": 2.04,
+      "Harvard Crimson": 1.72
+     }
+    },
+    "home": "Bryant Bulldogs",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        131.5,
+        1.83
+       ],
+       [
+        "Under",
+        131.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T19:00:00Z"
+   },
+   {
+    "away": "Stonehill Skyhawks",
+    "books": {
+     "sportsbet": {
+      "Dartmouth Big Green": 1.31,
+      "Stonehill Skyhawks": 3.26
+     }
+    },
+    "home": "Dartmouth Big Green",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        140.5,
+        1.83
+       ],
+       [
+        "Under",
+        140.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T19:00:00Z"
+   },
+   {
+    "away": "Houston Christian Huskies",
+    "books": {
+     "sportsbet": {
+      "Houston Christian Huskies": 34.0,
+      "Oklahoma St Cowboys": 1.0
+     }
+    },
+    "home": "Oklahoma St Cowboys",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        157.5,
+        1.83
+       ],
+       [
+        "Under",
+        157.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T19:00:00Z"
+   },
+   {
+    "away": "Texas A&M-CC Islanders",
+    "books": {
+     "sportsbet": {
+      "Houston Cougars": 1.0,
+      "Texas A&M-CC Islanders": 126.0
+     }
+    },
+    "home": "Houston Cougars",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        138.5,
+        1.8
+       ],
+       [
+        "Under",
+        138.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T19:00:00Z"
    }
   ],
-  "ts": "2026-12-29T05:00:45.731773+00:00"
+  "ts": "2026-12-29T09:00:37.514434+00:00"
  },
  "cricket_big_bash": {
   "events": [
    {
-    "away": "Melbourne Stars",
-    "books": {
-     "betfair_ex_au": {
-      "Hobart Hurricanes": 1.79,
-      "Melbourne Stars": 2.24
-     },
-     "pinnacle": {
-      "Hobart Hurricanes": 1.79,
-      "Melbourne Stars": 2.08
-     },
-     "playup": {
-      "Hobart Hurricanes": 1.72,
-      "Melbourne Stars": 2.12
-     },
-     "sportsbet": {
-      "Hobart Hurricanes": 1.72,
-      "Melbourne Stars": 2.1
-     }
-    },
-    "home": "Hobart Hurricanes",
-    "lines": {},
-    "start": "2026-12-29T08:15:00Z"
-   },
-   {
     "away": "Sydney Thunder",
     "books": {
      "betfair_ex_au": {
-      "Perth Scorchers": 1.51,
+      "Perth Scorchers": 1.5,
       "Sydney Thunder": 2.6
      },
      "pinnacle": {
-      "Perth Scorchers": 1.54,
-      "Sydney Thunder": 2.54
+      "Perth Scorchers": 1.48,
+      "Sydney Thunder": 2.74
      },
      "playup": {
       "Perth Scorchers": 1.5,
@@ -187,30 +242,17 @@
     "start": "2026-12-30T08:15:00Z"
    }
   ],
-  "ts": "2026-12-29T08:00:40.550805+00:00"
+  "ts": "2026-12-29T09:00:37.514434+00:00"
  },
  "cricket_test_match": {
   "events": [
-   {
-    "away": "England",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 18.0,
-      "England": 6.6,
-      "South Africa": 1.24
-     }
-    },
-    "home": "South Africa",
-    "lines": {},
-    "start": "2026-12-29T08:30:00Z"
-   },
    {
     "away": "New Zealand",
     "books": {
      "betfair_ex_au": {
       "Australia": 32.0,
-      "Draw": 1.23,
-      "New Zealand": 6.2
+      "Draw": 1.24,
+      "New Zealand": 5.9
      }
     },
     "home": "Australia",
@@ -218,69 +260,7 @@
     "start": "2026-12-29T23:30:00Z"
    }
   ],
-  "ts": "2026-12-29T08:00:40.550805+00:00"
- },
- "soccer_australia_aleague": {
-  "events": [
-   {
-    "away": "Wellington Phoenix FC",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 3.65,
-      "Melbourne Victory": 2.44,
-      "Wellington Phoenix FC": 3.1
-     },
-     "pinnacle": {
-      "Draw": 3.56,
-      "Melbourne Victory": 2.35,
-      "Wellington Phoenix FC": 3.09
-     },
-     "playup": {
-      "Draw": 3.5,
-      "Melbourne Victory": 2.45,
-      "Wellington Phoenix FC": 2.7
-     },
-     "sportsbet": {
-      "Draw": 3.45,
-      "Melbourne Victory": 2.35,
-      "Wellington Phoenix FC": 2.95
-     }
-    },
-    "home": "Melbourne Victory",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.88
-       ],
-       [
-        "Under",
-        2.5,
-        2.01
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.8
-       ],
-       [
-        "Under",
-        2.5,
-        2.0
-       ]
-      ]
-     }
-    },
-    "start": "2026-12-29T08:45:00Z"
-   }
-  ],
-  "ts": "2026-12-29T08:00:40.550805+00:00"
+  "ts": "2026-12-29T09:00:37.514434+00:00"
  },
  "soccer_efl_champ": {
   "events": [
