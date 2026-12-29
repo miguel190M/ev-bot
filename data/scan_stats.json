@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-27T00:00:39.808239+00:00",
-  "markets": 45,
-  "markets_sharp": 35,
-  "outcomes": 270,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.495,
-   "ev_pct": 3.0,
-   "threshold_pct": 2.5,
-   "price": 1.26,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-27T01:00:38.112192+00:00",
   "markets": 23,
   "markets_sharp": 18,
@@ -699,6 +680,25 @@
    "book": "NextBet",
    "matchup": "Melbourne Stars @ Hobart Hurricanes",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-29T01:00:36.995629+00:00",
+  "markets": 27,
+  "markets_sharp": 19,
+  "outcomes": 158,
+  "capped": 2,
+  "flagged": 0,
+  "best": {
+   "gap": 2.279,
+   "ev_pct": 6.03,
+   "threshold_pct": 3.75,
+   "price": 4.05,
+   "outcome": "Golden State Warriors",
+   "book": "SportsBet",
+   "matchup": "Golden State Warriors @ Phoenix Suns",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
