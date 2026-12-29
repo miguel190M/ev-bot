@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-27T20:00:33.519488+00:00",
-  "markets": 64,
-  "markets_sharp": 53,
-  "outcomes": 399,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.509,
-   "ev_pct": 3.56,
-   "threshold_pct": 4.07,
-   "price": 4.5,
-   "outcome": "Los Angeles Clippers",
-   "book": "Betfair",
-   "matchup": "Philadelphia 76ers @ Los Angeles Clippers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-27T21:00:40.380346+00:00",
   "markets": 57,
   "markets_sharp": 50,
@@ -681,6 +662,25 @@
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-29T20:00:40.540880+00:00",
+  "markets": 157,
+  "markets_sharp": 79,
+  "outcomes": 713,
+  "capped": 17,
+  "flagged": 0,
+  "best": {
+   "gap": 0.23,
+   "ev_pct": 3.1,
+   "threshold_pct": 2.87,
+   "price": 2.62,
+   "outcome": "Memphis Grizzlies",
+   "book": "SportsBet",
+   "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]
