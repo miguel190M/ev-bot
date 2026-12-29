@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-27T06:00:34.905888+00:00",
-  "markets": 30,
-  "markets_sharp": 21,
-  "outcomes": 206,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.387,
-   "ev_pct": 3.04,
-   "threshold_pct": 2.65,
-   "price": 1.95,
-   "outcome": "Melbourne Renegades",
-   "book": "Betfair",
-   "matchup": "Melbourne Renegades @ Sydney Thunder",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-27T07:00:40.195442+00:00",
   "markets": 5,
   "markets_sharp": 3,
@@ -678,6 +659,25 @@
    "price": 2.0,
    "outcome": "Sydney Kings",
    "book": "Betfair",
+   "matchup": "Melbourne United @ Sydney Kings",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-29T06:00:38.220735+00:00",
+  "markets": 8,
+  "markets_sharp": 5,
+  "outcomes": 56,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.169,
+   "ev_pct": 1.49,
+   "threshold_pct": 2.66,
+   "price": 1.97,
+   "outcome": "Melbourne United",
+   "book": "SportsBet",
    "matchup": "Melbourne United @ Sydney Kings",
    "sport_key": "basketball_nbl",
    "anchor": "pinnacle"

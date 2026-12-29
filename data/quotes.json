@@ -1,24 +1,49 @@
 {
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "Panathinaikos",
+    "books": {
+     "betfair_ex_au": {
+      "Fenerbahce SK": 1.61,
+      "Panathinaikos": 2.62
+     },
+     "pinnacle": {
+      "Fenerbahce SK": 1.56,
+      "Panathinaikos": 2.5
+     },
+     "sportsbet": {
+      "Fenerbahce SK": 1.55,
+      "Panathinaikos": 2.41
+     }
+    },
+    "home": "Fenerbahce SK",
+    "lines": {},
+    "start": "2026-12-29T17:45:00Z"
+   }
+  ],
+  "ts": "2026-12-29T06:00:38.220081+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Melbourne United",
     "books": {
      "betfair_ex_au": {
-      "Melbourne United": 1.98,
-      "Sydney Kings": 2.0
+      "Melbourne United": 2.0,
+      "Sydney Kings": 1.98
      },
      "pinnacle": {
-      "Melbourne United": 1.97,
-      "Sydney Kings": 1.85
+      "Melbourne United": 1.85,
+      "Sydney Kings": 1.96
      },
      "playup": {
-      "Melbourne United": 2.0,
-      "Sydney Kings": 1.75
+      "Melbourne United": 1.95,
+      "Sydney Kings": 1.83
      },
      "sportsbet": {
-      "Melbourne United": 1.98,
-      "Sydney Kings": 1.83
+      "Melbourne United": 1.97,
+      "Sydney Kings": 1.84
      }
     },
     "home": "Sydney Kings",
@@ -26,7 +51,7 @@
     "start": "2026-12-29T08:36:00Z"
    }
   ],
-  "ts": "2026-12-29T05:00:45.731773+00:00"
+  "ts": "2026-12-29T06:00:38.220081+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -88,8 +113,8 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Hobart Hurricanes": 1.97,
-      "Melbourne Stars": 2.0
+      "Hobart Hurricanes": 2.02,
+      "Melbourne Stars": 1.97
      },
      "pinnacle": {
       "Hobart Hurricanes": 1.93,
@@ -100,8 +125,8 @@
       "Melbourne Stars": 1.9
      },
      "sportsbet": {
-      "Hobart Hurricanes": 1.9,
-      "Melbourne Stars": 1.9
+      "Hobart Hurricanes": 1.95,
+      "Melbourne Stars": 1.85
      }
     },
     "home": "Hobart Hurricanes",
@@ -109,7 +134,7 @@
     "start": "2026-12-29T08:15:00Z"
    }
   ],
-  "ts": "2026-12-29T05:00:45.731773+00:00"
+  "ts": "2026-12-29T06:00:38.220081+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -117,7 +142,7 @@
     "away": "England",
     "books": {
      "betfair_ex_au": {
-      "Draw": 13.5,
+      "Draw": 14.0,
       "England": 6.8,
       "South Africa": 1.27
      }
@@ -127,7 +152,7 @@
     "start": "2026-12-29T08:00:00Z"
    }
   ],
-  "ts": "2026-12-29T05:00:45.731773+00:00"
+  "ts": "2026-12-29T06:00:38.220081+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -135,24 +160,24 @@
     "away": "Wellington Phoenix FC",
     "books": {
      "betfair_ex_au": {
-      "Draw": 3.6,
-      "Melbourne Victory": 2.46,
-      "Wellington Phoenix FC": 3.05
-     },
-     "pinnacle": {
-      "Draw": 3.54,
-      "Melbourne Victory": 2.41,
+      "Draw": 3.65,
+      "Melbourne Victory": 2.48,
       "Wellington Phoenix FC": 3.0
      },
+     "pinnacle": {
+      "Draw": 3.59,
+      "Melbourne Victory": 2.41,
+      "Wellington Phoenix FC": 2.97
+     },
      "playup": {
-      "Draw": 3.4,
-      "Melbourne Victory": 2.35,
+      "Draw": 3.5,
+      "Melbourne Victory": 2.3,
       "Wellington Phoenix FC": 2.9
      },
      "sportsbet": {
       "Draw": 3.5,
       "Melbourne Victory": 2.35,
-      "Wellington Phoenix FC": 2.95
+      "Wellington Phoenix FC": 2.9
      }
     },
     "home": "Melbourne Victory",
@@ -162,12 +187,12 @@
        [
         "Over",
         2.75,
-        2.05
+        1.97
        ],
        [
         "Under",
         2.75,
-        1.85
+        1.92
        ]
       ]
      },
@@ -176,12 +201,12 @@
        [
         "Over",
         2.5,
-        1.77
+        1.72
        ],
        [
         "Under",
         2.5,
-        2.02
+        2.08
        ]
       ]
      }
@@ -189,6 +214,68 @@
     "start": "2026-12-29T08:45:00Z"
    }
   ],
-  "ts": "2026-12-29T05:00:45.731773+00:00"
+  "ts": "2026-12-29T06:00:38.220081+00:00"
+ },
+ "soccer_efl_champ": {
+  "events": [
+   {
+    "away": "Blackburn Rovers",
+    "books": {
+     "betfair_ex_au": {
+      "Blackburn Rovers": 5.0,
+      "Draw": 3.7,
+      "Wrexham AFC": 1.86
+     },
+     "pinnacle": {
+      "Blackburn Rovers": 4.75,
+      "Draw": 3.62,
+      "Wrexham AFC": 1.81
+     },
+     "playup": {
+      "Blackburn Rovers": 4.4,
+      "Draw": 3.5,
+      "Wrexham AFC": 1.77
+     },
+     "sportsbet": {
+      "Blackburn Rovers": 4.8,
+      "Draw": 3.5,
+      "Wrexham AFC": 1.79
+     }
+    },
+    "home": "Wrexham AFC",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.83
+       ],
+       [
+        "Under",
+        2.25,
+        2.05
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.05
+       ],
+       [
+        "Under",
+        2.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-29T18:00:00Z"
+   }
+  ],
+  "ts": "2026-12-29T06:00:38.220081+00:00"
  }
 }
