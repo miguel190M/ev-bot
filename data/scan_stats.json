@@ -682,5 +682,24 @@
    "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
+ },
+ {
+  "ts": "2026-12-29T21:00:38.585642+00:00",
+  "markets": 103,
+  "markets_sharp": 46,
+  "outcomes": 388,
+  "capped": 17,
+  "flagged": 0,
+  "best": {
+   "gap": -0.043,
+   "ev_pct": 1.5,
+   "threshold_pct": 1.54,
+   "price": 1.27,
+   "outcome": "Draw",
+   "book": "Betfair",
+   "matchup": "New Zealand @ Australia",
+   "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
  }
 ]
