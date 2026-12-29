@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-27T21:00:40.380346+00:00",
-  "markets": 57,
-  "markets_sharp": 50,
-  "outcomes": 358,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.509,
-   "ev_pct": 3.56,
-   "threshold_pct": 4.07,
-   "price": 4.5,
-   "outcome": "Los Angeles Clippers",
-   "book": "Betfair",
-   "matchup": "Philadelphia 76ers @ Los Angeles Clippers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-27T22:00:35.728659+00:00",
-  "markets": 51,
-  "markets_sharp": 45,
-  "outcomes": 320,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.136,
-   "ev_pct": 3.8,
-   "threshold_pct": 2.67,
-   "price": 2.0,
-   "outcome": "Brisbane Heat",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Brisbane Heat",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-27T23:00:42.242600+00:00",
   "markets": 48,
   "markets_sharp": 41,
@@ -699,6 +661,25 @@
    "book": "Betfair",
    "matchup": "New Zealand @ Australia",
    "sport_key": "cricket_test_match",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-29T22:00:39.557948+00:00",
+  "markets": 149,
+  "markets_sharp": 82,
+  "outcomes": 662,
+  "capped": 16,
+  "flagged": 0,
+  "best": {
+   "gap": -2.004,
+   "ev_pct": -0.9,
+   "threshold_pct": 1.1,
+   "price": 1.05,
+   "outcome": "Nevada Wolf Pack",
+   "book": "TAB",
+   "matchup": "South Dakota St Jackrabbits @ Nevada Wolf Pack",
+   "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
   }
  }

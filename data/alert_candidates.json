@@ -118,5 +118,30 @@
     "large_edge": false,
     "suggested_stake": 5.0,
     "alerted_at": "2026-12-29T20:00:40.541707+00:00"
+  },
+  "3c05": {
+    "event_id": "2e4a59a16f781cbe48729602229c826b",
+    "sport_key": "americanfootball_ncaaf",
+    "commence_time": "2026-12-30T20:00:00Z",
+    "home_team": "Kentucky Wildcats",
+    "away_team": "Penn State Nittany Lions",
+    "market_key": "h2h",
+    "bookmaker_key": "betfair_ex_au",
+    "bookmaker_title": "Betfair",
+    "outcome": "Kentucky Wildcats",
+    "price": 1.69,
+    "commission": 0.03,
+    "fair_probability": 0.6221,
+    "fair_odds": 1.607,
+    "ev_pct": 3.85,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.6221,
+    "consensus_probability": 0.5997,
+    "large_edge": false,
+    "suggested_stake": 16.0,
+    "source": "daily_digest",
+    "alerted_at": "2026-12-29T22:00:39.562808+00:00"
   }
 }
