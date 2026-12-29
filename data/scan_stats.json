@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-27T08:00:34.234705+00:00",
-  "markets": 6,
-  "markets_sharp": 4,
-  "outcomes": 44,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.311,
-   "ev_pct": 0.19,
-   "threshold_pct": 2.5,
-   "price": 1.26,
-   "outcome": "India",
-   "book": "Betfair",
-   "matchup": "Sri Lanka @ India",
-   "sport_key": "cricket_international_t20",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-27T09:00:38.564341+00:00",
   "markets": 10,
   "markets_sharp": 6,
@@ -680,6 +661,25 @@
    "book": "SportsBet",
    "matchup": "Melbourne United @ Sydney Kings",
    "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-29T08:00:40.552112+00:00",
+  "markets": 35,
+  "markets_sharp": 23,
+  "outcomes": 246,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.166,
+   "ev_pct": 1.65,
+   "threshold_pct": 2.82,
+   "price": 2.45,
+   "outcome": "Melbourne Victory",
+   "book": "NextBet",
+   "matchup": "Wellington Phoenix FC @ Melbourne Victory",
+   "sport_key": "soccer_australia_aleague",
    "anchor": "pinnacle"
   }
  }
