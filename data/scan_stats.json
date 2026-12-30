@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-28T11:00:53.664829+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -0.223,
-   "ev_pct": 2.52,
-   "threshold_pct": 2.74,
-   "price": 1.87,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-28T11:58:21.319544+00:00",
-  "markets": 4,
-  "markets_sharp": 2,
-  "outcomes": 24,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.296,
-   "ev_pct": 3.06,
-   "threshold_pct": 2.76,
-   "price": 1.88,
-   "outcome": "New Zealand",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-28T13:00:40.639619+00:00",
   "markets": 5,
   "markets_sharp": 4,
@@ -688,6 +650,25 @@
   "markets": 2,
   "markets_sharp": 2,
   "outcomes": 11,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 8.135,
+   "ev_pct": 10.64,
+   "threshold_pct": 2.5,
+   "price": 1.43,
+   "outcome": "Masataka Taniguchi",
+   "book": "SportsBet",
+   "matchup": "Erick Rosa @ Masataka Taniguchi",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-30T12:00:49.739469+00:00",
+  "markets": 16,
+  "markets_sharp": 11,
+  "outcomes": 109,
   "capped": 0,
   "flagged": 0,
   "best": {
