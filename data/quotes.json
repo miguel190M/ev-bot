@@ -28,26 +28,51 @@
   ],
   "ts": "2026-12-30T05:00:41.311867+00:00"
  },
+ "basketball_euroleague": {
+  "events": [
+   {
+    "away": "FC Barcelona B\u00e0squet",
+    "books": {
+     "betfair_ex_au": {
+      "Anadolu Efes": 1.61,
+      "FC Barcelona B\u00e0squet": 2.46
+     },
+     "pinnacle": {
+      "Anadolu Efes": 1.55,
+      "FC Barcelona B\u00e0squet": 2.53
+     },
+     "sportsbet": {
+      "Anadolu Efes": 1.56,
+      "FC Barcelona B\u00e0squet": 2.39
+     }
+    },
+    "home": "Anadolu Efes",
+    "lines": {},
+    "start": "2026-12-30T17:30:00Z"
+   }
+  ],
+  "ts": "2026-12-30T06:00:40.101481+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Adelaide 36ers",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.57,
-      "Brisbane Bullets": 2.46
+      "Adelaide 36ers": 1.58,
+      "Brisbane Bullets": 2.52
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.58,
-      "Brisbane Bullets": 2.4
+      "Adelaide 36ers": 1.63,
+      "Brisbane Bullets": 2.31
      },
      "playup": {
       "Adelaide 36ers": 1.55,
       "Brisbane Bullets": 2.35
      },
      "sportsbet": {
-      "Adelaide 36ers": 1.53,
-      "Brisbane Bullets": 2.51
+      "Adelaide 36ers": 1.61,
+      "Brisbane Bullets": 2.33
      }
     },
     "home": "Brisbane Bullets",
@@ -55,7 +80,7 @@
     "start": "2026-12-30T08:36:00Z"
    }
   ],
-  "ts": "2026-12-30T05:00:41.311867+00:00"
+  "ts": "2026-12-30T06:00:40.101481+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -123,7 +148,7 @@
     "start": "2026-12-31T05:00:00Z"
    }
   ],
-  "ts": "2026-12-30T05:00:41.311867+00:00"
+  "ts": "2026-12-30T06:00:40.101481+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -131,20 +156,20 @@
     "away": "Sydney Thunder",
     "books": {
      "betfair_ex_au": {
-      "Perth Scorchers": 1.53,
-      "Sydney Thunder": 2.86
+      "Perth Scorchers": 1.52,
+      "Sydney Thunder": 2.88
      },
      "pinnacle": {
       "Perth Scorchers": 1.47,
-      "Sydney Thunder": 2.78
+      "Sydney Thunder": 2.76
      },
      "playup": {
-      "Perth Scorchers": 1.5,
-      "Sydney Thunder": 2.6
+      "Perth Scorchers": 1.48,
+      "Sydney Thunder": 2.65
      },
      "sportsbet": {
-      "Perth Scorchers": 1.43,
-      "Sydney Thunder": 2.76
+      "Perth Scorchers": 1.44,
+      "Sydney Thunder": 2.73
      }
     },
     "home": "Perth Scorchers",
@@ -152,7 +177,7 @@
     "start": "2026-12-30T08:15:00Z"
    }
   ],
-  "ts": "2026-12-30T05:00:41.311867+00:00"
+  "ts": "2026-12-30T06:00:40.101481+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -165,9 +190,9 @@
       "Perth Glory": 4.1
      },
      "pinnacle": {
-      "Brisbane Roar": 1.91,
+      "Brisbane Roar": 1.9,
       "Draw": 3.89,
-      "Perth Glory": 3.98
+      "Perth Glory": 4.0
      },
      "playup": {
       "Brisbane Roar": 1.88,
@@ -214,6 +239,6 @@
     "start": "2026-12-30T08:40:00Z"
    }
   ],
-  "ts": "2026-12-30T05:00:41.311867+00:00"
+  "ts": "2026-12-30T06:00:40.101481+00:00"
  }
 }

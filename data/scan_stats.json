@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-28T06:00:36.732263+00:00",
-  "markets": 4,
-  "markets_sharp": 2,
-  "outcomes": 28,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -3.24,
-   "ev_pct": -0.54,
-   "threshold_pct": 2.7,
-   "price": 2.1,
-   "outcome": "Adelaide Strikers",
-   "book": "Betfair",
-   "matchup": "Adelaide Strikers @ Brisbane Heat",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-28T07:00:46.962355+00:00",
   "markets": 5,
   "markets_sharp": 3,
@@ -670,6 +651,25 @@
   "markets_sharp": 5,
   "outcomes": 43,
   "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 8.135,
+   "ev_pct": 10.64,
+   "threshold_pct": 2.5,
+   "price": 1.43,
+   "outcome": "Masataka Taniguchi",
+   "book": "SportsBet",
+   "matchup": "Erick Rosa @ Masataka Taniguchi",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-30T06:00:40.101931+00:00",
+  "markets": 6,
+  "markets_sharp": 5,
+  "outcomes": 39,
+  "capped": 0,
   "flagged": 0,
   "best": {
    "gap": 8.135,
