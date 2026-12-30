@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-28T01:00:38.331981+00:00",
-  "markets": 19,
-  "markets_sharp": 13,
-  "outcomes": 124,
-  "capped": 1,
-  "flagged": 0,
-  "best": {
-   "gap": -1.488,
-   "ev_pct": 1.77,
-   "threshold_pct": 3.26,
-   "price": 2.13,
-   "outcome": "Under 6.5",
-   "book": "SportsBet",
-   "matchup": "Colorado Avalanche @ Anaheim Ducks",
-   "sport_key": "icehockey_nhl",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-28T02:00:33.659495+00:00",
-  "markets": 8,
-  "markets_sharp": 6,
-  "outcomes": 54,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.455,
-   "ev_pct": 2.26,
-   "threshold_pct": 4.71,
-   "price": 5.4,
-   "outcome": "Los Angeles Clippers",
-   "book": "Betfair",
-   "matchup": "Philadelphia 76ers @ Los Angeles Clippers",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-28T03:00:45.518520+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -700,6 +662,25 @@
    "matchup": "South Dakota St Jackrabbits @ Nevada Wolf Pack",
    "sport_key": "basketball_ncaab",
    "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2026-12-30T02:00:36.254861+00:00",
+  "markets": 33,
+  "markets_sharp": 22,
+  "outcomes": 172,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -1.965,
+   "ev_pct": 0.77,
+   "threshold_pct": 2.73,
+   "price": 2.2,
+   "outcome": "Los Angeles Lakers",
+   "book": "Betfair",
+   "matchup": "Houston Rockets @ Los Angeles Lakers",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
   }
  }
 ]
