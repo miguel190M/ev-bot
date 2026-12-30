@@ -95,5 +95,29 @@
     "suggested_stake": 16.0,
     "source": "daily_digest",
     "alerted_at": "2026-12-29T22:00:39.562808+00:00"
+  },
+  "9623": {
+    "event_id": "38a11bcac1ab50301c6b34971b4e0c73",
+    "sport_key": "boxing_boxing",
+    "commence_time": "2026-12-31T05:00:00Z",
+    "home_team": "Masataka Taniguchi",
+    "away_team": "Erick Rosa",
+    "market_key": "h2h",
+    "bookmaker_key": "sportsbet",
+    "bookmaker_title": "SportsBet",
+    "outcome": "Masataka Taniguchi",
+    "price": 1.43,
+    "commission": 0.0,
+    "fair_probability": 0.7737,
+    "fair_odds": 1.293,
+    "ev_pct": 10.64,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.7737,
+    "consensus_probability": 0.7277,
+    "large_edge": false,
+    "suggested_stake": 64.0,
+    "alerted_at": "2026-12-30T04:00:35.299188+00:00"
   }
 }
