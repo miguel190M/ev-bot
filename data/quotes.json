@@ -54,24 +54,104 @@
     "away": "FC Barcelona B\u00e0squet",
     "books": {
      "betfair_ex_au": {
-      "Anadolu Efes": 1.61,
-      "FC Barcelona B\u00e0squet": 2.46
+      "Anadolu Efes": 1.6,
+      "FC Barcelona B\u00e0squet": 2.58
      },
      "pinnacle": {
       "Anadolu Efes": 1.55,
       "FC Barcelona B\u00e0squet": 2.53
      },
      "sportsbet": {
-      "Anadolu Efes": 1.56,
-      "FC Barcelona B\u00e0squet": 2.39
+      "Anadolu Efes": 1.52,
+      "FC Barcelona B\u00e0squet": 2.48
      }
     },
     "home": "Anadolu Efes",
     "lines": {},
     "start": "2026-12-30T17:30:00Z"
+   },
+   {
+    "away": "Olympiacos",
+    "books": {
+     "betfair_ex_au": {
+      "ASVEL Lyon Villeurbanne": 6.8,
+      "Olympiacos": 1.16
+     },
+     "pinnacle": {
+      "ASVEL Lyon Villeurbanne": 6.31,
+      "Olympiacos": 1.14
+     },
+     "sportsbet": {
+      "ASVEL Lyon Villeurbanne": 6.25,
+      "Olympiacos": 1.11
+     }
+    },
+    "home": "ASVEL Lyon Villeurbanne",
+    "lines": {},
+    "start": "2026-12-30T19:00:00Z"
+   },
+   {
+    "away": "Be\u015fikta\u015f J.K.",
+    "books": {
+     "betfair_ex_au": {
+      "Be\u015fikta\u015f J.K.": 3.05,
+      "FC Bayern M\u00fcnchen": 1.44
+     },
+     "pinnacle": {
+      "Be\u015fikta\u015f J.K.": 2.96,
+      "FC Bayern M\u00fcnchen": 1.43
+     },
+     "sportsbet": {
+      "Be\u015fikta\u015f J.K.": 2.92,
+      "FC Bayern M\u00fcnchen": 1.39
+     }
+    },
+    "home": "FC Bayern M\u00fcnchen",
+    "lines": {},
+    "start": "2026-12-30T19:00:00Z"
+   },
+   {
+    "away": "Pallacanestro Olimpia Milano",
+    "books": {
+     "betfair_ex_au": {
+      "Pallacanestro Olimpia Milano": 2.34,
+      "Virtus Segafredo Bologna": 1.71
+     },
+     "pinnacle": {
+      "Pallacanestro Olimpia Milano": 2.3,
+      "Virtus Segafredo Bologna": 1.66
+     },
+     "sportsbet": {
+      "Pallacanestro Olimpia Milano": 2.19,
+      "Virtus Segafredo Bologna": 1.66
+     }
+    },
+    "home": "Virtus Segafredo Bologna",
+    "lines": {},
+    "start": "2026-12-30T19:30:00Z"
+   },
+   {
+    "away": "KK Crvena zvezda",
+    "books": {
+     "betfair_ex_au": {
+      "KK Crvena zvezda": 2.36,
+      "Paris Basketball": 1.69
+     },
+     "pinnacle": {
+      "KK Crvena zvezda": 2.3,
+      "Paris Basketball": 1.66
+     },
+     "sportsbet": {
+      "KK Crvena zvezda": 2.24,
+      "Paris Basketball": 1.63
+     }
+    },
+    "home": "Paris Basketball",
+    "lines": {},
+    "start": "2026-12-30T19:45:00Z"
    }
   ],
-  "ts": "2026-12-30T06:00:40.101481+00:00"
+  "ts": "2026-12-30T10:01:04.435078+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -517,7 +597,7 @@
     "start": "2026-12-31T05:00:00Z"
    }
   ],
-  "ts": "2026-12-30T09:00:38.412633+00:00"
+  "ts": "2026-12-30T10:01:04.435078+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -525,8 +605,8 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.04,
-      "Melbourne Stars": 1.76
+      "Adelaide Strikers": 2.02,
+      "Melbourne Stars": 1.8
      },
      "pinnacle": {
       "Adelaide Strikers": 2.15,
@@ -546,7 +626,65 @@
     "start": "2026-12-31T08:15:00Z"
    }
   ],
-  "ts": "2026-12-30T09:00:38.412633+00:00"
+  "ts": "2026-12-30T10:01:04.435078+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Washington Capitals",
+    "books": {
+     "betfair_ex_au": {
+      "New York Islanders": 2.3,
+      "Washington Capitals": 1.75
+     },
+     "pinnacle": {
+      "New York Islanders": 2.27,
+      "Washington Capitals": 1.71
+     },
+     "playup": {
+      "New York Islanders": 2.15,
+      "Washington Capitals": 1.7
+     },
+     "sportsbet": {
+      "New York Islanders": 2.19,
+      "Washington Capitals": 1.68
+     }
+    },
+    "home": "New York Islanders",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.98
+       ],
+       [
+        "Under",
+        6.0,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.76
+       ],
+       [
+        "Under",
+        5.5,
+        2.07
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-30T21:10:00Z"
+   }
+  ],
+  "ts": "2026-12-30T10:01:04.435078+00:00"
  },
  "soccer_epl": {
   "events": [
