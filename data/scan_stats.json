@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-28T21:00:37.328880+00:00",
-  "markets": 28,
-  "markets_sharp": 14,
-  "outcomes": 113,
-  "capped": 5,
-  "flagged": 0,
-  "best": {
-   "gap": 0.629,
-   "ev_pct": 3.29,
-   "threshold_pct": 2.66,
-   "price": 1.99,
-   "outcome": "Melbourne Stars",
-   "book": "Betfair",
-   "matchup": "Melbourne Stars @ Hobart Hurricanes",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-28T22:00:40.372940+00:00",
   "markets": 49,
   "markets_sharp": 32,
@@ -674,6 +655,25 @@
   "best": {
    "gap": 10.265,
    "ev_pct": 12.77,
+   "threshold_pct": 2.5,
+   "price": 1.4,
+   "outcome": "Masataka Taniguchi",
+   "book": "SportsBet",
+   "matchup": "Erick Rosa @ Masataka Taniguchi",
+   "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-30T21:00:46.647949+00:00",
+  "markets": 79,
+  "markets_sharp": 56,
+  "outcomes": 337,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 9.04,
+   "ev_pct": 11.54,
    "threshold_pct": 2.5,
    "price": 1.4,
    "outcome": "Masataka Taniguchi",
