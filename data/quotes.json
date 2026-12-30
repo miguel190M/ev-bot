@@ -60,11 +60,11 @@
     "books": {
      "betfair_ex_au": {
       "Adelaide 36ers": 1.66,
-      "Brisbane Bullets": 2.44
+      "Brisbane Bullets": 2.46
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.6,
-      "Brisbane Bullets": 2.37
+      "Adelaide 36ers": 1.63,
+      "Brisbane Bullets": 2.3
      },
      "playup": {
       "Adelaide 36ers": 1.55,
@@ -80,7 +80,7 @@
     "start": "2026-12-30T08:36:00Z"
    }
   ],
-  "ts": "2026-12-30T06:54:33.811845+00:00"
+  "ts": "2026-12-30T08:00:42.944387+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -148,7 +148,7 @@
     "start": "2026-12-31T05:00:00Z"
    }
   ],
-  "ts": "2026-12-30T06:54:33.811845+00:00"
+  "ts": "2026-12-30T08:00:42.944387+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -156,28 +156,52 @@
     "away": "Sydney Thunder",
     "books": {
      "betfair_ex_au": {
-      "Perth Scorchers": 1.51,
-      "Sydney Thunder": 2.94
+      "Perth Scorchers": 1.47,
+      "Sydney Thunder": 3.05
      },
      "pinnacle": {
       "Perth Scorchers": 1.47,
       "Sydney Thunder": 2.76
      },
      "playup": {
-      "Perth Scorchers": 1.48,
-      "Sydney Thunder": 2.65
+      "Perth Scorchers": 1.42,
+      "Sydney Thunder": 2.9
      },
      "sportsbet": {
-      "Perth Scorchers": 1.44,
-      "Sydney Thunder": 2.74
+      "Perth Scorchers": 1.4,
+      "Sydney Thunder": 2.9
      }
     },
     "home": "Perth Scorchers",
     "lines": {},
     "start": "2026-12-30T08:15:00Z"
+   },
+   {
+    "away": "Melbourne Stars",
+    "books": {
+     "betfair_ex_au": {
+      "Adelaide Strikers": 2.0,
+      "Melbourne Stars": 1.76
+     },
+     "pinnacle": {
+      "Adelaide Strikers": 2.04,
+      "Melbourne Stars": 1.83
+     },
+     "playup": {
+      "Adelaide Strikers": 2.0,
+      "Melbourne Stars": 1.8
+     },
+     "sportsbet": {
+      "Adelaide Strikers": 2.03,
+      "Melbourne Stars": 1.78
+     }
+    },
+    "home": "Adelaide Strikers",
+    "lines": {},
+    "start": "2026-12-31T08:15:00Z"
    }
   ],
-  "ts": "2026-12-30T06:54:33.811845+00:00"
+  "ts": "2026-12-30T08:00:42.944387+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -185,24 +209,24 @@
     "away": "Perth Glory",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Roar": 1.93,
-      "Draw": 3.9,
-      "Perth Glory": 4.3
-     },
-     "pinnacle": {
-      "Brisbane Roar": 1.9,
-      "Draw": 3.9,
-      "Perth Glory": 4.0
-     },
-     "playup": {
-      "Brisbane Roar": 1.85,
+      "Brisbane Roar": 2.08,
       "Draw": 3.75,
       "Perth Glory": 3.85
      },
+     "pinnacle": {
+      "Brisbane Roar": 2.03,
+      "Draw": 3.76,
+      "Perth Glory": 3.67
+     },
+     "playup": {
+      "Brisbane Roar": 1.95,
+      "Draw": 3.65,
+      "Perth Glory": 3.55
+     },
      "sportsbet": {
-      "Brisbane Roar": 1.86,
-      "Draw": 3.8,
-      "Perth Glory": 4.0
+      "Brisbane Roar": 2.0,
+      "Draw": 3.5,
+      "Perth Glory": 3.6
      }
     },
     "home": "Brisbane Roar",
@@ -212,12 +236,245 @@
        [
         "Over",
         2.75,
-        1.95
+        2.01
        ],
        [
         "Under",
         2.75,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.8
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-30T08:40:00Z"
+   }
+  ],
+  "ts": "2026-12-30T08:00:42.944387+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Arsenal",
+    "books": {
+     "betfair_ex_au": {
+      "Arsenal": 1.56,
+      "Draw": 4.4,
+      "Fulham": 7.2
+     },
+     "pinnacle": {
+      "Arsenal": 1.55,
+      "Draw": 4.28,
+      "Fulham": 6.48
+     },
+     "playup": {
+      "Arsenal": 1.52,
+      "Draw": 4.1,
+      "Fulham": 6.0
+     },
+     "sportsbet": {
+      "Arsenal": 1.51,
+      "Draw": 4.2,
+      "Fulham": 6.75
+     }
+    },
+    "home": "Fulham",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.95
+       ],
+       [
+        "Under",
+        2.5,
         1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.9
+       ],
+       [
+        "Under",
+        2.5,
+        1.87
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-30T19:30:00Z"
+   },
+   {
+    "away": "Bournemouth",
+    "books": {
+     "betfair_ex_au": {
+      "Bournemouth": 2.06,
+      "Crystal Palace": 3.85,
+      "Draw": 3.8
+     },
+     "pinnacle": {
+      "Bournemouth": 1.99,
+      "Crystal Palace": 3.79,
+      "Draw": 3.75
+     },
+     "playup": {
+      "Bournemouth": 1.98,
+      "Crystal Palace": 3.55,
+      "Draw": 3.55
+     },
+     "sportsbet": {
+      "Bournemouth": 1.99,
+      "Crystal Palace": 3.6,
+      "Draw": 3.6
+     }
+    },
+    "home": "Crystal Palace",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.99
+       ],
+       [
+        "Under",
+        2.75,
+        1.9
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.75
+       ],
+       [
+        "Under",
+        2.5,
+        2.05
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-30T19:30:00Z"
+   },
+   {
+    "away": "Brentford",
+    "books": {
+     "betfair_ex_au": {
+      "Brentford": 1.79,
+      "Coventry City": 4.8,
+      "Draw": 4.2
+     },
+     "pinnacle": {
+      "Brentford": 1.75,
+      "Coventry City": 4.51,
+      "Draw": 4.17
+     },
+     "playup": {
+      "Brentford": 1.7,
+      "Coventry City": 4.4,
+      "Draw": 4.0
+     },
+     "sportsbet": {
+      "Brentford": 1.73,
+      "Coventry City": 4.5,
+      "Draw": 4.0
+     }
+    },
+    "home": "Coventry City",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.01
+       ],
+       [
+        "Under",
+        3.0,
+        1.88
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.3
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-30T19:30:00Z"
+   },
+   {
+    "away": "Sunderland",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.5,
+      "Manchester United": 1.62,
+      "Sunderland": 5.9
+     },
+     "pinnacle": {
+      "Draw": 4.37,
+      "Manchester United": 1.61,
+      "Sunderland": 5.48
+     },
+     "playup": {
+      "Draw": 4.1,
+      "Manchester United": 1.58,
+      "Sunderland": 5.25
+     },
+     "sportsbet": {
+      "Draw": 4.3,
+      "Manchester United": 1.56,
+      "Sunderland": 5.5
+     }
+    },
+    "home": "Manchester United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.75,
+        1.97
+       ],
+       [
+        "Under",
+        2.75,
+        1.92
        ]
       ]
      },
@@ -231,14 +488,71 @@
        [
         "Under",
         2.5,
-        2.1
+        2.08
        ]
       ]
      }
     },
-    "start": "2026-12-30T08:40:00Z"
+    "start": "2026-12-30T19:30:00Z"
+   },
+   {
+    "away": "Nottingham Forest",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.7,
+      "Newcastle United": 2.12,
+      "Nottingham Forest": 3.8
+     },
+     "pinnacle": {
+      "Draw": 3.58,
+      "Newcastle United": 2.11,
+      "Nottingham Forest": 3.61
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Newcastle United": 2.02,
+      "Nottingham Forest": 3.55
+     },
+     "sportsbet": {
+      "Draw": 3.5,
+      "Newcastle United": 2.03,
+      "Nottingham Forest": 3.6
+     }
+    },
+    "home": "Newcastle United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.91
+       ],
+       [
+        "Under",
+        2.5,
+        1.98
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.87
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-30T19:30:00Z"
    }
   ],
-  "ts": "2026-12-30T06:54:33.811845+00:00"
+  "ts": "2026-12-30T08:00:42.944387+00:00"
  }
 }
