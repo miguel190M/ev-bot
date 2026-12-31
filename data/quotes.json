@@ -34,20 +34,20 @@
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Illawarra Hawks": 1.7,
-      "S.E. Melbourne Phoenix": 2.4
+      "Illawarra Hawks": 1.78,
+      "S.E. Melbourne Phoenix": 2.22
      },
      "pinnacle": {
-      "Illawarra Hawks": 1.63,
-      "S.E. Melbourne Phoenix": 2.3
+      "Illawarra Hawks": 1.76,
+      "S.E. Melbourne Phoenix": 2.09
      },
      "playup": {
-      "Illawarra Hawks": 1.6,
-      "S.E. Melbourne Phoenix": 2.3
+      "Illawarra Hawks": 1.68,
+      "S.E. Melbourne Phoenix": 2.1
      },
      "sportsbet": {
-      "Illawarra Hawks": 1.61,
-      "S.E. Melbourne Phoenix": 2.33
+      "Illawarra Hawks": 1.74,
+      "S.E. Melbourne Phoenix": 2.1
      }
     },
     "home": "Illawarra Hawks",
@@ -58,20 +58,20 @@
     "away": "New Zealand Breakers",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 1.5,
-      "New Zealand Breakers": 2.92
+      "Cairns Taipans": 1.47,
+      "New Zealand Breakers": 3.1
      },
      "pinnacle": {
-      "Cairns Taipans": 1.53,
-      "New Zealand Breakers": 2.54
+      "Cairns Taipans": 1.44,
+      "New Zealand Breakers": 2.82
      },
      "playup": {
-      "Cairns Taipans": 1.5,
-      "New Zealand Breakers": 2.5
+      "Cairns Taipans": 1.45,
+      "New Zealand Breakers": 2.65
      },
      "sportsbet": {
       "Cairns Taipans": 1.47,
-      "New Zealand Breakers": 2.68
+      "New Zealand Breakers": 2.7
      }
     },
     "home": "Cairns Taipans",
@@ -79,7 +79,147 @@
     "start": "2026-12-31T08:36:00Z"
    }
   ],
-  "ts": "2026-12-31T05:00:37.615783+00:00"
+  "ts": "2026-12-31T06:00:33.104870+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Troy Trojans",
+    "books": {
+     "pinnacle": {
+      "Appalachian St Mountaineers": 1.21,
+      "Troy Trojans": 4.7
+     },
+     "sportsbet": {
+      "Appalachian St Mountaineers": 1.2,
+      "Troy Trojans": 4.25
+     }
+    },
+    "home": "Appalachian St Mountaineers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        136.5,
+        1.92
+       ],
+       [
+        "Under",
+        136.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        134.5,
+        1.8
+       ],
+       [
+        "Under",
+        134.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-31T18:00:00Z"
+   },
+   {
+    "away": "Southern Miss Golden Eagles",
+    "books": {
+     "pinnacle": {
+      "Georgia St Panthers": 1.33,
+      "Southern Miss Golden Eagles": 3.5
+     },
+     "sportsbet": {
+      "Georgia St Panthers": 1.28,
+      "Southern Miss Golden Eagles": 3.45
+     }
+    },
+    "home": "Georgia St Panthers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        150.0,
+        1.93
+       ],
+       [
+        "Under",
+        150.0,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        148.5,
+        1.8
+       ],
+       [
+        "Under",
+        148.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-31T18:00:00Z"
+   },
+   {
+    "away": "Monmouth Hawks",
+    "books": {
+     "pinnacle": {
+      "Monmouth Hawks": 3.58,
+      "Stony Brook Seawolves": 1.32
+     },
+     "sportsbet": {
+      "Monmouth Hawks": 3.69,
+      "Stony Brook Seawolves": 1.25
+     }
+    },
+    "home": "Stony Brook Seawolves",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        136.5,
+        1.89
+       ],
+       [
+        "Under",
+        136.5,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        135.5,
+        1.8
+       ],
+       [
+        "Under",
+        135.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-31T18:00:00Z"
+   }
+  ],
+  "ts": "2026-12-31T06:00:33.104870+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -87,8 +227,8 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.14,
-      "Melbourne Stars": 1.85
+      "Adelaide Strikers": 2.16,
+      "Melbourne Stars": 1.84
      },
      "pinnacle": {
       "Adelaide Strikers": 2.01,
@@ -111,12 +251,12 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.28,
+      "Melbourne Renegades": 2.14,
       "Sydney Sixers": 1.62
      },
      "pinnacle": {
-      "Melbourne Renegades": 2.28,
-      "Sydney Sixers": 1.66
+      "Melbourne Renegades": 2.38,
+      "Sydney Sixers": 1.61
      },
      "playup": {
       "Melbourne Renegades": 2.25,
@@ -132,7 +272,7 @@
     "start": "2027-01-01T05:00:00Z"
    }
   ],
-  "ts": "2026-12-31T05:00:37.615783+00:00"
+  "ts": "2026-12-31T06:00:33.104870+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -140,19 +280,19 @@
     "away": "Melbourne City",
     "books": {
      "betfair_ex_au": {
-      "Central Coast Mariners": 5.5,
+      "Central Coast Mariners": 5.4,
       "Draw": 4.5,
       "Melbourne City": 1.66
      },
      "pinnacle": {
-      "Central Coast Mariners": 5.32,
-      "Draw": 4.4,
-      "Melbourne City": 1.62
+      "Central Coast Mariners": 5.25,
+      "Draw": 4.34,
+      "Melbourne City": 1.63
      },
      "playup": {
-      "Central Coast Mariners": 5.0,
-      "Draw": 4.25,
-      "Melbourne City": 1.58
+      "Central Coast Mariners": 4.85,
+      "Draw": 4.2,
+      "Melbourne City": 1.6
      },
      "sportsbet": {
       "Central Coast Mariners": 5.1,
@@ -167,12 +307,12 @@
        [
         "Over",
         3.0,
-        1.9
+        1.92
        ],
        [
         "Under",
         3.0,
-        1.99
+        1.97
        ]
       ]
      },
@@ -194,6 +334,6 @@
     "start": "2026-12-31T08:00:00Z"
    }
   ],
-  "ts": "2026-12-31T05:00:37.615783+00:00"
+  "ts": "2026-12-31T06:00:33.104870+00:00"
  }
 }
