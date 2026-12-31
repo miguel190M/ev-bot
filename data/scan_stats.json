@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-29T04:00:44.170591+00:00",
-  "markets": 2,
-  "markets_sharp": 1,
-  "outcomes": 14,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.68,
-   "ev_pct": -0.12,
-   "threshold_pct": 1.56,
-   "price": 1.28,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "England @ South Africa",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T05:00:45.732256+00:00",
   "markets": 7,
   "markets_sharp": 4,
@@ -695,6 +676,25 @@
    "ev_pct": 2.17,
    "threshold_pct": 2.85,
    "price": 2.54,
+   "outcome": "New Zealand Breakers",
+   "book": "Betfair",
+   "matchup": "New Zealand Breakers @ Cairns Taipans",
+   "sport_key": "basketball_nbl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T05:00:37.616125+00:00",
+  "markets": 7,
+  "markets_sharp": 6,
+  "outcomes": 54,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 2.951,
+   "ev_pct": 5.92,
+   "threshold_pct": 2.97,
+   "price": 2.92,
    "outcome": "New Zealand Breakers",
    "book": "Betfair",
    "matchup": "New Zealand Breakers @ Cairns Taipans",

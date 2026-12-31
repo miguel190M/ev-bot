@@ -97,5 +97,29 @@
     "suggested_stake": 12.0,
     "source": "daily_digest",
     "alerted_at": "2026-12-30T22:00:39.201585+00:00"
+  },
+  "5967": {
+    "event_id": "4d7f8788cd88334846908982599d323e",
+    "sport_key": "basketball_nbl",
+    "commence_time": "2026-12-31T08:36:00Z",
+    "home_team": "Cairns Taipans",
+    "away_team": "New Zealand Breakers",
+    "market_key": "h2h",
+    "bookmaker_key": "betfair_ex_au",
+    "bookmaker_title": "Betfair",
+    "outcome": "New Zealand Breakers",
+    "price": 2.92,
+    "commission": 0.03,
+    "fair_probability": 0.3701,
+    "fair_odds": 2.702,
+    "ev_pct": 5.92,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.3701,
+    "consensus_probability": 0.3644,
+    "large_edge": false,
+    "suggested_stake": 9.0,
+    "alerted_at": "2026-12-31T05:00:37.616943+00:00"
   }
 }
