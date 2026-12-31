@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-29T03:00:43.402468+00:00",
-  "markets": 7,
-  "markets_sharp": 6,
-  "outcomes": 42,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -2.422,
-   "ev_pct": -0.88,
-   "threshold_pct": 1.54,
-   "price": 1.27,
-   "outcome": "South Africa",
-   "book": "Betfair",
-   "matchup": "England @ South Africa",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T04:00:44.170591+00:00",
   "markets": 2,
   "markets_sharp": 1,
@@ -699,6 +680,25 @@
    "book": "SportsBet",
    "matchup": "Erick Rosa @ Masataka Taniguchi",
    "sport_key": "boxing_boxing",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T04:00:38.153774+00:00",
+  "markets": 7,
+  "markets_sharp": 6,
+  "outcomes": 49,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.675,
+   "ev_pct": 2.17,
+   "threshold_pct": 2.85,
+   "price": 2.54,
+   "outcome": "New Zealand Breakers",
+   "book": "Betfair",
+   "matchup": "New Zealand Breakers @ Cairns Taipans",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
