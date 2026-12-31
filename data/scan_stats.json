@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-29T06:00:38.220735+00:00",
-  "markets": 8,
-  "markets_sharp": 5,
-  "outcomes": 56,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.169,
-   "ev_pct": 1.49,
-   "threshold_pct": 2.66,
-   "price": 1.97,
-   "outcome": "Melbourne United",
-   "book": "SportsBet",
-   "matchup": "Melbourne United @ Sydney Kings",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-29T07:00:56.650695+00:00",
   "markets": 6,
   "markets_sharp": 4,
@@ -699,6 +680,25 @@
    "book": "Betfair",
    "matchup": "Melbourne Stars @ Adelaide Strikers",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T06:56:43.935920+00:00",
+  "markets": 8,
+  "markets_sharp": 6,
+  "outcomes": 58,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.305,
+   "ev_pct": 3.45,
+   "threshold_pct": 3.14,
+   "price": 3.2,
+   "outcome": "New Zealand Breakers",
+   "book": "Betfair",
+   "matchup": "New Zealand Breakers @ Cairns Taipans",
+   "sport_key": "basketball_nbl",
    "anchor": "pinnacle"
   }
  }
