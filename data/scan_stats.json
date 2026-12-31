@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-29T20:00:40.540880+00:00",
-  "markets": 157,
-  "markets_sharp": 79,
-  "outcomes": 713,
-  "capped": 17,
-  "flagged": 0,
-  "best": {
-   "gap": 0.23,
-   "ev_pct": 3.1,
-   "threshold_pct": 2.87,
-   "price": 2.62,
-   "outcome": "Memphis Grizzlies",
-   "book": "SportsBet",
-   "matchup": "San Antonio Spurs @ Memphis Grizzlies",
-   "sport_key": "basketball_nba",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-29T21:00:38.585642+00:00",
-  "markets": 103,
-  "markets_sharp": 46,
-  "outcomes": 388,
-  "capped": 17,
-  "flagged": 0,
-  "best": {
-   "gap": -0.043,
-   "ev_pct": 1.5,
-   "threshold_pct": 1.54,
-   "price": 1.27,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T22:00:39.557948+00:00",
   "markets": 149,
   "markets_sharp": 82,
@@ -699,6 +661,25 @@
    "book": "SportsBet",
    "matchup": "Baltimore Ravens @ Cincinnati Bengals",
    "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T21:00:51.042474+00:00",
+  "markets": 59,
+  "markets_sharp": 40,
+  "outcomes": 290,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -1.965,
+   "ev_pct": 0.77,
+   "threshold_pct": 2.73,
+   "price": 2.2,
+   "outcome": "New York Knicks",
+   "book": "Betfair",
+   "matchup": "New York Knicks @ Phoenix Suns",
+   "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
  }
