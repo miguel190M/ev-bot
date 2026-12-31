@@ -142,20 +142,20 @@
     "away": "New Zealand Breakers",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 1.43,
-      "New Zealand Breakers": 3.2
+      "Cairns Taipans": 1.52,
+      "New Zealand Breakers": 2.84
      },
      "pinnacle": {
-      "Cairns Taipans": 1.44,
-      "New Zealand Breakers": 2.82
+      "Cairns Taipans": 1.48,
+      "New Zealand Breakers": 2.69
      },
      "playup": {
-      "Cairns Taipans": 1.42,
-      "New Zealand Breakers": 2.75
+      "Cairns Taipans": 1.48,
+      "New Zealand Breakers": 2.6
      },
      "sportsbet": {
-      "Cairns Taipans": 1.42,
-      "New Zealand Breakers": 2.92
+      "Cairns Taipans": 1.49,
+      "New Zealand Breakers": 2.65
      }
     },
     "home": "Cairns Taipans",
@@ -163,7 +163,7 @@
     "start": "2026-12-31T08:36:00Z"
    }
   ],
-  "ts": "2026-12-31T06:56:43.935152+00:00"
+  "ts": "2026-12-31T08:00:36.759040+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -311,20 +311,20 @@
     "away": "Melbourne Stars",
     "books": {
      "betfair_ex_au": {
-      "Adelaide Strikers": 2.18,
-      "Melbourne Stars": 1.83
+      "Adelaide Strikers": 2.38,
+      "Melbourne Stars": 1.71
      },
      "pinnacle": {
-      "Adelaide Strikers": 2.01,
-      "Melbourne Stars": 1.85
+      "Adelaide Strikers": 2.21,
+      "Melbourne Stars": 1.7
      },
      "playup": {
-      "Adelaide Strikers": 2.1,
-      "Melbourne Stars": 1.72
+      "Adelaide Strikers": 2.25,
+      "Melbourne Stars": 1.65
      },
      "sportsbet": {
-      "Adelaide Strikers": 2.05,
-      "Melbourne Stars": 1.76
+      "Adelaide Strikers": 2.2,
+      "Melbourne Stars": 1.65
      }
     },
     "home": "Adelaide Strikers",
@@ -336,7 +336,7 @@
     "books": {
      "betfair_ex_au": {
       "Melbourne Renegades": 2.32,
-      "Sydney Sixers": 1.63
+      "Sydney Sixers": 1.65
      },
      "pinnacle": {
       "Melbourne Renegades": 2.38,
@@ -354,70 +354,249 @@
     "home": "Melbourne Renegades",
     "lines": {},
     "start": "2027-01-01T05:00:00Z"
-   }
-  ],
-  "ts": "2026-12-31T06:56:43.935152+00:00"
- },
- "soccer_australia_aleague": {
-  "events": [
+   },
    {
-    "away": "Melbourne City",
+    "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Central Coast Mariners": 5.3,
-      "Draw": 4.4,
-      "Melbourne City": 1.69
+      "Brisbane Heat": 1.67,
+      "Hobart Hurricanes": 2.24
      },
      "pinnacle": {
-      "Central Coast Mariners": 5.01,
-      "Draw": 4.23,
-      "Melbourne City": 1.67
+      "Brisbane Heat": 1.69,
+      "Hobart Hurricanes": 2.22
      },
      "playup": {
-      "Central Coast Mariners": 4.75,
-      "Draw": 4.1,
-      "Melbourne City": 1.63
+      "Brisbane Heat": 1.72,
+      "Hobart Hurricanes": 2.12
      },
      "sportsbet": {
-      "Central Coast Mariners": 4.9,
-      "Draw": 4.3,
-      "Melbourne City": 1.63
+      "Brisbane Heat": 1.75,
+      "Hobart Hurricanes": 2.08
      }
     },
-    "home": "Central Coast Mariners",
+    "home": "Brisbane Heat",
+    "lines": {},
+    "start": "2027-01-01T08:15:00Z"
+   }
+  ],
+  "ts": "2026-12-31T08:00:36.759040+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Carolina Hurricanes",
+    "books": {
+     "betfair_ex_au": {
+      "Carolina Hurricanes": 1.37,
+      "Detroit Red Wings": 3.5
+     },
+     "pinnacle": {
+      "Carolina Hurricanes": 1.35,
+      "Detroit Red Wings": 3.46
+     },
+     "playup": {
+      "Carolina Hurricanes": 1.36,
+      "Detroit Red Wings": 3.15
+     },
+     "sportsbet": {
+      "Carolina Hurricanes": 1.35,
+      "Detroit Red Wings": 3.25
+     }
+    },
+    "home": "Detroit Red Wings",
     "lines": {
      "pinnacle": {
       "totals": [
        [
         "Over",
-        3.0,
-        1.95
+        6.5,
+        2.05
        ],
        [
         "Under",
-        3.0,
-        1.93
+        6.5,
+        1.83
        ]
       ]
      },
-     "playup": {
+     "sportsbet": {
       "totals": [
        [
         "Over",
-        2.5,
-        1.58
+        6.5,
+        1.98
        ],
        [
         "Under",
-        2.5,
-        2.35
+        6.5,
+        1.83
        ]
       ]
      }
     },
-    "start": "2026-12-31T08:00:00Z"
+    "start": "2026-12-31T19:10:00Z"
+   },
+   {
+    "away": "Washington Capitals",
+    "books": {
+     "betfair_ex_au": {
+      "Columbus Blue Jackets": 2.04,
+      "Washington Capitals": 1.91
+     },
+     "pinnacle": {
+      "Columbus Blue Jackets": 2.0,
+      "Washington Capitals": 1.91
+     },
+     "playup": {
+      "Columbus Blue Jackets": 1.95,
+      "Washington Capitals": 1.87
+     },
+     "sportsbet": {
+      "Columbus Blue Jackets": 1.91,
+      "Washington Capitals": 1.89
+     }
+    },
+    "home": "Columbus Blue Jackets",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.87
+       ],
+       [
+        "Under",
+        6.5,
+        2.0
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        1.86
+       ],
+       [
+        "Under",
+        6.5,
+        1.95
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-31T19:10:00Z"
+   },
+   {
+    "away": "Montr\u00e9al Canadiens",
+    "books": {
+     "betfair_ex_au": {
+      "Montr\u00e9al Canadiens": 1.91,
+      "Tampa Bay Lightning": 2.04
+     },
+     "pinnacle": {
+      "Montr\u00e9al Canadiens": 1.91,
+      "Tampa Bay Lightning": 2.0
+     },
+     "playup": {
+      "Montr\u00e9al Canadiens": 1.9,
+      "Tampa Bay Lightning": 1.91
+     },
+     "sportsbet": {
+      "Montr\u00e9al Canadiens": 1.89,
+      "Tampa Bay Lightning": 1.91
+     }
+    },
+    "home": "Tampa Bay Lightning",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        2.0
+       ],
+       [
+        "Under",
+        5.5,
+        1.87
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        2.01
+       ],
+       [
+        "Under",
+        5.5,
+        1.8
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-31T19:10:00Z"
+   },
+   {
+    "away": "Pittsburgh Penguins",
+    "books": {
+     "betfair_ex_au": {
+      "Ottawa Senators": 1.52,
+      "Pittsburgh Penguins": 2.82
+     },
+     "pinnacle": {
+      "Ottawa Senators": 1.51,
+      "Pittsburgh Penguins": 2.75
+     },
+     "playup": {
+      "Ottawa Senators": 1.48,
+      "Pittsburgh Penguins": 2.65
+     },
+     "sportsbet": {
+      "Ottawa Senators": 1.46,
+      "Pittsburgh Penguins": 2.76
+     }
+    },
+    "home": "Ottawa Senators",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.06
+       ],
+       [
+        "Under",
+        6.5,
+        1.83
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        6.5,
+        2.04
+       ],
+       [
+        "Under",
+        6.5,
+        1.78
+       ]
+      ]
+     }
+    },
+    "start": "2026-12-31T19:10:00Z"
    }
   ],
-  "ts": "2026-12-31T06:56:43.935152+00:00"
+  "ts": "2026-12-31T08:00:36.759040+00:00"
  }
 }
