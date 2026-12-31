@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-29T08:00:40.552112+00:00",
-  "markets": 35,
-  "markets_sharp": 23,
-  "outcomes": 246,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.166,
-   "ev_pct": 1.65,
-   "threshold_pct": 2.82,
-   "price": 2.45,
-   "outcome": "Melbourne Victory",
-   "book": "NextBet",
-   "matchup": "Wellington Phoenix FC @ Melbourne Victory",
-   "sport_key": "soccer_australia_aleague",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-29T09:00:37.515375+00:00",
-  "markets": 12,
-  "markets_sharp": 2,
-  "outcomes": 40,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": -1.211,
-   "ev_pct": 0.27,
-   "threshold_pct": 1.48,
-   "price": 1.24,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T10:00:45.262023+00:00",
   "markets": 31,
   "markets_sharp": 20,
@@ -688,6 +650,25 @@
   "markets": 12,
   "markets_sharp": 12,
   "outcomes": 80,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.68,
+   "ev_pct": 0.88,
+   "threshold_pct": 2.56,
+   "price": 1.68,
+   "outcome": "Sydney Sixers",
+   "book": "SportsBet",
+   "matchup": "Sydney Sixers @ Melbourne Renegades",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T09:00:55.570861+00:00",
+  "markets": 5,
+  "markets_sharp": 5,
+  "outcomes": 40,
   "capped": 0,
   "flagged": 0,
   "best": {

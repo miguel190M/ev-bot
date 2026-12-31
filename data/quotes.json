@@ -5,12 +5,12 @@
     "away": "Florida Gators",
     "books": {
      "betfair_ex_au": {
-      "Florida Gators": 1.77,
-      "Nebraska Cornhuskers": 2.22
+      "Florida Gators": 1.81,
+      "Nebraska Cornhuskers": 2.18
      },
      "pinnacle": {
-      "Florida Gators": 1.72,
-      "Nebraska Cornhuskers": 2.23
+      "Florida Gators": 1.79,
+      "Nebraska Cornhuskers": 2.12
      },
      "playup": {
       "Florida Gators": 1.73,
@@ -18,15 +18,63 @@
      },
      "sportsbet": {
       "Florida Gators": 1.73,
-      "Nebraska Cornhuskers": 2.02
+      "Nebraska Cornhuskers": 2.03
      }
     },
     "home": "Nebraska Cornhuskers",
     "lines": {},
     "start": "2026-12-31T17:00:00Z"
+   },
+   {
+    "away": "SMU Mustangs",
+    "books": {
+     "betfair_ex_au": {
+      "SMU Mustangs": 4.2,
+      "UCLA Bruins": 1.29
+     },
+     "pinnacle": {
+      "SMU Mustangs": 3.89,
+      "UCLA Bruins": 1.27
+     },
+     "playup": {
+      "SMU Mustangs": 3.8,
+      "UCLA Bruins": 1.26
+     },
+     "sportsbet": {
+      "SMU Mustangs": 4.0,
+      "UCLA Bruins": 1.22
+     }
+    },
+    "home": "UCLA Bruins",
+    "lines": {},
+    "start": "2026-12-31T19:00:00Z"
+   },
+   {
+    "away": "USC Trojans",
+    "books": {
+     "betfair_ex_au": {
+      "Ole Miss Rebels": 1.61,
+      "USC Trojans": 2.58
+     },
+     "pinnacle": {
+      "Ole Miss Rebels": 1.55,
+      "USC Trojans": 2.6
+     },
+     "playup": {
+      "Ole Miss Rebels": 1.53,
+      "USC Trojans": 2.45
+     },
+     "sportsbet": {
+      "Ole Miss Rebels": 1.54,
+      "USC Trojans": 2.36
+     }
+    },
+    "home": "Ole Miss Rebels",
+    "lines": {},
+    "start": "2026-12-31T20:45:00Z"
    }
   ],
-  "ts": "2026-12-31T05:00:37.615783+00:00"
+  "ts": "2026-12-31T09:00:55.570280+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -135,35 +183,6 @@
    }
   ],
   "ts": "2026-12-31T06:56:43.935152+00:00"
- },
- "basketball_nbl": {
-  "events": [
-   {
-    "away": "New Zealand Breakers",
-    "books": {
-     "betfair_ex_au": {
-      "Cairns Taipans": 1.52,
-      "New Zealand Breakers": 2.84
-     },
-     "pinnacle": {
-      "Cairns Taipans": 1.48,
-      "New Zealand Breakers": 2.69
-     },
-     "playup": {
-      "Cairns Taipans": 1.48,
-      "New Zealand Breakers": 2.6
-     },
-     "sportsbet": {
-      "Cairns Taipans": 1.49,
-      "New Zealand Breakers": 2.65
-     }
-    },
-    "home": "Cairns Taipans",
-    "lines": {},
-    "start": "2026-12-31T08:36:00Z"
-   }
-  ],
-  "ts": "2026-12-31T08:00:36.759040+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -308,35 +327,11 @@
  "cricket_big_bash": {
   "events": [
    {
-    "away": "Melbourne Stars",
-    "books": {
-     "betfair_ex_au": {
-      "Adelaide Strikers": 2.38,
-      "Melbourne Stars": 1.71
-     },
-     "pinnacle": {
-      "Adelaide Strikers": 2.21,
-      "Melbourne Stars": 1.7
-     },
-     "playup": {
-      "Adelaide Strikers": 2.25,
-      "Melbourne Stars": 1.65
-     },
-     "sportsbet": {
-      "Adelaide Strikers": 2.2,
-      "Melbourne Stars": 1.65
-     }
-    },
-    "home": "Adelaide Strikers",
-    "lines": {},
-    "start": "2026-12-31T08:15:00Z"
-   },
-   {
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
       "Melbourne Renegades": 2.32,
-      "Sydney Sixers": 1.65
+      "Sydney Sixers": 1.63
      },
      "pinnacle": {
       "Melbourne Renegades": 2.38,
@@ -363,12 +358,12 @@
       "Hobart Hurricanes": 2.24
      },
      "pinnacle": {
-      "Brisbane Heat": 1.69,
-      "Hobart Hurricanes": 2.22
+      "Brisbane Heat": 1.77,
+      "Hobart Hurricanes": 2.11
      },
      "playup": {
-      "Brisbane Heat": 1.72,
-      "Hobart Hurricanes": 2.12
+      "Brisbane Heat": 1.7,
+      "Hobart Hurricanes": 2.15
      },
      "sportsbet": {
       "Brisbane Heat": 1.75,
@@ -380,7 +375,7 @@
     "start": "2027-01-01T08:15:00Z"
    }
   ],
-  "ts": "2026-12-31T08:00:36.759040+00:00"
+  "ts": "2026-12-31T09:00:55.570280+00:00"
  },
  "icehockey_nhl": {
   "events": [
