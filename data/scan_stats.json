@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-29T11:00:45.679252+00:00",
-  "markets": 4,
-  "markets_sharp": 3,
-  "outcomes": 30,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.863,
-   "ev_pct": -0.38,
-   "threshold_pct": 1.48,
-   "price": 1.24,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
-  "ts": "2026-12-29T12:00:37.966308+00:00",
-  "markets": 32,
-  "markets_sharp": 19,
-  "outcomes": 224,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.863,
-   "ev_pct": -0.38,
-   "threshold_pct": 1.48,
-   "price": 1.24,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T13:00:40.840934+00:00",
   "markets": 99,
   "markets_sharp": 30,
@@ -699,6 +661,25 @@
    "book": "Betfair",
    "matchup": "Milwaukee Bucks @ Atlanta Hawks",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T12:00:43.876545+00:00",
+  "markets": 14,
+  "markets_sharp": 13,
+  "outcomes": 88,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.01,
+   "ev_pct": 2.57,
+   "threshold_pct": 2.58,
+   "price": 1.73,
+   "outcome": "Sydney Sixers",
+   "book": "Betfair",
+   "matchup": "Sydney Sixers @ Melbourne Renegades",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
