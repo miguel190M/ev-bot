@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-29T22:00:39.557948+00:00",
-  "markets": 149,
-  "markets_sharp": 82,
-  "outcomes": 662,
-  "capped": 16,
-  "flagged": 0,
-  "best": {
-   "gap": -2.004,
-   "ev_pct": -0.9,
-   "threshold_pct": 1.1,
-   "price": 1.05,
-   "outcome": "Nevada Wolf Pack",
-   "book": "TAB",
-   "matchup": "South Dakota St Jackrabbits @ Nevada Wolf Pack",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T23:00:41.293930+00:00",
   "markets": 136,
   "markets_sharp": 74,
@@ -680,6 +661,25 @@
    "book": "Betfair",
    "matchup": "New York Knicks @ Phoenix Suns",
    "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T22:00:52.966747+00:00",
+  "markets": 43,
+  "markets_sharp": 32,
+  "outcomes": 216,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": -2.561,
+   "ev_pct": 0.06,
+   "threshold_pct": 2.62,
+   "price": 1.86,
+   "outcome": "Brisbane Heat",
+   "book": "Betfair",
+   "matchup": "Hobart Hurricanes @ Brisbane Heat",
+   "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"
   }
  }
