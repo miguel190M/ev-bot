@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-29T13:00:40.840934+00:00",
-  "markets": 99,
-  "markets_sharp": 30,
-  "outcomes": 328,
-  "capped": 15,
-  "flagged": 0,
-  "best": {
-   "gap": -1.099,
-   "ev_pct": 0.4,
-   "threshold_pct": 1.5,
-   "price": 1.25,
-   "outcome": "Draw",
-   "book": "Betfair",
-   "matchup": "New Zealand @ Australia",
-   "sport_key": "cricket_test_match",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-29T20:00:40.540880+00:00",
   "markets": 157,
   "markets_sharp": 79,
@@ -699,6 +680,25 @@
    "book": "Betfair",
    "matchup": "USC Trojans @ Ole Miss Rebels",
    "sport_key": "americanfootball_ncaaf",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2026-12-31T20:00:39.085985+00:00",
+  "markets": 95,
+  "markets_sharp": 70,
+  "outcomes": 476,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 3.337,
+   "ev_pct": 8.48,
+   "threshold_pct": 5.14,
+   "price": 6.0,
+   "outcome": "Baltimore Ravens",
+   "book": "SportsBet",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "sport_key": "americanfootball_nfl",
    "anchor": "pinnacle"
   }
  }
