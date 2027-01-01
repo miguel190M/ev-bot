@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-30T22:00:39.196762+00:00",
-  "markets": 91,
-  "markets_sharp": 66,
-  "outcomes": 429,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.172,
-   "ev_pct": 3.67,
-   "threshold_pct": 2.5,
-   "price": 1.3,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-30T23:00:39.346034+00:00",
-  "markets": 76,
-  "markets_sharp": 56,
-  "outcomes": 361,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 1.172,
-   "ev_pct": 3.67,
-   "threshold_pct": 2.5,
-   "price": 1.3,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-31T00:00:59.136620+00:00",
   "markets": 57,
   "markets_sharp": 46,
@@ -698,6 +660,25 @@
    "outcome": "Washington Wizards",
    "book": "SportsBet",
    "matchup": "San Antonio Spurs @ Washington Wizards",
+   "sport_key": "basketball_nba",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2027-01-01T23:00:45.895576+00:00",
+  "markets": 20,
+  "markets_sharp": 14,
+  "outcomes": 126,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -1.679,
+   "ev_pct": 0.82,
+   "threshold_pct": 2.5,
+   "price": 1.3,
+   "outcome": "Toronto Raptors",
+   "book": "Betfair",
+   "matchup": "Los Angeles Clippers @ Toronto Raptors",
    "sport_key": "basketball_nba",
    "anchor": "pinnacle"
   }
