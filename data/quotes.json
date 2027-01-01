@@ -34,19 +34,19 @@
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.28,
-      "Sydney Sixers": 1.76
+      "Melbourne Renegades": 2.3,
+      "Sydney Sixers": 1.75
      },
      "pinnacle": {
-      "Melbourne Renegades": 2.24,
-      "Sydney Sixers": 1.69
+      "Melbourne Renegades": 2.2,
+      "Sydney Sixers": 1.71
      },
      "playup": {
-      "Melbourne Renegades": 2.25,
-      "Sydney Sixers": 1.65
+      "Melbourne Renegades": 2.2,
+      "Sydney Sixers": 1.68
      },
      "sportsbet": {
-      "Melbourne Renegades": 2.18,
+      "Melbourne Renegades": 2.17,
       "Sydney Sixers": 1.66
      }
     },
@@ -79,67 +79,10 @@
     "start": "2027-01-01T08:15:00Z"
    }
   ],
-  "ts": "2027-01-01T03:00:35.724460+00:00"
+  "ts": "2027-01-01T04:00:34.439657+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
-   {
-    "away": "Adelaide United",
-    "books": {
-     "betfair_ex_au": {
-      "Adelaide United": 3.0,
-      "Auckland FC": 2.34,
-      "Draw": 4.0
-     },
-     "pinnacle": {
-      "Adelaide United": 2.93,
-      "Auckland FC": 2.28,
-      "Draw": 3.97
-     },
-     "playup": {
-      "Adelaide United": 2.8,
-      "Auckland FC": 2.25,
-      "Draw": 3.75
-     },
-     "sportsbet": {
-      "Adelaide United": 2.9,
-      "Auckland FC": 2.2,
-      "Draw": 3.8
-     }
-    },
-    "home": "Auckland FC",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        3.25,
-        2.08
-       ],
-       [
-        "Under",
-        3.25,
-        1.83
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        3.5,
-        2.3
-       ],
-       [
-        "Under",
-        3.5,
-        1.6
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T04:00:00Z"
-   },
    {
     "away": "Macarthur FC",
     "books": {
@@ -149,8 +92,8 @@
       "Western Sydney Wanderers": 1.71
      },
      "pinnacle": {
-      "Draw": 4.66,
-      "Macarthur FC": 4.68,
+      "Draw": 4.65,
+      "Macarthur FC": 4.66,
       "Western Sydney Wanderers": 1.65
      },
      "playup": {
@@ -176,7 +119,7 @@
        [
         "Under",
         3.25,
-        1.95
+        1.96
        ]
       ]
      },
@@ -198,7 +141,7 @@
     "start": "2027-01-01T08:00:00Z"
    }
   ],
-  "ts": "2027-01-01T03:00:35.724460+00:00"
+  "ts": "2027-01-01T04:00:34.439657+00:00"
  },
  "soccer_efl_champ": {
   "events": [
