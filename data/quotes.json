@@ -34,19 +34,19 @@
     "away": "Perth Wildcats",
     "books": {
      "betfair_ex_au": {
-      "Perth Wildcats": 2.92,
-      "Tasmania JackJumpers": 1.5
+      "Perth Wildcats": 3.0,
+      "Tasmania JackJumpers": 1.47
      },
      "pinnacle": {
-      "Perth Wildcats": 2.8,
-      "Tasmania JackJumpers": 1.45
+      "Perth Wildcats": 2.83,
+      "Tasmania JackJumpers": 1.44
      },
      "playup": {
       "Perth Wildcats": 2.75,
       "Tasmania JackJumpers": 1.42
      },
      "sportsbet": {
-      "Perth Wildcats": 2.79,
+      "Perth Wildcats": 2.78,
       "Tasmania JackJumpers": 1.45
      }
     },
@@ -55,7 +55,7 @@
     "start": "2027-01-01T08:30:00Z"
    }
   ],
-  "ts": "2027-01-01T07:00:32.167016+00:00"
+  "ts": "2027-01-01T08:00:49.414466+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -248,90 +248,106 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 1.84,
-      "Hobart Hurricanes": 2.16
+      "Brisbane Heat": 1.8,
+      "Hobart Hurricanes": 2.22
      },
      "pinnacle": {
       "Brisbane Heat": 1.76,
       "Hobart Hurricanes": 2.12
      },
      "playup": {
-      "Brisbane Heat": 1.77,
-      "Hobart Hurricanes": 2.05
+      "Brisbane Heat": 1.72,
+      "Hobart Hurricanes": 2.12
      },
      "sportsbet": {
-      "Brisbane Heat": 1.72,
-      "Hobart Hurricanes": 2.1
+      "Brisbane Heat": 1.66,
+      "Hobart Hurricanes": 2.17
      }
     },
     "home": "Brisbane Heat",
     "lines": {},
     "start": "2027-01-01T08:15:00Z"
-   }
-  ],
-  "ts": "2027-01-01T07:00:32.167016+00:00"
- },
- "soccer_australia_aleague": {
-  "events": [
+   },
    {
-    "away": "Macarthur FC",
+    "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Draw": 4.7,
-      "Macarthur FC": 4.7,
-      "Western Sydney Wanderers": 1.72
-     },
-     "pinnacle": {
-      "Draw": 4.6,
-      "Macarthur FC": 4.44,
-      "Western Sydney Wanderers": 1.69
+      "Perth Scorchers": 1.66,
+      "Sydney Thunder": 2.24
      },
      "playup": {
-      "Draw": 4.35,
-      "Macarthur FC": 4.3,
-      "Western Sydney Wanderers": 1.65
+      "Perth Scorchers": 1.6,
+      "Sydney Thunder": 2.35
      },
      "sportsbet": {
-      "Draw": 4.4,
-      "Macarthur FC": 4.6,
-      "Western Sydney Wanderers": 1.65
+      "Perth Scorchers": 1.65,
+      "Sydney Thunder": 2.2
      }
     },
-    "home": "Western Sydney Wanderers",
+    "home": "Sydney Thunder",
+    "lines": {},
+    "start": "2027-01-02T08:15:00Z"
+   }
+  ],
+  "ts": "2027-01-01T08:00:49.414466+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Florida Panthers",
+    "books": {
+     "betfair_ex_au": {
+      "Florida Panthers": 1.82,
+      "Nashville Predators": 2.16
+     },
+     "pinnacle": {
+      "Florida Panthers": 1.78,
+      "Nashville Predators": 2.16
+     },
+     "playup": {
+      "Florida Panthers": 1.77,
+      "Nashville Predators": 2.05
+     },
+     "sportsbet": {
+      "Florida Panthers": 1.8,
+      "Nashville Predators": 2.02
+     }
+    },
+    "home": "Nashville Predators",
     "lines": {
      "pinnacle": {
       "totals": [
        [
         "Over",
-        3.25,
-        1.91
+        6.0,
+        1.87
        ],
        [
         "Under",
-        3.25,
-        1.98
+        6.0,
+        2.01
        ]
       ]
      },
-     "playup": {
+     "sportsbet": {
       "totals": [
        [
         "Over",
-        3.5,
-        2.08
+        6.5,
+        2.06
        ],
        [
         "Under",
-        3.5,
-        1.72
+        6.5,
+        1.77
        ]
       ]
      }
     },
-    "start": "2027-01-01T08:00:00Z"
+    "start": "2027-01-01T19:10:00Z"
    }
   ],
-  "ts": "2027-01-01T07:00:32.167016+00:00"
+  "ts": "2027-01-01T08:00:49.414466+00:00"
  },
  "soccer_efl_champ": {
   "events": [
@@ -1482,5 +1498,67 @@
    }
   ],
   "ts": "2027-01-01T07:00:32.167016+00:00"
+ },
+ "soccer_epl": {
+  "events": [
+   {
+    "away": "Everton",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "Everton": 5.0,
+      "Leeds United": 1.87
+     },
+     "pinnacle": {
+      "Draw": 3.56,
+      "Everton": 4.7,
+      "Leeds United": 1.85
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Everton": 4.5,
+      "Leeds United": 1.82
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Everton": 4.75,
+      "Leeds United": 1.81
+     }
+    },
+    "home": "Leeds United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.25,
+        1.94
+       ],
+       [
+        "Under",
+        2.25,
+        1.94
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.15
+       ],
+       [
+        "Under",
+        2.5,
+        1.68
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-01T20:00:00Z"
+   }
+  ],
+  "ts": "2027-01-01T08:00:49.414466+00:00"
  }
 }

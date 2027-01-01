@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-30T08:00:42.944911+00:00",
-  "markets": 16,
-  "markets_sharp": 12,
-  "outcomes": 111,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 8.135,
-   "ev_pct": 10.64,
-   "threshold_pct": 2.5,
-   "price": 1.43,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-30T09:00:38.413367+00:00",
   "markets": 26,
   "markets_sharp": 11,
@@ -681,6 +662,25 @@
    "matchup": "Canisius Golden Griffins @ Marist Red Foxes",
    "sport_key": "basketball_ncaab",
    "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2027-01-01T08:00:49.415773+00:00",
+  "markets": 7,
+  "markets_sharp": 4,
+  "outcomes": 50,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.144,
+   "ev_pct": -0.6,
+   "threshold_pct": 2.54,
+   "price": 1.77,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Florida Panthers @ Nashville Predators",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
   }
  }
 ]
