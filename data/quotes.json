@@ -1,338 +1,24 @@
 {
- "americanfootball_nfl": {
-  "events": [
-   {
-    "away": "Baltimore Ravens",
-    "books": {
-     "betfair_ex_au": {
-      "Baltimore Ravens": 6.0,
-      "Cincinnati Bengals": 1.19
-     },
-     "pinnacle": {
-      "Baltimore Ravens": 5.05,
-      "Cincinnati Bengals": 1.2
-     },
-     "playup": {
-      "Baltimore Ravens": 5.25,
-      "Cincinnati Bengals": 1.15
-     },
-     "sportsbet": {
-      "Baltimore Ravens": 6.0,
-      "Cincinnati Bengals": 1.13
-     }
-    },
-    "home": "Cincinnati Bengals",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Baltimore Ravens",
-        11.5,
-        1.91
-       ],
-       [
-        "Cincinnati Bengals",
-        -11.5,
-        2.0
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        51.5,
-        1.86
-       ],
-       [
-        "Under",
-        51.5,
-        2.03
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Baltimore Ravens",
-        11.5,
-        1.87
-       ],
-       [
-        "Cincinnati Bengals",
-        -11.5,
-        1.93
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        52.5,
-        1.9
-       ],
-       [
-        "Under",
-        52.5,
-        1.87
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Baltimore Ravens",
-        11.5,
-        1.9
-       ],
-       [
-        "Cincinnati Bengals",
-        -11.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        52.5,
-        1.95
-       ],
-       [
-        "Under",
-        52.5,
-        1.86
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T01:16:00Z"
-   }
-  ],
-  "ts": "2027-01-01T01:00:37.610800+00:00"
- },
  "basketball_nba": {
   "events": [
-   {
-    "away": "Los Angeles Lakers",
-    "books": {
-     "betfair_ex_au": {
-      "Los Angeles Lakers": 1.18,
-      "New Orleans Pelicans": 6.4
-     },
-     "pinnacle": {
-      "Los Angeles Lakers": 1.17,
-      "New Orleans Pelicans": 5.61
-     },
-     "playup": {
-      "Los Angeles Lakers": 1.17,
-      "New Orleans Pelicans": 5.5
-     },
-     "sportsbet": {
-      "Los Angeles Lakers": 1.16,
-      "New Orleans Pelicans": 5.6
-     }
-    },
-    "home": "New Orleans Pelicans",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -11.0,
-        1.89
-       ],
-       [
-        "New Orleans Pelicans",
-        11.0,
-        2.02
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        226.0,
-        1.93
-       ],
-       [
-        "Under",
-        226.0,
-        1.96
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -11.5,
-        1.91
-       ],
-       [
-        "New Orleans Pelicans",
-        11.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        225.5,
-        1.87
-       ],
-       [
-        "Under",
-        225.5,
-        1.92
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Los Angeles Lakers",
-        -11.5,
-        1.95
-       ],
-       [
-        "New Orleans Pelicans",
-        11.5,
-        1.85
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        225.5,
-        1.85
-       ],
-       [
-        "Under",
-        225.5,
-        1.96
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T01:10:00Z"
-   },
-   {
-    "away": "Miami Heat",
-    "books": {
-     "betfair_ex_au": {
-      "Miami Heat": 2.28,
-      "Oklahoma City Thunder": 1.78
-     },
-     "pinnacle": {
-      "Miami Heat": 2.25,
-      "Oklahoma City Thunder": 1.74
-     },
-     "playup": {
-      "Miami Heat": 2.15,
-      "Oklahoma City Thunder": 1.75
-     },
-     "sportsbet": {
-      "Miami Heat": 2.12,
-      "Oklahoma City Thunder": 1.75
-     }
-    },
-    "home": "Oklahoma City Thunder",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Miami Heat",
-        2.5,
-        2.0
-       ],
-       [
-        "Oklahoma City Thunder",
-        -2.5,
-        1.91
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        224.5,
-        1.92
-       ],
-       [
-        "Under",
-        224.5,
-        1.97
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Miami Heat",
-        2.5,
-        1.87
-       ],
-       [
-        "Oklahoma City Thunder",
-        -2.5,
-        1.92
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        225.5,
-        1.95
-       ],
-       [
-        "Under",
-        225.5,
-        1.83
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Miami Heat",
-        2.5,
-        1.9
-       ],
-       [
-        "Oklahoma City Thunder",
-        -2.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        224.5,
-        1.87
-       ],
-       [
-        "Under",
-        224.5,
-        1.93
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T01:10:00Z"
-   },
    {
     "away": "New York Knicks",
     "books": {
      "betfair_ex_au": {
-      "New York Knicks": 1.92,
-      "Phoenix Suns": 2.06
+      "New York Knicks": 1.9,
+      "Phoenix Suns": 2.08
      },
      "pinnacle": {
-      "New York Knicks": 1.88,
-      "Phoenix Suns": 2.02
+      "New York Knicks": 1.83,
+      "Phoenix Suns": 2.09
      },
      "playup": {
       "New York Knicks": 1.83,
       "Phoenix Suns": 1.95
      },
      "sportsbet": {
-      "New York Knicks": 1.81,
-      "Phoenix Suns": 2.05
+      "New York Knicks": 1.82,
+      "Phoenix Suns": 2.03
      }
     },
     "home": "Phoenix Suns",
@@ -342,24 +28,24 @@
        [
         "New York Knicks",
         -1.5,
-        1.98
+        1.93
        ],
        [
         "Phoenix Suns",
         1.5,
-        1.93
+        1.98
        ]
       ],
       "totals": [
        [
         "Over",
-        214.0,
-        1.89
+        215.0,
+        1.94
        ],
        [
         "Under",
-        214.0,
-        2.0
+        215.0,
+        1.94
        ]
       ]
      },
@@ -379,13 +65,13 @@
       "totals": [
        [
         "Over",
-        214.5,
-        1.9
+        215.5,
+        1.92
        ],
        [
         "Under",
-        214.5,
-        1.91
+        215.5,
+        1.9
        ]
       ]
      },
@@ -394,24 +80,24 @@
        [
         "New York Knicks",
         -1.5,
-        1.86
+        1.88
        ],
        [
         "Phoenix Suns",
         1.5,
-        1.94
+        1.92
        ]
       ],
       "totals": [
        [
         "Over",
         214.5,
-        1.93
+        1.87
        ],
        [
         "Under",
         214.5,
-        1.87
+        1.93
        ]
       ]
      }
@@ -419,7 +105,7 @@
     "start": "2027-01-01T02:11:00Z"
    }
   ],
-  "ts": "2027-01-01T01:00:37.610800+00:00"
+  "ts": "2027-01-01T02:00:38.123596+00:00"
  },
  "basketball_nbl": {
   "events": [
@@ -450,154 +136,14 @@
   ],
   "ts": "2027-01-01T01:00:37.610800+00:00"
  },
- "basketball_ncaab": {
-  "events": [
-   {
-    "away": "Tennessee St Tigers",
-    "books": {
-     "pinnacle": {
-      "Southern Indiana Screaming Eagles": 4.38,
-      "Tennessee St Tigers": 1.23
-     },
-     "sportsbet": {
-      "Southern Indiana Screaming Eagles": 4.25,
-      "Tennessee St Tigers": 1.2
-     }
-    },
-    "home": "Southern Indiana Screaming Eagles",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        150.5,
-        1.97
-       ],
-       [
-        "Under",
-        150.5,
-        1.85
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        150.5,
-        1.83
-       ],
-       [
-        "Under",
-        150.5,
-        1.8
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T01:30:00Z"
-   },
-   {
-    "away": "UC Santa Barbara Gauchos",
-    "books": {
-     "pinnacle": {
-      "Cal Baptist Lancers": 4.77,
-      "UC Santa Barbara Gauchos": 1.21
-     },
-     "sportsbet": {
-      "Cal Baptist Lancers": 4.6,
-      "UC Santa Barbara Gauchos": 1.17
-     }
-    },
-    "home": "Cal Baptist Lancers",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        140.0,
-        1.88
-       ],
-       [
-        "Under",
-        140.0,
-        1.94
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        139.5,
-        1.8
-       ],
-       [
-        "Under",
-        139.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T02:00:00Z"
-   },
-   {
-    "away": "Utah Tech Trailblazers",
-    "books": {
-     "pinnacle": {
-      "Idaho Vandals": 1.4,
-      "Utah Tech Trailblazers": 3.08
-     },
-     "sportsbet": {
-      "Idaho Vandals": 1.36,
-      "Utah Tech Trailblazers": 2.98
-     }
-    },
-    "home": "Idaho Vandals",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        156.0,
-        1.92
-       ],
-       [
-        "Under",
-        156.0,
-        1.9
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        155.5,
-        1.83
-       ],
-       [
-        "Under",
-        155.5,
-        1.83
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T02:00:00Z"
-   }
-  ],
-  "ts": "2027-01-01T01:00:37.610800+00:00"
- },
  "cricket_big_bash": {
   "events": [
    {
     "away": "Sydney Sixers",
     "books": {
      "betfair_ex_au": {
-      "Melbourne Renegades": 2.34,
-      "Sydney Sixers": 1.73
+      "Melbourne Renegades": 2.32,
+      "Sydney Sixers": 1.75
      },
      "pinnacle": {
       "Melbourne Renegades": 2.24,
@@ -608,8 +154,8 @@
       "Sydney Sixers": 1.65
      },
      "sportsbet": {
-      "Melbourne Renegades": 2.2,
-      "Sydney Sixers": 1.65
+      "Melbourne Renegades": 2.18,
+      "Sydney Sixers": 1.66
      }
     },
     "home": "Melbourne Renegades",
@@ -620,7 +166,7 @@
     "away": "Hobart Hurricanes",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Heat": 1.88,
+      "Brisbane Heat": 1.89,
       "Hobart Hurricanes": 2.1
      },
      "pinnacle": {
@@ -641,81 +187,28 @@
     "start": "2027-01-01T08:15:00Z"
    }
   ],
-  "ts": "2027-01-01T01:00:37.610800+00:00"
+  "ts": "2027-01-01T02:00:38.123596+00:00"
  },
  "icehockey_nhl": {
   "events": [
    {
-    "away": "Winnipeg Jets",
-    "books": {
-     "betfair_ex_au": {
-      "Calgary Flames": 2.28,
-      "Winnipeg Jets": 1.77
-     },
-     "pinnacle": {
-      "Calgary Flames": 2.28,
-      "Winnipeg Jets": 1.7
-     },
-     "playup": {
-      "Calgary Flames": 2.12,
-      "Winnipeg Jets": 1.72
-     },
-     "sportsbet": {
-      "Calgary Flames": 2.12,
-      "Winnipeg Jets": 1.73
-     }
-    },
-    "home": "Calgary Flames",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        6.0,
-        1.85
-       ],
-       [
-        "Under",
-        6.0,
-        2.04
-       ]
-      ]
-     },
-     "sportsbet": {
-      "totals": [
-       [
-        "Over",
-        6.5,
-        2.04
-       ],
-       [
-        "Under",
-        6.5,
-        1.78
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T01:10:00Z"
-   },
-   {
     "away": "New York Rangers",
     "books": {
      "betfair_ex_au": {
-      "Dallas Stars": 1.78,
-      "New York Rangers": 2.24
+      "Dallas Stars": 1.69,
+      "New York Rangers": 2.4
      },
      "pinnacle": {
-      "Dallas Stars": 1.78,
-      "New York Rangers": 2.17
+      "Dallas Stars": 1.69,
+      "New York Rangers": 2.31
      },
      "playup": {
-      "Dallas Stars": 1.72,
-      "New York Rangers": 2.12
+      "Dallas Stars": 1.65,
+      "New York Rangers": 2.25
      },
      "sportsbet": {
-      "Dallas Stars": 1.73,
-      "New York Rangers": 2.12
+      "Dallas Stars": 1.64,
+      "New York Rangers": 2.26
      }
     },
     "home": "Dallas Stars",
@@ -725,12 +218,12 @@
        [
         "Over",
         6.0,
-        1.92
+        1.91
        ],
        [
         "Under",
         6.0,
-        1.97
+        1.98
        ]
       ]
      },
@@ -752,7 +245,7 @@
     "start": "2027-01-01T02:10:00Z"
    }
   ],
-  "ts": "2027-01-01T01:00:37.610800+00:00"
+  "ts": "2027-01-01T02:00:38.123596+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -761,13 +254,13 @@
     "books": {
      "betfair_ex_au": {
       "Adelaide United": 3.1,
-      "Auckland FC": 2.28,
+      "Auckland FC": 2.26,
       "Draw": 4.0
      },
      "pinnacle": {
       "Adelaide United": 3.0,
-      "Auckland FC": 2.24,
-      "Draw": 3.98
+      "Auckland FC": 2.23,
+      "Draw": 3.99
      },
      "playup": {
       "Adelaide United": 2.9,
@@ -818,7 +311,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.7,
-      "Macarthur FC": 4.6,
+      "Macarthur FC": 4.7,
       "Western Sydney Wanderers": 1.71
      },
      "pinnacle": {
@@ -828,8 +321,8 @@
      },
      "playup": {
       "Draw": 4.4,
-      "Macarthur FC": 4.5,
-      "Western Sydney Wanderers": 1.6
+      "Macarthur FC": 4.35,
+      "Western Sydney Wanderers": 1.63
      },
      "sportsbet": {
       "Draw": 4.4,
@@ -871,7 +364,7 @@
     "start": "2027-01-01T08:00:00Z"
    }
   ],
-  "ts": "2027-01-01T01:00:37.610800+00:00"
+  "ts": "2027-01-01T02:00:38.123596+00:00"
  },
  "soccer_efl_champ": {
   "events": [
