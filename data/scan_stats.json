@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-30T09:00:38.413367+00:00",
-  "markets": 26,
-  "markets_sharp": 11,
-  "outcomes": 89,
-  "capped": 2,
-  "flagged": 0,
-  "best": {
-   "gap": 8.135,
-   "ev_pct": 10.64,
-   "threshold_pct": 2.5,
-   "price": 1.43,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-30T10:01:04.435978+00:00",
   "markets": 9,
   "markets_sharp": 8,
@@ -698,6 +679,25 @@
    "outcome": "Lincoln City",
    "book": "Betfair",
    "matchup": "Lincoln City @ Norwich City",
+   "sport_key": "soccer_efl_champ",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2027-01-01T10:00:38.806967+00:00",
+  "markets": 25,
+  "markets_sharp": 17,
+  "outcomes": 176,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 0.116,
+   "ev_pct": 8.47,
+   "threshold_pct": 8.36,
+   "price": 10.5,
+   "outcome": "Preston North End",
+   "book": "Betfair",
+   "matchup": "Preston North End @ Middlesbrough",
    "sport_key": "soccer_efl_champ",
    "anchor": "pinnacle"
   }
