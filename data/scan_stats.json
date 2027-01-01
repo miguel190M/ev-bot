@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-30T20:00:56.488413+00:00",
-  "markets": 111,
-  "markets_sharp": 78,
-  "outcomes": 537,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 10.265,
-   "ev_pct": 12.77,
-   "threshold_pct": 2.5,
-   "price": 1.4,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-30T21:00:46.647949+00:00",
-  "markets": 79,
-  "markets_sharp": 56,
-  "outcomes": 337,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 9.04,
-   "ev_pct": 11.54,
-   "threshold_pct": 2.5,
-   "price": 1.4,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-30T22:00:39.196762+00:00",
   "markets": 91,
   "markets_sharp": 66,
@@ -695,6 +657,25 @@
    "ev_pct": 3.12,
    "threshold_pct": 2.58,
    "price": 1.79,
+   "outcome": "Under 6.5",
+   "book": "SportsBet",
+   "matchup": "Philadelphia Flyers @ San Jose Sharks",
+   "sport_key": "icehockey_nhl",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2027-01-01T21:00:55.541518+00:00",
+  "markets": 31,
+  "markets_sharp": 23,
+  "outcomes": 190,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.484,
+   "ev_pct": 6.08,
+   "threshold_pct": 2.6,
+   "price": 1.8,
    "outcome": "Under 6.5",
    "book": "SportsBet",
    "matchup": "Philadelphia Flyers @ San Jose Sharks",
