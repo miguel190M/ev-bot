@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-30T12:00:49.739469+00:00",
-  "markets": 16,
-  "markets_sharp": 11,
-  "outcomes": 109,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 8.135,
-   "ev_pct": 10.64,
-   "threshold_pct": 2.5,
-   "price": 1.43,
-   "outcome": "Masataka Taniguchi",
-   "book": "SportsBet",
-   "matchup": "Erick Rosa @ Masataka Taniguchi",
-   "sport_key": "boxing_boxing",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-30T13:00:40.464328+00:00",
   "markets": 91,
   "markets_sharp": 50,
@@ -697,6 +678,25 @@
    "price": 2.5,
    "outcome": "Sydney Thunder",
    "book": "Betfair",
+   "matchup": "Perth Scorchers @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
+   "anchor": "retail_consensus"
+  }
+ },
+ {
+  "ts": "2027-01-01T13:00:35.210171+00:00",
+  "markets": 4,
+  "markets_sharp": 3,
+  "outcomes": 32,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -3.15,
+   "ev_pct": 0.55,
+   "threshold_pct": 3.7,
+   "price": 2.35,
+   "outcome": "Sydney Thunder",
+   "book": "NextBet",
    "matchup": "Perth Scorchers @ Sydney Thunder",
    "sport_key": "cricket_big_bash",
    "anchor": "retail_consensus"

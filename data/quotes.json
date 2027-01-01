@@ -5,11 +5,11 @@
     "away": "Iowa Hawkeyes",
     "books": {
      "betfair_ex_au": {
-      "Iowa Hawkeyes": 4.5,
-      "Notre Dame Fighting Irish": 1.27
+      "Iowa Hawkeyes": 4.4,
+      "Notre Dame Fighting Irish": 1.28
      },
      "pinnacle": {
-      "Iowa Hawkeyes": 4.1,
+      "Iowa Hawkeyes": 4.17,
       "Notre Dame Fighting Irish": 1.26
      },
      "playup": {
@@ -17,8 +17,8 @@
       "Notre Dame Fighting Irish": 1.23
      },
      "sportsbet": {
-      "Iowa Hawkeyes": 4.0,
-      "Notre Dame Fighting Irish": 1.22
+      "Iowa Hawkeyes": 4.25,
+      "Notre Dame Fighting Irish": 1.2
      }
     },
     "home": "Notre Dame Fighting Irish",
@@ -33,8 +33,8 @@
       "Georgia Bulldogs": 1.13
      },
      "pinnacle": {
-      "BYU Cougars": 7.14,
-      "Georgia Bulldogs": 1.11
+      "BYU Cougars": 7.36,
+      "Georgia Bulldogs": 1.12
      },
      "playup": {
       "BYU Cougars": 6.75,
@@ -48,9 +48,33 @@
     "home": "Georgia Bulldogs",
     "lines": {},
     "start": "2027-01-01T21:00:00Z"
+   },
+   {
+    "away": "Texas Longhorns",
+    "books": {
+     "betfair_ex_au": {
+      "Texas Longhorns": 1.62,
+      "Wake Forest Demon Deacons": 2.56
+     },
+     "pinnacle": {
+      "Texas Longhorns": 1.59,
+      "Wake Forest Demon Deacons": 2.51
+     },
+     "playup": {
+      "Texas Longhorns": 1.55,
+      "Wake Forest Demon Deacons": 2.45
+     },
+     "sportsbet": {
+      "Texas Longhorns": 1.54,
+      "Wake Forest Demon Deacons": 2.37
+     }
+    },
+    "home": "Wake Forest Demon Deacons",
+    "lines": {},
+    "start": "2027-01-02T01:00:00Z"
    }
   ],
-  "ts": "2027-01-01T09:00:35.697654+00:00"
+  "ts": "2027-01-01T13:00:35.207782+00:00"
  },
  "basketball_nba": {
   "events": [
@@ -572,12 +596,12 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Perth Scorchers": 1.65,
-      "Sydney Thunder": 2.5
+      "Perth Scorchers": 1.71,
+      "Sydney Thunder": 2.34
      },
      "playup": {
-      "Perth Scorchers": 1.65,
-      "Sydney Thunder": 2.25
+      "Perth Scorchers": 1.6,
+      "Sydney Thunder": 2.35
      },
      "sportsbet": {
       "Perth Scorchers": 1.65,
@@ -589,7 +613,7 @@
     "start": "2027-01-02T08:15:00Z"
    }
   ],
-  "ts": "2027-01-01T12:00:44.402888+00:00"
+  "ts": "2027-01-01T13:00:35.207782+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -863,63 +887,6 @@
  },
  "soccer_efl_champ": {
   "events": [
-   {
-    "away": "Wolverhampton Wanderers",
-    "books": {
-     "betfair_ex_au": {
-      "Draw": 3.5,
-      "Millwall": 3.7,
-      "Wolverhampton Wanderers": 2.22
-     },
-     "pinnacle": {
-      "Draw": 3.45,
-      "Millwall": 3.36,
-      "Wolverhampton Wanderers": 2.26
-     },
-     "playup": {
-      "Draw": 3.35,
-      "Millwall": 3.3,
-      "Wolverhampton Wanderers": 2.08
-     },
-     "sportsbet": {
-      "Draw": 3.35,
-      "Millwall": 3.5,
-      "Wolverhampton Wanderers": 2.15
-     }
-    },
-    "home": "Millwall",
-    "lines": {
-     "pinnacle": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.99
-       ],
-       [
-        "Under",
-        2.5,
-        1.9
-       ]
-      ]
-     },
-     "playup": {
-      "totals": [
-       [
-        "Over",
-        2.5,
-        1.88
-       ],
-       [
-        "Under",
-        2.5,
-        1.88
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-01T12:30:00Z"
-   },
    {
     "away": "Portsmouth",
     "books": {
