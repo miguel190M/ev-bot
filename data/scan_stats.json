@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-29T23:00:41.293930+00:00",
-  "markets": 136,
-  "markets_sharp": 74,
-  "outcomes": 610,
-  "capped": 13,
-  "flagged": 0,
-  "best": {
-   "gap": -1.993,
-   "ev_pct": 0.51,
-   "threshold_pct": 2.5,
-   "price": 1.1,
-   "outcome": "Colorado Buffaloes",
-   "book": "TAB",
-   "matchup": "Denver Pioneers @ Colorado Buffaloes",
-   "sport_key": "basketball_ncaab",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-30T00:00:40.282340+00:00",
-  "markets": 109,
-  "markets_sharp": 60,
-  "outcomes": 524,
-  "capped": 8,
-  "flagged": 0,
-  "best": {
-   "gap": -2.004,
-   "ev_pct": -0.9,
-   "threshold_pct": 1.1,
-   "price": 1.05,
-   "outcome": "Nevada Wolf Pack",
-   "book": "TAB",
-   "matchup": "South Dakota St Jackrabbits @ Nevada Wolf Pack",
-   "sport_key": "basketball_ncaab",
-   "anchor": "retail_consensus"
-  }
- },
- {
   "ts": "2026-12-30T01:00:36.985162+00:00",
   "markets": 63,
   "markets_sharp": 39,
@@ -693,6 +655,25 @@
   "best": {
    "gap": 2.087,
    "ev_pct": 7.27,
+   "threshold_pct": 5.18,
+   "price": 6.05,
+   "outcome": "Baltimore Ravens",
+   "book": "SportsBet",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "sport_key": "americanfootball_nfl",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2027-01-01T00:00:54.999690+00:00",
+  "markets": 35,
+  "markets_sharp": 25,
+  "outcomes": 192,
+  "capped": 1,
+  "flagged": 0,
+  "best": {
+   "gap": 1.858,
+   "ev_pct": 7.04,
    "threshold_pct": 5.18,
    "price": 6.05,
    "outcome": "Baltimore Ravens",
