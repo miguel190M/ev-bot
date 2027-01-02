@@ -72,6 +72,114 @@
   ],
   "ts": "2027-01-02T09:00:34.071352+00:00"
  },
+ "americanfootball_nfl": {
+  "events": [
+   {
+    "away": "Washington Commanders",
+    "books": {
+     "betfair_ex_au": {
+      "Jacksonville Jaguars": 1.36,
+      "Washington Commanders": 3.7
+     },
+     "pinnacle": {
+      "Jacksonville Jaguars": 1.32,
+      "Washington Commanders": 3.58
+     },
+     "playup": {
+      "Jacksonville Jaguars": 1.3,
+      "Washington Commanders": 3.4
+     },
+     "sportsbet": {
+      "Jacksonville Jaguars": 1.31,
+      "Washington Commanders": 3.5
+     }
+    },
+    "home": "Jacksonville Jaguars",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Jacksonville Jaguars",
+        -7.0,
+        2.04
+       ],
+       [
+        "Washington Commanders",
+        7.0,
+        1.85
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        43.0,
+        1.89
+       ],
+       [
+        "Under",
+        43.0,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Jacksonville Jaguars",
+        -6.5,
+        1.91
+       ],
+       [
+        "Washington Commanders",
+        6.5,
+        1.88
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        43.5,
+        1.87
+       ],
+       [
+        "Under",
+        43.5,
+        1.9
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Jacksonville Jaguars",
+        -6.5,
+        1.9
+       ],
+       [
+        "Washington Commanders",
+        6.5,
+        1.9
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        43.5,
+        1.9
+       ],
+       [
+        "Under",
+        43.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T21:31:00Z"
+   }
+  ],
+  "ts": "2027-01-02T10:00:36.445358+00:00"
+ },
  "basketball_nba": {
   "events": [
    {
@@ -3385,7 +3493,7 @@
     "books": {
      "betfair_ex_au": {
       "Adelaide Strikers": 2.24,
-      "Sydney Sixers": 1.71
+      "Sydney Sixers": 1.72
      },
      "playup": {
       "Adelaide Strikers": 2.12,
@@ -3401,7 +3509,7 @@
     "start": "2027-01-03T08:15:00Z"
    }
   ],
-  "ts": "2027-01-02T09:00:34.071352+00:00"
+  "ts": "2027-01-02T10:00:36.445358+00:00"
  },
  "cricket_odi": {
   "events": [
@@ -3426,7 +3534,7 @@
     "start": "2027-01-03T08:30:00Z"
    }
   ],
-  "ts": "2027-01-02T09:00:34.071352+00:00"
+  "ts": "2027-01-02T10:00:36.445358+00:00"
  },
  "cricket_test_match": {
   "events": [
@@ -3444,7 +3552,7 @@
     "start": "2027-01-03T08:30:00Z"
    }
   ],
-  "ts": "2027-01-02T09:00:34.071352+00:00"
+  "ts": "2027-01-02T10:00:36.445358+00:00"
  },
  "icehockey_nhl": {
   "events": [
@@ -3687,13 +3795,13 @@
     "books": {
      "betfair_ex_au": {
       "Brighton and Hove Albion": 1.84,
-      "Draw": 4.4,
-      "Manchester United": 4.2
+      "Draw": 4.3,
+      "Manchester United": 4.3
      },
      "pinnacle": {
       "Brighton and Hove Albion": 1.83,
       "Draw": 4.16,
-      "Manchester United": 4.13
+      "Manchester United": 4.11
      },
      "playup": {
       "Brighton and Hove Albion": 1.8,
@@ -3745,12 +3853,12 @@
      "betfair_ex_au": {
       "Arsenal": 1.17,
       "Draw": 9.4,
-      "Ipswich Town": 23.0
+      "Ipswich Town": 24.0
      },
      "pinnacle": {
       "Arsenal": 1.16,
-      "Draw": 8.14,
-      "Ipswich Town": 19.87
+      "Draw": 8.16,
+      "Ipswich Town": 19.93
      },
      "playup": {
       "Arsenal": 1.15,
@@ -3800,23 +3908,23 @@
     "away": "Crystal Palace",
     "books": {
      "betfair_ex_au": {
-      "Brentford": 1.62,
-      "Crystal Palace": 6.2,
-      "Draw": 4.4
+      "Brentford": 1.59,
+      "Crystal Palace": 6.4,
+      "Draw": 4.5
      },
      "pinnacle": {
-      "Brentford": 1.59,
-      "Crystal Palace": 5.78,
-      "Draw": 4.35
+      "Brentford": 1.56,
+      "Crystal Palace": 6.04,
+      "Draw": 4.42
      },
      "playup": {
-      "Brentford": 1.55,
+      "Brentford": 1.52,
       "Crystal Palace": 5.5,
-      "Draw": 4.2
+      "Draw": 4.3
      },
      "sportsbet": {
-      "Brentford": 1.56,
-      "Crystal Palace": 5.8,
+      "Brentford": 1.54,
+      "Crystal Palace": 5.9,
       "Draw": 4.2
      }
     },
@@ -3827,12 +3935,12 @@
        [
         "Over",
         3.0,
-        2.14
+        2.13
        ],
        [
         "Under",
         3.0,
-        1.79
+        1.81
        ]
       ]
      },
@@ -3862,18 +3970,18 @@
       "Liverpool": 1.25
      },
      "pinnacle": {
-      "Coventry City": 11.8,
-      "Draw": 6.95,
+      "Coventry City": 11.56,
+      "Draw": 7.0,
       "Liverpool": 1.24
      },
      "playup": {
       "Coventry City": 11.0,
-      "Draw": 6.5,
+      "Draw": 6.75,
       "Liverpool": 1.22
      },
      "sportsbet": {
-      "Coventry City": 12.0,
-      "Draw": 6.75,
+      "Coventry City": 11.0,
+      "Draw": 7.0,
       "Liverpool": 1.21
      }
     },
@@ -3884,12 +3992,12 @@
        [
         "Over",
         3.5,
-        1.94
+        1.85
        ],
        [
         "Under",
         3.5,
-        1.94
+        2.05
        ]
       ]
      },
@@ -3898,12 +4006,12 @@
        [
         "Over",
         3.5,
-        1.88
+        1.83
        ],
        [
         "Under",
         3.5,
-        1.9
+        1.95
        ]
       ]
      }
@@ -3915,7 +4023,7 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 3.55,
-      "Fulham": 4.6,
+      "Fulham": 4.7,
       "Nottingham Forest": 1.96
      },
      "pinnacle": {
@@ -4012,7 +4120,7 @@
        [
         "Over",
         2.5,
-        2.45
+        2.5
        ],
        [
         "Under",
@@ -4028,24 +4136,24 @@
     "away": "Aston Villa",
     "books": {
      "betfair_ex_au": {
-      "Aston Villa": 3.45,
+      "Aston Villa": 3.4,
       "Bournemouth": 2.2,
       "Draw": 3.85
      },
      "pinnacle": {
-      "Aston Villa": 3.42,
-      "Bournemouth": 2.14,
-      "Draw": 3.77
+      "Aston Villa": 3.43,
+      "Bournemouth": 2.16,
+      "Draw": 3.7
      },
      "playup": {
       "Aston Villa": 3.2,
       "Bournemouth": 2.1,
-      "Draw": 3.6
+      "Draw": 3.55
      },
      "sportsbet": {
       "Aston Villa": 3.3,
-      "Bournemouth": 2.1,
-      "Draw": 3.7
+      "Bournemouth": 2.12,
+      "Draw": 3.6
      }
     },
     "home": "Bournemouth",
@@ -4055,12 +4163,12 @@
        [
         "Over",
         3.0,
-        1.91
+        2.0
        ],
        [
         "Under",
         3.0,
-        2.0
+        1.91
        ]
       ]
      },
@@ -4068,13 +4176,13 @@
       "totals": [
        [
         "Over",
-        3.5,
-        2.35
+        2.5,
+        1.6
        ],
        [
         "Under",
-        3.5,
-        1.58
+        2.5,
+        2.3
        ]
       ]
      }
@@ -4082,7 +4190,7 @@
     "start": "2027-01-02T17:30:00Z"
    }
   ],
-  "ts": "2027-01-02T09:00:34.071352+00:00"
+  "ts": "2027-01-02T10:00:36.445358+00:00"
  },
  "soccer_france_ligue_one": {
   "events": [
@@ -4382,11 +4490,11 @@
      "betfair_ex_au": {
       "Cagliari": 2.84,
       "Draw": 3.05,
-      "Genoa": 3.05
+      "Genoa": 3.1
      },
      "pinnacle": {
       "Cagliari": 2.81,
-      "Draw": 2.97,
+      "Draw": 2.98,
       "Genoa": 3.01
      },
      "playup": {
@@ -4407,12 +4515,12 @@
        [
         "Over",
         2.0,
-        1.87
+        1.85
        ],
        [
         "Under",
         2.0,
-        2.04
+        2.06
        ]
       ]
      },
@@ -4442,9 +4550,9 @@
       "Lazio": 2.08
      },
      "pinnacle": {
-      "Draw": 3.88,
-      "Fiorentina": 3.61,
-      "Lazio": 2.05
+      "Draw": 3.89,
+      "Fiorentina": 3.62,
+      "Lazio": 2.04
      },
      "playup": {
       "Draw": 3.7,
@@ -4499,9 +4607,9 @@
       "Venezia": 3.4
      },
      "pinnacle": {
-      "Draw": 3.33,
-      "Torino": 2.37,
-      "Venezia": 3.31
+      "Draw": 3.36,
+      "Torino": 2.35,
+      "Venezia": 3.3
      },
      "playup": {
       "Draw": 3.15,
@@ -4521,12 +4629,12 @@
        [
         "Over",
         2.5,
-        2.07
+        2.03
        ],
        [
         "Under",
         2.5,
-        1.85
+        1.88
        ]
       ]
      },
@@ -4551,8 +4659,8 @@
     "away": "Frosinone",
     "books": {
      "betfair_ex_au": {
-      "AS Roma": 1.43,
-      "Draw": 6.2,
+      "AS Roma": 1.44,
+      "Draw": 6.0,
       "Frosinone": 6.8
      },
      "pinnacle": {
@@ -4613,7 +4721,7 @@
       "Monza": 4.4
      },
      "pinnacle": {
-      "AC Milan": 1.92,
+      "AC Milan": 1.93,
       "Draw": 3.71,
       "Monza": 4.28
      },
@@ -4662,7 +4770,7 @@
     "start": "2027-01-02T19:45:00Z"
    }
   ],
-  "ts": "2027-01-02T09:00:34.071352+00:00"
+  "ts": "2027-01-02T10:00:36.445358+00:00"
  },
  "soccer_spain_la_liga": {
   "events": [
@@ -4670,19 +4778,19 @@
     "away": "Atl\u00e9tico Madrid",
     "books": {
      "betfair_ex_au": {
-      "Atl\u00e9tico Madrid": 1.69,
+      "Atl\u00e9tico Madrid": 1.7,
       "Draw": 4.2,
-      "Rayo Vallecano": 5.7
+      "Rayo Vallecano": 5.6
      },
      "pinnacle": {
-      "Atl\u00e9tico Madrid": 1.66,
-      "Draw": 4.19,
-      "Rayo Vallecano": 5.25
+      "Atl\u00e9tico Madrid": 1.68,
+      "Draw": 4.13,
+      "Rayo Vallecano": 5.21
      },
      "playup": {
-      "Atl\u00e9tico Madrid": 1.63,
-      "Draw": 3.85,
-      "Rayo Vallecano": 4.85
+      "Atl\u00e9tico Madrid": 1.65,
+      "Draw": 3.75,
+      "Rayo Vallecano": 4.75
      },
      "sportsbet": {
       "Atl\u00e9tico Madrid": 1.64,
@@ -4697,12 +4805,12 @@
        [
         "Over",
         2.75,
-        1.9
+        1.95
        ],
        [
         "Under",
         2.75,
-        2.01
+        1.95
        ]
       ]
      },
@@ -4711,12 +4819,12 @@
        [
         "Over",
         2.5,
-        1.68
+        1.7
        ],
        [
         "Under",
         2.5,
-        2.15
+        2.1
        ]
       ]
      }
@@ -4742,9 +4850,9 @@
       "Valencia": 2.55
      },
      "sportsbet": {
-      "Draw": 3.15,
+      "Draw": 3.1,
       "Levante": 2.75,
-      "Valencia": 2.65
+      "Valencia": 2.7
      }
     },
     "home": "Levante",
@@ -4784,13 +4892,13 @@
     "away": "CA Osasuna",
     "books": {
      "betfair_ex_au": {
-      "CA Osasuna": 5.4,
+      "CA Osasuna": 5.3,
       "Draw": 4.3,
       "Real Sociedad": 1.71
      },
      "pinnacle": {
-      "CA Osasuna": 5.08,
-      "Draw": 4.26,
+      "CA Osasuna": 5.09,
+      "Draw": 4.25,
       "Real Sociedad": 1.67
      },
      "playup": {
@@ -4799,8 +4907,8 @@
       "Real Sociedad": 1.6
      },
      "sportsbet": {
-      "CA Osasuna": 4.9,
-      "Draw": 4.2,
+      "CA Osasuna": 5.1,
+      "Draw": 4.0,
       "Real Sociedad": 1.65
      }
     },
@@ -4811,7 +4919,7 @@
        [
         "Over",
         3.0,
-        2.01
+        2.02
        ],
        [
         "Under",
@@ -4842,8 +4950,8 @@
     "books": {
      "betfair_ex_au": {
       "Barcelona": 1.21,
-      "Draw": 9.0,
-      "Espanyol": 14.5
+      "Draw": 8.8,
+      "Espanyol": 15.0
      },
      "pinnacle": {
       "Barcelona": 1.19,
@@ -4856,9 +4964,9 @@
       "Espanyol": 12.0
      },
      "sportsbet": {
-      "Barcelona": 1.17,
-      "Draw": 8.25,
-      "Espanyol": 13.0
+      "Barcelona": 1.16,
+      "Draw": 8.0,
+      "Espanyol": 14.0
      }
     },
     "home": "Espanyol",
@@ -4895,6 +5003,6 @@
     "start": "2027-01-02T20:00:00Z"
    }
   ],
-  "ts": "2027-01-02T09:00:34.071352+00:00"
+  "ts": "2027-01-02T10:00:36.445358+00:00"
  }
 }
