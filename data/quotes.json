@@ -1,12 +1,41 @@
 {
+ "americanfootball_ncaaf": {
+  "events": [
+   {
+    "away": "Oklahoma Sooners",
+    "books": {
+     "betfair_ex_au": {
+      "Oklahoma Sooners": 1.89,
+      "Wisconsin Badgers": 2.08
+     },
+     "pinnacle": {
+      "Oklahoma Sooners": 1.84,
+      "Wisconsin Badgers": 2.06
+     },
+     "playup": {
+      "Oklahoma Sooners": 1.82,
+      "Wisconsin Badgers": 2.0
+     },
+     "sportsbet": {
+      "Oklahoma Sooners": 1.81,
+      "Wisconsin Badgers": 1.92
+     }
+    },
+    "home": "Wisconsin Badgers",
+    "lines": {},
+    "start": "2027-01-02T17:00:00Z"
+   }
+  ],
+  "ts": "2027-01-02T05:00:36.102010+00:00"
+ },
  "basketball_nbl": {
   "events": [
    {
     "away": "Cairns Taipans",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 2.34,
-      "Illawarra Hawks": 1.72
+      "Cairns Taipans": 2.3,
+      "Illawarra Hawks": 1.74
      },
      "pinnacle": {
       "Cairns Taipans": 2.26,
@@ -29,20 +58,20 @@
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.48,
-      "S.E. Melbourne Phoenix": 2.94
+      "Adelaide 36ers": 1.5,
+      "S.E. Melbourne Phoenix": 2.92
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.45,
-      "S.E. Melbourne Phoenix": 2.8
+      "Adelaide 36ers": 1.44,
+      "S.E. Melbourne Phoenix": 2.81
      },
      "playup": {
       "Adelaide 36ers": 1.45,
       "S.E. Melbourne Phoenix": 2.6
      },
      "sportsbet": {
-      "Adelaide 36ers": 1.52,
-      "S.E. Melbourne Phoenix": 2.55
+      "Adelaide 36ers": 1.51,
+      "S.E. Melbourne Phoenix": 2.56
      }
     },
     "home": "Adelaide 36ers",
@@ -50,7 +79,427 @@
     "start": "2027-01-02T08:30:00Z"
    }
   ],
-  "ts": "2027-01-02T04:00:37.378344+00:00"
+  "ts": "2027-01-02T05:00:36.102010+00:00"
+ },
+ "basketball_ncaab": {
+  "events": [
+   {
+    "away": "Arizona Wildcats",
+    "books": {
+     "betfair_ex_au": {
+      "Arizona Wildcats": 2.3,
+      "Iowa State Cyclones": 1.71
+     },
+     "pinnacle": {
+      "Arizona Wildcats": 2.3,
+      "Iowa State Cyclones": 1.66
+     },
+     "sportsbet": {
+      "Arizona Wildcats": 2.21,
+      "Iowa State Cyclones": 1.62
+     }
+    },
+    "home": "Iowa State Cyclones",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        150.5,
+        1.97
+       ],
+       [
+        "Under",
+        150.5,
+        1.85
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        149.5,
+        1.8
+       ],
+       [
+        "Under",
+        149.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Kansas St Wildcats",
+    "books": {
+     "betfair_ex_au": {
+      "Baylor Bears": 1.08,
+      "Kansas St Wildcats": 10.5
+     },
+     "pinnacle": {
+      "Baylor Bears": 1.07,
+      "Kansas St Wildcats": 9.75
+     },
+     "sportsbet": {
+      "Baylor Bears": 1.06,
+      "Kansas St Wildcats": 8.0
+     }
+    },
+    "home": "Baylor Bears",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        155.0,
+        1.93
+       ],
+       [
+        "Under",
+        155.0,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        154.5,
+        1.8
+       ],
+       [
+        "Under",
+        154.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Towson Tigers",
+    "books": {
+     "pinnacle": {
+      "Campbell Fighting Camels": 1.68,
+      "Towson Tigers": 2.25
+     },
+     "sportsbet": {
+      "Campbell Fighting Camels": 1.66,
+      "Towson Tigers": 2.13
+     }
+    },
+    "home": "Campbell Fighting Camels",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        140.5,
+        1.91
+       ],
+       [
+        "Under",
+        140.5,
+        1.91
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        139.5,
+        1.8
+       ],
+       [
+        "Under",
+        139.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Texas Tech Red Raiders",
+    "books": {
+     "betfair_ex_au": {
+      "Cincinnati Bearcats": 1.9,
+      "Texas Tech Red Raiders": 2.02
+     },
+     "pinnacle": {
+      "Cincinnati Bearcats": 1.85,
+      "Texas Tech Red Raiders": 2.01
+     },
+     "sportsbet": {
+      "Cincinnati Bearcats": 1.77,
+      "Texas Tech Red Raiders": 1.97
+     }
+    },
+    "home": "Cincinnati Bearcats",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        138.0,
+        1.85
+       ],
+       [
+        "Under",
+        138.0,
+        1.97
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        137.5,
+        1.83
+       ],
+       [
+        "Under",
+        137.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Georgia Tech Yellow Jackets",
+    "books": {
+     "betfair_ex_au": {
+      "Georgia Tech Yellow Jackets": 13.0,
+      "Syracuse Orange": 1.06
+     },
+     "pinnacle": {
+      "Georgia Tech Yellow Jackets": 11.49,
+      "Syracuse Orange": 1.05
+     },
+     "sportsbet": {
+      "Georgia Tech Yellow Jackets": 9.5,
+      "Syracuse Orange": 1.04
+     }
+    },
+    "home": "Syracuse Orange",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        149.0,
+        1.93
+       ],
+       [
+        "Under",
+        149.0,
+        1.89
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        148.5,
+        1.83
+       ],
+       [
+        "Under",
+        148.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Ohio State Buckeyes",
+    "books": {
+     "betfair_ex_au": {
+      "Iowa Hawkeyes": 1.65,
+      "Ohio State Buckeyes": 2.42
+     },
+     "pinnacle": {
+      "Iowa Hawkeyes": 1.62,
+      "Ohio State Buckeyes": 2.38
+     },
+     "sportsbet": {
+      "Iowa Hawkeyes": 1.56,
+      "Ohio State Buckeyes": 2.33
+     }
+    },
+    "home": "Iowa Hawkeyes",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        141.0,
+        1.84
+       ],
+       [
+        "Under",
+        141.0,
+        1.98
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        141.5,
+        1.83
+       ],
+       [
+        "Under",
+        141.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "New Hampshire Wildcats",
+    "books": {
+     "sportsbet": {
+      "New Hampshire Wildcats": 3.45,
+      "UMass Lowell River Hawks": 1.28
+     }
+    },
+    "home": "UMass Lowell River Hawks",
+    "lines": {
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        138.5,
+        1.8
+       ],
+       [
+        "Under",
+        138.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Rutgers Scarlet Knights",
+    "books": {
+     "betfair_ex_au": {
+      "Purdue Boilermakers": 1.27,
+      "Rutgers Scarlet Knights": 4.3
+     },
+     "pinnacle": {
+      "Purdue Boilermakers": 1.27,
+      "Rutgers Scarlet Knights": 4.01
+     },
+     "sportsbet": {
+      "Purdue Boilermakers": 1.25,
+      "Rutgers Scarlet Knights": 3.8
+     }
+    },
+    "home": "Purdue Boilermakers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        149.5,
+        1.88
+       ],
+       [
+        "Under",
+        149.5,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        150.5,
+        1.83
+       ],
+       [
+        "Under",
+        150.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   },
+   {
+    "away": "Seton Hall Pirates",
+    "books": {
+     "betfair_ex_au": {
+      "Seton Hall Pirates": 3.85,
+      "Xavier Musketeers": 1.32
+     },
+     "pinnacle": {
+      "Seton Hall Pirates": 3.57,
+      "Xavier Musketeers": 1.32
+     },
+     "sportsbet": {
+      "Seton Hall Pirates": 3.45,
+      "Xavier Musketeers": 1.28
+     }
+    },
+    "home": "Xavier Musketeers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        141.0,
+        1.88
+       ],
+       [
+        "Under",
+        141.0,
+        1.93
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        141.5,
+        1.83
+       ],
+       [
+        "Under",
+        141.5,
+        1.83
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T17:00:00Z"
+   }
+  ],
+  "ts": "2027-01-02T05:00:36.102010+00:00"
  },
  "cricket_big_bash": {
   "events": [
@@ -58,8 +507,8 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Perth Scorchers": 1.76,
-      "Sydney Thunder": 2.3
+      "Perth Scorchers": 1.78,
+      "Sydney Thunder": 2.26
      },
      "pinnacle": {
       "Perth Scorchers": 1.66,
@@ -70,8 +519,8 @@
       "Sydney Thunder": 2.25
      },
      "sportsbet": {
-      "Perth Scorchers": 1.65,
-      "Sydney Thunder": 2.2
+      "Perth Scorchers": 1.66,
+      "Sydney Thunder": 2.18
      }
     },
     "home": "Sydney Thunder",
@@ -79,7 +528,7 @@
     "start": "2027-01-02T08:15:00Z"
    }
   ],
-  "ts": "2027-01-02T04:00:37.378344+00:00"
+  "ts": "2027-01-02T05:00:36.102010+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -330,8 +779,8 @@
       "Manchester United": 4.3
      },
      "pinnacle": {
-      "Brighton and Hove Albion": 1.78,
-      "Draw": 4.23,
+      "Brighton and Hove Albion": 1.79,
+      "Draw": 4.19,
       "Manchester United": 4.24
      },
      "playup": {
@@ -352,12 +801,12 @@
        [
         "Over",
         3.0,
-        1.83
+        1.81
        ],
        [
         "Under",
         3.0,
-        2.08
+        2.09
        ]
       ]
      },
@@ -366,20 +815,305 @@
        [
         "Over",
         3.5,
-        2.3
+        2.25
        ],
        [
         "Under",
         3.5,
-        1.6
+        1.63
        ]
       ]
      }
     },
     "start": "2027-01-02T12:30:00Z"
+   },
+   {
+    "away": "Ipswich Town",
+    "books": {
+     "betfair_ex_au": {
+      "Arsenal": 1.16,
+      "Draw": 9.4,
+      "Ipswich Town": 26.0
+     },
+     "pinnacle": {
+      "Arsenal": 1.15,
+      "Draw": 8.77,
+      "Ipswich Town": 18.44
+     },
+     "playup": {
+      "Arsenal": 1.13,
+      "Draw": 8.5,
+      "Ipswich Town": 19.0
+     },
+     "sportsbet": {
+      "Arsenal": 1.13,
+      "Draw": 8.75,
+      "Ipswich Town": 19.0
+     }
+    },
+    "home": "Arsenal",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        1.89
+       ],
+       [
+        "Under",
+        3.25,
+        1.98
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.08
+       ],
+       [
+        "Under",
+        3.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   },
+   {
+    "away": "Crystal Palace",
+    "books": {
+     "betfair_ex_au": {
+      "Brentford": 1.6,
+      "Crystal Palace": 6.2,
+      "Draw": 4.5
+     },
+     "pinnacle": {
+      "Brentford": 1.55,
+      "Crystal Palace": 5.97,
+      "Draw": 4.52
+     },
+     "playup": {
+      "Brentford": 1.52,
+      "Crystal Palace": 5.5,
+      "Draw": 4.4
+     },
+     "sportsbet": {
+      "Brentford": 1.55,
+      "Crystal Palace": 5.7,
+      "Draw": 4.3
+     }
+    },
+    "home": "Brentford",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        1.99
+       ],
+       [
+        "Under",
+        3.0,
+        1.89
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.58
+       ],
+       [
+        "Under",
+        2.5,
+        2.35
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   },
+   {
+    "away": "Coventry City",
+    "books": {
+     "betfair_ex_au": {
+      "Coventry City": 13.5,
+      "Draw": 7.4,
+      "Liverpool": 1.25
+     },
+     "pinnacle": {
+      "Coventry City": 11.66,
+      "Draw": 7.02,
+      "Liverpool": 1.23
+     },
+     "playup": {
+      "Coventry City": 12.0,
+      "Draw": 6.75,
+      "Liverpool": 1.2
+     },
+     "sportsbet": {
+      "Coventry City": 12.0,
+      "Draw": 6.75,
+      "Liverpool": 1.21
+     }
+    },
+    "home": "Liverpool",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.93
+       ],
+       [
+        "Under",
+        3.5,
+        1.93
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        1.88
+       ],
+       [
+        "Under",
+        3.5,
+        1.9
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   },
+   {
+    "away": "Fulham",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.65,
+      "Fulham": 4.7,
+      "Nottingham Forest": 1.92
+     },
+     "pinnacle": {
+      "Draw": 3.58,
+      "Fulham": 4.57,
+      "Nottingham Forest": 1.87
+     },
+     "playup": {
+      "Draw": 3.4,
+      "Fulham": 4.25,
+      "Nottingham Forest": 1.85
+     },
+     "sportsbet": {
+      "Draw": 3.45,
+      "Fulham": 4.5,
+      "Nottingham Forest": 1.86
+     }
+    },
+    "home": "Nottingham Forest",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.07
+       ],
+       [
+        "Under",
+        2.5,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.02
+       ],
+       [
+        "Under",
+        2.5,
+        1.77
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   },
+   {
+    "away": "Hull City",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.3,
+      "Hull City": 4.5,
+      "Sunderland": 2.06
+     },
+     "pinnacle": {
+      "Draw": 3.25,
+      "Hull City": 4.41,
+      "Sunderland": 2.01
+     },
+     "playup": {
+      "Draw": 3.15,
+      "Hull City": 4.1,
+      "Sunderland": 1.98
+     },
+     "sportsbet": {
+      "Draw": 3.2,
+      "Hull City": 4.25,
+      "Sunderland": 1.99
+     }
+    },
+    "home": "Sunderland",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.0,
+        1.85
+       ],
+       [
+        "Under",
+        2.0,
+        2.05
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.4
+       ],
+       [
+        "Under",
+        2.5,
+        1.55
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
    }
   ],
-  "ts": "2027-01-02T01:00:35.618139+00:00"
+  "ts": "2027-01-02T05:00:36.102010+00:00"
  },
  "soccer_france_ligue_one": {
   "events": [
@@ -627,12 +1361,12 @@
      "betfair_ex_au": {
       "Atl\u00e9tico Madrid": 1.71,
       "Draw": 4.2,
-      "Rayo Vallecano": 5.4
+      "Rayo Vallecano": 5.5
      },
      "pinnacle": {
-      "Atl\u00e9tico Madrid": 1.68,
-      "Draw": 4.12,
-      "Rayo Vallecano": 5.07
+      "Atl\u00e9tico Madrid": 1.7,
+      "Draw": 4.08,
+      "Rayo Vallecano": 5.02
      },
      "playup": {
       "Atl\u00e9tico Madrid": 1.65,
@@ -640,9 +1374,9 @@
       "Rayo Vallecano": 4.6
      },
      "sportsbet": {
-      "Atl\u00e9tico Madrid": 1.66,
+      "Atl\u00e9tico Madrid": 1.65,
       "Draw": 4.0,
-      "Rayo Vallecano": 5.0
+      "Rayo Vallecano": 5.2
      }
     },
     "home": "Rayo Vallecano",
@@ -652,12 +1386,12 @@
        [
         "Over",
         2.75,
-        1.96
+        1.97
        ],
        [
         "Under",
         2.75,
-        1.93
+        1.91
        ]
       ]
      },
@@ -677,8 +1411,65 @@
      }
     },
     "start": "2027-01-02T13:00:00Z"
+   },
+   {
+    "away": "Valencia",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 3.35,
+      "Levante": 2.76,
+      "Valencia": 2.9
+     },
+     "pinnacle": {
+      "Draw": 3.27,
+      "Levante": 2.66,
+      "Valencia": 2.87
+     },
+     "playup": {
+      "Draw": 3.15,
+      "Levante": 2.55,
+      "Valencia": 2.7
+     },
+     "sportsbet": {
+      "Draw": 3.2,
+      "Levante": 2.6,
+      "Valencia": 2.8
+     }
+    },
+    "home": "Levante",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.11
+       ],
+       [
+        "Under",
+        2.5,
+        1.8
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        2.05
+       ],
+       [
+        "Under",
+        2.5,
+        1.72
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:15:00Z"
    }
   ],
-  "ts": "2027-01-02T01:00:35.618139+00:00"
+  "ts": "2027-01-02T05:00:36.102010+00:00"
  }
 }
