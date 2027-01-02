@@ -1,24 +1,5 @@
 [
  {
-  "ts": "2026-12-31T06:00:33.105361+00:00",
-  "markets": 12,
-  "markets_sharp": 8,
-  "outcomes": 64,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.032,
-   "ev_pct": 1.69,
-   "threshold_pct": 2.72,
-   "price": 2.16,
-   "outcome": "Adelaide Strikers",
-   "book": "Betfair",
-   "matchup": "Melbourne Stars @ Adelaide Strikers",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-31T06:56:43.935920+00:00",
   "markets": 8,
   "markets_sharp": 6,
@@ -697,6 +678,25 @@
    "price": 1.79,
    "outcome": "Perth Scorchers",
    "book": "Betfair",
+   "matchup": "Perth Scorchers @ Sydney Thunder",
+   "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2027-01-02T06:51:29.292929+00:00",
+  "markets": 9,
+  "markets_sharp": 7,
+  "outcomes": 60,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": -0.582,
+   "ev_pct": 2.0,
+   "threshold_pct": 2.58,
+   "price": 1.75,
+   "outcome": "Perth Scorchers",
+   "book": "TAB",
    "matchup": "Perth Scorchers @ Sydney Thunder",
    "sport_key": "cricket_big_bash",
    "anchor": "pinnacle"

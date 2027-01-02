@@ -28,42 +28,126 @@
   ],
   "ts": "2027-01-02T05:00:36.102010+00:00"
  },
- "basketball_nbl": {
+ "basketball_nba": {
   "events": [
    {
-    "away": "Cairns Taipans",
+    "away": "Cleveland Cavaliers",
     "books": {
      "betfair_ex_au": {
-      "Cairns Taipans": 2.34,
-      "Illawarra Hawks": 1.73
+      "Charlotte Hornets": 2.28,
+      "Cleveland Cavaliers": 1.74
      },
      "pinnacle": {
-      "Cairns Taipans": 2.28,
-      "Illawarra Hawks": 1.65
+      "Charlotte Hornets": 2.3,
+      "Cleveland Cavaliers": 1.68
      },
      "playup": {
-      "Cairns Taipans": 2.15,
-      "Illawarra Hawks": 1.67
+      "Charlotte Hornets": 2.2,
+      "Cleveland Cavaliers": 1.7
      },
      "sportsbet": {
-      "Cairns Taipans": 2.26,
-      "Illawarra Hawks": 1.64
+      "Charlotte Hornets": 2.23,
+      "Cleveland Cavaliers": 1.69
      }
     },
-    "home": "Illawarra Hawks",
-    "lines": {},
-    "start": "2027-01-02T06:30:00Z"
-   },
+    "home": "Charlotte Hornets",
+    "lines": {
+     "pinnacle": {
+      "spreads": [
+       [
+        "Charlotte Hornets",
+        2.5,
+        2.0
+       ],
+       [
+        "Cleveland Cavaliers",
+        -2.5,
+        1.89
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        217.0,
+        1.9
+       ],
+       [
+        "Under",
+        217.0,
+        1.97
+       ]
+      ]
+     },
+     "playup": {
+      "spreads": [
+       [
+        "Charlotte Hornets",
+        2.5,
+        1.95
+       ],
+       [
+        "Cleveland Cavaliers",
+        -2.5,
+        1.87
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        217.5,
+        1.95
+       ],
+       [
+        "Under",
+        217.5,
+        1.92
+       ]
+      ]
+     },
+     "sportsbet": {
+      "spreads": [
+       [
+        "Charlotte Hornets",
+        2.5,
+        1.92
+       ],
+       [
+        "Cleveland Cavaliers",
+        -2.5,
+        1.88
+       ]
+      ],
+      "totals": [
+       [
+        "Over",
+        217.5,
+        1.95
+       ],
+       [
+        "Under",
+        217.5,
+        1.86
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T18:10:00Z"
+   }
+  ],
+  "ts": "2027-01-02T06:51:29.290864+00:00"
+ },
+ "basketball_nbl": {
+  "events": [
    {
     "away": "S.E. Melbourne Phoenix",
     "books": {
      "betfair_ex_au": {
-      "Adelaide 36ers": 1.5,
-      "S.E. Melbourne Phoenix": 2.92
+      "Adelaide 36ers": 1.47,
+      "S.E. Melbourne Phoenix": 2.94
      },
      "pinnacle": {
-      "Adelaide 36ers": 1.44,
-      "S.E. Melbourne Phoenix": 2.81
+      "Adelaide 36ers": 1.45,
+      "S.E. Melbourne Phoenix": 2.8
      },
      "playup": {
       "Adelaide 36ers": 1.45,
@@ -79,7 +163,7 @@
     "start": "2027-01-02T08:30:00Z"
    }
   ],
-  "ts": "2027-01-02T06:00:31.054354+00:00"
+  "ts": "2027-01-02T06:51:29.290864+00:00"
  },
  "basketball_ncaab": {
   "events": [
@@ -507,12 +591,12 @@
     "away": "Perth Scorchers",
     "books": {
      "betfair_ex_au": {
-      "Perth Scorchers": 1.79,
-      "Sydney Thunder": 2.24
+      "Perth Scorchers": 1.76,
+      "Sydney Thunder": 2.28
      },
      "pinnacle": {
       "Perth Scorchers": 1.66,
-      "Sydney Thunder": 2.28
+      "Sydney Thunder": 2.29
      },
      "playup": {
       "Perth Scorchers": 1.7,
@@ -528,7 +612,65 @@
     "start": "2027-01-02T08:15:00Z"
    }
   ],
-  "ts": "2027-01-02T06:00:31.054354+00:00"
+  "ts": "2027-01-02T06:51:29.290864+00:00"
+ },
+ "icehockey_nhl": {
+  "events": [
+   {
+    "away": "Montr\u00e9al Canadiens",
+    "books": {
+     "betfair_ex_au": {
+      "Florida Panthers": 1.78,
+      "Montr\u00e9al Canadiens": 2.2
+     },
+     "pinnacle": {
+      "Florida Panthers": 1.78,
+      "Montr\u00e9al Canadiens": 2.16
+     },
+     "playup": {
+      "Florida Panthers": 1.75,
+      "Montr\u00e9al Canadiens": 2.1
+     },
+     "sportsbet": {
+      "Florida Panthers": 1.7,
+      "Montr\u00e9al Canadiens": 2.15
+     }
+    },
+    "home": "Florida Panthers",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        6.0,
+        1.92
+       ],
+       [
+        "Under",
+        6.0,
+        1.95
+       ]
+      ]
+     },
+     "sportsbet": {
+      "totals": [
+       [
+        "Over",
+        5.5,
+        1.73
+       ],
+       [
+        "Under",
+        5.5,
+        2.13
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T18:10:00Z"
+   }
+  ],
+  "ts": "2027-01-02T06:51:29.290864+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -536,24 +678,24 @@
     "away": "Brisbane Roar",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Roar": 5.1,
+      "Brisbane Roar": 5.3,
       "Draw": 4.0,
-      "Sydney FC": 1.77
+      "Sydney FC": 1.75
      },
      "pinnacle": {
-      "Brisbane Roar": 4.76,
-      "Draw": 3.89,
-      "Sydney FC": 1.77
+      "Brisbane Roar": 4.95,
+      "Draw": 3.93,
+      "Sydney FC": 1.74
      },
      "playup": {
-      "Brisbane Roar": 4.5,
-      "Draw": 3.75,
-      "Sydney FC": 1.72
+      "Brisbane Roar": 4.6,
+      "Draw": 3.85,
+      "Sydney FC": 1.7
      },
      "sportsbet": {
-      "Brisbane Roar": 4.75,
+      "Brisbane Roar": 5.0,
       "Draw": 3.8,
-      "Sydney FC": 1.73
+      "Sydney FC": 1.68
      }
     },
     "home": "Sydney FC",
@@ -563,12 +705,12 @@
        [
         "Over",
         2.5,
-        1.9
+        1.88
        ],
        [
         "Under",
         2.5,
-        1.99
+        2.02
        ]
       ]
      },
@@ -577,12 +719,12 @@
        [
         "Over",
         2.5,
-        1.83
+        1.8
        ],
        [
         "Under",
         2.5,
-        1.95
+        1.98
        ]
       ]
      }
@@ -590,7 +732,7 @@
     "start": "2027-01-02T08:40:00Z"
    }
   ],
-  "ts": "2027-01-02T06:00:31.054354+00:00"
+  "ts": "2027-01-02T06:51:29.290864+00:00"
  },
  "soccer_england_league1": {
   "events": [
