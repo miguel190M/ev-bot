@@ -1,43 +1,5 @@
 [
  {
-  "ts": "2026-12-31T06:56:43.935920+00:00",
-  "markets": 8,
-  "markets_sharp": 6,
-  "outcomes": 58,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": 0.305,
-   "ev_pct": 3.45,
-   "threshold_pct": 3.14,
-   "price": 3.2,
-   "outcome": "New Zealand Breakers",
-   "book": "Betfair",
-   "matchup": "New Zealand Breakers @ Cairns Taipans",
-   "sport_key": "basketball_nbl",
-   "anchor": "pinnacle"
-  }
- },
- {
-  "ts": "2026-12-31T08:00:36.759899+00:00",
-  "markets": 12,
-  "markets_sharp": 12,
-  "outcomes": 80,
-  "capped": 0,
-  "flagged": 0,
-  "best": {
-   "gap": -1.68,
-   "ev_pct": 0.88,
-   "threshold_pct": 2.56,
-   "price": 1.68,
-   "outcome": "Sydney Sixers",
-   "book": "SportsBet",
-   "matchup": "Sydney Sixers @ Melbourne Renegades",
-   "sport_key": "cricket_big_bash",
-   "anchor": "pinnacle"
-  }
- },
- {
   "ts": "2026-12-31T09:00:55.570861+00:00",
   "markets": 5,
   "markets_sharp": 5,
@@ -699,6 +661,25 @@
    "book": "TAB",
    "matchup": "Perth Scorchers @ Sydney Thunder",
    "sport_key": "cricket_big_bash",
+   "anchor": "pinnacle"
+  }
+ },
+ {
+  "ts": "2027-01-02T08:01:00.266032+00:00",
+  "markets": 33,
+  "markets_sharp": 20,
+  "outcomes": 234,
+  "capped": 0,
+  "flagged": 0,
+  "best": {
+   "gap": 3.06,
+   "ev_pct": 7.31,
+   "threshold_pct": 4.25,
+   "price": 4.75,
+   "outcome": "Draw",
+   "book": "TAB",
+   "matchup": "Brisbane Roar @ Sydney FC",
+   "sport_key": "soccer_australia_aleague",
    "anchor": "pinnacle"
   }
  }
