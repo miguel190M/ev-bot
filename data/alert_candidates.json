@@ -143,5 +143,29 @@
     "suggested_stake": 3.0,
     "source": "daily_digest",
     "alerted_at": "2027-01-01T22:00:30.338142+00:00"
+  },
+  "2df9": {
+    "event_id": "783bd9ac57fbee242659f5756f14ec78",
+    "sport_key": "soccer_australia_aleague",
+    "commence_time": "2027-01-02T04:00:00Z",
+    "home_team": "Wellington Phoenix FC",
+    "away_team": "Newcastle Jets FC",
+    "market_key": "h2h",
+    "bookmaker_key": "tab",
+    "bookmaker_title": "TAB",
+    "outcome": "Newcastle Jets FC",
+    "price": 3.9,
+    "commission": 0.0,
+    "fair_probability": 0.2678,
+    "fair_odds": 3.735,
+    "ev_pct": 4.43,
+    "anchor": "pinnacle",
+    "num_books": 1,
+    "sharp_disagreement": false,
+    "sharp_probability": 0.2678,
+    "consensus_probability": 0.2615,
+    "large_edge": false,
+    "suggested_stake": 4.0,
+    "alerted_at": "2027-01-02T03:00:32.429590+00:00"
   }
 }

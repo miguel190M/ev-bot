@@ -1,112 +1,4 @@
 {
- "basketball_nba": {
-  "events": [
-   {
-    "away": "Boston Celtics",
-    "books": {
-     "betfair_ex_au": {
-      "Boston Celtics": 1.32,
-      "Utah Jazz": 4.0
-     },
-     "pinnacle": {
-      "Boston Celtics": 1.31,
-      "Utah Jazz": 3.78
-     },
-     "playup": {
-      "Boston Celtics": 1.28,
-      "Utah Jazz": 3.75
-     },
-     "sportsbet": {
-      "Boston Celtics": 1.27,
-      "Utah Jazz": 3.95
-     }
-    },
-    "home": "Utah Jazz",
-    "lines": {
-     "pinnacle": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        -8.5,
-        1.92
-       ],
-       [
-        "Utah Jazz",
-        8.5,
-        1.99
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        224.0,
-        1.97
-       ],
-       [
-        "Under",
-        224.0,
-        1.91
-       ]
-      ]
-     },
-     "playup": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        -8.5,
-        1.94
-       ],
-       [
-        "Utah Jazz",
-        8.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        223.5,
-        1.9
-       ],
-       [
-        "Under",
-        223.5,
-        1.91
-       ]
-      ]
-     },
-     "sportsbet": {
-      "spreads": [
-       [
-        "Boston Celtics",
-        -8.5,
-        1.9
-       ],
-       [
-        "Utah Jazz",
-        8.5,
-        1.9
-       ]
-      ],
-      "totals": [
-       [
-        "Over",
-        223.5,
-        1.87
-       ],
-       [
-        "Under",
-        223.5,
-        1.93
-       ]
-      ]
-     }
-    },
-    "start": "2027-01-02T02:40:00Z"
-   }
-  ],
-  "ts": "2027-01-02T02:00:30.914297+00:00"
- },
  "basketball_nbl": {
   "events": [
    {
@@ -187,7 +79,7 @@
     "start": "2027-01-02T08:15:00Z"
    }
   ],
-  "ts": "2027-01-02T02:00:30.914297+00:00"
+  "ts": "2027-01-02T03:00:32.427364+00:00"
  },
  "soccer_australia_aleague": {
   "events": [
@@ -196,23 +88,23 @@
     "books": {
      "betfair_ex_au": {
       "Draw": 4.7,
-      "Newcastle Jets FC": 3.8,
-      "Wellington Phoenix FC": 1.87
+      "Newcastle Jets FC": 3.9,
+      "Wellington Phoenix FC": 1.85
      },
      "pinnacle": {
       "Draw": 4.69,
-      "Newcastle Jets FC": 3.54,
-      "Wellington Phoenix FC": 1.86
+      "Newcastle Jets FC": 3.6,
+      "Wellington Phoenix FC": 1.85
      },
      "playup": {
-      "Draw": 4.25,
-      "Newcastle Jets FC": 3.6,
-      "Wellington Phoenix FC": 1.8
+      "Draw": 4.3,
+      "Newcastle Jets FC": 3.75,
+      "Wellington Phoenix FC": 1.75
      },
      "sportsbet": {
       "Draw": 4.4,
-      "Newcastle Jets FC": 3.6,
-      "Wellington Phoenix FC": 1.81
+      "Newcastle Jets FC": 3.75,
+      "Wellington Phoenix FC": 1.77
      }
     },
     "home": "Wellington Phoenix FC",
@@ -222,12 +114,12 @@
        [
         "Over",
         3.5,
-        1.9
+        1.94
        ],
        [
         "Under",
         3.5,
-        1.99
+        1.94
        ]
       ]
      },
@@ -236,12 +128,12 @@
        [
         "Over",
         3.5,
-        1.87
+        1.9
        ],
        [
         "Under",
         3.5,
-        1.9
+        1.87
        ]
       ]
      }
@@ -252,9 +144,9 @@
     "away": "Brisbane Roar",
     "books": {
      "betfair_ex_au": {
-      "Brisbane Roar": 4.9,
+      "Brisbane Roar": 5.0,
       "Draw": 4.0,
-      "Sydney FC": 1.76
+      "Sydney FC": 1.78
      },
      "pinnacle": {
       "Brisbane Roar": 4.68,
@@ -267,9 +159,9 @@
       "Sydney FC": 1.72
      },
      "sportsbet": {
-      "Brisbane Roar": 4.8,
+      "Brisbane Roar": 4.75,
       "Draw": 3.8,
-      "Sydney FC": 1.7
+      "Sydney FC": 1.73
      }
     },
     "home": "Sydney FC",
@@ -306,7 +198,183 @@
     "start": "2027-01-02T08:40:00Z"
    }
   ],
-  "ts": "2027-01-02T02:00:30.914297+00:00"
+  "ts": "2027-01-02T03:00:32.427364+00:00"
+ },
+ "soccer_england_league1": {
+  "events": [
+   {
+    "away": "Burton Albion",
+    "books": {
+     "betfair_ex_au": {
+      "Burton Albion": 11.0,
+      "Draw": 6.4,
+      "Stockport County FC": 1.29
+     },
+     "pinnacle": {
+      "Burton Albion": 9.9,
+      "Draw": 6.32,
+      "Stockport County FC": 1.26
+     },
+     "playup": {
+      "Burton Albion": 10.0,
+      "Draw": 6.0,
+      "Stockport County FC": 1.22
+     },
+     "sportsbet": {
+      "Burton Albion": 9.5,
+      "Draw": 6.0,
+      "Stockport County FC": 1.25
+     }
+    },
+    "home": "Stockport County FC",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.25,
+        2.02
+       ],
+       [
+        "Under",
+        3.25,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        3.5,
+        2.2
+       ],
+       [
+        "Under",
+        3.5,
+        1.65
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   },
+   {
+    "away": "Mansfield Town",
+    "books": {
+     "betfair_ex_au": {
+      "Cambridge United": 2.2,
+      "Draw": 3.6,
+      "Mansfield Town": 3.4
+     },
+     "pinnacle": {
+      "Cambridge United": 2.19,
+      "Draw": 3.5,
+      "Mansfield Town": 3.35
+     },
+     "playup": {
+      "Cambridge United": 2.12,
+      "Draw": 3.35,
+      "Mansfield Town": 3.2
+     },
+     "sportsbet": {
+      "Cambridge United": 2.15,
+      "Draw": 3.4,
+      "Mansfield Town": 3.2
+     }
+    },
+    "home": "Cambridge United",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.88
+       ],
+       [
+        "Under",
+        2.5,
+        1.96
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.85
+       ],
+       [
+        "Under",
+        2.5,
+        1.91
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   },
+   {
+    "away": "Luton",
+    "books": {
+     "betfair_ex_au": {
+      "Draw": 4.1,
+      "Luton": 1.99,
+      "Plymouth Argyle": 3.8
+     },
+     "pinnacle": {
+      "Draw": 4.2,
+      "Luton": 1.93,
+      "Plymouth Argyle": 3.49
+     },
+     "playup": {
+      "Draw": 3.75,
+      "Luton": 1.88,
+      "Plymouth Argyle": 3.55
+     },
+     "sportsbet": {
+      "Draw": 3.9,
+      "Luton": 1.9,
+      "Plymouth Argyle": 3.5
+     }
+    },
+    "home": "Plymouth Argyle",
+    "lines": {
+     "pinnacle": {
+      "totals": [
+       [
+        "Over",
+        3.0,
+        2.04
+       ],
+       [
+        "Under",
+        3.0,
+        1.83
+       ]
+      ]
+     },
+     "playup": {
+      "totals": [
+       [
+        "Over",
+        2.5,
+        1.6
+       ],
+       [
+        "Under",
+        2.5,
+        2.28
+       ]
+      ]
+     }
+    },
+    "start": "2027-01-02T15:00:00Z"
+   }
+  ],
+  "ts": "2027-01-02T03:00:32.427364+00:00"
  },
  "soccer_epl": {
   "events": [
